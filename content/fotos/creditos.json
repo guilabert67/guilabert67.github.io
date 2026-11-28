@@ -324,42 +324,6 @@
     "pie": "Ayuntamiento de Infiesto, Asturias",
     "consulta": "casa consistorial asturias Piloña"
   },
-  "nuevo-record-para-el-mejor-queso-de-cabrales-elaborado-en-tielve": {
-    "archivo": "nuevo-record-para-el-mejor-queso-de-cabrales-elaborado-en-tielve.jpg",
-    "autor": "NACLE",
-    "licencia": "CC0",
-    "licenciaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "atribucion": false,
-    "redimensionada": true,
-    "origen": "https://commons.wikimedia.org/wiki/File:Subasta_2024_Certamen_Queso_de_Cabrales.jpg",
-    "fuente": "Wikimedia Commons",
-    "pie": "Subasta 2024 Certamen Queso de Cabrales",
-    "consulta": "queso cabrales asturias Cabrales"
-  },
-  "el-mejor-cabrales-por-37-500-euros-la-montera-picona-bate-el-record-y-": {
-    "archivo": "el-mejor-cabrales-por-37-500-euros-la-montera-picona-bate-el-record-y-.jpg",
-    "autor": "NACLE",
-    "licencia": "CC0",
-    "licenciaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "atribucion": false,
-    "redimensionada": true,
-    "origen": "https://commons.wikimedia.org/wiki/File:Jurado_certamen_queso_cabrales2024.jpg",
-    "fuente": "Wikimedia Commons",
-    "pie": "Jurado certamen queso cabrales2024",
-    "consulta": "queso cabrales asturias Cabrales"
-  },
-  "carlos-v-regresa-a-la-casa-de-los-hevia-en-villaviciosa": {
-    "archivo": "carlos-v-regresa-a-la-casa-de-los-hevia-en-villaviciosa.jpg",
-    "autor": "Lalviarez",
-    "licencia": "CC BY-SA 4.0",
-    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "atribucion": true,
-    "redimensionada": true,
-    "origen": "https://commons.wikimedia.org/wiki/File:Fachada_Iglesia_Santa_Mar%C3%ADa_de_la_Oliva_en_Villaviciosa_(Asturias).jpg",
-    "fuente": "Wikimedia Commons",
-    "pie": "Fachada Iglesia Santa María de la Oliva en Villaviciosa (Asturias)",
-    "consulta": "iglesia asturias Villaviciosa"
-  },
   "los-vecinos-de-santa-cruz-de-llanera-disfrutan-del-festival-de-la-avel": {
     "archivo": "los-vecinos-de-santa-cruz-de-llanera-disfrutan-del-festival-de-la-avel.jpg",
     "autor": "McBodes",
@@ -827,5 +791,17 @@
     "fuente": "Wikimedia Commons",
     "pie": "Queso Cabrales",
     "consulta": "queso cabrales asturias Cabrales"
+  },
+  "asturias-avanza-en-la-proteccion-de-la-cultura-minera-y-la-tradicion-d": {
+    "archivo": "asturias-avanza-en-la-proteccion-de-la-cultura-minera-y-la-tradicion-d.jpg",
+    "autor": "jacilluch",
+    "licencia": "CC BY-SA 2.0",
+    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "atribucion": true,
+    "redimensionada": true,
+    "origen": "https://commons.wikimedia.org/w/index.php?curid=75370574",
+    "fuente": "wikimedia",
+    "pie": "Crucero (Villamayor - Piloña) - Conmemora el milenario del convento (15209718263)",
+    "consulta": "iglesia asturias Piloña"
   }
 }

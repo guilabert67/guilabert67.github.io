@@ -1,5 +1,441 @@
 [
   {
+    "id": "villaviciosa-reconoce-a-monchu-el-cura-con-un-espacio-en-la-biblioteca",
+    "url": "/villaviciosa/villaviciosa-reconoce-a-monchu-el-cura-con-un-espacio-en-la-biblioteca/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "La biblioteca de Villaviciosa honra a 'Monchu el Cura'",
+    "entradilla": "José Ramón García Fernández recibe el reconocimiento del Ayuntamiento por donar mil libros y años de apoyo a la cultura local.",
+    "cuerpo": [
+      "El Ayuntamiento de Villaviciosa ha decidido dedicar un espacio en la biblioteca municipal a José Ramón García Fernández, conocido en el concejo como 'Monchu el Cura', en agradecimiento a su contribución cultural y a la donación de un millar de libros.",
+      "Con ese gesto, el consistorio pone nombre propio a un rincón de la biblioteca y deja constancia de que hay formas de querer al pueblo que caben perfectamente en una estantería."
+    ],
+    "apunte": "Mil libros dan para un espacio con tu nombre, y en Villaviciosa ya lo saben.",
+    "enVeinte": [
+      "El Ayuntamiento de Villaviciosa ha creado un espacio en la biblioteca municipal dedicado a 'Monchu el Cura', nombre por el que se conoce a José Ramón García Fernández.",
+      "El reconocimiento responde a su apoyo continuado a la cultura y a la donación de mil libros al municipio.",
+      "Con esta iniciativa, el consistorio quiere dejar constancia pública de una aportación que enriquece el fondo bibliográfico local."
+    ],
+    "cifra": {
+      "numero": "1.000",
+      "unidad": "libros",
+      "glosa": "Esa es la donación que José Ramón García Fernández entregó a la biblioteca de Villaviciosa. Mil volúmenes son un fondo considerable para una biblioteca de concejo, capaz de ampliar de golpe secciones enteras."
+    },
+    "palabra": null,
+    "porQue": "Un vecino ha engordado el fondo de la biblioteca pública con mil libros, y ahora ese fondo es de todos los que viven en el concejo.",
+    "etiquetas": [
+      "Villaviciosa",
+      "biblioteca",
+      "cultura",
+      "reconocimiento"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/11/28/villaviciosa1-RmwyVWgSQXi61mWIV7gyCGP-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-11-28T17:18:43.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-reconoce-monchu-cura-espacio-biblioteca-20261128181842-nt.html",
+      "titularOriginal": "Villaviciosa reconoce a 'Monchu el Cura' con un espacio en la biblioteca"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa library honours 'Monchu el Cura'",
+        "entradilla": "José Ramón García Fernández receives recognition from the council for donating a thousand books and years of support to local culture.",
+        "cuerpo": [
+          "Villaviciosa council has decided to dedicate a space in the municipal library to José Ramón García Fernández, known in the municipality as 'Monchu el Cura', in recognition of his cultural contribution and the donation of a thousand books.",
+          "With this gesture, the council puts a name to a corner of the library and shows that there are ways of loving your town that fit perfectly on a bookshelf."
+        ],
+        "apunte": "A thousand books are enough to have a space named after you, and Villaviciosa already knows it.",
+        "enVeinte": [
+          "Villaviciosa council has created a space in the municipal library dedicated to 'Monchu el Cura', the name by which José Ramón García Fernández is known.",
+          "The recognition reflects his continued support for culture and his donation of a thousand books to the municipality.",
+          "With this initiative, the council wishes to make public record of a contribution that enriches the local library collection."
+        ],
+        "cifra": {
+          "numero": "1,000",
+          "unidad": "books",
+          "glosa": "That is the donation José Ramón García Fernández made to the Villaviciosa library. A thousand volumes are a considerable collection for a municipal library, enough to expand entire sections at a stroke."
+        },
+        "palabra": null,
+        "porQue": "A local resident has enlarged the public library's collection with a thousand books, and that collection now belongs to everyone living in the municipality.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La bibliothèque de Villaviciosa rend hommage à 'Monchu el Cura'",
+        "entradilla": "José Ramón García Fernández reçoit la reconnaissance de la mairie pour avoir donné mille livres et soutenu la culture locale pendant des années.",
+        "cuerpo": [
+          "La mairie de Villaviciosa a décidé de dédier un espace de la bibliothèque municipale à José Ramón García Fernández, connu dans la commune sous le nom de 'Monchu el Cura', en remerciement de sa contribution culturelle et du don d'un millier de livres.",
+          "Par ce geste, la mairie donne un nom à un coin de la bibliothèque et témoigne qu'il existe des façons d'aimer son village qui tiennent parfaitement dans une étagère."
+        ],
+        "apunte": "Mille livres suffisent pour avoir un espace à son nom, et Villaviciosa le sait désormais.",
+        "enVeinte": [
+          "La mairie de Villaviciosa a créé un espace dans la bibliothèque municipale dédié à 'Monchu el Cura', nom sous lequel est connu José Ramón García Fernández.",
+          "Cette reconnaissance fait suite à son soutien continu à la culture et au don de mille livres à la commune.",
+          "Avec cette initiative, la mairie souhaite laisser une trace publique d'une contribution qui enrichit le fonds bibliographique local."
+        ],
+        "cifra": {
+          "numero": "1 000",
+          "unidad": "livres",
+          "glosa": "C'est le don que José Ramón García Fernández a remis à la bibliothèque de Villaviciosa. Mille volumes représentent un fonds considérable pour une bibliothèque de commune, capable d'élargir d'un coup des sections entières."
+        },
+        "palabra": null,
+        "porQue": "Un habitant a enrichi le fonds de la bibliothèque publique de mille livres, et ce fonds appartient désormais à tous ceux qui vivent dans la commune.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Die Bibliothek von Villaviciosa ehrt 'Monchu el Cura'",
+        "entradilla": "José Ramón García Fernández erhält die Anerkennung des Rathauses für die Schenkung von tausend Büchern und jahrelange Unterstützung der lokalen Kultur.",
+        "cuerpo": [
+          "Das Rathaus von Villaviciosa hat beschlossen, einen Bereich der Gemeindebibliothek José Ramón García Fernández zu widmen, der in der Gemeinde als 'Monchu el Cura' bekannt ist – als Dank für seinen kulturellen Beitrag und die Schenkung von tausend Büchern.",
+          "Mit dieser Geste gibt das Rathaus einer Ecke der Bibliothek einen Namen und zeigt, dass es Arten gibt, seinen Ort zu lieben, die in ein Bücherregal passen."
+        ],
+        "apunte": "Tausend Bücher reichen aus, um einen Raum nach sich zu benennen – in Villaviciosa weiß man das jetzt.",
+        "enVeinte": [
+          "Das Rathaus von Villaviciosa hat in der Gemeindebibliothek einen Bereich eingerichtet, der 'Monchu el Cura' gewidmet ist, dem Namen, unter dem José Ramón García Fernández bekannt ist.",
+          "Die Anerkennung gilt seiner anhaltenden Unterstützung der Kultur und der Schenkung von tausend Büchern an die Gemeinde.",
+          "Mit dieser Initiative möchte das Rathaus öffentlich festhalten, dass dieser Beitrag den lokalen Bibliotheksbestand bereichert."
+        ],
+        "cifra": {
+          "numero": "1.000",
+          "unidad": "Bücher",
+          "glosa": "Das ist die Schenkung, die José Ramón García Fernández der Bibliothek von Villaviciosa übergeben hat. Tausend Bände sind ein beachtlicher Bestand für eine Gemeindebibliothek – genug, um ganze Abteilungen auf einen Schlag zu erweitern."
+        },
+        "palabra": null,
+        "porQue": "Ein Anwohner hat den Bestand der öffentlichen Bibliothek um tausend Bücher vergrößert, und dieser Bestand gehört nun allen, die in der Gemeinde leben.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "la-benefica-de-pilona-organiza-una-tarde-de-swing-con-taller-y-baile-s",
+    "url": "/pilona/la-benefica-de-pilona-organiza-una-tarde-de-swing-con-taller-y-baile-s/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "agenda",
+    "titular": "Swing en La Benéfica este domingo",
+    "entradilla": "Taller y baile social con dos grupos especializados en este estilo llenan la tarde en Infiesto.",
+    "cuerpo": [
+      "La Benéfica de Piloña acoge este domingo 29 de noviembre una tarde dedicada al swing, con dos momentos diferenciados: primero un taller a cargo de Swing4Asturias y después una sesión de baile social con música en directo de Paris Swing Connection.",
+      "El precio de la entrada no ha trascendido en la información disponible, así que conviene confirmarlo antes de ir."
+    ],
+    "apunte": "Para quien siempre quiso aprender y nunca se atrevió, el taller llega antes que la pista.",
+    "enVeinte": [
+      "La Benéfica de Piloña organiza el domingo 29 de noviembre una tarde de swing con taller y baile social.",
+      "El taller corre a cargo de Swing4Asturias y la música de la sesión social la pone Paris Swing Connection.",
+      "No se ha confirmado el precio de la entrada."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Un plan de tarde en el propio concejo para los vecinos que quieran iniciarse en el swing o simplemente bailar sin salir de Piloña.",
+    "etiquetas": [
+      "swing",
+      "baile",
+      "La Benéfica",
+      "Piloña"
+    ],
+    "fechaEvento": "2026-11-29",
+    "tipoEvento": "taller",
+    "lugar": "La Benéfica de Piloña",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/la-benefica-de-pilona-organiza-una-tarde-de-swing-91f45963.jpg",
+    "fecha": "2026-11-28T03:01:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-pilona-infiesto/la-benefica-de-pilona-organiza-una-tarde-de-swing-con-taller-y-baile-social-11277372.html",
+      "titularOriginal": "La Benéfica de Piloña organiza una tarde de swing con taller y baile social"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Swing at La Benéfica this Sunday",
+        "entradilla": "A workshop and social dance with two groups specialising in this style fill the afternoon in Infiesto.",
+        "cuerpo": [
+          "La Benéfica de Piloña hosts this Sunday, 29 November, an afternoon devoted to swing, with two distinct parts: first a workshop led by Swing4Asturias, and then a social dance session with live music by Paris Swing Connection.",
+          "The ticket price has not appeared in the available information, so it is worth checking before you go."
+        ],
+        "apunte": "For anyone who always wanted to learn but never dared, the workshop comes before the dance floor.",
+        "enVeinte": [
+          "La Benéfica de Piloña is organising a swing afternoon on Sunday, 29 November, with a workshop and social dancing.",
+          "The workshop is led by Swing4Asturias and the music for the social session is provided by Paris Swing Connection.",
+          "The ticket price has not been confirmed."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "An afternoon out in the municipality itself for locals who want to take their first steps in swing or simply dance without leaving Piloña.",
+        "lugar": "La Benéfica de Piloña",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Swing à La Benéfica ce dimanche",
+        "entradilla": "Un atelier et un bal social avec deux groupes spécialisés dans ce style animent l'après-midi à Infiesto.",
+        "cuerpo": [
+          "La Benéfica de Piloña accueille ce dimanche 29 novembre un après-midi consacré au swing, en deux temps distincts : d'abord un atelier animé par Swing4Asturias, puis une session de bal social avec de la musique en direct assurée par Paris Swing Connection.",
+          "Le prix d'entrée n'a pas été précisé dans les informations disponibles ; mieux vaut le vérifier avant de se déplacer."
+        ],
+        "apunte": "Pour ceux qui ont toujours voulu apprendre sans jamais oser, l'atelier arrive avant la piste de danse.",
+        "enVeinte": [
+          "La Benéfica de Piloña organise le dimanche 29 novembre un après-midi swing avec atelier et bal social.",
+          "L'atelier est animé par Swing4Asturias et la musique de la session sociale est assurée par Paris Swing Connection.",
+          "Le prix d'entrée n'a pas été confirmé."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Un programme d'après-midi dans la commune même pour les habitants qui souhaitent s'initier au swing ou simplement danser sans quitter Piloña.",
+        "lugar": "La Benéfica de Piloña",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Swing in La Benéfica diesen Sonntag",
+        "entradilla": "Ein Workshop und ein Social Dance mit zwei auf diesen Stil spezialisierten Gruppen füllen den Nachmittag in Infiesto.",
+        "cuerpo": [
+          "La Benéfica de Piloña empfängt diesen Sonntag, den 29. November, einen dem Swing gewidmeten Nachmittag mit zwei klar getrennten Teilen: zunächst ein Workshop unter der Leitung von Swing4Asturias, anschließend eine Social-Dance-Session mit Live-Musik von Paris Swing Connection.",
+          "Der Eintrittspreis ist den verfügbaren Informationen nicht zu entnehmen; es empfiehlt sich, ihn vor dem Besuch zu erfragen."
+        ],
+        "apunte": "Wer schon immer tanzen lernen wollte, aber nie den Mut aufbrachte: Der Workshop findet statt, bevor die Tanzfläche öffnet.",
+        "enVeinte": [
+          "La Benéfica de Piloña veranstaltet am Sonntag, dem 29. November, einen Swing-Nachmittag mit Workshop und Social Dance.",
+          "Der Workshop wird von Swing4Asturias geleitet, die Musik der Social-Dance-Session kommt von Paris Swing Connection.",
+          "Der Eintrittspreis wurde nicht bestätigt."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Ein Nachmittagsprogramm in der eigenen Gemeinde für Anwohner, die in den Swing hineinschnuppern oder einfach tanzen möchten, ohne Piloña zu verlassen.",
+        "lugar": "La Benéfica de Piloña",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "villaviciosa-celebra-el-xiii-trail-villacabra-con-tres-recorridos-de-1",
+    "url": "/villaviciosa/villaviciosa-celebra-el-xiii-trail-villacabra-con-tres-recorridos-de-1/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "agenda",
+    "titular": "El Trail Villacabra vuelve el 13 de diciembre",
+    "entradilla": "La decimotercera edición ofrece tres distancias distintas para que nadie se quede sin correr por los montes del concejo.",
+    "cuerpo": [
+      "El domingo 13 de diciembre, Villaviciosa acoge una nueva entrega del Trail Villacabra, la carrera de montaña que ya lleva trece años recorriendo los parajes del concejo. Esta edición mantiene tres modalidades: 11, 20 y 27 kilómetros.",
+      "Los tres recorridos discurren por terreno variado del término municipal, lo que permite elegir distancia según el nivel de cada corredor."
+    ],
+    "apunte": "Trece ediciones dan para mucho kilómetro acumulado entre estos montes.",
+    "enVeinte": [
+      "El Trail Villacabra celebra su decimotercera edición el domingo 13 de diciembre en Villaviciosa.",
+      "La carrera ofrece tres distancias: 11, 20 y 27 kilómetros por parajes del concejo.",
+      "El recorrido discurre por terreno de montaña dentro del término municipal."
+    ],
+    "cifra": {
+      "numero": "13",
+      "unidad": "ediciones",
+      "glosa": "El Trail Villacabra llega a su decimotercera edición, lo que lo convierte en una de las citas de montaña más consolidadas del oriente asturiano. Trece años de carrera son trece veces que cientos de corredores han pisado los montes del concejo."
+    },
+    "palabra": null,
+    "porQue": "Si vives en Villaviciosa o alrededores y te gusta el monte, el 13 de diciembre tienes una carrera en casa con tres niveles distintos de exigencia.",
+    "etiquetas": [
+      "trail",
+      "deporte",
+      "Villaviciosa",
+      "montaña"
+    ],
+    "fechaEvento": "2026-12-13",
+    "tipoEvento": "",
+    "lugar": "Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/villaviciosa-celebra-el-xiii-trail-villacabra-con-ddff26c4.jpg",
+    "fecha": "2026-11-28T02:13:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/todo-deportes/villaviciosa-celebra-el-xiii-trail-villacabra-con-tres-recorridos-de-11-20-y-27-kilometros-11277371.html",
+      "titularOriginal": "Villaviciosa celebra el XIII Trail Villacabra con tres recorridos de 11, 20 y 27 kilómetros"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Trail Villacabra returns on 13 December",
+        "entradilla": "The thirteenth edition offers three different distances so everyone can run through the hills of the municipality.",
+        "cuerpo": [
+          "On Sunday 13 December, Villaviciosa hosts a new edition of Trail Villacabra, the mountain race that has been covering the landscapes of the municipality for thirteen years. This edition keeps three categories: 11, 20 and 27 kilometres.",
+          "The three routes run through varied terrain within the municipal boundary, letting each runner choose a distance to match their level."
+        ],
+        "apunte": "Thirteen editions add up to a lot of kilometres accumulated across these hills.",
+        "enVeinte": [
+          "Trail Villacabra celebrates its thirteenth edition on Sunday 13 December in Villaviciosa.",
+          "The race offers three distances: 11, 20 and 27 kilometres through the landscapes of the municipality.",
+          "The course runs over mountain terrain within the municipal boundary."
+        ],
+        "cifra": {
+          "numero": "13",
+          "unidad": "editions",
+          "glosa": "Trail Villacabra reaches its thirteenth edition, making it one of the most established mountain fixtures in eastern Asturias. Thirteen years of racing mean thirteen times that hundreds of runners have trodden the hills of the municipality."
+        },
+        "palabra": null,
+        "porQue": "If you live in Villaviciosa or nearby and enjoy the mountains, on 13 December you have a race on your doorstep with three different levels of challenge.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Le Trail Villacabra revient le 13 décembre",
+        "entradilla": "La treizième édition propose trois distances différentes pour que personne ne rate la course à travers les montagnes de la commune.",
+        "cuerpo": [
+          "Le dimanche 13 décembre, Villaviciosa accueille une nouvelle édition du Trail Villacabra, la course de montagne qui sillonne les paysages de la commune depuis treize ans. Cette édition conserve trois formats : 11, 20 et 27 kilomètres.",
+          "Les trois parcours traversent des terrains variés du territoire municipal, ce qui permet à chaque coureur de choisir la distance adaptée à son niveau."
+        ],
+        "apunte": "Treize éditions, c'est beaucoup de kilomètres accumulés dans ces montagnes.",
+        "enVeinte": [
+          "Le Trail Villacabra fête sa treizième édition le dimanche 13 décembre à Villaviciosa.",
+          "La course propose trois distances : 11, 20 et 27 kilomètres à travers les paysages de la commune.",
+          "Le parcours se déroule en terrain de montagne à l'intérieur du territoire municipal."
+        ],
+        "cifra": {
+          "numero": "13",
+          "unidad": "éditions",
+          "glosa": "Le Trail Villacabra atteint sa treizième édition, ce qui en fait l'un des rendez-vous de montagne les plus ancrés de l'est des Asturies. Treize ans de course, c'est treize fois que des centaines de coureurs ont foulé les montagnes de la commune."
+        },
+        "palabra": null,
+        "porQue": "Si vous vivez à Villaviciosa ou dans les environs et que vous aimez la montagne, le 13 décembre vous avez une course à domicile avec trois niveaux d'exigence différents.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Trail Villacabra kehrt am 13. Dezember zurück",
+        "entradilla": "Die dreizehnte Ausgabe bietet drei verschiedene Distanzen, damit niemand das Laufen durch die Berge der Gemeinde verpassen muss.",
+        "cuerpo": [
+          "Am Sonntag, dem 13. Dezember, ist Villaviciosa erneut Gastgeber des Trail Villacabra, des Berglaufs, der seit dreizehn Jahren die Landschaften der Gemeinde durchquert. Diese Ausgabe hält an drei Kategorien fest: 11, 20 und 27 Kilometer.",
+          "Die drei Strecken verlaufen über abwechslungsreiches Gelände innerhalb des Gemeindegebiets, sodass jeder Läufer eine Distanz entsprechend seinem Niveau wählen kann."
+        ],
+        "apunte": "Dreizehn Ausgaben ergeben eine Menge angesammelter Kilometer in diesen Bergen.",
+        "enVeinte": [
+          "Der Trail Villacabra feiert seine dreizehnte Ausgabe am Sonntag, dem 13. Dezember, in Villaviciosa.",
+          "Der Lauf bietet drei Distanzen: 11, 20 und 27 Kilometer durch die Landschaften der Gemeinde.",
+          "Die Strecke führt über Berggelände innerhalb des Gemeindegebiets."
+        ],
+        "cifra": {
+          "numero": "13",
+          "unidad": "Ausgaben",
+          "glosa": "Der Trail Villacabra erreicht seine dreizehnte Ausgabe und zählt damit zu den etabliertesten Bergläufen im östlichen Asturien. Dreizehn Jahre Rennen bedeuten dreizehn Mal, dass Hunderte von Läufern die Berge der Gemeinde unter die Füße genommen haben."
+        },
+        "palabra": null,
+        "porQue": "Wer in Villaviciosa oder der Umgebung lebt und die Berge liebt, hat am 13. Dezember ein Rennen vor der Haustür – mit drei verschiedenen Schwierigkeitsstufen.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "torazu-inaugura-la-navidad-el-2-de-diciembre-con-el-encendido-de-luces",
+    "url": "/cabranes/torazu-inaugura-la-navidad-el-2-de-diciembre-con-el-encendido-de-luces/",
+    "concejo": "Cabranes",
+    "concejoSlug": "cabranes",
+    "seccion": "agenda",
+    "titular": "Torazu enciende la Navidad el miércoles",
+    "entradilla": "Chocolate caliente y mercadillo para darle la bienvenida al tiempo de fiestas en Cabranes.",
+    "cuerpo": [
+      "Torazu arranca la Navidad el miércoles 2 de diciembre con el encendido del alumbrado festivo, acompañado de chocolate caliente y un mercadillo navideño.",
+      "El acto reúne en la localidad de Cabranes dos de las señas más buscadas en estas fechas: las luces que cambian la cara al pueblo y un puesto donde curiosear y comprar."
+    ],
+    "apunte": "El chocolate no espera: si quieres el primero, llega pronto.",
+    "enVeinte": [],
+    "cifra": null,
+    "palabra": {
+      "termino": "concejo",
+      "como": "con-ce-jo, igual que suena",
+      "definicion": "En Asturias, el concejo es la división administrativa equivalente al municipio en el resto de España. Cabranes es uno de los 78 concejos asturianos, con Santolaya como capital."
+    },
+    "porQue": "Si vives en Cabranes o cerca, tienes a mano el primer plan navideño del concejo sin salir de la comarca.",
+    "etiquetas": [
+      "Torazu",
+      "Cabranes",
+      "Navidad",
+      "mercadillo"
+    ],
+    "fechaEvento": "2026-12-02",
+    "tipoEvento": "mercado",
+    "lugar": "Torazu",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/torazu-inaugura-la-navidad-el-2-de-diciembre-con-e-1df2b915.jpg",
+    "fecha": "2026-11-27T23:49:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-cabranes/torazu-inaugura-la-navidad-el-2-de-diciembre-con-el-encendido-de-luces-y-un-mercadillo-navideno-11277370.html",
+      "titularOriginal": "Torazu inaugura la Navidad el 2 de diciembre con el encendido de luces y un mercadillo navideño"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Torazu lights up Christmas on Wednesday",
+        "entradilla": "Hot chocolate and a market to welcome the festive season in Cabranes.",
+        "cuerpo": [
+          "Torazu kicks off Christmas on Wednesday 2 December with the switching-on of the festive lights, accompanied by hot chocolate and a Christmas market.",
+          "The event brings together in the village of Cabranes two of the most sought-after hallmarks of this time of year: the lights that transform the look of the village and a stall to browse and buy from."
+        ],
+        "apunte": "The hot chocolate won't wait: if you want to be first, arrive early.",
+        "enVeinte": [],
+        "cifra": null,
+        "palabra": {
+          "termino": "concejo",
+          "como": "con-ce-jo, pronounced as it looks",
+          "definicion": "In Asturias, a concejo is the administrative division equivalent to a municipality in the rest of Spain. Cabranes is one of Asturias's 78 concejos, with Santolaya as its capital."
+        },
+        "porQue": "If you live in Cabranes or nearby, the first Christmas event of the municipality is right on your doorstep, without leaving the area.",
+        "lugar": "Torazu",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Torazu illumine Noël mercredi",
+        "entradilla": "Chocolat chaud et marché pour accueillir la période des fêtes à Cabranes.",
+        "cuerpo": [
+          "Torazu lance Noël le mercredi 2 décembre avec l'allumage des illuminations festives, accompagné de chocolat chaud et d'un marché de Noël.",
+          "L'événement réunit dans le village de Cabranes deux des symboles les plus recherchés en cette période : les lumières qui transforment le visage du village et un stand où flâner et faire ses achats."
+        ],
+        "apunte": "Le chocolat chaud n'attend pas : si vous voulez être parmi les premiers, arrivez tôt.",
+        "enVeinte": [],
+        "cifra": null,
+        "palabra": {
+          "termino": "concejo",
+          "como": "con-ce-jo, se prononce comme il s'écrit",
+          "definicion": "En Asturias, le concejo est la division administrative équivalente à la commune dans le reste de l'Espagne. Cabranes est l'une des 78 concejos asturiennes, avec Santolaya pour capitale."
+        },
+        "porQue": "Si vous vivez à Cabranes ou à proximité, le premier rendez-vous de Noël de la commune est à portée de main, sans quitter le secteur.",
+        "lugar": "Torazu",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Torazu erstrahlt am Mittwoch im Weihnachtslicht",
+        "entradilla": "Heiße Schokolade und ein Markt, um die Festzeit in Cabranes willkommen zu heißen.",
+        "cuerpo": [
+          "Torazu startet die Weihnachtszeit am Mittwoch, dem 2. Dezember, mit der Einschaltung der festlichen Beleuchtung, begleitet von heißer Schokolade und einem Weihnachtsmarkt.",
+          "Die Veranstaltung vereint im Ort Cabranes zwei der meistgesuchten Merkmale dieser Jahreszeit: die Lichter, die dem Dorf ein neues Gesicht geben, und einen Stand zum Stöbern und Einkaufen."
+        ],
+        "apunte": "Die heiße Schokolade wartet nicht: Wer als Erster möchte, sollte früh kommen.",
+        "enVeinte": [],
+        "cifra": null,
+        "palabra": {
+          "termino": "concejo",
+          "como": "con-ce-jo, wird so ausgesprochen, wie es geschrieben steht",
+          "definicion": "In Asturias ist ein concejo die Verwaltungseinheit, die der Gemeinde im übrigen Spanien entspricht. Cabranes ist eine der 78 concejos Asturiens, mit Santolaya als Hauptort."
+        },
+        "porQue": "Wer in Cabranes oder in der Nähe wohnt, hat das erste Weihnachtsevent der Gemeinde direkt vor der Tür, ohne die Gegend verlassen zu müssen.",
+        "lugar": "Torazu",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "la-nueva-campana-de-sidra-de-asturias-preve-unos-57-millones-de-impact",
     "url": "/villaviciosa/la-nueva-campana-de-sidra-de-asturias-preve-unos-57-millones-de-impact/",
     "concejo": "Villaviciosa",
@@ -49,6 +485,112 @@
     },
     "reescrito": true,
     "trad": {}
+  },
+  {
+    "id": "asturias-avanza-en-la-proteccion-de-la-cultura-minera-y-la-tradicion-d",
+    "url": "/pilona/asturias-avanza-en-la-proteccion-de-la-cultura-minera-y-la-tradicion-d/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "deporte-y-cultura",
+    "titular": "Asturias protege retablos barrocos de L'Infiestu",
+    "entradilla": "La región impulsa cuatro reconocimientos que incluyen la cultura minera, las alfombras del Corpus y dos castros del occidente.",
+    "cuerpo": [
+      "El Principado avanza en la protección oficial de varios bienes culturales, entre ellos los retablos barrocos de la Obra Pía de L'Infiestu, lo que afecta directamente al patrimonio de Piloña.",
+      "El paquete incluye también la cultura minera asturiana, la tradición de las alfombras del Corpus y dos castros del occidente de la región."
+    ],
+    "apunte": "Los retablos de L'Infiestu llevan siglos aguardando: ya era hora.",
+    "enVeinte": [],
+    "cifra": null,
+    "palabra": {
+      "termino": "Obra Pía",
+      "como": "Obra Pía (tal cual, sin cambios)",
+      "definicion": "Institución de origen eclesiástico creada con fines benéficos o religiosos, financiada generalmente por legados y donaciones. En L'Infiestu, la Obra Pía es la entidad bajo cuya custodia se encuentran los retablos barrocos que ahora aspiran a protección oficial."
+    },
+    "porQue": "Si los retablos de la Obra Pía de L'Infiestu logran la protección, el Principado quedaría obligado a velar por su conservación, lo que puede abrir la puerta a financiación pública para su mantenimiento.",
+    "etiquetas": [
+      "patrimonio",
+      "L'Infiestu",
+      "cultura minera",
+      "Corpus"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/asturias-avanza-en-la-proteccion-de-la-cultura-min-7e606e3d.jpg",
+    "fecha": "2026-11-27T15:07:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-asturias/asturias-avanza-en-la-proteccion-de-la-cultura-minera-y-la-tradicion-de-las-alfombras-del-corpus-11277366.html",
+      "titularOriginal": "Asturias avanza en la protección de la cultura minera y la tradición de las alfombras del Corpus"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Asturias protects baroque altarpieces from L'Infiestu",
+        "entradilla": "The region is pushing forward four heritage designations covering mining culture, Corpus Christi carpets and two hillforts in the west.",
+        "cuerpo": [
+          "The Principality of Asturias is moving ahead with the official protection of several cultural assets, among them the baroque altarpieces of the Obra Pía of L'Infiestu, a step that directly affects the heritage of the Piloña municipality.",
+          "The package also includes Asturian mining culture, the tradition of Corpus Christi floral carpets, and two hillforts in the west of the region."
+        ],
+        "apunte": "The altarpieces of L'Infiestu have been waiting for centuries: it was about time.",
+        "enVeinte": [],
+        "cifra": null,
+        "palabra": {
+          "termino": "Obra Pía",
+          "como": "Obra Pía (unchanged)",
+          "definicion": "An institution of ecclesiastical origin established for charitable or religious purposes, funded mainly by bequests and donations. In L'Infiestu, the Obra Pía is the body under whose custody the baroque altarpieces now seeking official protection are held."
+        },
+        "porQue": "If the altarpieces of the Obra Pía of L'Infiestu gain protected status, the Principality would be legally bound to ensure their conservation, which could open the door to public funding for their upkeep.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Les Asturies protègent les retables baroques de L'Infiestu",
+        "entradilla": "La région engage quatre procédures de reconnaissance patrimoniale couvrant la culture minière, les tapis du Corpus et deux castros de l'ouest.",
+        "cuerpo": [
+          "La Principauté des Asturies avance vers la protection officielle de plusieurs biens culturels, dont les retables baroques de l'Obra Pía de L'Infiestu, une démarche qui touche directement au patrimoine de la commune de Piloña.",
+          "L'ensemble comprend également la culture minière asturienne, la tradition des tapis du Corpus et deux castros de l'ouest de la région."
+        ],
+        "apunte": "Les retables de L'Infiestu attendent depuis des siècles : il était temps.",
+        "enVeinte": [],
+        "cifra": null,
+        "palabra": {
+          "termino": "Obra Pía",
+          "como": "Obra Pía (inchangé)",
+          "definicion": "Institution d'origine ecclésiastique créée à des fins caritatives ou religieuses, financée principalement par des legs et des donations. À L'Infiestu, l'Obra Pía est l'entité sous la garde de laquelle se trouvent les retables baroques qui aspirent aujourd'hui à une protection officielle."
+        },
+        "porQue": "Si les retables de l'Obra Pía de L'Infiestu obtiennent la protection officielle, la Principauté serait tenue de veiller à leur conservation, ce qui pourrait ouvrir la voie à des financements publics pour leur entretien.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Asturien schützt barocke Altarbilder aus L'Infiestu",
+        "entradilla": "Die Region treibt vier Schutzanerkennungen voran, die die Bergbaukultur, die Corpus-Christi-Teppiche und zwei Kastros im Westen umfassen.",
+        "cuerpo": [
+          "Das Fürstentum Asturien schreitet bei der offiziellen Unterschutzstellung mehrerer Kulturgüter voran, darunter die barocken Altarbilder der Obra Pía von L'Infiestu — eine Maßnahme, die das Erbe der Gemeinde Piloña unmittelbar berührt.",
+          "Das Paket umfasst außerdem die asturische Bergbaukultur, die Tradition der Corpus-Christi-Blumenteppiche und zwei Kastros im Westen der Region."
+        ],
+        "apunte": "Die Altarbilder von L'Infiestu warten seit Jahrhunderten: es war längst überfällig.",
+        "enVeinte": [],
+        "cifra": null,
+        "palabra": {
+          "termino": "Obra Pía",
+          "como": "Obra Pía (unverändert)",
+          "definicion": "Eine kirchlichen Ursprungs gegründete Institution mit wohltätigen oder religiösen Zwecken, die hauptsächlich durch Legate und Schenkungen finanziert wird. In L'Infiestu ist die Obra Pía die Einrichtung, in deren Obhut sich die barocken Altarbilder befinden, die nun auf einen offiziellen Schutzstatus hoffen."
+        },
+        "porQue": "Sollten die Altarbilder der Obra Pía von L'Infiestu unter Schutz gestellt werden, wäre das Fürstentum gesetzlich verpflichtet, für ihre Erhaltung zu sorgen — was den Weg für öffentliche Mittel zur ihrer Instandhaltung öffnen könnte.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "los retablos barrocos de la obra pia de",
+      "retablos barrocos de la obra pia de l",
+      "barrocos de la obra pia de l infiestu"
+    ]
   },
   {
     "id": "procedimiento-selectivo-de-arquitecto-a-jefe-a",
@@ -268,6 +810,94 @@
         "precio": ""
       }
     }
+  },
+  {
+    "id": "monica-acevedo-y-melanie-moers-presentan-como-pez-en-el-agua-en-santol",
+    "url": "/cabranes/monica-acevedo-y-melanie-moers-presentan-como-pez-en-el-agua-en-santol/",
+    "concejo": "Cabranes",
+    "concejoSlug": "cabranes",
+    "seccion": "agenda",
+    "titular": "Acevedo y Moers actúan en Santolaya el 5-D",
+    "entradilla": "La Casa de Cultura M.ª Josefa Canellada abre sus puertas a una velada musical para cerrar el mes.",
+    "cuerpo": [
+      "Mónica Acevedo y Melanie Moers llevan su propuesta «Como pez en el agua» a Santolaya el próximo viernes 5 de diciembre. La cita es a las 19:30 en la Casa de Cultura M.ª Josefa Canellada de Cabranes.",
+      "Sin más datos por ahora sobre precio o aforo, lo mejor es estar al tanto a través de los canales habituales del concejo."
+    ],
+    "apunte": "Un título así pide que nadie llegue tarde al agua.",
+    "enVeinte": [],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "El concejo de Cabranes tiene una cita cultural antes de que arranque el grueso de la agenda navideña.",
+    "etiquetas": [
+      "música",
+      "Cabranes",
+      "Santolaya",
+      "diciembre"
+    ],
+    "fechaEvento": "2026-12-05",
+    "tipoEvento": "concierto",
+    "lugar": "Casa de Cultura M.ª Josefa Canellada, Santolaya",
+    "hora": "19:30",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/monica-acevedo-y-melanie-moers-presentan-como-pez-b143dbf8.jpg",
+    "fecha": "2026-11-26T23:04:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-cabranes/monica-acevedo-y-melanie-moers-presentan-como-pez-en-el-agua-en-santolaya-11277356.html",
+      "titularOriginal": "Mónica Acevedo y Melanie Moers presentan «Como pez en el agua» en Santolaya"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Acevedo and Moers perform in Santolaya on 5 December",
+        "entradilla": "The Casa de Cultura M.ª Josefa Canellada opens its doors for a musical evening to close out the month.",
+        "cuerpo": [
+          "Mónica Acevedo and Melanie Moers bring their show «Como pez en el agua» to Santolaya next Friday, 5 December. The event starts at 19:30 at the Casa de Cultura M.ª Josefa Canellada in Cabranes.",
+          "With no further details yet on price or capacity, the best approach is to keep an eye on the usual channels of the Cabranes municipality."
+        ],
+        "apunte": "A title like that calls for nobody to arrive late to the water.",
+        "enVeinte": [],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "The municipality of Cabranes has a cultural date before the bulk of the Christmas calendar gets under way.",
+        "lugar": "Casa de Cultura M.ª Josefa Canellada, Santolaya",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Acevedo et Moers se produisent à Santolaya le 5 décembre",
+        "entradilla": "La Casa de Cultura M.ª Josefa Canellada ouvre ses portes pour une soirée musicale qui clôt le mois.",
+        "cuerpo": [
+          "Mónica Acevedo et Melanie Moers apportent leur spectacle «Como pez en el agua» à Santolaya vendredi prochain 5 décembre. Le rendez-vous est à 19 h 30 à la Casa de Cultura M.ª Josefa Canellada de Cabranes.",
+          "Sans plus d'informations pour l'instant sur le prix ou la jauge, le mieux est de suivre les canaux habituels de la commune de Cabranes."
+        ],
+        "apunte": "Un tel titre invite à ne surtout pas arriver en retard à l'eau.",
+        "enVeinte": [],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "La commune de Cabranes a un rendez-vous culturel avant que le gros de l'agenda de Noël ne commence.",
+        "lugar": "Casa de Cultura M.ª Josefa Canellada, Santolaya",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Acevedo und Moers treten am 5. Dezember in Santolaya auf",
+        "entradilla": "Das Casa de Cultura M.ª Josefa Canellada öffnet seine Türen für einen musikalischen Abend zum Abschluss des Monats.",
+        "cuerpo": [
+          "Mónica Acevedo und Melanie Moers bringen ihr Programm «Como pez en el agua» am kommenden Freitag, dem 5. Dezember, nach Santolaya. Beginn ist um 19:30 Uhr im Casa de Cultura M.ª Josefa Canellada in Cabranes.",
+          "Da bislang keine weiteren Angaben zu Preis oder Kapazität vorliegen, empfiehlt es sich, die üblichen Kanäle der Gemeinde Cabranes im Blick zu behalten."
+        ],
+        "apunte": "Ein solcher Titel verlangt geradezu, dass niemand zu spät ins Wasser kommt.",
+        "enVeinte": [],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Die Gemeinde Cabranes hat einen kulturellen Termin, bevor das Gros des Weihnachtsprogramms beginnt.",
+        "lugar": "Casa de Cultura M.ª Josefa Canellada, Santolaya",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "la casa de cultura m josefa canellada de"
+    ]
   },
   {
     "id": "comienza-la-tercera-y-ultima-fase-contra-las-inundaciones-en-arriondas",
@@ -46976,787 +47606,6 @@
       "directamente al aeropuerto seve ballesteros y no necesitaron",
       "al aeropuerto seve ballesteros y no necesitaron asistencia",
       "aeropuerto seve ballesteros y no necesitaron asistencia medica"
-    ]
-  },
-  {
-    "id": "el-lastrin-carlos-capellan-parroco-de-amandi-futuro-hijo-predilecto-de",
-    "url": "/villaviciosa/el-lastrin-carlos-capellan-parroco-de-amandi-futuro-hijo-predilecto-de/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "actualidad",
-    "titular": "Capellán, párroco de Amandi, será Hijo Predilecto",
-    "entradilla": "El alcalde de Villaviciosa llevará al Pleno la propuesta para conceder el título al lastrín Carlos Capellán.",
-    "cuerpo": [
-      "Carlos Capellán, párroco de Amandi y natural de Lastres, recibirá el título de Hijo Predilecto del concejo de Villaviciosa si el Pleno aprueba la propuesta que el alcalde tiene previsto presentar.",
-      "El regidor ya ha avanzado su intención de llevar el nombramiento a la corporación municipal, aunque todavía no hay fecha fijada para ese pleno."
-    ],
-    "apunte": "Del púlpito de Amandi al salón de plenos: el concejo quiere hacerlo oficial.",
-    "enVeinte": [
-      "El alcalde de Villaviciosa propone nombrar Hijo Predilecto al párroco de Amandi, Carlos Capellán.",
-      "Capellán es lastrín de origen y lleva años vinculado al concejo a través de la parroquia de Amandi.",
-      "La propuesta aún tiene que pasar por el Pleno municipal, sin fecha concreta por ahora."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "lastrín",
-      "como": "las-TRÍN",
-      "definicion": "Gentilicio popular de quien es natural de Lastres, villa marinera del concejo de Colunga. Se usa con orgullo y no necesita explicación en la comarca."
-    },
-    "porQue": "Un vecino con raíces en la zona recibirá el mayor reconocimiento que puede dar el concejo, lo que abre el debate sobre quién merece ese título y por qué.",
-    "etiquetas": [
-      "Villaviciosa",
-      "Amandi",
-      "Carlos Capellán",
-      "Hijo Predilecto"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/08/30/capellan-villaviciosa-RL56KEyGkk8qp07ZD8a59SM-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-08-30T19:53:02.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Oriente",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/lastrin-carlos-capellan-parroco-amandi-futuro-hijo-20260830190150-nt.html",
-      "titularOriginal": "El lastrín Carlos Capellán, párroco de Amandi, futuro Hijo Predilecto del concejo de Villaviciosa"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Capellán, parish priest of Amandi, to be named Honorary Son",
-        "entradilla": "The mayor of Villaviciosa will bring to the Full Council the proposal to grant the title to lastrín Carlos Capellán.",
-        "cuerpo": [
-          "Carlos Capellán, parish priest of Amandi and a native of Lastres, will receive the title of Honorary Son of the municipality of Villaviciosa if the Full Council approves the proposal the mayor plans to present.",
-          "The mayor has already announced his intention to bring the appointment before the municipal council, though no date has yet been set for that session."
-        ],
-        "apunte": "From the pulpit of Amandi to the council chamber: the municipality wants to make it official.",
-        "enVeinte": [
-          "The mayor of Villaviciosa proposes naming the parish priest of Amandi, Carlos Capellán, Honorary Son.",
-          "Capellán is a lastrín by origin and has been linked to the municipality for years through the parish of Amandi.",
-          "The proposal still has to go before the Full Council, with no specific date set for now."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "lastrín",
-          "como": "las-TREEN",
-          "definicion": "Popular demonym for someone born in Lastres, a fishing village in the municipality of Colunga. Used with pride and needs no explanation locally."
-        },
-        "porQue": "A local with roots in the area is set to receive the highest honour the municipality can award, opening the debate about who deserves that title and why.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Capellán, curé d'Amandi, sera nommé Fils Préféré",
-        "entradilla": "Le maire de Villaviciosa soumettra au Conseil plénier la proposition d'accorder le titre au lastrín Carlos Capellán.",
-        "cuerpo": [
-          "Carlos Capellán, curé d'Amandi et originaire de Lastres, recevra le titre de Fils Préféré de la commune de Villaviciosa si le Conseil plénier approuve la proposition que le maire prévoit de présenter.",
-          "Le maire a déjà annoncé son intention de soumettre la nomination à la corporation municipale, même si aucune date n'a encore été fixée pour ce conseil."
-        ],
-        "apunte": "De la chaire d'Amandi à la salle du conseil : la commune veut officialiser les choses.",
-        "enVeinte": [
-          "Le maire de Villaviciosa propose de nommer Fils Préféré le curé d'Amandi, Carlos Capellán.",
-          "Capellán est lastrín d'origine et est lié depuis des années à la commune par la paroisse d'Amandi.",
-          "La proposition doit encore passer devant le Conseil plénier municipal, sans date précise pour l'instant."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "lastrín",
-          "como": "las-TRÍN",
-          "definicion": "Gentilé populaire désignant une personne originaire de Lastres, village de pêcheurs de la commune de Colunga. Employé avec fierté, il ne demande aucune explication dans la région."
-        },
-        "porQue": "Un habitant enraciné dans la zone s'apprête à recevoir la plus haute distinction que la commune puisse accorder, ce qui ouvre le débat sur qui mérite ce titre et pourquoi.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Capellán, Pfarrer von Amandi, soll Ehrensohn werden",
-        "entradilla": "Der Bürgermeister von Villaviciosa wird dem Gemeinderat den Vorschlag vorlegen, dem lastrín Carlos Capellán den Titel zu verleihen.",
-        "cuerpo": [
-          "Carlos Capellán, Pfarrer von Amandi und gebürtiger Lastres-Bürger, soll den Titel Ehrensohn der Gemeinde Villaviciosa erhalten, wenn der Gemeinderat dem Vorschlag zustimmt, den der Bürgermeister einzubringen plant.",
-          "Der Bürgermeister hat seine Absicht bereits angekündigt, die Ernennung dem Stadtrat vorzulegen, obwohl für diese Sitzung noch kein Datum feststeht."
-        ],
-        "apunte": "Von der Kanzel in Amandi in den Ratssaal: die Gemeinde will es offiziell machen.",
-        "enVeinte": [
-          "Der Bürgermeister von Villaviciosa schlägt vor, den Pfarrer von Amandi, Carlos Capellán, zum Ehrensohn zu ernennen.",
-          "Capellán ist gebürtiger lastrín und ist seit Jahren durch die Pfarrei Amandi mit der Gemeinde verbunden.",
-          "Der Vorschlag muss noch dem Gemeinderat vorgelegt werden; ein konkretes Datum steht derzeit nicht fest."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "lastrín",
-          "como": "las-TRÍN",
-          "definicion": "Volkstümliche Bezeichnung für jemanden, der aus Lastres stammt, einem Fischerdorf in der Gemeinde Colunga. Das Wort wird mit Stolz verwendet und braucht in der Gegend keine Erklärung."
-        },
-        "porQue": "Ein Ortsverbundener mit Wurzeln in der Gegend soll die höchste Auszeichnung erhalten, die die Gemeinde vergeben kann — das eröffnet eine Debatte darüber, wer diesen Titel verdient und warum.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "villaviciosa-reivindica-su-sidra-casera",
-    "url": "/villaviciosa/villaviciosa-reivindica-su-sidra-casera/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "Figaredo gana el concurso de sidre casero de Villaviciosa",
-    "entradilla": "La XIX edición del certamen volvió a congregar a mucha gente en torno a la sidra hecha en casa.",
-    "cuerpo": [
-      "José Julio Figaredo González se llevó el primer puesto en el XIX Concurso de Sidre Casero de Villaviciosa, una competición que cada año mide la calidad de la sidra elaborada de manera artesanal en el concejo.",
-      "La cita reunió a una multitud, lo que confirma que el certamen sigue siendo uno de los referentes del calendario sidrero local."
-    ],
-    "apunte": "Diecinueve ediciones demostrando que la mejor sidra no siempre sale del llagar grande.",
-    "enVeinte": [
-      "José Julio Figaredo González ganó el XIX Concurso de Sidre Casero de Villaviciosa.",
-      "El certamen, dedicado a la sidra artesanal, convocó a una gran cantidad de público.",
-      "La competición consolida su lugar en el calendario sidrero del concejo."
-    ],
-    "cifra": {
-      "numero": "XIX",
-      "unidad": "ediciones",
-      "glosa": "El concurso lleva diecinueve años celebrándose en Villaviciosa. Eso lo convierte ya en una cita asentada dentro de la cultura sidrera del concejo."
-    },
-    "palabra": {
-      "termino": "sidre casero",
-      "como": "sí-dre ca-sé-ro",
-      "definicion": "Sidra elaborada de forma artesanal, normalmente en el propio llagar familiar o de pequeña escala, al margen de la producción industrial. En Asturias la palabra 'sidre' es la forma tradicional del término, y 'casero' distingue este producto del que sale de los grandes llagares comerciales."
-    },
-    "porQue": "Villaviciosa es capital sidrера de Asturias, y un concurso como este mantiene viva la tradición de elaborar sidra en casa, algo que forma parte de la identidad del concejo.",
-    "etiquetas": [
-      "sidra",
-      "Villaviciosa",
-      "concurso",
-      "sidre casero"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "gastro",
-    "lugar": "Villaviciosa",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/08/30/sidra-villaviciosa-RgzIwzbgP0s6egTVTC4vfGI-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-08-30T18:43:18.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-sidra-casera-concurso-20260830193453-nt.html",
-      "titularOriginal": "Villaviciosa reivindica su sidra casera"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Figaredo wins the home cider competition in Villaviciosa",
-        "entradilla": "The nineteenth edition of the contest once again brought large crowds together around homemade cider.",
-        "cuerpo": [
-          "José Julio Figaredo González took first place at the XIX Concurso de Sidre Casero de Villaviciosa, a competition that each year measures the quality of cider made by hand in the municipality.",
-          "The event drew a large crowd, confirming that the contest remains one of the landmarks of the local cider calendar."
-        ],
-        "apunte": "Nineteen editions proving that the best cider does not always come from the big llagar (cider mill).",
-        "enVeinte": [
-          "José Julio Figaredo González won the XIX Concurso de Sidre Casero de Villaviciosa.",
-          "The contest, dedicated to artisan cider, drew a large audience.",
-          "The competition consolidates its place in the cider calendar of the municipality."
-        ],
-        "cifra": {
-          "numero": "XIX",
-          "unidad": "editions",
-          "glosa": "The competition has been held in Villaviciosa for nineteen years, making it an established fixture in the cider culture of the municipality."
-        },
-        "palabra": {
-          "termino": "sidre casero",
-          "como": "sí-dre ca-sé-ro",
-          "definicion": "Cider made by hand, usually in a family or small-scale llagar (cider mill), outside of industrial production. In Asturias, the word 'sidre' is the traditional local form of the term, and 'casero' distinguishes this product from the cider that comes out of large commercial cider mills."
-        },
-        "porQue": "Villaviciosa is the cider capital of Asturias, and a competition like this keeps alive the tradition of making cider at home, something that is part of the identity of the municipality.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Figaredo remporte le concours de sidre casero de Villaviciosa",
-        "entradilla": "La dix-neuvième édition du concours a de nouveau rassemblé une foule nombreuse autour du cidre fait maison.",
-        "cuerpo": [
-          "José Julio Figaredo González a décroché la première place au XIX Concurso de Sidre Casero de Villaviciosa, une compétition qui mesure chaque année la qualité du cidre élaboré de façon artisanale dans la commune.",
-          "L'événement a réuni une foule importante, confirmant que le concours reste l'une des références du calendrier cidricole local."
-        ],
-        "apunte": "Dix-neuf éditions pour prouver que le meilleur cidre ne sort pas toujours du grand llagar (pressoir à cidre).",
-        "enVeinte": [
-          "José Julio Figaredo González a remporté le XIX Concurso de Sidre Casero de Villaviciosa.",
-          "Le concours, consacré au cidre artisanal, a attiré un large public.",
-          "La compétition consolide sa place dans le calendrier cidricole de la commune."
-        ],
-        "cifra": {
-          "numero": "XIX",
-          "unidad": "éditions",
-          "glosa": "Le concours se tient à Villaviciosa depuis dix-neuf ans, ce qui en fait désormais un rendez-vous ancré dans la culture cidricole de la commune."
-        },
-        "palabra": {
-          "termino": "sidre casero",
-          "como": "sí-dre ca-sé-ro",
-          "definicion": "Cidre élaboré de façon artisanale, généralement dans le llagar (pressoir à cidre) familial ou à petite échelle, en dehors de la production industrielle. En Asturies, le mot «sidre» est la forme traditionnelle du terme, et «casero» distingue ce produit de celui qui sort des grands pressoirs commerciaux."
-        },
-        "porQue": "Villaviciosa est la capitale cidricole des Asturies, et un concours comme celui-ci maintient vivante la tradition de fabriquer du cidre à la maison, quelque chose qui fait partie de l'identité de la commune.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Figaredo gewinnt den Wettbewerb für hausgemachten Sidre in Villaviciosa",
-        "entradilla": "Die neunzehnte Ausgabe des Wettbewerbs brachte erneut viele Menschen rund um den selbst gemachten Apfelwein zusammen.",
-        "cuerpo": [
-          "José Julio Figaredo González belegte den ersten Platz beim XIX Concurso de Sidre Casero de Villaviciosa, einem Wettbewerb, der jedes Jahr die Qualität des handwerklich hergestellten Apfelweins in der Gemeinde bewertet.",
-          "Die Veranstaltung zog eine große Menge an Besuchern an, was bestätigt, dass der Wettbewerb einer der wichtigsten Termine im örtlichen Apfelweinkalender bleibt."
-        ],
-        "apunte": "Neunzehn Ausgaben als Beweis dafür, dass der beste Apfelwein nicht immer aus dem großen llagar (Apfelweinpresse) kommt.",
-        "enVeinte": [
-          "José Julio Figaredo González gewann den XIX Concurso de Sidre Casero de Villaviciosa.",
-          "Der Wettbewerb, der dem handwerklichen Apfelwein gewidmet ist, zog ein großes Publikum an.",
-          "Der Wettbewerb festigt seinen Platz im Apfelweinkalender der Gemeinde."
-        ],
-        "cifra": {
-          "numero": "XIX",
-          "unidad": "Ausgaben",
-          "glosa": "Der Wettbewerb wird seit neunzehn Jahren in Villaviciosa ausgetragen und ist damit ein fester Bestandteil der Apfelweinkultur der Gemeinde."
-        },
-        "palabra": {
-          "termino": "sidre casero",
-          "como": "sí-dre ca-sé-ro",
-          "definicion": "Apfelwein, der handwerklich hergestellt wird, meist in der familiären oder kleinen llagar (Apfelweinpresse), abseits der industriellen Produktion. In Asturien ist das Wort «sidre» die traditionelle Form des Begriffs, und «casero» unterscheidet dieses Produkt von dem, was in großen kommerziellen Apfelweinpressen produziert wird."
-        },
-        "porQue": "Villaviciosa ist die Apfelweinhauptstadt Asturiens, und ein Wettbewerb wie dieser hält die Tradition lebendig, Apfelwein zu Hause herzustellen — etwas, das zur Identität der Gemeinde gehört.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "carlos-v-regresa-a-la-casa-de-los-hevia-en-villaviciosa",
-    "url": "/villaviciosa/carlos-v-regresa-a-la-casa-de-los-hevia-en-villaviciosa/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "Carlos V vuelve a la Casa de los Hevia",
-    "entradilla": "Una visita teatralizada llevó este domingo el edificio histórico de Villaviciosa al siglo XVI.",
-    "cuerpo": [
-      "La Casa de los Hevia acogió el domingo una representación en la que Carlos V, Leonor y dos visitantes llegadas desde el futuro recorrieron el inmueble y lo convirtieron, por unas horas, en escenario de la corte del XVI.",
-      "La actividad ya tuvo lugar, así que quien se la perdió tendrá que esperar a que se repita. De momento, no hay fecha anunciada para una nueva edición."
-    ],
-    "apunte": "Carlos V, Leonor y dos viajeras del futuro: no es mal reparto para un domingo de agosto.",
-    "enVeinte": [
-      "La Casa de los Hevia de Villaviciosa fue escenario este domingo de una visita teatralizada ambientada en el siglo XVI.",
-      "Los personajes incluían a Carlos V, Leonor y dos visitantes llegadas desde el futuro.",
-      "El acto ya ha concluido y no se conoce fecha para una próxima edición."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "Casa de los Hevia",
-      "como": "La Casa de los Hevia, tal cual",
-      "definicion": "Edificio histórico de Villaviciosa vinculado a la visita de Carlos V a la villa en 1517, cuando el futuro emperador desembarcó en la costa asturiana. Es uno de los monumentos más reconocibles del casco urbano de Villaviciosa."
-    },
-    "porQue": "El patrimonio histórico de Villaviciosa gana visibilidad cuando se activa con propuestas así; si la actividad se repite, merece la pena no perdérsela.",
-    "etiquetas": [
-      "Villaviciosa",
-      "patrimonio",
-      "teatro",
-      "Casa de los Hevia"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "escena",
-    "lugar": "Casa de los Hevia, Villaviciosa",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/08/30/villaviciosa-carlos-v%20(5)-RzuLdCQN7HdA8o2yNX11TcN-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-08-30T18:43:14.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/carlosv-casa-hevia-villaviciosa-20260830164835-nt.html",
-      "titularOriginal": "Carlos V regresa a la Casa de los Hevia en Villaviciosa"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Carlos V returns to the Casa de los Hevia",
-        "entradilla": "A theatrical visit brought the historic building of Villaviciosa back to the sixteenth century this Sunday.",
-        "cuerpo": [
-          "The Casa de los Hevia hosted a performance on Sunday in which Carlos V, Leonor and two visitors who had arrived from the future toured the building and turned it, for a few hours, into a stage set for the sixteenth-century court.",
-          "The event has already taken place, so anyone who missed it will have to wait for it to be repeated. No date has been announced for a new edition."
-        ],
-        "apunte": "Carlos V, Leonor and two travellers from the future: not a bad cast for a Sunday in August.",
-        "enVeinte": [
-          "The Casa de los Hevia in Villaviciosa was the setting this Sunday for a theatrical visit set in the sixteenth century.",
-          "The characters included Carlos V, Leonor and two visitors who had arrived from the future.",
-          "The event has now concluded and no date is known for a future edition."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Casa de los Hevia",
-          "como": "Casa de los Hevia, as it stands",
-          "definicion": "A historic building in Villaviciosa linked to the visit of Carlos V to the town in 1517, when the future emperor landed on the Asturian coast. It is one of the most recognisable monuments in the old centre of Villaviciosa."
-        },
-        "porQue": "Villaviciosa's historic heritage gains visibility when it is brought to life through initiatives like this one; if the event is repeated, it is well worth not missing it.",
-        "lugar": "Casa de los Hevia, Villaviciosa",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Carlos V revient à la Casa de los Hevia",
-        "entradilla": "Une visite théâtralisée a ramené ce dimanche l'édifice historique de Villaviciosa au XVIe siècle.",
-        "cuerpo": [
-          "La Casa de los Hevia a accueilli dimanche une représentation dans laquelle Carlos V, Leonor et deux visiteuses venues du futur ont parcouru le bâtiment et l'ont transformé, le temps de quelques heures, en décor de la cour du XVIe siècle.",
-          "L'activité a déjà eu lieu, et ceux qui l'ont ratée devront attendre qu'elle se répète. Pour l'instant, aucune date n'a été annoncée pour une nouvelle édition."
-        ],
-        "apunte": "Carlos V, Leonor et deux voyageuses du futur : ce n'est pas mal comme distribution pour un dimanche d'août.",
-        "enVeinte": [
-          "La Casa de los Hevia de Villaviciosa a été le cadre, ce dimanche, d'une visite théâtralisée campée dans le XVIe siècle.",
-          "Les personnages comprenaient Carlos V, Leonor et deux visiteuses venues du futur.",
-          "L'événement s'est maintenant achevé et aucune date n'est connue pour une prochaine édition."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Casa de los Hevia",
-          "como": "Casa de los Hevia, tel quel",
-          "definicion": "Édifice historique de Villaviciosa lié à la visite de Carlos V dans la ville en 1517, lorsque le futur empereur débarqua sur la côte asturienne. C'est l'un des monuments les plus reconnaissables du centre ancien de Villaviciosa."
-        },
-        "porQue": "Le patrimoine historique de Villaviciosa gagne en visibilité lorsqu'il est activé par des propositions comme celle-ci ; si l'activité se répète, cela vaut la peine de ne pas la manquer.",
-        "lugar": "Casa de los Hevia, Villaviciosa",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Carlos V kehrt in die Casa de los Hevia zurück",
-        "entradilla": "Ein Theaterbesuch versetzte das historische Gebäude von Villaviciosa diesen Sonntag ins 16. Jahrhundert.",
-        "cuerpo": [
-          "Die Casa de los Hevia war am Sonntag Schauplatz einer Aufführung, bei der Carlos V, Leonor und zwei Besucherinnen aus der Zukunft das Gebäude durchwanderten und es für einige Stunden in eine Kulisse des Hofes aus dem 16. Jahrhundert verwandelten.",
-          "Die Veranstaltung hat bereits stattgefunden, wer sie verpasst hat, muss warten, bis sie wiederholt wird. Bislang wurde kein Termin für eine neue Ausgabe bekannt gegeben."
-        ],
-        "apunte": "Carlos V, Leonor und zwei Reisende aus der Zukunft: für einen Sonntag im August keine schlechte Besetzung.",
-        "enVeinte": [
-          "Die Casa de los Hevia in Villaviciosa war diesen Sonntag Schauplatz eines Theaterbesuchs, der im 16. Jahrhundert angesiedelt war.",
-          "Zu den Figuren gehörten Carlos V, Leonor und zwei Besucherinnen aus der Zukunft.",
-          "Die Veranstaltung ist inzwischen abgeschlossen, und ein Termin für eine künftige Ausgabe ist nicht bekannt."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Casa de los Hevia",
-          "como": "Casa de los Hevia, wie es dasteht",
-          "definicion": "Historisches Gebäude in Villaviciosa, das mit dem Besuch von Carlos V in der Stadt im Jahr 1517 verbunden ist, als der spätere Kaiser an der asturischen Küste landete. Es ist eines der bekanntesten Baudenkmäler der Altstadt von Villaviciosa."
-        },
-        "porQue": "Das historische Erbe von Villaviciosa gewinnt an Sichtbarkeit, wenn es durch solche Initiativen belebt wird; sollte die Veranstaltung wiederholt werden, lohnt es sich, sie nicht zu verpassen.",
-        "lugar": "Casa de los Hevia, Villaviciosa",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "torazo-se-llena-de-ramos-para-la-virgen-del-carmen",
-    "url": "/cabranes/torazo-se-llena-de-ramos-para-la-virgen-del-carmen/",
-    "concejo": "Cabranes",
-    "concejoSlug": "cabranes",
-    "seccion": "deporte-y-cultura",
-    "titular": "Treinta ramos llenan Torazo por el Carmen",
-    "entradilla": "La fiesta de la Virgen del Carmen dejó en Torazo una de esas subhastas en que la boroña alcanza precios que dan que hablar.",
-    "cuerpo": [
-      "Torazo celebró su fiesta de la Virgen del Carmen con una treintena de ramos, lo que convirtió la jornada en una de las más vistosas de las últimas ediciones en este pueblo de Cabranes.",
-      "En la subasta, la boroña se pagó a 400 euros, cifra que da idea del calor con que los vecinos y asistentes arroparon la celebración."
-    ],
-    "apunte": "Cuatrocientos euros por una boroña: el Carmen de Torazo no es fiesta de andar con rodeos.",
-    "enVeinte": [
-      "Torazo vivió la fiesta de la Virgen del Carmen con unos treinta ramos como protagonistas.",
-      "En la subasta tradicional, la boroña alcanzó los 400 euros.",
-      "La celebración tuvo lugar en esta localidad del concejo de Cabranes."
-    ],
-    "cifra": {
-      "numero": "400",
-      "unidad": "euros",
-      "glosa": "Es lo que pagó el mejor postor por la boroña en la subasta de la fiesta del Carmen de Torazo. Subastar la boroña es una costumbre arraigada en las fiestas asturianas: el precio que alcanza suele ser el termómetro del fervor y las ganas de festejar de ese año."
-    },
-    "palabra": {
-      "termino": "boroña",
-      "como": "bo-RO-ña",
-      "definicion": "Pan elaborado con harina de maíz, de miga densa y corteza firme. En Asturias es alimento de siempre y también pieza central de la subasta en muchas fiestas de aldea, donde pujarse por ella es un acto tan social como gastronómico."
-    },
-    "porQue": "Las fiestas de los pueblos pequeños son el latido del concejo: que Torazo reúna treinta ramos y llene la subasta dice que la parroquia tira con fuerza.",
-    "etiquetas": [
-      "Torazo",
-      "Cabranes",
-      "Virgen del Carmen",
-      "fiestas"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "fiesta",
-    "lugar": "Torazo",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/08/30/torazo-manuel%20(1)_20260830180851-RBKAnJ4gan8Y8cAbTNgASUI-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-08-30T18:07:56.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/siero-centro/torazo-ramos-virgen-carmen-fiestas-20260830174915-nt.html",
-      "titularOriginal": "Torazo se llena de ramos para la Virgen del Carmen"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Thirty ramos fill Torazo for El Carmen",
-        "entradilla": "The feast of the Virgen del Carmen left Torazo with one of those auctions where the boroña (a dense maize loaf) fetches prices that get people talking.",
-        "cuerpo": [
-          "Torazo celebrated its feast of the Virgen del Carmen with around thirty ramos, making it one of the most striking editions in recent years in this village of Cabranes.",
-          "At the auction, the boroña went for 400 euros, a figure that speaks to the enthusiasm with which residents and visitors embraced the celebration."
-        ],
-        "apunte": "Four hundred euros for a boroña: the El Carmen of Torazo is not a feast that does things by halves.",
-        "enVeinte": [
-          "Torazo marked the feast of the Virgen del Carmen with around thirty ramos taking centre stage.",
-          "At the traditional auction, the boroña reached 400 euros.",
-          "The celebration took place in this village in the municipality of Cabranes."
-        ],
-        "cifra": {
-          "numero": "400",
-          "unidad": "euros",
-          "glosa": "That is what the highest bidder paid for the boroña at the El Carmen auction in Torazo. Auctioning the boroña is a deep-rooted custom at Asturian festivals: the price it reaches tends to serve as a thermometer of the community's fervour and appetite for celebration that year."
-        },
-        "palabra": {
-          "termino": "boroña",
-          "como": "bo-RO-ña",
-          "definicion": "A bread made from maize flour, with a dense crumb and a firm crust. In Asturias it is a staple food and also the centrepiece of the auction at many village festivals, where bidding for it is as much a social act as a gastronomic one."
-        },
-        "porQue": "Village festivals are the heartbeat of the municipality: the fact that Torazo brings together thirty ramos and fills the auction shows that the parish is very much alive.",
-        "lugar": "Torazo",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Trente ramos envahissent Torazo pour El Carmen",
-        "entradilla": "La fête de la Virgen del Carmen a laissé à Torazo l'une de ces ventes aux enchères où la boroña (un pain dense à la farine de maïs) atteint des prix qui font jaser.",
-        "cuerpo": [
-          "Torazo a célébré sa fête de la Virgen del Carmen avec une trentaine de ramos, ce qui a fait de cette journée l'une des plus spectaculaires des dernières éditions dans ce village de Cabranes.",
-          "Lors de la vente aux enchères, la boroña s'est vendue 400 euros, un chiffre qui témoigne de la ferveur avec laquelle les habitants et les participants ont soutenu la célébration."
-        ],
-        "apunte": "Quatre cents euros pour une boroña : El Carmen de Torazo n'est pas une fête qui fait dans la demi-mesure.",
-        "enVeinte": [
-          "Torazo a vécu la fête de la Virgen del Carmen avec une trentaine de ramos en vedette.",
-          "Lors de la vente aux enchères traditionnelle, la boroña a atteint 400 euros.",
-          "La célébration s'est tenue dans cette localité de la commune de Cabranes."
-        ],
-        "cifra": {
-          "numero": "400",
-          "unidad": "euros",
-          "glosa": "C'est ce qu'a payé le plus offrant pour la boroña lors de la vente aux enchères de la fête El Carmen de Torazo. Mettre la boroña aux enchères est une coutume bien ancrée dans les fêtes asturiennes : le prix qu'elle atteint est généralement le baromètre de la ferveur et de l'envie de fêter de l'année."
-        },
-        "palabra": {
-          "termino": "boroña",
-          "como": "bo-RO-ña",
-          "definicion": "Un pain préparé avec de la farine de maïs, à la mie dense et à la croûte ferme. En Asturies, c'est un aliment traditionnel et aussi la pièce centrale de la vente aux enchères dans de nombreuses fêtes de village, où enchérir pour l'obtenir est un acte aussi social que gastronomique."
-        },
-        "porQue": "Les fêtes des petits villages sont le battement de cœur de la commune : le fait que Torazo réunisse trente ramos et remplisse la salle des enchères montre que la paroisse est bien vivante.",
-        "lugar": "Torazo",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Dreißig Ramos füllen Torazo zu El Carmen",
-        "entradilla": "Das Fest der Virgen del Carmen hinterließ in Torazo eine jener Versteigerungen, bei denen die boroña (ein dichtes Maisbrot) Preise erzielt, über die man noch lange redet.",
-        "cuerpo": [
-          "Torazo feierte sein Fest der Virgen del Carmen mit rund dreißig Ramos, was den Tag zu einem der eindrucksvollsten der letzten Jahre in diesem Dorf in Cabranes machte.",
-          "Bei der Versteigerung wurde die boroña für 400 Euro verkauft, eine Zahl, die zeigt, mit welcher Begeisterung Bewohner und Besucher das Fest begleiteten."
-        ],
-        "apunte": "Vierhundert Euro für eine boroña: El Carmen de Torazo ist kein Fest, das sich um den heißen Brei herumredet.",
-        "enVeinte": [
-          "Torazo erlebte das Fest der Virgen del Carmen mit rund dreißig Ramos als Hauptdarstellern.",
-          "Bei der traditionellen Versteigerung erreichte die boroña 400 Euro.",
-          "Die Feier fand in dieser Ortschaft der Gemeinde Cabranes statt."
-        ],
-        "cifra": {
-          "numero": "400",
-          "unidad": "euros",
-          "glosa": "So viel zahlte der Meistbietende für die boroña bei der Versteigerung des El-Carmen-Festes in Torazo. Die Versteigerung der boroña ist ein tief verwurzelter Brauch bei asturischen Festen: Der erzielte Preis gilt als Gradmesser für die Begeisterung und die Feierlaune des jeweiligen Jahres."
-        },
-        "palabra": {
-          "termino": "boroña",
-          "como": "bo-RO-ña",
-          "definicion": "Ein Brot aus Maismehl mit dichter Krume und fester Kruste. In Asturien ist es ein altbekanntes Grundnahrungsmittel und zugleich das Herzstück der Versteigerung bei vielen Dorffesten, wo das Mitbieten ebenso ein gesellschaftlicher Akt ist wie ein kulinarischer."
-        },
-        "porQue": "Die Feste der kleinen Dörfer sind der Herzschlag der Gemeinde: Dass Torazo dreißig Ramos zusammenbringt und die Versteigerung füllt, zeigt, dass die Pfarrgemeinde lebendig ist.",
-        "lugar": "Torazo",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "nuevo-record-para-el-mejor-queso-de-cabrales-elaborado-en-tielve",
-    "url": "/cabrales/nuevo-record-para-el-mejor-queso-de-cabrales-elaborado-en-tielve/",
-    "concejo": "Cabrales",
-    "concejoSlug": "cabrales",
-    "seccion": "deporte-y-cultura",
-    "titular": "El queso de Tielve bate récord: 37.500 euros",
-    "entradilla": "La quesería de Ángel Díaz Herrero gana por tercera vez seguida y lo hace con la puja más alta en 54 ediciones del certamen.",
-    "cuerpo": [
-      "El mejor Cabrales del año se vendió el domingo en Arenas de Cabrales por 37.500 euros, quinientos más que el año pasado. Nunca se había pagado tanto en el concurso desde que echó a andar hace 54 años.",
-      "La ganadora fue 'La montera picona', de Gijón, aunque compartirá la pieza con tres establecimientos madrileños que también pujaron: 'Carlos Tartiere', 'Lo de Viole' y 'Sidrería La Cuenca'. El queso seguirá además en el Guinness World Records como el más caro subastado en el mundo este año.",
-      "La pieza elegida pesa más de dos kilos, pasó nueve meses madurando en cueva y la elaboró la quesería Ángel Díaz Herrero, de Tielve. El jurado la seleccionó como la mejor entre las presentadas por catorce productores, y es la tercera vez consecutiva que esa quesería se lleva el primer puesto."
-    ],
-    "apunte": "Nueve meses en cueva y vale lo que un coche nuevo. Justo.",
-    "enVeinte": [
-      "El queso de Cabrales se subastó el domingo por 37.500 euros, récord absoluto en 54 ediciones del certamen.",
-      "La quesería Ángel Díaz Herrero, de Tielve, ganó por tercer año seguido con una pieza de más de dos kilos y nueve meses de cueva.",
-      "El restaurante gijonés 'La montera picona' se llevó la puja, aunque compartirá el queso con tres locales de Madrid."
-    ],
-    "cifra": {
-      "numero": "37.500",
-      "unidad": "euros",
-      "glosa": "Es el precio más alto pagado en los 54 años de historia del concurso, quinientos euros por encima del récord anterior. El Guinness lo reconoce además como el queso más caro subastado en el mundo en lo que va de año."
-    },
-    "palabra": {
-      "termino": "cueva",
-      "como": "cueva, igual que en castellano, pero aquí es el corazón del proceso",
-      "definicion": "El Cabrales madura en cuevas naturales de los Picos de Europa, donde la humedad y la temperatura constantes crean el moho azul que le da su sabor y su fama. Sin cueva, no hay Cabrales."
-    },
-    "porQue": "Que una quesería de Tielve encabece el certamen tres veces seguidas y marque el precio más alto de la historia pone a Cabrales en el mapa gastronómico mundial y da valor a un oficio que en el concejo se lleva haciendo toda la vida.",
-    "etiquetas": [
-      "Cabrales",
-      "queso",
-      "subasta",
-      "Tielve"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "feria",
-    "lugar": "Arenas de Cabrales",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/08/CERTAMERN-CABRALES-2026-2.jpeg",
-    "fecha": "2026-08-30T13:26:38.000Z",
-    "fuente": {
-      "nombre": "Cabrales · feed propio",
-      "url": "https://coperibadesella.com/30/08/2026/nuevo-record-para-el-mejor-queso-de-cabrales-elaborado-en-tielve/",
-      "titularOriginal": "Nuevo récord para el mejor queso de Cabrales elaborado en Tielve"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "The Tielve cheese breaks the record: 37,500 euros",
-        "entradilla": "Ángel Díaz Herrero's dairy wins for the third consecutive time, with the highest bid in 54 editions of the competition.",
-        "cuerpo": [
-          "The best Cabrales of the year was sold on Sunday in Arenas de Cabrales for 37,500 euros, five hundred more than last year. That much has never been paid in the competition since it started 54 years ago.",
-          "The winner was 'La montera picona', from Gijón, although it will share the piece with three Madrid establishments that also bid: 'Carlos Tartiere', 'Lo de Viole' and 'Sidrería La Cuenca'. The cheese will also remain in the Guinness World Records as the most expensive auctioned in the world this year.",
-          "The winning piece weighs more than two kilos, spent nine months ripening in a cave and was made by the Ángel Díaz Herrero dairy, from Tielve. The jury selected it as the best among those submitted by fourteen producers, and this is the third consecutive time that dairy has taken first place."
-        ],
-        "apunte": "Nine months in a cave and it costs as much as a new car. Fair enough.",
-        "enVeinte": [
-          "The Cabrales cheese was auctioned on Sunday for 37,500 euros, an absolute record in 54 editions of the competition.",
-          "The Ángel Díaz Herrero dairy, from Tielve, won for the third year running with a piece of more than two kilos and nine months of cave ripening.",
-          "The Gijón restaurant 'La montera picona' won the bid, though it will share the cheese with three Madrid venues."
-        ],
-        "cifra": {
-          "numero": "37,500",
-          "unidad": "euros",
-          "glosa": "This is the highest price ever paid in the 54-year history of the competition, five hundred euros above the previous record. The Guinness World Records also recognises it as the most expensive cheese auctioned in the world so far this year."
-        },
-        "palabra": {
-          "termino": "cueva",
-          "como": "cueva, same as in Spanish, but here it is the heart of the process",
-          "definicion": "Cabrales ripens in natural caves in the Picos de Europa, where constant humidity and temperature create the blue mould that gives it its flavour and its fame. Without a cave, there is no Cabrales."
-        },
-        "porQue": "A dairy from Tielve topping the competition three times in a row and setting the highest price in its history puts Cabrales on the world gastronomy map and adds value to a craft that has been practised in the municipality for as long as anyone can remember.",
-        "lugar": "Arenas de Cabrales",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Le fromage de Tielve bat un record : 37 500 euros",
-        "entradilla": "La fromagerie d'Ángel Díaz Herrero remporte le prix pour la troisième fois consécutive, avec l'enchère la plus haute en 54 éditions du concours.",
-        "cuerpo": [
-          "Le meilleur Cabrales de l'année a été vendu dimanche à Arenas de Cabrales pour 37 500 euros, soit cinq cents de plus que l'année dernière. Une telle somme n'avait jamais été payée dans ce concours depuis ses débuts il y a 54 ans.",
-          "La gagnante a été 'La montera picona', de Gijón, bien qu'elle partage la pièce avec trois établissements madrilènes qui ont également enchéri : 'Carlos Tartiere', 'Lo de Viole' et 'Sidrería La Cuenca'. Le fromage restera en outre dans le Guinness World Records comme le plus cher mis aux enchères dans le monde cette année.",
-          "La pièce sélectionnée pèse plus de deux kilos, a passé neuf mois à affiner en grotte et a été élaborée par la fromagerie Ángel Díaz Herrero, de Tielve. Le jury l'a choisie comme la meilleure parmi celles présentées par quatorze producteurs, et c'est la troisième fois consécutive que cette fromagerie remporte la première place."
-        ],
-        "apunte": "Neuf mois en grotte et ça vaut le prix d'une voiture neuve. Logique.",
-        "enVeinte": [
-          "Le fromage de Cabrales a été mis aux enchères dimanche pour 37 500 euros, record absolu en 54 éditions du concours.",
-          "La fromagerie Ángel Díaz Herrero, de Tielve, a gagné pour la troisième année de suite avec une pièce de plus de deux kilos et neuf mois d'affinage en grotte.",
-          "Le restaurant gijonnais 'La montera picona' a remporté l'enchère, mais partagera le fromage avec trois établissements madrilènes."
-        ],
-        "cifra": {
-          "numero": "37 500",
-          "unidad": "euros",
-          "glosa": "C'est le prix le plus élevé jamais payé dans les 54 ans d'histoire du concours, cinq cents euros au-dessus du record précédent. Le Guinness World Records le reconnaît également comme le fromage le plus cher mis aux enchères dans le monde depuis le début de l'année."
-        },
-        "palabra": {
-          "termino": "cueva",
-          "como": "cueva, identique à l'espagnol, mais ici c'est le cœur du processus",
-          "definicion": "Le Cabrales affine dans des grottes naturelles des Picos de Europa, où l'humidité et la température constantes créent la moisissure bleue qui lui confère sa saveur et sa réputation. Sans grotte, pas de Cabrales."
-        },
-        "porQue": "Qu'une fromagerie de Tielve remporte le concours trois fois de suite et établisse le prix le plus élevé de son histoire place Cabrales sur la carte gastronomique mondiale et valorise un savoir-faire pratiqué dans la commune depuis toujours.",
-        "lugar": "Arenas de Cabrales",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Der Käse aus Tielve bricht den Rekord: 37.500 Euro",
-        "entradilla": "Die Käserei von Ángel Díaz Herrero gewinnt zum dritten Mal in Folge – mit dem höchsten Gebot in 54 Ausgaben des Wettbewerbs.",
-        "cuerpo": [
-          "Der beste Cabrales des Jahres wurde am Sonntag in Arenas de Cabrales für 37.500 Euro versteigert, fünfhundert mehr als im Vorjahr. So viel war in dem Wettbewerb seit seiner Gründung vor 54 Jahren noch nie gezahlt worden.",
-          "Die Gewinnerin war 'La montera picona' aus Gijón, die das Stück jedoch mit drei Madrider Betrieben teilen wird, die ebenfalls mitgeboten hatten: 'Carlos Tartiere', 'Lo de Viole' und 'Sidrería La Cuenca'. Der Käse bleibt außerdem im Guinness World Records als der teuerste in diesem Jahr weltweit versteigerte Käse eingetragen.",
-          "Das ausgewählte Stück wiegt mehr als zwei Kilo, reifte neun Monate in einer Höhle und wurde von der Käserei Ángel Díaz Herrero aus Tielve hergestellt. Die Jury wählte es als das beste unter den Einreichungen von vierzehn Produzenten aus – es ist das dritte Mal in Folge, dass diese Käserei den ersten Platz belegt."
-        ],
-        "apunte": "Neun Monate in der Höhle und so teuer wie ein Neuwagen. Verdient.",
-        "enVeinte": [
-          "Der Cabrales-Käse wurde am Sonntag für 37.500 Euro versteigert – absoluter Rekord in 54 Ausgaben des Wettbewerbs.",
-          "Die Käserei Ángel Díaz Herrero aus Tielve gewann zum dritten Jahr in Folge mit einem Stück von mehr als zwei Kilo und neun Monaten Höhlenreifung.",
-          "Das Gijonéser Restaurant 'La montera picona' erhielt den Zuschlag, teilt den Käse aber mit drei Madrider Lokalen."
-        ],
-        "cifra": {
-          "numero": "37.500",
-          "unidad": "Euro",
-          "glosa": "Dies ist der höchste jemals in der 54-jährigen Geschichte des Wettbewerbs gezahlte Preis, fünfhundert Euro über dem bisherigen Rekord. Das Guinness World Records erkennt ihn außerdem als den teuersten in diesem Jahr weltweit versteigerten Käse an."
-        },
-        "palabra": {
-          "termino": "cueva",
-          "como": "cueva, wie im Spanischen, aber hier ist sie das Herzstück des Prozesses",
-          "definicion": "Cabrales reift in natürlichen Höhlen der Picos de Europa, wo konstante Feuchtigkeit und Temperatur den Blauschimmel entstehen lassen, der ihm seinen Geschmack und seinen Ruf verleiht. Ohne Höhle kein Cabrales."
-        },
-        "porQue": "Dass eine Käserei aus Tielve den Wettbewerb dreimal in Folge gewinnt und dabei den höchsten Preis der Geschichte erzielt, rückt Cabrales ins Rampenlicht der Weltgastronomie und wertet ein Handwerk auf, das in der Gemeinde seit jeher ausgeübt wird.",
-        "lugar": "Arenas de Cabrales",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "carlos tartiere lo de viole y sidreria la",
-      "tartiere lo de viole y sidreria la cuenca"
-    ]
-  },
-  {
-    "id": "el-mejor-cabrales-por-37-500-euros-la-montera-picona-bate-el-record-y-",
-    "url": "/cabrales/el-mejor-cabrales-por-37-500-euros-la-montera-picona-bate-el-record-y-/",
-    "concejo": "Cabrales",
-    "concejoSlug": "cabrales",
-    "seccion": "deporte-y-cultura",
-    "titular": "El Cabrales más caro de la historia, a Madrid",
-    "entradilla": "La Montera Picona, restaurante de Gijón, pagó 37.500 euros por la pieza ganadora del concurso y decidió repartirla con tres sidrerías madrileñas.",
-    "cuerpo": [
-      "La subasta del mejor queso Cabrales de este año cerró con un nuevo récord: 37.500 euros por la pieza premiada, quinientos más que la marca anterior. La puja la ganó La Montera Picona, un restaurante gijonés.",
-      "En lugar de quedárselo en exclusiva, el local decidió compartir el queso con tres sidrerías de Madrid: La Cuenca, Lo de Viole y Carlos Tartiere.",
-      "El concurso se celebra cada año en Cabrales y la subasta del queso ganador se ha convertido en el termómetro del prestigio que ha alcanzado este queso fuera del concejo."
-    ],
-    "apunte": "Quinientos euros separan el récord viejo del nuevo; en Cabrales, eso no es ni un bocado.",
-    "enVeinte": [
-      "La Montera Picona, de Gijón, ganó la subasta del mejor Cabrales de 2025 con una puja de 37.500 euros, nuevo récord histórico.",
-      "El restaurante gijonés superó la marca anterior en 500 euros y optó por compartir la pieza con tres sidrerías de Madrid.",
-      "Los locales madrileños que recibirán el queso son La Cuenca, Lo de Viole y Carlos Tartiere."
-    ],
-    "cifra": {
-      "numero": "37.500",
-      "unidad": "euros",
-      "glosa": "Es lo que pagó La Montera Picona por una sola pieza de queso Cabrales en la subasta de este año. Supera en 500 euros el récord anterior y convierte a este queso en uno de los más cotizados en subasta de toda España."
-    },
-    "palabra": {
-      "termino": "Cabrales",
-      "como": "Ca-bra-les, como el concejo",
-      "definicion": "Queso de leche cruda de vaca, oveja y cabra, madurado en cuevas naturales del concejo del mismo nombre. La denominación de origen protege que solo puede llamarse Cabrales el que se elabora y afina en ese territorio del oriente asturiano."
-    },
-    "porQue": "Cada récord en la subasta refuerza el nombre de Cabrales fuera de Asturias y sostiene el valor del queso que producen los queseros del concejo.",
-    "etiquetas": [
-      "Cabrales",
-      "queso",
-      "La Montera Picona",
-      "concurso"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "feria",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/08/30/queso-RxgwpXDjziE96jboIWUHZjJ-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-08-30T13:26:36.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Oriente",
-      "url": "https://www.elcomercio.es/asturias/oriente/mejor-queso-cabrales-precio-montera-picona-20260830152608-nt.html",
-      "titularOriginal": "El mejor Cabrales, por 37.500 euros: La Montera Picona bate el récord y lo comparte con tres sidrerías de Madrid"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "The most expensive Cabrales in history, off to Madrid",
-        "entradilla": "La Montera Picona, a restaurant in Gijón, paid 37,500 euros for the winning piece at the competition and decided to share it with three cider bars in Madrid.",
-        "cuerpo": [
-          "The auction for the best Cabrales cheese this year closed with a new record: 37,500 euros for the prize-winning piece, five hundred more than the previous mark. The winning bid came from La Montera Picona, a restaurant in Gijón.",
-          "Rather than keeping it exclusively, the venue decided to share the cheese with three cider bars in Madrid: La Cuenca, Lo de Viole and Carlos Tartiere.",
-          "The competition is held every year in Cabrales and the auction of the winning cheese has become the benchmark for the prestige this cheese has gained beyond the municipality."
-        ],
-        "apunte": "Five hundred euros separate the old record from the new one; in Cabrales, that's not even a mouthful.",
-        "enVeinte": [
-          "La Montera Picona, from Gijón, won the auction for the best Cabrales of 2025 with a bid of 37,500 euros, a new all-time record.",
-          "The Gijón restaurant beat the previous mark by 500 euros and chose to share the piece with three cider bars in Madrid.",
-          "The Madrid venues that will receive the cheese are La Cuenca, Lo de Viole and Carlos Tartiere."
-        ],
-        "cifra": {
-          "numero": "37,500",
-          "unidad": "euros",
-          "glosa": "That is what La Montera Picona paid for a single piece of Cabrales cheese at this year's auction. It beats the previous record by 500 euros and makes this cheese one of the most valuable sold at auction in the whole of Spain."
-        },
-        "palabra": {
-          "termino": "Cabrales",
-          "como": "Ca-bra-les, like the municipality",
-          "definicion": "A raw-milk cheese made from cow, sheep and goat milk, aged in natural caves in the municipality of the same name. The protected designation of origin ensures that only cheese made and matured in that territory in eastern Asturias may be called Cabrales."
-        },
-        "porQue": "Each record at the auction strengthens the name of Cabrales beyond Asturias and supports the value of the cheese produced by the cheesemakers of the municipality.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Le Cabrales le plus cher de l'histoire prend la route de Madrid",
-        "entradilla": "La Montera Picona, restaurant de Gijón, a payé 37 500 euros pour la pièce gagnante du concours et a décidé de la partager avec trois sidrerías madrilènes.",
-        "cuerpo": [
-          "La vente aux enchères du meilleur fromage Cabrales de l'année s'est conclue par un nouveau record : 37 500 euros pour la pièce primée, cinq cents de plus que la marque précédente. L'offre gagnante est venue de La Montera Picona, un restaurant de Gijón.",
-          "Plutôt que de le garder en exclusivité, l'établissement a décidé de partager le fromage avec trois sidrerías de Madrid : La Cuenca, Lo de Viole et Carlos Tartiere.",
-          "Le concours se tient chaque année à Cabrales et la vente aux enchères du fromage gagnant est devenue le baromètre du prestige qu'a acquis ce fromage au-delà de la commune."
-        ],
-        "apunte": "Cinq cents euros séparent l'ancien record du nouveau ; à Cabrales, ce n'est même pas une bouchée.",
-        "enVeinte": [
-          "La Montera Picona, de Gijón, a remporté la vente aux enchères du meilleur Cabrales de 2025 avec une mise de 37 500 euros, nouveau record historique.",
-          "Le restaurant gijonais a dépassé la marque précédente de 500 euros et a choisi de partager la pièce avec trois sidrerías de Madrid.",
-          "Les établissements madrilènes qui recevront le fromage sont La Cuenca, Lo de Viole et Carlos Tartiere."
-        ],
-        "cifra": {
-          "numero": "37 500",
-          "unidad": "euros",
-          "glosa": "C'est ce qu'a payé La Montera Picona pour une seule pièce de fromage Cabrales lors de la vente aux enchères de cette année. Cela dépasse le record précédent de 500 euros et fait de ce fromage l'un des plus cotés aux enchères dans toute l'Espagne."
-        },
-        "palabra": {
-          "termino": "Cabrales",
-          "como": "Ca-bra-les, comme la commune",
-          "definicion": "Fromage au lait cru de vache, de brebis et de chèvre, affiné dans des grottes naturelles de la commune du même nom. L'appellation d'origine protégée garantit que seul le fromage élaboré et affiné sur ce territoire de l'est des Asturies peut être appelé Cabrales."
-        },
-        "porQue": "Chaque record aux enchères renforce le nom de Cabrales au-delà des Asturies et soutient la valeur du fromage produit par les fromagers de la commune.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Der teuerste Cabrales der Geschichte geht nach Madrid",
-        "entradilla": "La Montera Picona, ein Restaurant in Gijón, zahlte 37.500 Euro für das Siegerstück des Wettbewerbs und entschied sich, es mit drei Sidrerías in Madrid zu teilen.",
-        "cuerpo": [
-          "Die Auktion um den besten Cabrales-Käse des Jahres endete mit einem neuen Rekord: 37.500 Euro für das preisgekrönte Stück, fünfhundert mehr als der bisherige Höchstwert. Das Gebot gewann La Montera Picona, ein Restaurant aus Gijón.",
-          "Anstatt den Käse exklusiv zu behalten, entschied sich das Lokal, ihn mit drei Sidrerías in Madrid zu teilen: La Cuenca, Lo de Viole und Carlos Tartiere.",
-          "Der Wettbewerb findet jedes Jahr in Cabrales statt, und die Auktion des Sieger-Käses hat sich zum Gradmesser für das Ansehen entwickelt, das dieser Käse außerhalb der Gemeinde erlangt hat."
-        ],
-        "apunte": "Fünfhundert Euro trennen den alten Rekord vom neuen; in Cabrales ist das nicht einmal ein Bissen.",
-        "enVeinte": [
-          "La Montera Picona aus Gijón gewann die Auktion um den besten Cabrales des Jahres 2025 mit einem Gebot von 37.500 Euro – ein neuer Rekord.",
-          "Das Restaurant aus Gijón übertraf die bisherige Marke um 500 Euro und entschied sich, das Stück mit drei Sidrerías in Madrid zu teilen.",
-          "Die Madrider Lokale, die den Käse erhalten werden, sind La Cuenca, Lo de Viole und Carlos Tartiere."
-        ],
-        "cifra": {
-          "numero": "37.500",
-          "unidad": "Euro",
-          "glosa": "So viel zahlte La Montera Picona bei der diesjährigen Auktion für ein einziges Stück Cabrales-Käse. Das übertrifft den bisherigen Rekord um 500 Euro und macht diesen Käse zu einem der begehrtesten Auktionsobjekte in ganz Spanien."
-        },
-        "palabra": {
-          "termino": "Cabrales",
-          "como": "Ca-bra-les, wie die Gemeinde",
-          "definicion": "Ein Rohmilchkäse aus Kuh-, Schaf- und Ziegenmilch, der in natürlichen Höhlen der gleichnamigen Gemeinde gereift wird. Die geschützte Ursprungsbezeichnung stellt sicher, dass nur Käse, der in diesem Gebiet im östlichen Asturien hergestellt und gereift wird, Cabrales heißen darf."
-        },
-        "porQue": "Jeder Rekord bei der Auktion stärkt den Namen Cabrales außerhalb Asturiens und stützt den Wert des Käses, den die Käsemacher der Gemeinde herstellen.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "la cuenca lo de viole y carlos tartiere"
     ]
   }
 ]

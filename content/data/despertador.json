@@ -1,10 +1,20 @@
 {
-  "fecha": "2026-11-28T12:18:36.617Z",
+  "fecha": "2026-11-28T20:24:59.803Z",
   "puntos": [
     {
       "concejo": "Villaviciosa",
-      "frase": "Villaviciosa ya tiene arquitecto/a jefe tras resolver el concurso de méritos.",
-      "enlace": "/villaviciosa/procedimiento-selectivo-de-arquitecto-a-jefe-a/"
+      "frase": "El Trail Villacabra vuelve el 13-D con tres distancias para todos los niveles.",
+      "enlace": "/villaviciosa/villaviciosa-celebra-el-xiii-trail-villacabra-con-tres-recorridos-de-1/"
+    },
+    {
+      "concejo": "Cabranes",
+      "frase": "Torazu enciende la Navidad este miércoles con chocolate caliente y mercadillo.",
+      "enlace": "/cabranes/torazu-inaugura-la-navidad-el-2-de-diciembre-con-el-encendido-de-luces/"
+    },
+    {
+      "concejo": "Villaviciosa",
+      "frase": "Villaviciosa reconoce a 'Monchu el Cura' por donar mil libros a la biblioteca.",
+      "enlace": "/villaviciosa/villaviciosa-reconoce-a-monchu-el-cura-con-un-espacio-en-la-biblioteca/"
     }
   ]
 }
