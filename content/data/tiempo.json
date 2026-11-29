@@ -1,36 +1,36 @@
 {
-  "actualizado": "2026-11-28T20:24:59.932Z",
+  "actualizado": "2026-11-29T18:20:02.704Z",
   "fuente": "Open-Meteo",
   "concejos": {
     "pilona": {
-      "max": 17,
-      "min": 7,
-      "estado": "Nuboso",
-      "lluvia": 8
+      "max": 13,
+      "min": 6,
+      "estado": "Lluvia",
+      "lluvia": 98
     },
     "nava": {
-      "max": 17,
-      "min": 5,
-      "estado": "Nuboso",
-      "lluvia": 13
+      "max": 12,
+      "min": 4,
+      "estado": "Lluvia",
+      "lluvia": 100
     },
     "cabranes": {
-      "max": 17,
-      "min": 7,
-      "estado": "Nuboso",
-      "lluvia": 25
+      "max": 12,
+      "min": 6,
+      "estado": "Lluvia",
+      "lluvia": 100
     },
     "cabrales": {
-      "max": 15,
-      "min": 6,
-      "estado": "Nuboso",
-      "lluvia": 15
+      "max": 12,
+      "min": 5,
+      "estado": "Lluvia",
+      "lluvia": 95
     },
     "villaviciosa": {
-      "max": 18,
-      "min": 7,
-      "estado": "Nuboso",
-      "lluvia": 23
+      "max": 14,
+      "min": 6,
+      "estado": "Lluvia",
+      "lluvia": 98
     }
   }
 }

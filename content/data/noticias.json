@@ -1,5 +1,865 @@
 [
   {
+    "id": "villaviciosa-exige-revisar-el-plan-de-gestion-de-la-ria-seis-anos-llev",
+    "url": "/villaviciosa/villaviciosa-exige-revisar-el-plan-de-gestion-de-la-ria-seis-anos-llev/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "Villaviciosa exige revisar el plan de la ría",
+    "entradilla": "El Ayuntamiento se planta tras negarse el Principado a cambiar la fecha del foro sobre el estuario.",
+    "cuerpo": [
+      "El Ayuntamiento de Villaviciosa reclama que se ponga al día el plan de gestión de la ría, que según el propio concejo lleva seis años funcionando en situación provisional.",
+      "El malestar municipal aumentó después de que el Principado rechazara mover la fecha del foro convocado sobre el estuario, una negativa que el Ayuntamiento tomó mal."
+    ],
+    "apunte": "Seis años de transitoriedad dan para mucho barro acumulado.",
+    "enVeinte": [
+      "El Ayuntamiento de Villaviciosa exige que se revise el plan de gestión de la ría, paralizado en situación provisional desde hace seis años.",
+      "El Principado se negó a cambiar la fecha del foro sobre el estuario, lo que ha agriado la relación con el consistorio.",
+      "El conflicto enfrenta al municipio con el gobierno regional en torno a la gestión de uno de los espacios naturales más sensibles del concejo."
+    ],
+    "cifra": {
+      "numero": "6",
+      "unidad": "años",
+      "glosa": "Según el Ayuntamiento, el plan de gestión de la ría de Villaviciosa lleva seis años vigente de forma provisional. Una situación que el consistorio considera insostenible y que está en el origen de esta disputa con el Principado."
+    },
+    "palabra": {
+      "termino": "estuario",
+      "como": "estuario (igual en asturiano y en castellano)",
+      "definicion": "Tramo final de un río donde sus aguas se mezclan con las del mar. La ría de Villaviciosa es uno de los estuarios más valiosos de Asturias, con figura de protección ambiental, lo que hace necesario un plan de gestión actualizado."
+    },
+    "porQue": "Mientras el plan de gestión siga sin renovarse, cualquier decisión sobre usos, actividades o protección de la ría queda en el aire, y eso afecta a vecinos, pescadores y negocios que dependen del estuario.",
+    "etiquetas": [
+      "Villaviciosa",
+      "ría",
+      "Principado",
+      "gestión ambiental"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/11/29/ria-villaviciosa-RVotqy74G5DiNV6OD8z61rL-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-11-29T17:28:27.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-exige-revisar-plan-gestion-ria-seis-20261129182827-nt.html",
+      "titularOriginal": "Villaviciosa exige revisar el plan de gestión de la ría: «Seis años lleva en situación de transitoriedad»"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa demands a review of the estuary management plan",
+        "entradilla": "The council digs in after the Principado refuses to reschedule the forum on the estuary.",
+        "cuerpo": [
+          "Villaviciosa council is demanding that the management plan for the ría be brought up to date; according to the municipality itself, it has been operating on a provisional basis for six years.",
+          "Municipal frustration grew after the Principado refused to move the date of the convened forum on the estuary — a refusal the council took badly."
+        ],
+        "apunte": "Six years of provisionality leave a lot of mud piled up.",
+        "enVeinte": [
+          "Villaviciosa council is demanding a review of the management plan for the ría, which has been frozen in a provisional state for six years.",
+          "The Principado refused to change the date of the forum on the estuary, souring its relationship with the council.",
+          "The dispute pits the municipality against the regional government over the management of one of the most environmentally sensitive natural spaces in the municipality."
+        ],
+        "cifra": {
+          "numero": "6",
+          "unidad": "years",
+          "glosa": "According to the council, the management plan for the ría of Villaviciosa has been in force on a provisional basis for six years. A situation the council considers unsustainable, and the root cause of this dispute with the Principado."
+        },
+        "palabra": {
+          "termino": "estuario",
+          "como": "estuario (same in Asturian and in Spanish)",
+          "definicion": "The final stretch of a river where its waters mix with the sea. The ría of Villaviciosa is one of the most valuable estuaries in Asturias, with environmental protection status, which makes an up-to-date management plan necessary."
+        },
+        "porQue": "As long as the management plan remains unrenewed, any decision about uses, activities or protection of the ría hangs in the air — and that affects residents, fishermen and businesses that depend on the estuary.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa exige la révision du plan de gestion de la ría",
+        "entradilla": "La mairie se braque après le refus du Principado de déplacer la date du forum sur l'estuaire.",
+        "cuerpo": [
+          "La mairie de Villaviciosa réclame la mise à jour du plan de gestion de la ría, qui fonctionne, selon la commune elle-même, en situation provisoire depuis six ans.",
+          "Le mécontentement municipal s'est accru après que le Principado a refusé de reporter la date du forum convoqué sur l'estuaire, un refus que la mairie a mal pris."
+        ],
+        "apunte": "Six ans de provisoire, c'est beaucoup de boue accumulée.",
+        "enVeinte": [
+          "La mairie de Villaviciosa exige la révision du plan de gestion de la ría, bloqué en situation provisoire depuis six ans.",
+          "Le Principado a refusé de changer la date du forum sur l'estuaire, ce qui a dégradé ses relations avec la mairie.",
+          "Le conflit oppose la commune au gouvernement régional autour de la gestion de l'un des espaces naturels les plus sensibles de la commune."
+        ],
+        "cifra": {
+          "numero": "6",
+          "unidad": "ans",
+          "glosa": "Selon la mairie, le plan de gestion de la ría de Villaviciosa est en vigueur à titre provisoire depuis six ans. Une situation que la mairie juge insoutenable et qui est à l'origine de ce différend avec le Principado."
+        },
+        "palabra": {
+          "termino": "estuario",
+          "como": "estuario (identique en asturien et en espagnol)",
+          "definicion": "Tronçon final d'un fleuve ou d'une rivière où ses eaux se mêlent à celles de la mer. La ría de Villaviciosa est l'un des estuaires les plus précieux des Asturies, bénéficiant d'un statut de protection environnementale, ce qui rend nécessaire un plan de gestion actualisé."
+        },
+        "porQue": "Tant que le plan de gestion ne sera pas renouvelé, toute décision sur les usages, les activités ou la protection de la ría restera en suspens — ce qui affecte les riverains, les pêcheurs et les entreprises qui dépendent de l'estuaire.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa fordert Überprüfung des Bewirtschaftungsplans für die Ría",
+        "entradilla": "Das Rathaus beharrt auf seinem Standpunkt, nachdem das Principado eine Verschiebung des Forums über das Ästuar abgelehnt hat.",
+        "cuerpo": [
+          "Das Rathaus von Villaviciosa fordert, den Bewirtschaftungsplan für die Ría auf den neuesten Stand zu bringen; nach Angaben der Gemeinde selbst funktioniert er seit sechs Jahren auf provisorischer Basis.",
+          "Die Verärgerung der Gemeindeverwaltung wuchs, nachdem das Principado eine Verschiebung des einberufenen Forums über das Ästuar abgelehnt hatte — eine Ablehnung, die das Rathaus übel nahm."
+        ],
+        "apunte": "Sechs Jahre Übergangslösung hinterlassen viel aufgestautem Schlamm.",
+        "enVeinte": [
+          "Das Rathaus von Villaviciosa fordert eine Überprüfung des Bewirtschaftungsplans für die Ría, der seit sechs Jahren in einem provisorischen Zustand eingefroren ist.",
+          "Das Principado weigerte sich, das Datum des Forums über das Ästuar zu ändern, was das Verhältnis zur Gemeindeverwaltung getrübt hat.",
+          "Der Konflikt stellt die Gemeinde dem Regionalregierung gegenüber in der Frage der Bewirtschaftung eines der naturschutzfachlich sensibelsten Gebiete der Gemeinde."
+        ],
+        "cifra": {
+          "numero": "6",
+          "unidad": "Jahre",
+          "glosa": "Nach Angaben des Rathauses gilt der Bewirtschaftungsplan für die Ría von Villaviciosa seit sechs Jahren auf provisorischer Basis. Eine Situation, die die Gemeindeverwaltung für untragbar hält und die den Ursprung dieses Streits mit dem Principado bildet."
+        },
+        "palabra": {
+          "termino": "estuario",
+          "como": "estuario (im Asturischen und im Kastilischen identisch)",
+          "definicion": "Der Mündungsabschnitt eines Flusses, wo sich sein Wasser mit dem Meer vermischt. Die Ría von Villaviciosa ist eines der wertvollsten Ästuare Asturiens, steht unter Umweltschutz und bedarf daher eines aktuellen Bewirtschaftungsplans."
+        },
+        "porQue": "Solange der Bewirtschaftungsplan nicht erneuert wird, bleibt jede Entscheidung über Nutzungen, Aktivitäten oder den Schutz der Ría in der Schwebe — was Anwohner, Fischer und Betriebe betrifft, die vom Ästuar abhängen.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "tras negarse el principado a cambiar la fecha",
+      "negarse el principado a cambiar la fecha del",
+      "el principado a cambiar la fecha del foro",
+      "principado a cambiar la fecha del foro sobre",
+      "a cambiar la fecha del foro sobre el",
+      "cambiar la fecha del foro sobre el estuario"
+    ]
+  },
+  {
+    "id": "resultados-elecciones-generales-29n-en-pilona-por-mesas-electorales",
+    "url": "/pilona/resultados-elecciones-generales-29n-en-pilona-por-mesas-electorales/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "actualidad",
+    "titular": "Piloña vota: el recuento arranca a las 20:30",
+    "entradilla": "Los datos provisionales de cada mesa electoral del concejo se irán publicando conforme avancen las actas de los colegios.",
+    "cuerpo": [
+      "Este domingo 29 de noviembre se celebran Elecciones Generales en toda España, y Piloña tiene sus propias mesas. Desde Infiesto hasta Valle, pasando por Areñes, Coya, Sevares o Miyares, cada parroquia tiene su mesa y sus números.",
+      "A partir de las 20:30, una vez cerrados los colegios, comenzarán a conocerse los primeros datos provisionales desglosados mesa a mesa: quién gana en cada núcleo, cómo cambia la participación respecto a otras convocatorias y cómo se reparte el voto por el concejo."
+    ],
+    "apunte": "Noche de números en Infiesto: a ver qué dice el concejo.",
+    "enVeinte": [
+      "El 29 de noviembre hay Elecciones Generales y Piloña vota en mesas repartidas por todo el concejo.",
+      "Desde las 20:30 se publicarán resultados provisionales desglosados por cada mesa electoral.",
+      "Se podrá seguir la evolución del voto parroquia a parroquia, desde Infiesto hasta Valle."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "parroquia",
+      "como": "parroquia",
+      "definicion": "En Asturias, la parroquia es la división territorial básica dentro de un concejo, equivalente al municipio menor. Piloña tiene varias —Villamayor, Miyares, Coya, entre otras— y cada una suele tener su propia mesa electoral."
+    },
+    "porQue": "Si vives en Piloña y quieres saber cómo ha votado tu parroquia antes de que den los resultados nacionales, este seguimiento mesa a mesa te lo cuenta sin esperar al telediario.",
+    "etiquetas": [
+      "elecciones",
+      "Piloña",
+      "29N",
+      "resultados"
+    ],
+    "fechaEvento": "2026-11-29",
+    "tipoEvento": "",
+    "lugar": "Piloña",
+    "hora": "20:30",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-11-29T16:46:31.000Z",
+    "fuente": {
+      "nombre": "Piloña · feed propio",
+      "url": "https://lacronicadepilona.com/resultados-elecciones-generales-29n-en-pilona-por-mesas-electorales/",
+      "titularOriginal": "Resultados Elecciones Generales 29N en Piloña por mesas electorales"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Piloña votes: the count starts at 20:30",
+        "entradilla": "Provisional results from each polling station in the municipality will be published as the official records come in from the polling centres.",
+        "cuerpo": [
+          "This Sunday, 29 November, General Elections are being held across Spain, and Piloña has its own polling stations. From Infiesto to Valle, taking in Areñes, Coya, Sevares and Miyares, every parish has its station and its numbers.",
+          "From 20:30, once the polling centres have closed, the first provisional results will begin to emerge, broken down station by station: who wins in each settlement, how turnout compares with previous elections, and how the vote is distributed across the municipality."
+        ],
+        "apunte": "A night of numbers in Infiesto: let's see what the municipality has to say.",
+        "enVeinte": [
+          "On 29 November there are General Elections and Piloña votes at stations spread across the entire municipality.",
+          "From 20:30, provisional results will be published broken down by each polling station.",
+          "It will be possible to follow how the vote evolves parish by parish, from Infiesto to Valle."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "parroquia",
+          "como": "parroquia",
+          "definicion": "In Asturias, the parroquia is the basic territorial division within a municipality, equivalent to a minor local unit. Piloña has several — Villamayor, Miyares, Coya, among others — and each one usually has its own polling station."
+        },
+        "porQue": "If you live in Piloña and want to know how your parish voted before the national results are announced, this station-by-station coverage tells you without waiting for the evening news.",
+        "lugar": "Piloña",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Piloña vote : le dépouillement commence à 20h30",
+        "entradilla": "Les données provisoires de chaque bureau de vote de la commune seront publiées au fur et à mesure de l'arrivée des procès-verbaux des centres de vote.",
+        "cuerpo": [
+          "Ce dimanche 29 novembre se tiennent les Élections Générales dans toute l'Espagne, et Piloña dispose de ses propres bureaux de vote. D'Infiesto à Valle, en passant par Areñes, Coya, Sevares et Miyares, chaque paroisse a son bureau et ses chiffres.",
+          "À partir de 20h30, une fois les centres de vote fermés, les premiers résultats provisoires commenceront à être connus, bureau par bureau : qui l'emporte dans chaque hameau, comment la participation évolue par rapport aux scrutins précédents et comment le vote se répartit dans la commune."
+        ],
+        "apunte": "Une nuit de chiffres à Infiesto : voyons ce que dit la commune.",
+        "enVeinte": [
+          "Le 29 novembre ont lieu les Élections Générales et Piloña vote dans des bureaux répartis dans toute la commune.",
+          "À partir de 20h30, les résultats provisoires seront publiés bureau de vote par bureau de vote.",
+          "Il sera possible de suivre l'évolution du vote paroisse par paroisse, d'Infiesto à Valle."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "parroquia",
+          "como": "parroquia",
+          "definicion": "En Asturies, la parroquia est la division territoriale de base au sein d'une commune, équivalente à une petite unité locale. Piloña en compte plusieurs — Villamayor, Miyares, Coya, entre autres — et chacune dispose généralement de son propre bureau de vote."
+        },
+        "porQue": "Si vous habitez à Piloña et souhaitez savoir comment votre paroisse a voté avant l'annonce des résultats nationaux, ce suivi bureau par bureau vous le dit sans attendre le journal télévisé.",
+        "lugar": "Piloña",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Piloña wählt: Auszählung beginnt um 20:30 Uhr",
+        "entradilla": "Die vorläufigen Ergebnisse jedes Wahllokals der Gemeinde werden veröffentlicht, sobald die Protokolle der Wahllokale eintreffen.",
+        "cuerpo": [
+          "An diesem Sonntag, dem 29. November, finden in ganz Spanien Parlamentswahlen statt, und Piloña hat seine eigenen Wahllokale. Von Infiesto bis Valle, über Areñes, Coya, Sevares und Miyares: Jede Pfarrgemeinde hat ihr Wahllokal und ihre Zahlen.",
+          "Ab 20:30 Uhr, sobald die Wahllokale geschlossen haben, werden die ersten vorläufigen Ergebnisse Wahllokal für Wahllokal bekannt: Wer gewinnt in welchem Ort, wie verändert sich die Wahlbeteiligung gegenüber früheren Wahlen, und wie verteilt sich die Stimme über die gesamte Gemeinde."
+        ],
+        "apunte": "Eine Nacht der Zahlen in Infiesto: Mal sehen, was die Gemeinde zu sagen hat.",
+        "enVeinte": [
+          "Am 29. November finden Parlamentswahlen statt, und Piloña wählt in Lokalen, die über die gesamte Gemeinde verteilt sind.",
+          "Ab 20:30 Uhr werden vorläufige Ergebnisse, aufgeschlüsselt nach jedem Wahllokal, veröffentlicht.",
+          "Es wird möglich sein, die Stimmabgabe Pfarrgemeinde für Pfarrgemeinde zu verfolgen, von Infiesto bis Valle."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "parroquia",
+          "como": "parroquia",
+          "definicion": "In Asturien ist die parroquia die grundlegende territoriale Einheit innerhalb einer Gemeinde, vergleichbar mit einem kleinen Ortsteil. Piloña hat mehrere davon — Villamayor, Miyares, Coya, unter anderen — und jede hat in der Regel ihr eigenes Wahllokal."
+        },
+        "porQue": "Wenn Sie in Piloña leben und wissen möchten, wie Ihre Pfarrgemeinde abgestimmt hat, bevor die nationalen Ergebnisse bekanntgegeben werden, liefert Ihnen diese Wahllokal-für-Wahllokal-Berichterstattung die Antwort — ohne auf die Abendnachrichten warten zu müssen.",
+        "lugar": "Piloña",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "dura-derrota-para-el-gaitero-rodiles-ante-mostoles",
+    "url": "/villaviciosa/dura-derrota-para-el-gaitero-rodiles-ante-mostoles/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "El Gaitero Rodiles cae en casa ante Móstoles",
+    "entradilla": "Las maliayas llegaron a ganar 3-1 al descanso y acabaron cediendo 4-5.",
+    "cuerpo": [
+      "El Gaitero Rodiles perdió el sábado en Villaviciosa ante Móstoles por 4-5, en un partido que se les escapó de las manos en la segunda mitad.",
+      "Las asturianas dominaron con claridad en la primera parte, llegando al descanso con un cómodo 3-1 a su favor. Parecía sentenciado.",
+      "Pero Móstoles dio la vuelta al marcador en el segundo tiempo con cuatro goles seguidos. Gabriela Machado firmó el 4-5 definitivo cuando ya se veía el final."
+    ],
+    "apunte": "De 3-1 arriba al descanso a perder en casa: hay derrotas que duelen más por lo que pudieron ser.",
+    "enVeinte": [
+      "El Gaitero Rodiles perdió en casa el sábado ante Móstoles por 4-5.",
+      "Las villaviciosinas mandaban 3-1 al descanso pero encajaron cuatro goles sin respuesta en la segunda mitad.",
+      "Gabriela Machado marcó el tanto del triunfo visitante en la recta final del partido."
+    ],
+    "cifra": {
+      "numero": "4",
+      "unidad": "goles en la segunda mitad",
+      "glosa": "Móstoles metió cuatro tantos seguidos en el segundo tiempo para pasar de ir perdiendo 1-3 a ganar 3-5. Un vuelco que rompió lo que pintaba como victoria local."
+    },
+    "palabra": null,
+    "porQue": "El Gaitero Rodiles es el equipo de balonmano femenino de referencia del concejo; cada tropiezo en casa les cuesta puntos en la tabla y la afición lo siente.",
+    "etiquetas": [
+      "El Gaitero Rodiles",
+      "balonmano femenino",
+      "Villaviciosa",
+      "Móstoles"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.rtpa.es//26/10//20261016215158_RTPA8731246.webp",
+    "fecha": "2026-11-29T15:31:00.000Z",
+    "fuente": {
+      "nombre": "RTPA",
+      "url": "https://www.rtpa.es/noticias-deportes/2026-11-29/Dura-derrota-para-El-Gaitero-Rodiles-ante-Mostoles_111795966302.html",
+      "titularOriginal": "Dura derrota para El Gaitero Rodiles ante Móstoles"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "El Gaitero Rodiles fall at home to Móstoles",
+        "entradilla": "Las maliayas led 3-1 at half-time and ended up losing 4-5.",
+        "cuerpo": [
+          "El Gaitero Rodiles lost on Saturday in Villaviciosa to Móstoles 4-5, in a match that slipped through their hands in the second half.",
+          "The Asturian side dominated clearly in the first half, reaching the break with a comfortable 3-1 lead. It seemed settled.",
+          "But Móstoles turned the score around in the second half with four goals in a row. Gabriela Machado sealed the final 4-5 when the end was already in sight."
+        ],
+        "apunte": "From 3-1 up at half-time to losing at home: some defeats hurt more for what they could have been.",
+        "enVeinte": [
+          "El Gaitero Rodiles lost at home on Saturday to Móstoles 4-5.",
+          "The Villaviciosa side led 3-1 at half-time but conceded four unanswered goals in the second half.",
+          "Gabriela Machado scored the winning goal for the visitors late in the match."
+        ],
+        "cifra": {
+          "numero": "4",
+          "unidad": "goals in the second half",
+          "glosa": "Móstoles scored four goals in a row in the second half to turn a 1-3 deficit into a 3-5 lead. A turnaround that shattered what had looked like a home win."
+        },
+        "palabra": null,
+        "porQue": "El Gaitero Rodiles is the reference women's handball team in the municipality; every home slip costs them points in the table and the fans feel it.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "El Gaitero Rodiles s'incline à domicile face à Móstoles",
+        "entradilla": "Las maliayas menaient 3-1 à la mi-temps et ont finalement perdu 4-5.",
+        "cuerpo": [
+          "El Gaitero Rodiles a perdu samedi à Villaviciosa face à Móstoles sur le score de 4-5, dans un match qui leur a échappé en seconde mi-temps.",
+          "Les Asturiennes ont clairement dominé la première période, atteignant la pause avec un confortable 3-1 en leur faveur. L'issue semblait jouée.",
+          "Mais Móstoles a renversé la situation en seconde mi-temps avec quatre buts consécutifs. Gabriela Machado a inscrit le 4-5 définitif alors que la fin approchait déjà."
+        ],
+        "apunte": "De 3-1 à la mi-temps à une défaite à domicile : certaines défaites font plus mal pour ce qu'elles auraient pu être.",
+        "enVeinte": [
+          "El Gaitero Rodiles a perdu à domicile samedi face à Móstoles sur le score de 4-5.",
+          "Les joueuses de Villaviciosa menaient 3-1 à la mi-temps mais ont encaissé quatre buts sans réponse en seconde période.",
+          "Gabriela Machado a marqué le but de la victoire pour les visiteuses dans le dernier quart d'heure."
+        ],
+        "cifra": {
+          "numero": "4",
+          "unidad": "buts en seconde mi-temps",
+          "glosa": "Móstoles a inscrit quatre buts consécutifs en seconde période pour passer de 1-3 à l'arrivée à 3-5 au tableau. Un renversement de situation qui a brisé ce qui s'annonçait comme une victoire locale."
+        },
+        "palabra": null,
+        "porQue": "El Gaitero Rodiles est l'équipe de handball féminin de référence de la commune ; chaque faux pas à domicile leur coûte des points au classement et les supporters le ressentent.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "El Gaitero Rodiles verliert Heimspiel gegen Móstoles",
+        "entradilla": "Las maliayas führten zur Halbzeit mit 3-1 und verloren am Ende mit 4-5.",
+        "cuerpo": [
+          "El Gaitero Rodiles verlor am Samstag in Villaviciosa gegen Móstoles mit 4-5, in einem Spiel, das ihnen in der zweiten Halbzeit aus den Händen glitt.",
+          "Die Asturierinnen dominierten die erste Halbzeit klar und gingen mit einem komfortablen 3-1 in die Pause. Es schien bereits entschieden.",
+          "Doch Móstoles drehte das Spiel in der zweiten Halbzeit mit vier Toren in Folge. Gabriela Machado erzielte das entscheidende 4-5, als das Ende schon absehbar war."
+        ],
+        "apunte": "Von 3-1 zur Halbzeit zur Heimniederlage: Manche Niederlagen schmerzen mehr wegen dem, was hätte sein können.",
+        "enVeinte": [
+          "El Gaitero Rodiles verlor am Samstag zu Hause gegen Móstoles mit 4-5.",
+          "Die Villaviciosinerinnen führten zur Halbzeit mit 3-1, kassierten aber in der zweiten Halbzeit vier Tore ohne Antwort.",
+          "Gabriela Machado erzielte kurz vor Schluss das Siegtor für die Gäste."
+        ],
+        "cifra": {
+          "numero": "4",
+          "unidad": "Tore in der zweiten Halbzeit",
+          "glosa": "Móstoles traf in der zweiten Halbzeit viermal in Folge und verwandelte einen Rückstand von 1-3 in eine Führung von 3-5. Eine Wende, die zunichtemachte, was wie ein Heimsieg ausgesehen hatte."
+        },
+        "palabra": null,
+        "porQue": "El Gaitero Rodiles ist die führende Damenhandballmannschaft der Gemeinde; jeder Ausrutscher zu Hause kostet Punkte in der Tabelle, und die Fans spüren das.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "el-ciclocross-de-pilona-bate-record-de-inscripciones",
+    "url": "/pilona/el-ciclocross-de-pilona-bate-record-de-inscripciones/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "deporte-y-cultura",
+    "titular": "El Ciclocross de Piloña roza los 400 corredores",
+    "entradilla": "La prueba alcanzó este domingo su mayor participación al acoger por primera vez el Campeonato de Asturias.",
+    "cuerpo": [
+      "La cuarta edición del Ciclocross de Piloña se disputó este domingo y dejó el mejor registro de su historia: alrededor de 400 corredores llegados de distintos puntos del norte de España tomaron la salida en las categorías júnior, cadete y máster.",
+      "El tirón extra lo puso el Campeonato de Asturias de Ciclocross, que aterrizó en Piloña por primera vez. La prueba la organiza el Club Ciclista Cayón."
+    ],
+    "apunte": "Cuatro ediciones y ya con sello regional: el Cayón ha convertido un ciclocross de concejo en cita del calendario asturiano.",
+    "enVeinte": [
+      "El Ciclocross de Piloña celebró su cuarta edición este domingo con cerca de 400 participantes, récord histórico de la prueba.",
+      "Por primera vez, la carrera acogió el Campeonato de Asturias de Ciclocross, lo que disparó las inscripciones.",
+      "El Club Ciclista Cayón organiza la prueba, en la que compitieron corredores júnior, cadete y máster venidos de varios puntos del norte de España."
+    ],
+    "cifra": {
+      "numero": "~400",
+      "unidad": "corredores",
+      "glosa": "Es el número más alto de participantes desde que la prueba nació. Llegar a esa cifra en la cuarta edición, y en un concejo del interior asturiano, da una idea de lo que supone sumar el título regional al cartel."
+    },
+    "palabra": null,
+    "porQue": "Que Piloña acoja el Campeonato de Asturias pone el concejo en el mapa del ciclismo regional y da músculo a un club local que crece edición a edición.",
+    "etiquetas": [
+      "ciclocross",
+      "Piloña",
+      "Club Ciclista Cayón",
+      "Campeonato de Asturias"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "taller",
+    "lugar": "Piloña",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.rtpa.es//26/11//20261129152521_RTPA8920910.webp",
+    "fecha": "2026-11-29T14:27:00.000Z",
+    "fuente": {
+      "nombre": "RTPA",
+      "url": "https://www.rtpa.es/noticias-deportes/2026-11-29/El-Ciclocross-de-Piloña-bate-record-de-inscripciones_111795962444.html",
+      "titularOriginal": "El Ciclocross de Piloña bate récord de inscripciones"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Ciclocross de Piloña approaches 400 riders",
+        "entradilla": "The race reached its highest ever participation this Sunday, hosting the Campeonato de Asturias for the first time.",
+        "cuerpo": [
+          "The fourth edition of the Ciclocross de Piloña took place this Sunday and set the best record in its history: around 400 riders from various parts of northern Spain lined up across the junior, cadet and master categories.",
+          "The extra draw was the Campeonato de Asturias de Ciclocross, which came to Piloña for the first time. The race is organised by Club Ciclista Cayón."
+        ],
+        "apunte": "Four editions in and already carrying a regional stamp: Cayón has turned a municipality cyclo-cross into a fixture on the Asturian calendar.",
+        "enVeinte": [
+          "The Ciclocross de Piloña held its fourth edition this Sunday with nearly 400 participants, a record for the event.",
+          "For the first time, the race hosted the Campeonato de Asturias de Ciclocross, which sent entries soaring.",
+          "Club Ciclista Cayón organises the event, in which junior, cadet and master riders from several parts of northern Spain competed."
+        ],
+        "cifra": {
+          "numero": "~400",
+          "unidad": "riders",
+          "glosa": "This is the highest number of participants since the event began. Reaching that figure in the fourth edition, and in a municipality in inland Asturias, gives a sense of what adding the regional title to the bill means."
+        },
+        "palabra": null,
+        "porQue": "Piloña hosting the Campeonato de Asturias puts the municipality on the map of regional cycling and strengthens a local club that grows with every edition.",
+        "lugar": "Piloña",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Le Ciclocross de Piloña frôle les 400 coureurs",
+        "entradilla": "L'épreuve a atteint ce dimanche sa plus forte participation en accueillant pour la première fois le Campeonato de Asturias.",
+        "cuerpo": [
+          "La quatrième édition du Ciclocross de Piloña s'est disputée ce dimanche et a établi le meilleur record de son histoire : environ 400 coureurs venus de différents points du nord de l'Espagne ont pris le départ dans les catégories junior, cadet et master.",
+          "L'attrait supplémentaire fut le Campeonato de Asturias de Ciclocross, qui s'est installé à Piloña pour la première fois. L'épreuve est organisée par le Club Ciclista Cayón."
+        ],
+        "apunte": "Quatre éditions et déjà un label régional : le Cayón a transformé un cyclo-cross de commune en rendez-vous du calendrier asturien.",
+        "enVeinte": [
+          "Le Ciclocross de Piloña a célébré sa quatrième édition ce dimanche avec près de 400 participants, record historique de l'épreuve.",
+          "Pour la première fois, la course a accueilli le Campeonato de Asturias de Ciclocross, ce qui a fait s'envoler les inscriptions.",
+          "Le Club Ciclista Cayón organise l'épreuve, dans laquelle ont concouru des coureurs junior, cadet et master venus de plusieurs points du nord de l'Espagne."
+        ],
+        "cifra": {
+          "numero": "~400",
+          "unidad": "coureurs",
+          "glosa": "C'est le nombre le plus élevé de participants depuis la naissance de l'épreuve. Atteindre ce chiffre à la quatrième édition, dans une commune de l'intérieur des Asturies, donne une idée de ce que représente l'ajout du titre régional à l'affiche."
+        },
+        "palabra": null,
+        "porQue": "Que Piloña accueille le Campeonato de Asturias place la commune sur la carte du cyclisme régional et renforce un club local qui grandit d'édition en édition.",
+        "lugar": "Piloña",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Ciclocross de Piloña nähert sich 400 Fahrern",
+        "entradilla": "Das Rennen erreichte an diesem Sonntag seine bisher höchste Teilnehmerzahl, da es erstmals die Campeonato de Asturias ausrichtete.",
+        "cuerpo": [
+          "Die vierte Ausgabe des Ciclocross de Piloña fand an diesem Sonntag statt und stellte den besten Rekord seiner Geschichte auf: Rund 400 Fahrer aus verschiedenen Teilen Nordspaniens gingen in den Kategorien Junior, Kadett und Master an den Start.",
+          "Den besonderen Anreiz bot die Campeonato de Asturias de Ciclocross, die erstmals in Piloña Station machte. Das Rennen wird vom Club Ciclista Cayón organisiert."
+        ],
+        "apunte": "Vier Ausgaben und bereits mit regionalem Stempel: Der Cayón hat einen Gemeinde-Cyclocross in einen festen Termin des asturischen Kalenders verwandelt.",
+        "enVeinte": [
+          "Der Ciclocross de Piloña feierte an diesem Sonntag seine vierte Ausgabe mit fast 400 Teilnehmern – Rekord für das Rennen.",
+          "Erstmals richtete das Rennen die Campeonato de Asturias de Ciclocross aus, was die Anmeldezahlen in die Höhe trieb.",
+          "Der Club Ciclista Cayón organisiert das Rennen, an dem Junior-, Kadetten- und Masterfahrer aus verschiedenen Teilen Nordspaniens teilnahmen."
+        ],
+        "cifra": {
+          "numero": "~400",
+          "unidad": "Fahrer",
+          "glosa": "Dies ist die höchste Teilnehmerzahl seit Beginn des Rennens. Diese Zahl in der vierten Ausgabe zu erreichen, und das in einer Gemeinde im Inneren Asturiens, vermittelt eine Vorstellung davon, was es bedeutet, den regionalen Titel auf das Programm zu setzen."
+        },
+        "palabra": null,
+        "porQue": "Dass Piloña die Campeonato de Asturias ausrichtet, setzt die Gemeinde auf die Landkarte des regionalen Radsports und stärkt einen lokalen Verein, der von Ausgabe zu Ausgabe wächst.",
+        "lugar": "Piloña",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "cultura-sidrera-el-nuevo-portal-del-museo-de-la-sidra-de-asturias",
+    "url": "/nava/cultura-sidrera-el-nuevo-portal-del-museo-de-la-sidra-de-asturias/",
+    "concejo": "Nava",
+    "concejoSlug": "nava",
+    "seccion": "deporte-y-cultura",
+    "titular": "El Museo de la Sidra estrena portal y app propios",
+    "entradilla": "La plataforma 'Cultura Sidrera' conecta llagares, asociaciones y visitantes en un mismo sitio, y premia a quien siga de cerca el patrimonio sidrero.",
+    "cuerpo": [
+      "El Museo de la Sidra de Asturias, en Nava, ha puesto en marcha 'Cultura Sidrera', una página web y una aplicación móvil pensadas para reunir en un solo espacio todo lo que gira alrededor del mundo de la sidra: llagares, asociaciones como ARCA y Fascas, y quienes visitan el museo.",
+      "Quien cree una cuenta queda con un historial de lo que ha visto y visitado. Ese registro sirve para reconocer la fidelidad de los más asiduos, aunque el material no detalla en qué forma concretan ese premio.",
+      "La plataforma ya funciona, pero el equipo del museo seguirá incorporando contenido hasta el arranque completo previsto para la primavera."
+    ],
+    "apunte": "Ya era hora de que la espicha tuviera perfil digital.",
+    "enVeinte": [
+      "El Museo de la Sidra de Nava estrena la plataforma 'Cultura Sidrera', con web y app propias.",
+      "Une a llagares y asociaciones del sector con los visitantes, y lleva un registro de lo que cada usuario ha visto.",
+      "Está operativa desde ya, pero el despliegue completo de contenidos se espera para la primavera."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "llagar",
+      "como": "llagar (la elle suena como en castellano; acento en la primera sílaba)",
+      "definicion": "Lugar donde se elabora la sidra: se pisa o prensa la manzana y se deja fermentar el mosto. En Asturias hay llagares artesanos y cooperativas grandes, y visitar uno es parada obligada para cualquiera que quiera entender de verdad cómo nace la sidrina."
+    },
+    "porQue": "Si vives en la comarca y te mueves por los llagares o las espichas, 'Cultura Sidrera' puede ser la guía que tenías dispersa en mil sitios; y si tienes familia de fuera que viene a conocer Asturias, ya tienes dónde mandarlos antes de que lleguen.",
+    "etiquetas": [
+      "sidra",
+      "Nava",
+      "Museo de la Sidra",
+      "cultura"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.rtpa.es//26/11//20261129115837_RTPA8920082.webp",
+    "fecha": "2026-11-29T14:00:00.000Z",
+    "fuente": {
+      "nombre": "RTPA",
+      "url": "https://www.rtpa.es/noticias-sociedad/2026-11-29/Cultura-Sidrera,-el-nuevo-portal-del-Museo-de-la-Sidra-de-Asturias_111795950016.html",
+      "titularOriginal": "'Cultura Sidrera', el nuevo portal del Museo de la Sidra de Asturias"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The Museo de la Sidra launches its own website and app",
+        "entradilla": "The 'Cultura Sidrera' platform brings together cider mills, associations and visitors in one place, and rewards those who closely follow cider heritage.",
+        "cuerpo": [
+          "The Museo de la Sidra de Asturias, in Nava, has launched 'Cultura Sidrera', a website and mobile app designed to gather in one place everything that revolves around the world of cider: llagares (cider mills), associations such as ARCA and Fascas, and visitors to the museum.",
+          "Anyone who creates an account builds up a record of what they have seen and visited. That record is used to recognise the loyalty of the most regular users, although the material does not specify exactly what form that reward takes.",
+          "The platform is already up and running, but the museum team will continue adding content until the full launch planned for spring."
+        ],
+        "apunte": "About time the espicha (a cider-house feast) got its own digital profile.",
+        "enVeinte": [
+          "The Museo de la Sidra in Nava has launched the 'Cultura Sidrera' platform, with its own website and app.",
+          "It brings together llagares and sector associations with visitors, and keeps a record of what each user has seen.",
+          "It is already operational, but the full rollout of content is expected for spring."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "llagar",
+          "como": "llagar (the double-l is pronounced as in Spanish; stress on the first syllable)",
+          "definicion": "A place where cider is made: the apples are pressed or crushed and the juice is left to ferment. In Asturias there are artisan llagares and large cooperatives alike, and visiting one is a must for anyone who truly wants to understand how sidrina (Asturian cider) is born."
+        },
+        "porQue": "If you live in the county and move between llagares and espichas, 'Cultura Sidrera' could be the guide you had scattered across a thousand different places; and if you have family from outside coming to discover Asturias, you now have somewhere to point them before they even arrive.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Le Museo de la Sidra lance son propre site web et son appli",
+        "entradilla": "La plateforme 'Cultura Sidrera' réunit llagares, associations et visiteurs en un seul endroit, et récompense ceux qui suivent de près le patrimoine cidricole.",
+        "cuerpo": [
+          "Le Museo de la Sidra de Asturias, à Nava, a lancé 'Cultura Sidrera', un site web et une application mobile conçus pour rassembler en un seul espace tout ce qui gravite autour du monde du cidre : les llagares (pressoirs à cidre), des associations comme ARCA et Fascas, et les visiteurs du musée.",
+          "Toute personne qui crée un compte dispose d'un historique de ce qu'elle a vu et visité. Cet enregistrement permet de reconnaître la fidélité des habitués, même si le document ne précise pas sous quelle forme concrète cette récompense est accordée.",
+          "La plateforme est déjà en ligne, mais l'équipe du musée continuera d'enrichir les contenus jusqu'au lancement complet prévu au printemps."
+        ],
+        "apunte": "Il était temps que l'espicha (la fête du pressoir) ait son propre profil numérique.",
+        "enVeinte": [
+          "Le Museo de la Sidra de Nava lance la plateforme 'Cultura Sidrera', avec son propre site et son appli.",
+          "Elle réunit llagares et associations du secteur avec les visiteurs, et conserve un historique de ce que chaque utilisateur a consulté.",
+          "Elle est déjà opérationnelle, mais le déploiement complet des contenus est attendu pour le printemps."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "llagar",
+          "como": "llagar (le double-l se prononce comme en espagnol ; accent tonique sur la première syllabe)",
+          "definicion": "Lieu où le cidre est élaboré : on y presse les pommes et on laisse le moût fermenter. En Asturias, il existe des llagares artisanaux et de grandes coopératives, et en visiter un est une étape incontournable pour quiconque souhaite vraiment comprendre comment naît la sidrina."
+        },
+        "porQue": "Si vous vivez dans la commune et que vous fréquentez les llagares ou les espichas, 'Cultura Sidrera' pourrait être le guide que vous aviez jusqu'ici dispersé sur mille sites différents ; et si vous avez de la famille qui vient découvrir les Asturies, vous savez maintenant où les envoyer avant même qu'ils arrivent.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Das Museo de la Sidra startet eigene Website und App",
+        "entradilla": "Die Plattform 'Cultura Sidrera' bringt Llagares, Vereine und Besucher an einem Ort zusammen und belohnt alle, die das Cidre-Erbe aufmerksam verfolgen.",
+        "cuerpo": [
+          "Das Museo de la Sidra de Asturias in Nava hat 'Cultura Sidrera' gestartet, eine Website und eine mobile App, die alles, was sich um die Welt des Cidres dreht, an einem einzigen Ort versammeln sollen: Llagares (Cidre-Keltereien), Vereine wie ARCA und Fascas sowie die Besucher des Museums.",
+          "Wer ein Konto anlegt, erhält eine Aufzeichnung dessen, was er gesehen und besucht hat. Diese Aufzeichnung dient dazu, die Treue der häufigsten Nutzer anzuerkennen, auch wenn das Material nicht genau beschreibt, in welcher Form diese Belohnung gewährt wird.",
+          "Die Plattform ist bereits in Betrieb, doch das Museumsteam wird weiterhin Inhalte hinzufügen, bis zum vollständigen Start, der für den Frühling vorgesehen ist."
+        ],
+        "apunte": "Es war längst überfällig, dass die Espicha (ein Fest rund um den Cidre-Ausschank) ihr eigenes digitales Profil bekommt.",
+        "enVeinte": [
+          "Das Museo de la Sidra in Nava startet die Plattform 'Cultura Sidrera' mit eigener Website und App.",
+          "Sie bringt Llagares und Branchenverbände mit Besuchern zusammen und führt ein Register darüber, was jeder Nutzer gesehen hat.",
+          "Sie ist bereits in Betrieb, der vollständige Rollout der Inhalte wird für den Frühling erwartet."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "llagar",
+          "como": "llagar (das Doppel-l wird wie im Spanischen ausgesprochen; Betonung auf der ersten Silbe)",
+          "definicion": "Ein Ort, an dem Cidre hergestellt wird: Die Äpfel werden gepresst und der Most zum Gären gebracht. In Asturias gibt es handwerkliche Llagares ebenso wie große Kooperativen, und einen zu besuchen ist ein Pflichtprogramm für alle, die wirklich verstehen wollen, wie die Sidrina entsteht."
+        },
+        "porQue": "Wenn Sie in der Gemeinde leben und zwischen Llagares und Espichas unterwegs sind, könnte 'Cultura Sidrera' der Wegweiser sein, den Sie bisher auf tausend verschiedene Seiten verteilt hatten; und wenn Familie von außerhalb kommt, um Asturias kennenzulernen, wissen Sie jetzt, wohin Sie sie schicken können, noch bevor sie ankommen.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "de-villaviciosa-a-santo-domingo-alejandro-vega-refuerza-los-vinculos-e",
+    "url": "/villaviciosa/de-villaviciosa-a-santo-domingo-alejandro-vega-refuerza-los-vinculos-e/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "El alcalde de Villaviciosa viaja a Santo Domingo",
+    "entradilla": "Alejandro Vega participó en una reunión de la Fundación Corripio Alonso, de cuyo comité asesor forma parte.",
+    "cuerpo": [
+      "El alcalde de Villaviciosa se desplazó a la República Dominicana para asistir a un encuentro de la Fundación Corripio Alonso, entidad en la que tiene un papel en su comité asesor.",
+      "Durante la visita, Vega pasó también por la Embajada de España en Santo Domingo, en lo que supone un nuevo capítulo de la relación que mantiene el concejo con el país caribeño."
+    ],
+    "apunte": "",
+    "enVeinte": [
+      "El alcalde de Villaviciosa viajó a Santo Domingo para participar en una reunión de la Fundación Corripio Alonso.",
+      "Durante la visita aprovechó para pasar por la Embajada de España en la capital dominicana.",
+      "El viaje refleja los vínculos que el concejo mantiene con la República Dominicana."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Villaviciosa tiene lazos con la comunidad asturiana en República Dominicana, y el alcalde los cuida desde un foro de peso como el comité asesor de la Fundación Corripio Alonso.",
+    "etiquetas": [
+      "Villaviciosa",
+      "Alejandro Vega",
+      "República Dominicana",
+      "Fundación Corripio Alonso"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-11-29T12:22:31.000Z",
+    "fuente": {
+      "nombre": "AsturiasMundial",
+      "url": "https://www.asturiasmundial.com/noticia/145276/villaviciosa-santo-domingo-alejandro-vega-refuerza-vinculos-asturias-republica-dominicana/",
+      "titularOriginal": "De Villaviciosa a Santo Domingo: Alejandro Vega refuerza los vínculos entre Asturias y República Dominicana"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The mayor of Villaviciosa travels to Santo Domingo",
+        "entradilla": "Alejandro Vega took part in a meeting of the Fundación Corripio Alonso, whose advisory committee he sits on.",
+        "cuerpo": [
+          "The mayor of Villaviciosa travelled to the Dominican Republic to attend a meeting of the Fundación Corripio Alonso, an organisation in which he holds a seat on its advisory committee.",
+          "During the visit, Vega also called at the Spanish Embassy in Santo Domingo, marking a new chapter in the ties the municipality maintains with the Caribbean country."
+        ],
+        "apunte": "",
+        "enVeinte": [
+          "The mayor of Villaviciosa travelled to Santo Domingo to take part in a meeting of the Fundación Corripio Alonso.",
+          "During the visit he took the opportunity to call at the Spanish Embassy in the Dominican capital.",
+          "The trip reflects the links the municipality maintains with the Dominican Republic."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Villaviciosa has ties with the Asturian community in the Dominican Republic, and the mayor nurtures them from a forum of standing such as the advisory committee of the Fundación Corripio Alonso.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Le maire de Villaviciosa se rend à Santo Domingo",
+        "entradilla": "Alejandro Vega a participé à une réunion de la Fundación Corripio Alonso, dont il est membre du comité consultatif.",
+        "cuerpo": [
+          "Le maire de Villaviciosa s'est rendu en République dominicaine pour assister à une réunion de la Fundación Corripio Alonso, entité au sein de laquelle il occupe un siège dans son comité consultatif.",
+          "Au cours de la visite, Vega a également fait une halte à l'ambassade d'Espagne à Santo Domingo, marquant un nouveau chapitre dans la relation que la commune entretient avec le pays caribéen."
+        ],
+        "apunte": "",
+        "enVeinte": [
+          "Le maire de Villaviciosa s'est rendu à Santo Domingo pour participer à une réunion de la Fundación Corripio Alonso.",
+          "Durant la visite, il en a profité pour passer par l'ambassade d'Espagne dans la capitale dominicaine.",
+          "Le voyage témoigne des liens que la commune maintient avec la République dominicaine."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Villaviciosa entretient des liens avec la communauté asturienne en République dominicaine, et le maire les soigne depuis un forum d'importance tel que le comité consultatif de la Fundación Corripio Alonso.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Der Bürgermeister von Villaviciosa reist nach Santo Domingo",
+        "entradilla": "Alejandro Vega nahm an einem Treffen der Fundación Corripio Alonso teil, deren Beirat er angehört.",
+        "cuerpo": [
+          "Der Bürgermeister von Villaviciosa reiste in die Dominikanische Republik, um an einem Treffen der Fundación Corripio Alonso teilzunehmen, einer Organisation, in deren Beirat er einen Sitz innehat.",
+          "Während des Besuchs stattete Vega auch der spanischen Botschaft in Santo Domingo einen Besuch ab – ein neues Kapitel in der Beziehung, die die Gemeinde mit dem karibischen Land pflegt."
+        ],
+        "apunte": "",
+        "enVeinte": [
+          "Der Bürgermeister von Villaviciosa reiste nach Santo Domingo, um an einem Treffen der Fundación Corripio Alonso teilzunehmen.",
+          "Während des Besuchs nutzte er die Gelegenheit, bei der spanischen Botschaft in der dominikanischen Hauptstadt vorbeizuschauen.",
+          "Die Reise spiegelt die Verbindungen wider, die die Gemeinde mit der Dominikanischen Republik unterhält."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Villaviciosa unterhält Beziehungen zur asturischen Gemeinschaft in der Dominikanischen Republik, und der Bürgermeister pflegt sie von einem bedeutenden Forum aus – dem Beirat der Fundación Corripio Alonso.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "en una reunion de la fundacion corripio alonso",
+      "una reunion de la fundacion corripio alonso de",
+      "reunion de la fundacion corripio alonso de cuyo",
+      "de la fundacion corripio alonso de cuyo comite",
+      "la fundacion corripio alonso de cuyo comite asesor",
+      "fundacion corripio alonso de cuyo comite asesor forma",
+      "corripio alonso de cuyo comite asesor forma parte"
+    ]
+  },
+  {
+    "id": "cuarenta-anos-de-gaita-y-cantera-la-banda-villaviciosa-el-gaiteru-reci",
+    "url": "/villaviciosa/cuarenta-anos-de-gaita-y-cantera-la-banda-villaviciosa-el-gaiteru-reci/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "La Banda Villaviciosa-El Gaiteru cumple cuarenta años",
+    "entradilla": "El galardón llegó arropado por más de doscientas personas reunidas por la asociación vecinal de San Justo.",
+    "cuerpo": [
+      "La Banda Villaviciosa-El Gaiteru recibió la Castaña de Azabache en un acto organizado por la asociación vecinal de San Justo que congregó a más de doscientas personas.",
+      "El reconocimiento llega después de cuatro décadas formando músicos y manteniendo viva la gaita en el concejo de Villaviciosa."
+    ],
+    "apunte": "Cuarenta años dando guerra con el fuelle y sin pensarlo dos veces.",
+    "enVeinte": [
+      "La Banda Villaviciosa-El Gaiteru ha recibido la Castaña de Azabache en reconocimiento a cuatro décadas de trayectoria.",
+      "El acto fue organizado por la asociación vecinal de San Justo y reunió a más de doscientas personas.",
+      "La agrupación lleva cuarenta años formando gaiteros y sosteniendo la música tradicional asturiana en Villaviciosa."
+    ],
+    "cifra": {
+      "numero": "200",
+      "unidad": "personas",
+      "glosa": "Más de doscientas personas se juntaron en el acto de homenaje. Para una asociación vecinal de barrio, llenar un salón así dice bastante de lo que significa esta banda en el concejo."
+    },
+    "palabra": {
+      "termino": "gaita",
+      "como": "gaita, igual que en castellano, pero aquí es la raíz de todo",
+      "definicion": "El instrumento de viento de fuelle que identifica la música tradicional asturiana. En Asturias, decir gaita es decir identidad: no hay fiesta, romería ni acto solemne que no la lleve."
+    },
+    "porQue": "Una banda de gaitas que aguanta cuarenta años es cantera real: de ahí salen los músicos que tocan en las fiestas del concejo y los que enseñan a los siguientes.",
+    "etiquetas": [
+      "Villaviciosa",
+      "gaita",
+      "Banda El Gaiteru",
+      "Castaña de Azabache"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "concierto",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/11/29/san-justo-maguestu-RZBl8XP31kbs8E9QxD0YmkO-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-11-29T12:07:29.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/cuarenta-anos-gaita-cantera-banda-villaviciosael-gaiteru-20261129130729-nt.html",
+      "titularOriginal": "Cuarenta años de gaita y cantera: la Banda Villaviciosa-El Gaiteru recibe la Castaña de Azabache"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "La Banda Villaviciosa-El Gaiteru turns forty",
+        "entradilla": "The award came surrounded by more than two hundred people brought together by the San Justo neighbourhood association.",
+        "cuerpo": [
+          "La Banda Villaviciosa-El Gaiteru received the Castaña de Azabache at an event organised by the San Justo neighbourhood association that drew more than two hundred people.",
+          "The recognition comes after four decades of training musicians and keeping the gaita (Asturian bagpipe) alive in the municipality of Villaviciosa."
+        ],
+        "apunte": "Forty years making noise with the bellows and never thinking twice.",
+        "enVeinte": [
+          "La Banda Villaviciosa-El Gaiteru has received the Castaña de Azabache in recognition of four decades of work.",
+          "The event was organised by the San Justo neighbourhood association and brought together more than two hundred people.",
+          "The group has spent forty years training gaita players and sustaining traditional Asturian music in Villaviciosa."
+        ],
+        "cifra": {
+          "numero": "200",
+          "unidad": "people",
+          "glosa": "More than two hundred people gathered at the tribute event. For a local neighbourhood association, filling a room like that says a great deal about what this band means in the municipality."
+        },
+        "palabra": {
+          "termino": "gaita",
+          "como": "gaita, the same as in Spanish, but here it is the root of everything",
+          "definicion": "The bellows-driven wind instrument that defines traditional Asturian music. In Asturias, to say gaita is to say identity: there is no festival, pilgrimage or solemn occasion without one."
+        },
+        "porQue": "A gaita band that lasts forty years is a real breeding ground: from it come the musicians who play at the municipality's festivals and those who teach the next generation.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La Banda Villaviciosa-El Gaiteru fête ses quarante ans",
+        "entradilla": "La récompense est arrivée entourée de plus de deux cents personnes réunies par l'association de quartier de San Justo.",
+        "cuerpo": [
+          "La Banda Villaviciosa-El Gaiteru a reçu la Castaña de Azabache lors d'une cérémonie organisée par l'association de quartier de San Justo, qui a rassemblé plus de deux cents personnes.",
+          "Cette reconnaissance intervient après quatre décennies passées à former des musiciens et à maintenir vivante la gaita (cornemuse asturienne) dans la commune de Villaviciosa."
+        ],
+        "apunte": "Quarante ans à faire du bruit avec le soufflet, sans jamais hésiter.",
+        "enVeinte": [
+          "La Banda Villaviciosa-El Gaiteru a reçu la Castaña de Azabache en reconnaissance de quatre décennies de parcours.",
+          "La cérémonie était organisée par l'association de quartier de San Justo et a réuni plus de deux cents personnes.",
+          "Le groupe forme des joueurs de gaita et entretient la musique traditionnelle asturienne à Villaviciosa depuis quarante ans."
+        ],
+        "cifra": {
+          "numero": "200",
+          "unidad": "personnes",
+          "glosa": "Plus de deux cents personnes se sont réunies lors de la cérémonie d'hommage. Pour une association de quartier, remplir une salle de cette façon en dit long sur ce que représente cet ensemble dans la commune."
+        },
+        "palabra": {
+          "termino": "gaita",
+          "como": "gaita, identique à l'espagnol, mais ici c'est la racine de tout",
+          "definicion": "L'instrument à vent et à soufflet qui définit la musique traditionnelle asturienne. En Asturies, dire gaita, c'est dire identité : il n'existe ni fête, ni pèlerinage, ni cérémonie solennelle qui s'en passe."
+        },
+        "porQue": "Un ensemble de gaitas qui tient quarante ans est un véritable vivier : c'est de là que sortent les musiciens qui jouent lors des fêtes de la commune et ceux qui forment la génération suivante.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "La Banda Villaviciosa-El Gaiteru wird vierzig",
+        "entradilla": "Die Auszeichnung wurde von mehr als zweihundert Personen gefeiert, die der Nachbarschaftsverein San Justo zusammengebracht hatte.",
+        "cuerpo": [
+          "La Banda Villaviciosa-El Gaiteru erhielt die Castaña de Azabache bei einer Veranstaltung des Nachbarschaftsvereins San Justo, zu der mehr als zweihundert Personen kamen.",
+          "Die Anerkennung folgt auf vier Jahrzehnte, in denen die Band Musikerinnen und Musiker ausgebildet und die gaita (asturischer Dudelsack) in der Gemeinde Villaviciosa lebendig gehalten hat."
+        ],
+        "apunte": "Vierzig Jahre Lärm mit dem Blasebalg – und nie gezögert.",
+        "enVeinte": [
+          "La Banda Villaviciosa-El Gaiteru hat die Castaña de Azabache als Anerkennung für vier Jahrzehnte ihres Schaffens erhalten.",
+          "Die Veranstaltung wurde vom Nachbarschaftsverein San Justo organisiert und brachte mehr als zweihundert Personen zusammen.",
+          "Die Gruppe bildet seit vierzig Jahren gaita-Spielerinnen und -Spieler aus und trägt die traditionelle asturische Musik in Villaviciosa weiter."
+        ],
+        "cifra": {
+          "numero": "200",
+          "unidad": "Personen",
+          "glosa": "Mehr als zweihundert Personen kamen zur Ehrungsveranstaltung zusammen. Für einen Nachbarschaftsverein spricht eine so gefüllte Halle Bände darüber, was diese Band in der Gemeinde bedeutet."
+        },
+        "palabra": {
+          "termino": "gaita",
+          "como": "gaita, wie im Spanischen, aber hier ist es die Wurzel von allem",
+          "definicion": "Das mit einem Blasebalg betriebene Blasinstrument, das die traditionelle asturische Musik prägt. In Asturien bedeutet gaita zu sagen so viel wie Identität zu sagen: Es gibt kein Fest, keine Wallfahrt und keinen feierlichen Anlass ohne sie."
+        },
+        "porQue": "Eine gaita-Band, die vierzig Jahre besteht, ist ein echter Nachwuchspool: Aus ihr kommen die Musikerinnen und Musiker, die bei den Festen der Gemeinde spielen, und jene, die die nächste Generation unterrichten.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "villaviciosa-reconoce-a-monchu-el-cura-con-un-espacio-en-la-biblioteca",
     "url": "/villaviciosa/villaviciosa-reconoce-a-monchu-el-cura-con-un-espacio-en-la-biblioteca/",
     "concejo": "Villaviciosa",
@@ -47409,117 +48269,6 @@
     },
     "revisar": [
       "los menores y a sus familias de acogida"
-    ]
-  },
-  {
-    "id": "pilona-estrena-la-benefilmica",
-    "url": "/pilona/pilona-estrena-la-benefilmica/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "deporte-y-cultura",
-    "titular": "Piloña estrena La Benefílmica: cine en los praos",
-    "entradilla": "Tres días de proyecciones y música por cuatro sitios del concejo, del viernes al domingo pasados.",
-    "cuerpo": [
-      "Piloña ya tiene muestra de cine. La primera Benefílmica juntó a cineastas y artistas durante tres días, del 4 al 6, y repartió las sesiones por cuatro sitios: la sala de La Benéfica y los praos de Vegarrionda, Antrialgo y Borines.",
-      "Sacar el cine de la sala y llevarlo al prau tiene su punto. Proyectar en un pueblo pequeño convierte la sesión en algo más parecido a una fiesta que a una función.",
-      "Primera edición hecha. Ahora toca ver si hay segunda, que es donde se sabe si un festival ha nacido o solo ha pasado por aquí."
-    ],
-    "etiquetas": [
-      "La Benefílmica",
-      "Cine",
-      "La Benéfica"
-    ],
-    "imagen": "",
-    "fecha": "2026-08-31T11:00:52.000Z",
-    "fechaEvento": "",
-    "fuente": {
-      "nombre": "El Fielato",
-      "url": "https://www.elfielato.es/articulo/pilona/pilona-estrena-benefilmica-tres-dias-cine-musica-proyecciones/20260831130052102703.html",
-      "titularOriginal": "Piloña estrena La Benefílmica con tres días de cine, música y proyecciones en los praos"
-    },
-    "reescrito": true,
-    "apunte": "Cine al aire libre n'Asturies: media película y media atención al cielu.",
-    "enVeinte": [
-      "Piloña estrenó La Benefílmica, un festival de cine al aire libre repartido por el concejo.",
-      "Tres días de proyecciones y música en cuatro sitios distintos, del viernes al domingo.",
-      "La idea es llevar el cine a los praos en vez de esperar a que la gente baje a la villa."
-    ],
-    "palabra": {
-      "termino": "Prau",
-      "como": "prau, plural praos",
-      "definicion": "Prado de siega o de pasto en asturiano. No es cualquier campo: un prau es tierra trabajada, con nombre propio y dueño conocido. Que un festival se celebre «en los praos» dice dónde está el pueblo, no solo dónde está la pantalla."
-    },
-    "porQue": "En un concejo tan repartido como Piloña, llevar el acto a cuatro sitios en vez de concentrarlo en Infiesto es la diferencia entre una fiesta de la capital y una fiesta del concejo.",
-    "tipoEvento": "cine",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "trad": {
-      "en": {
-        "titular": "Piloña launches La Benefílmica: cinema out in the fields",
-        "entradilla": "Three days of screenings and music in four different corners of the council, from Friday to Sunday."
-      },
-      "fr": {
-        "titular": "Piloña lance La Benefílmica : du cinéma dans les prés",
-        "entradilla": "Trois jours de projections et de musique dans quatre endroits de la commune, du vendredi au dimanche."
-      },
-      "de": {
-        "titular": "Piloña startet La Benefílmica: Kino auf der Wiese",
-        "entradilla": "Drei Tage Filme und Musik an vier Orten der Gemeinde, von Freitag bis Sonntag."
-      }
-    }
-  },
-  {
-    "id": "pilona-celebra-su-i-muestra-de-cine-entre-el-teatro-de-la-benefica-y-l",
-    "url": "/pilona/pilona-celebra-su-i-muestra-de-cine-entre-el-teatro-de-la-benefica-y-l/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "deporte-y-cultura",
-    "titular": "Piloña estrena su propia muestra de cine",
-    "entradilla": "Del 4 al 6 de septiembre, La Benefílmica lleva películas al teatro de L'Infiestu y a los praos de Vegarrionda y Antrialgo.",
-    "cuerpo": [
-      "La Benéfica impulsa esta primera edición con una programación de tres días que mezcla cine de autor, documental, música experimental y charlas con cineastas. Detrás del proyecto hay un grupo de vecinas y vecinos de Piloña que trabajan en el sector audiovisual y han apostado por construir una propuesta cultural desde el propio concejo.",
-      "El arranque es el viernes 4 en el teatro de L'Infiestu, con una actuación del dúo Bromo —entre los que está la artista sonora y vecina Paloma Peñarrubia— que combina música experimental y arte generativo. Esa misma noche la gran pantalla viaja al prau La Meredal de Vegarrionda para proyectar el documental sobre la pionera de la música electrónica Suzanne Ciani, 'La partitura del cosmos' (Juanma V. Betancort, 2025). El sábado le toca a Antrialgo.",
-      "Las sesiones al aire libre van con taquilla inversa: cada uno pone lo que puede o lo que considera justo. Para las noches en los praos, hay que llevar silla propia."
-    ],
-    "apunte": "Silla plegable y ganas de cine: el equipo mínimo para la noche en el prau.",
-    "enVeinte": [
-      "Del 4 al 6 de septiembre, Piloña celebra su primera muestra de cine, La Benefílmica, organizada por vecinos del concejo vinculados al audiovisual.",
-      "La programación combina sesiones en el teatro de L'Infiestu con proyecciones nocturnas al aire libre en Vegarrionda y Antrialgo.",
-      "Las entradas funcionan con taquilla inversa y para las noches en los praos hay que llevar silla propia."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "prau",
-      "como": "prau (en asturiano); 'prado' en castellano",
-      "definicion": "Terreno herbáceo, generalmente cercado, que se usa para pasto o siega. En los pueblos del concejo es también el espacio de reunión por excelencia, y aquí se convierte en sala de cine al aire libre."
-    },
-    "porQue": "Por primera vez el concejo tiene una muestra de cine propia, hecha desde dentro, que lleva programación de autor a pueblos que normalmente no cuentan con este tipo de actividad cultural.",
-    "etiquetas": [
-      "cine",
-      "La Benéfica",
-      "cultura",
-      "Piloña"
-    ],
-    "fechaEvento": "2026-09-04",
-    "tipoEvento": "cine",
-    "lugar": "Teatro de La Benéfica (L'Infiestu), prau La Meredal de Vegarrionda y Antrialgo",
-    "hora": "",
-    "precio": "taquilla inversa",
-    "imagen": "",
-    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/08/LA-BENEFILMICA-Muestra-Cine-Pilona-1.png",
-    "fecha": "2026-08-31T09:46:40.000Z",
-    "fuente": {
-      "nombre": "Piloña · feed propio",
-      "url": "https://coperibadesella.com/31/08/2026/pilona-celebra-su-i-muestra-de-cine-entre-el-teatro-de-la-benefica-y-los-praos-del-concejo/",
-      "titularOriginal": "Piloña celebra su I Muestra de Cine entre el teatro de La Benéfica y los praos del concejo"
-    },
-    "reescrito": true,
-    "trad": {},
-    "revisar": [
-      "un grupo de vecinas y vecinos de pilona",
-      "la pionera de la musica electronica suzanne ciani",
-      "la partitura del cosmos juanma v betancort 2025"
     ]
   }
 ]

@@ -1,10 +1,20 @@
 {
-  "fecha": "2026-11-29T09:24:06.592Z",
+  "fecha": "2026-11-29T18:20:02.286Z",
   "puntos": [
     {
+      "concejo": "Piloña",
+      "frase": "Esta noche sabremos quién manda en Piloña: el recuento empieza a las 20:30.",
+      "enlace": "/pilona/resultados-elecciones-generales-29n-en-pilona-por-mesas-electorales/"
+    },
+    {
+      "concejo": "Nava",
+      "frase": "El Museo de la Sidra de Nava estrena app y portal para llagares y visitantes.",
+      "enlace": "/nava/cultura-sidrera-el-nuevo-portal-del-museo-de-la-sidra-de-asturias/"
+    },
+    {
       "concejo": "Villaviciosa",
-      "frase": "El párroco de Amandi, Carlos Capellán, podría ser Hijo Predilecto de Villaviciosa.",
-      "enlace": "/villaviciosa/el-lastrin-carlos-capellan-parroco-de-amandi-futuro-hijo-predilecto-de/"
+      "frase": "El Gaitero Rodiles perdió en casa contra Móstoles después de ir ganando 3-1.",
+      "enlace": "/villaviciosa/dura-derrota-para-el-gaitero-rodiles-ante-mostoles/"
     }
   ]
 }

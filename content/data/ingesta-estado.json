@@ -1001,6 +1001,11 @@
       "motivo": "duplicado de /villaviciosa/villaviciosa-reconoce-a-monchu-el-cura-con-un-espacio-en-la-biblioteca/",
       "fecha": "2026-11-29T09:23:31.591Z",
       "titulo": "Villaviciosa blinda el legado de ‘Monchu el Cura’"
+    },
+    "rtpa.es/noticias-sociedad/2026-11-29/cabrales-protagonista-en-la-i-edicion-de-los-premios-al-patrimonio-cultural-de-asturias_111795969609.html": {
+      "motivo": "mismo hecho que /cabrales/de-la-sidra-y-la-gaita-a-la-memoria-minera-nacen-los-premios-del-patri/",
+      "fecha": "2026-11-29T18:15:48.878Z",
+      "titulo": "Cabrales protagonista en la I edición de los premios al Patrimonio Cultural de Asturias"
     }
   },
   "juicios": {
@@ -1195,6 +1200,10 @@
     "elfielato.es/comarca-de-la-sidra/villaviciosa/villaviciosa-convoca-septima-edicion-concurso-decoracion-navidena-ventanas-escaparates-rincones/20261127155146105897.html|villaviciosa-convoca-su-concurso-de-decoracion-navidena-con-premios-de": {
       "r": "mismo",
       "fecha": "2026-11-27T21:09:15.287Z"
+    },
+    "rtpa.es/noticias-sociedad/2026-11-29/cabrales-protagonista-en-la-i-edicion-de-los-premios-al-patrimonio-cultural-de-asturias_111795969609.html|de-la-sidra-y-la-gaita-a-la-memoria-minera-nacen-los-premios-del-patri": {
+      "r": "mismo",
+      "fecha": "2026-11-29T18:15:48.878Z"
     }
   }
 }
