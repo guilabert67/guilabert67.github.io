@@ -1,10 +1,20 @@
 {
-  "fecha": "2026-11-30T08:58:16.459Z",
+  "fecha": "2026-11-30T22:29:31.767Z",
   "puntos": [
     {
       "concejo": "Piloña",
-      "frase": "El PSOE gana en Piloña, pero Vox sube casi seis puntos y el PP cede terreno.",
-      "enlace": "/pilona/el-psoe-gana-las-generales-en-pilona-con-vox-como-principal-fuerza-al-/"
+      "frase": "Las máquinas ya trabajan en Arriondas para acabar con las inundaciones.",
+      "enlace": "/pilona/comienzan-las-obras-de-un-nuevo-colector-en-el-barrio-de-el-castaneu-e/"
+    },
+    {
+      "concejo": "Cabrales",
+      "frase": "Un conductor cae diez metros en El Golondrón y sale solo del coche.",
+      "enlace": "/cabrales/herido-leve-un-conductor-de-48-anos-tras-caer-por-un-desnivel-de-diez-/"
+    },
+    {
+      "concejo": "Villaviciosa",
+      "frase": "Villaviciosa enciende las luces este viernes con sidra y belenes.",
+      "enlace": "/villaviciosa/villaviciosa-enciende-la-navidad-el-4-de-diciembre-y-estrena-la-xi-rut/"
     }
   ]
 }

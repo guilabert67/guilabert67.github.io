@@ -1,5 +1,692 @@
 [
   {
+    "id": "mala-reputacion-iniciara-su-gira-de-despedida-en-enero-de-2027-junto-a",
+    "url": "/pilona/mala-reputacion-iniciara-su-gira-de-despedida-en-enero-de-2027-junto-a/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "agenda",
+    "titular": "Mala Reputación se despide desde Valles",
+    "entradilla": "El primer concierto de su gira final llega a Piloña el 15 de enero de 2027, con Mad Rovers de teloneros.",
+    "cuerpo": [
+      "Mala Reputación arranca su gira de despedida en la sede de amcBOCANEGA, en Valles (Piloña), el 15 de enero de 2027. Mad Rovers compartirá cartel esa noche.",
+      "Que el punto de partida de la última vuelta de una banda sea un local de un pueblo asturiano dice algo del sitio, y algo de la banda."
+    ],
+    "apunte": "La gira de despedida empieza en Valles: hay sitios peores para decir adiós.",
+    "enVeinte": [
+      "Mala Reputación da el pistoletazo de salida a su gira de despedida en Valles, Piloña, el 15 de enero de 2027.",
+      "Mad Rovers actuará también esa noche en la sede de amcBOCANEGA.",
+      "Es el primer concierto de la última gira de la banda."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "amcBOCANEGA",
+      "como": "tal cual, sin cambios",
+      "definicion": "Espacio cultural con sede en Valles, Piloña, que acoge conciertos y actividades artísticas. Su nombre completo es el que usa la propia asociación o sala."
+    },
+    "porQue": "Piloña abre una gira de despedida que previsiblemente pasará luego por ciudades mucho más grandes: una razón de peso para verlos aquí antes que en ningún otro sitio.",
+    "etiquetas": [
+      "conciertos",
+      "Piloña",
+      "Mala Reputación",
+      "Valles"
+    ],
+    "fechaEvento": "2027-01-15",
+    "tipoEvento": "concierto",
+    "lugar": "amcBOCANEGA, Valles (Piloña)",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/mala-reputacion-iniciara-su-gira-de-despedida-en-e-5ac18353.jpg",
+    "fecha": "2026-11-30T21:00:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-pilona-infiesto/mala-reputacion-iniciara-su-gira-de-despedida-en-enero-de-2027-junto-a-mad-rovers-11277386.html",
+      "titularOriginal": "Mala Reputación iniciará su gira de despedida en enero de 2027 junto a Mad Rovers"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Mala Reputación says goodbye from Valles",
+        "entradilla": "The first concert of their farewell tour comes to Piloña on 15 January 2027, with Mad Rovers as support.",
+        "cuerpo": [
+          "Mala Reputación kicks off their farewell tour at the amcBOCANEGA venue in Valles (Piloña) on 15 January 2027. Mad Rovers will share the bill that night.",
+          "That the starting point of a band's final tour is a venue in an Asturian village says something about the place, and something about the band."
+        ],
+        "apunte": "The farewell tour begins in Valles: there are worse places to say goodbye.",
+        "enVeinte": [
+          "Mala Reputación fires the starting gun on their farewell tour in Valles, Piloña, on 15 January 2027.",
+          "Mad Rovers will also perform that night at the amcBOCANEGA venue.",
+          "It is the first concert of the band's final tour."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "amcBOCANEGA",
+          "como": "as is, unchanged",
+          "definicion": "A cultural space based in Valles, Piloña, that hosts concerts and artistic activities. The name used here is the one used by the association or venue itself. Pronounced: ahm-BOH-kah-NEH-gah."
+        },
+        "porQue": "Piloña is opening a farewell tour that will almost certainly move on to much larger cities: a compelling reason to see them here before anywhere else.",
+        "lugar": "amcBOCANEGA, Valles (Piloña)",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Mala Reputación fait ses adieux depuis Valles",
+        "entradilla": "Le premier concert de leur tournée d'adieu arrive à Piloña le 15 janvier 2027, avec Mad Rovers en première partie.",
+        "cuerpo": [
+          "Mala Reputación lance sa tournée d'adieu à la salle amcBOCANEGA, à Valles (Piloña), le 15 janvier 2027. Mad Rovers partagera l'affiche ce soir-là.",
+          "Que le point de départ de la dernière tournée d'un groupe soit une salle d'un village asturien dit quelque chose sur l'endroit, et quelque chose sur le groupe."
+        ],
+        "apunte": "La tournée d'adieu commence à Valles : il y a des endroits moins bien pour dire au revoir.",
+        "enVeinte": [
+          "Mala Reputación donne le coup d'envoi de sa tournée d'adieu à Valles, Piloña, le 15 janvier 2027.",
+          "Mad Rovers se produira également ce soir-là à la salle amcBOCANEGA.",
+          "C'est le premier concert de la dernière tournée du groupe."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "amcBOCANEGA",
+          "como": "tel quel, sans modification",
+          "definicion": "Espace culturel situé à Valles, Piloña, qui accueille des concerts et des activités artistiques. Le nom utilisé ici est celui qu'emploie l'association ou la salle elle-même. Prononciation : ahm-BOH-kah-NEH-gah."
+        },
+        "porQue": "Piloña ouvre une tournée d'adieu qui passera vraisemblablement ensuite par des villes bien plus grandes : une excellente raison de les voir ici avant tout autre endroit.",
+        "lugar": "amcBOCANEGA, Valles (Piloña)",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Mala Reputación verabschiedet sich aus Valles",
+        "entradilla": "Das erste Konzert ihrer Abschiedstournee kommt am 15. Januar 2027 nach Piloña – mit Mad Rovers als Vorband.",
+        "cuerpo": [
+          "Mala Reputación startet ihre Abschiedstournee am 15. Januar 2027 im Veranstaltungsort amcBOCANEGA in Valles (Piloña). Mad Rovers steht in dieser Nacht ebenfalls auf dem Programm.",
+          "Dass der Startpunkt der letzten Tournee einer Band ein Veranstaltungsort in einem asturischen Dorf ist, sagt etwas über diesen Ort – und etwas über die Band."
+        ],
+        "apunte": "Die Abschiedstournee beginnt in Valles: Es gibt schlechtere Orte, um Auf Wiedersehen zu sagen.",
+        "enVeinte": [
+          "Mala Reputación gibt am 15. Januar 2027 in Valles, Piloña, den Startschuss für ihre Abschiedstournee.",
+          "Mad Rovers tritt in dieser Nacht ebenfalls im amcBOCANEGA auf.",
+          "Es ist das erste Konzert der letzten Tournee der Band."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "amcBOCANEGA",
+          "como": "unverändert, so wie es ist",
+          "definicion": "Ein Kulturzentrum mit Sitz in Valles, Piloña, das Konzerte und künstlerische Veranstaltungen beherbergt. Der hier verwendete Name ist derjenige, den die Vereinigung oder der Veranstaltungsort selbst benutzt. Aussprache: ahm-BOH-kah-NEH-gah."
+        },
+        "porQue": "Piloña eröffnet eine Abschiedstournee, die danach aller Voraussicht nach durch weitaus größere Städte führen wird: ein gewichtiger Grund, die Band hier zu sehen, bevor sie anderswo auftreten.",
+        "lugar": "amcBOCANEGA, Valles (Piloña)",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "comienzan-las-obras-de-un-nuevo-colector-en-el-barrio-de-el-castaneu-e",
+    "url": "/pilona/comienzan-las-obras-de-un-nuevo-colector-en-el-barrio-de-el-castaneu-e/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "avisos",
+    "titular": "Arranca la obra antiinundaciones en El Castañeu",
+    "entradilla": "Las máquinas ya están en Arriondas: es el primer paso de la tercera fase del plan que busca acabar con las riadas en la capital parraguesa.",
+    "cuerpo": [
+      "El barrio de El Castañeu, en Arriondas, estrena obras. Los trabajos en curso levantan un nuevo colector para encauzar el agua que, temporada tras temporada, desborda y mete el miedo en el cuerpo a los vecinos.",
+      "Esta actuación abre la tercera fase del proyecto antiinundaciones. Le seguirán la recuperación de la pasarela peatonal sobre el río Piloña y la construcción de un puente nuevo sobre el ríu Chicu, también en El Castañeu. El cauce de ese río también se acondicionará para que desagüe mejor.",
+      "La Consejería de Movilidad y Medio Ambiente financia toda esta fase con una inversión cercana al millón trescientos mil euros."
+    ],
+    "apunte": "Tres fases para un problema que los vecinos de El Castañeu conocen de sobra cada vez que el cielo se pone serio.",
+    "enVeinte": [
+      "Han comenzado las obras de un nuevo colector en el barrio de El Castañeu, en Arriondas, dentro del plan para frenar las inundaciones.",
+      "La actuación forma parte de la tercera fase del proyecto, que también incluirá una pasarela peatonal renovada y un puente nuevo sobre el ríu Chicu.",
+      "La Consejería de Movilidad y Medio Ambiente financia esta fase con cerca de 1,3 millones de euros."
+    ],
+    "cifra": {
+      "numero": "1.300.000",
+      "unidad": "euros",
+      "glosa": "Es la inversión que la Consejería de Movilidad y Medio Ambiente destina a esta tercera fase. El dinero cubre el colector, la pasarela y el puente nuevo, además de la mejora del cauce del ríu Chicu."
+    },
+    "palabra": {
+      "termino": "parraguesa",
+      "como": "pa-rra-güe-sa",
+      "definicion": "Adjetivo que designa lo perteneciente a Parres, el concejo cuya capital es Arriondas. Quien no es de la zona puede confundirlo con Piloña, que linda justo al sur; son dos concejos distintos con sus propias capitales y gentilicios."
+    },
+    "porQue": "Si vives en El Castañeu o cerca del ríu Chicu, estas obras son la respuesta más concreta que has visto hasta ahora al problema de las inundaciones que llevan años afectando al barrio.",
+    "etiquetas": [
+      "Arriondas",
+      "inundaciones",
+      "obras",
+      "El Castañeu"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "El Castañeu, Arriondas",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.rtpa.es//26/11//20261130144422_RTPA8925188.webp",
+    "fecha": "2026-11-30T20:11:00.000Z",
+    "fuente": {
+      "nombre": "RTPA",
+      "url": "https://www.rtpa.es/noticias-asturias/2026-11-30/Comienzan-las-obras-de-un-nuevo-colector-en-el-barrio-de-El-Castañeu,-en-Arriondas_111796047258.html",
+      "titularOriginal": "Comienzan las obras de un nuevo colector en el barrio de El Castañeu, en Arriondas"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Flood-prevention works begin in El Castañeu",
+        "entradilla": "The machines are already in Arriondas: this is the first step of the third phase of the plan to put an end to flooding in the parraguesa capital.",
+        "cuerpo": [
+          "The El Castañeu neighbourhood, in Arriondas, is breaking ground on new works. The ongoing construction is building a new collector drain to channel the water that, season after season, overflows and strikes fear into local residents.",
+          "This action opens the third phase of the flood-prevention project. It will be followed by the restoration of the pedestrian footbridge over the river Piloña and the construction of a new bridge over the ríu Chicu, also in El Castañeu. The bed of that river will also be improved to allow better drainage.",
+          "The Consejería de Movilidad y Medio Ambiente is funding this entire phase with an investment of close to one million three hundred thousand euros."
+        ],
+        "apunte": "Three phases for a problem that the residents of El Castañeu know all too well every time the sky turns serious.",
+        "enVeinte": [
+          "Work has begun on a new collector drain in the El Castañeu neighbourhood, in Arriondas, as part of the plan to curb flooding.",
+          "The action is part of the third phase of the project, which will also include a restored pedestrian footbridge and a new bridge over the ríu Chicu.",
+          "The Consejería de Movilidad y Medio Ambiente is funding this phase with around 1.3 million euros."
+        ],
+        "cifra": {
+          "numero": "1.300.000",
+          "unidad": "euros",
+          "glosa": "This is the investment the Consejería de Movilidad y Medio Ambiente is committing to this third phase. The money covers the collector drain, the footbridge and the new bridge, as well as improvements to the bed of the ríu Chicu."
+        },
+        "palabra": {
+          "termino": "parraguesa",
+          "como": "pa-rra-güe-sa",
+          "definicion": "Adjective denoting anything belonging to Parres, the municipality whose capital is Arriondas. Those unfamiliar with the area may confuse it with Piloña, which borders it directly to the south; they are two separate municipalities, each with its own capital and demonym."
+        },
+        "porQue": "If you live in El Castañeu or near the ríu Chicu, these works are the most concrete response you have seen so far to the flooding problem that has been affecting the neighbourhood for years.",
+        "lugar": "El Castañeu, Arriondas",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Le chantier anti-inondations démarre à El Castañeu",
+        "entradilla": "Les engins sont déjà à Arriondas : c'est la première étape de la troisième phase du plan visant à mettre fin aux crues dans la capitale parraguesa.",
+        "cuerpo": [
+          "Le quartier d'El Castañeu, à Arriondas, entre en chantier. Les travaux en cours permettront de poser un nouveau collecteur pour canaliser l'eau qui, saison après saison, déborde et sème l'inquiétude parmi les habitants.",
+          "Cette intervention ouvre la troisième phase du projet anti-inondations. Elle sera suivie de la réhabilitation de la passerelle piétonne sur le río Piloña et de la construction d'un nouveau pont sur le ríu Chicu, également à El Castañeu. Le lit de cette rivière sera également aménagé pour améliorer l'évacuation des eaux.",
+          "La Consejería de Movilidad y Medio Ambiente finance l'intégralité de cette phase avec un investissement proche d'un million trois cent mille euros."
+        ],
+        "apunte": "Trois phases pour un problème que les habitants d'El Castañeu connaissent que trop bien chaque fois que le ciel se fait menaçant.",
+        "enVeinte": [
+          "Les travaux d'un nouveau collecteur ont débuté dans le quartier d'El Castañeu, à Arriondas, dans le cadre du plan pour enrayer les inondations.",
+          "Cette intervention s'inscrit dans la troisième phase du projet, qui comprendra également une passerelle piétonne rénovée et un nouveau pont sur le ríu Chicu.",
+          "La Consejería de Movilidad y Medio Ambiente finance cette phase avec près de 1,3 million d'euros."
+        ],
+        "cifra": {
+          "numero": "1.300.000",
+          "unidad": "euros",
+          "glosa": "C'est l'investissement que la Consejería de Movilidad y Medio Ambiente consacre à cette troisième phase. L'argent couvre le collecteur, la passerelle et le nouveau pont, ainsi que l'amélioration du lit du ríu Chicu."
+        },
+        "palabra": {
+          "termino": "parraguesa",
+          "como": "pa-rra-güe-sa",
+          "definicion": "Adjectif désignant ce qui appartient à Parres, la commune dont Arriondas est le chef-lieu. Les personnes qui ne connaissent pas la région peuvent le confondre avec Piloña, qui borde Parres directement au sud ; ce sont deux communes distinctes, chacune avec son propre chef-lieu et son propre gentilé."
+        },
+        "porQue": "Si vous vivez à El Castañeu ou à proximité du ríu Chicu, ces travaux sont la réponse la plus concrète que vous ayez vue jusqu'à présent au problème des inondations qui affectent le quartier depuis des années.",
+        "lugar": "El Castañeu, Arriondas",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Hochwasserschutz-Bauarbeiten beginnen in El Castañeu",
+        "entradilla": "Die Maschinen stehen bereits in Arriondas: Es ist der erste Schritt der dritten Phase des Plans, der den Überschwemmungen in der parraguesa-Hauptstadt ein Ende setzen soll.",
+        "cuerpo": [
+          "Im Stadtviertel El Castañeu in Arriondas beginnen neue Bauarbeiten. Die laufenden Arbeiten errichten einen neuen Abwassersammler, um das Wasser zu kanalisieren, das Saison für Saison über die Ufer tritt und den Anwohnern Angst macht.",
+          "Diese Maßnahme eröffnet die dritte Phase des Hochwasserschutzprojekts. Es folgen die Wiederherstellung des Fußgängerstegs über den Fluss Piloña und der Bau einer neuen Brücke über den ríu Chicu, ebenfalls in El Castañeu. Das Flussbett dieses Gewässers wird ebenfalls ausgebaut, um den Abfluss zu verbessern.",
+          "Die Consejería de Movilidad y Medio Ambiente finanziert diese gesamte Phase mit einer Investition von knapp einer Million dreihunderttausend Euro."
+        ],
+        "apunte": "Drei Phasen für ein Problem, das die Bewohner von El Castañeu nur zu gut kennen, sobald der Himmel sich verdüstert.",
+        "enVeinte": [
+          "Im Stadtviertel El Castañeu in Arriondas haben die Arbeiten an einem neuen Abwassersammler im Rahmen des Plans zur Eindämmung von Überschwemmungen begonnen.",
+          "Die Maßnahme ist Teil der dritten Phase des Projekts, zu der auch ein erneuerter Fußgängersteg und eine neue Brücke über den ríu Chicu gehören werden.",
+          "Die Consejería de Movilidad y Medio Ambiente finanziert diese Phase mit rund 1,3 Millionen Euro."
+        ],
+        "cifra": {
+          "numero": "1.300.000",
+          "unidad": "euros",
+          "glosa": "Das ist die Investition, die die Consejería de Movilidad y Medio Ambiente für diese dritte Phase bereitstellt. Das Geld deckt den Abwassersammler, den Fußgängersteg und die neue Brücke sowie die Verbesserung des Flussbetts des ríu Chicu."
+        },
+        "palabra": {
+          "termino": "parraguesa",
+          "como": "pa-rra-güe-sa",
+          "definicion": "Adjektiv, das alles bezeichnet, was zur Gemeinde Parres gehört, deren Hauptort Arriondas ist. Wer die Gegend nicht kennt, verwechselt den Begriff leicht mit Piloña, das unmittelbar südlich angrenzt; es handelt sich jedoch um zwei eigenständige Gemeinden mit jeweils eigenem Hauptort und eigenem Einwohnernamen."
+        },
+        "porQue": "Wenn Sie in El Castañeu oder in der Nähe des ríu Chicu wohnen, sind diese Bauarbeiten die bisher konkreteste Antwort auf das Hochwasserproblem, das das Viertel seit Jahren betrifft.",
+        "lugar": "El Castañeu, Arriondas",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "villaviciosa-enciende-la-navidad-el-4-de-diciembre-y-estrena-la-xi-rut",
+    "url": "/villaviciosa/villaviciosa-enciende-la-navidad-el-4-de-diciembre-y-estrena-la-xi-rut/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "agenda",
+    "titular": "Villaviciosa enciende la Navidad el viernes 4",
+    "entradilla": "La plaza del Ayuntamiento abre la temporada con sidra y luces, y al día siguiente llega la undécima Ruta de los Belenes.",
+    "cuerpo": [
+      "El viernes 4 de diciembre arranca oficialmente la Navidad en Villaviciosa: encendido de las luces y brindis popular con sidra en la Plaza del Ayuntamiento.",
+      "Al día siguiente, el sábado 5, se inaugura la XI Ruta de los Belenes, que ya se ha convertido en una cita fija de las fiestas en la villa."
+    ],
+    "apunte": "La sidrina manda: aquí los focos no se encienden solos, se brindan.",
+    "enVeinte": [
+      "Villaviciosa inaugura su programación navideña el viernes 4 de diciembre con luces y un brindis popular con sidra en la Plaza del Ayuntamiento.",
+      "El sábado 5 arranca la XI edición de la Ruta de los Belenes.",
+      "Son dos días seguidos de estreno para abrir la Navidad en la villa."
+    ],
+    "cifra": {
+      "numero": "11",
+      "unidad": "ediciones",
+      "glosa": "La Ruta de los Belenes de Villaviciosa llega a su undécima convocatoria, lo que la convierte en una de las tradiciones navideñas más consolidadas del concejo."
+    },
+    "palabra": {
+      "termino": "sidrina",
+      "como": "si-DRI-na",
+      "definicion": "Diminutivo cariñoso de sidra, muy usado en Asturias. Aquí la sidra no es solo bebida: es el modo de celebrar cualquier cosa que valga la pena."
+    },
+    "porQue": "Si vives en Villaviciosa o piensas acercarte el primer fin de semana de diciembre, ya tienes plan: luces el viernes y belenes el sábado.",
+    "etiquetas": [
+      "Villaviciosa",
+      "Navidad",
+      "Ruta de los Belenes",
+      "agenda"
+    ],
+    "fechaEvento": "2026-12-04",
+    "tipoEvento": "fiesta",
+    "lugar": "Plaza del Ayuntamiento, Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/villaviciosa-enciende-la-navidad-el-4-de-diciembre-c472eecc.jpg",
+    "fecha": "2026-11-30T20:08:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/fiestas-tradiciones/villaviciosa-enciende-la-navidad-el-4-de-diciembre-y-estrena-la-xi-ruta-de-los-belenes-11277385.html",
+      "titularOriginal": "Villaviciosa enciende la Navidad el 4 de diciembre y estrena la XI Ruta de los Belenes"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa lights up Christmas on Friday the 4th",
+        "entradilla": "The Plaza del Ayuntamiento opens the season with cider and lights, and the following day the eleventh Ruta de los Belenes arrives.",
+        "cuerpo": [
+          "On Friday 4 December, Christmas officially kicks off in Villaviciosa: the lights are switched on and there is a public toast with cider at the Plaza del Ayuntamiento.",
+          "The following day, Saturday the 5th, the XI Ruta de los Belenes opens — an event that has already become a fixture of the town's festive calendar."
+        ],
+        "apunte": "Sidrina (cider, said with affection) rules here: the lights don't just come on — they're toasted in.",
+        "enVeinte": [
+          "Villaviciosa launches its Christmas programme on Friday 4 December with lights and a public cider toast at the Plaza del Ayuntamiento.",
+          "On Saturday the 5th, the XI edition of the Ruta de los Belenes begins.",
+          "Two consecutive days of openings to usher in Christmas in the town."
+        ],
+        "cifra": {
+          "numero": "11",
+          "unidad": "editions",
+          "glosa": "The Ruta de los Belenes of Villaviciosa reaches its eleventh edition, making it one of the most established Christmas traditions in the municipality."
+        },
+        "palabra": {
+          "termino": "sidrina",
+          "como": "si-DRI-na",
+          "definicion": "Affectionate diminutive of sidra (cider), widely used in Asturias. Here cider is not just a drink: it is the way people celebrate anything worth celebrating."
+        },
+        "porQue": "If you live in Villaviciosa or are thinking of heading there the first weekend of December, you already have a plan: lights on Friday and nativity scenes on Saturday.",
+        "lugar": "Plaza del Ayuntamiento, Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa allume Noël vendredi 4",
+        "entradilla": "La Plaza del Ayuntamiento ouvre la saison avec du cidre et des lumières, et le lendemain arrive la onzième Ruta de los Belenes.",
+        "cuerpo": [
+          "Le vendredi 4 décembre, Noël démarre officiellement à Villaviciosa : allumage des lumières et toast populaire au cidre sur la Plaza del Ayuntamiento.",
+          "Le lendemain, samedi 5, s'inaugure la XI Ruta de los Belenes, qui est déjà devenue un rendez-vous incontournable des fêtes dans la ville."
+        ],
+        "apunte": "La sidrina (le cidre, dit avec tendresse) commande : ici, les illuminations ne s'allument pas toutes seules — on les trinque.",
+        "enVeinte": [
+          "Villaviciosa inaugure sa programmation de Noël le vendredi 4 décembre avec des lumières et un toast populaire au cidre sur la Plaza del Ayuntamiento.",
+          "Le samedi 5 commence la XIe édition de la Ruta de los Belenes.",
+          "Deux jours de suite pour ouvrir Noël dans la ville."
+        ],
+        "cifra": {
+          "numero": "11",
+          "unidad": "éditions",
+          "glosa": "La Ruta de los Belenes de Villaviciosa atteint sa onzième édition, ce qui en fait l'une des traditions de Noël les plus ancrées de la commune."
+        },
+        "palabra": {
+          "termino": "sidrina",
+          "como": "si-DRI-na",
+          "definicion": "Diminutif affectueux de sidra (cidre), très utilisé en Asturias. Ici, le cidre n'est pas seulement une boisson : c'est la façon de fêter tout ce qui mérite d'être fêté."
+        },
+        "porQue": "Si vous vivez à Villaviciosa ou envisagez d'y aller le premier week-end de décembre, vous avez déjà un programme : les lumières le vendredi et les crèches le samedi.",
+        "lugar": "Plaza del Ayuntamiento, Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa zündet die Weihnachtsbeleuchtung am Freitag, dem 4., an",
+        "entradilla": "Die Plaza del Ayuntamiento eröffnet die Saison mit Cidre und Lichtern, und am nächsten Tag folgt die elfte Ruta de los Belenes.",
+        "cuerpo": [
+          "Am Freitag, dem 4. Dezember, beginnt in Villaviciosa offiziell die Weihnachtszeit: Einschalten der Beleuchtung und öffentlicher Trinkspruch mit Cidre auf der Plaza del Ayuntamiento.",
+          "Am darauffolgenden Tag, Samstag dem 5., wird die XI Ruta de los Belenes eröffnet — ein Termin, der sich im Festkalender der Stadt bereits fest etabliert hat."
+        ],
+        "apunte": "Die Sidrina (Cidre, liebevoll gesagt) hat das Sagen: Hier gehen die Lichter nicht einfach an — sie werden eingeprostet.",
+        "enVeinte": [
+          "Villaviciosa eröffnet sein Weihnachtsprogramm am Freitag, dem 4. Dezember, mit Lichtern und einem öffentlichen Cidre-Toast auf der Plaza del Ayuntamiento.",
+          "Am Samstag, dem 5., beginnt die XI. Ausgabe der Ruta de los Belenes.",
+          "Zwei aufeinanderfolgende Eröffnungstage, um Weihnachten in der Stadt einzuläuten."
+        ],
+        "cifra": {
+          "numero": "11",
+          "unidad": "Ausgaben",
+          "glosa": "Die Ruta de los Belenes von Villaviciosa erreicht ihre elfte Ausgabe und ist damit eine der am stärksten verwurzelten Weihnachtstraditionen der Gemeinde."
+        },
+        "palabra": {
+          "termino": "sidrina",
+          "como": "si-DRI-na",
+          "definicion": "Liebevolle Verkleinerungsform von sidra (Cidre), in Asturias weit verbreitet. Hier ist Cidre nicht nur ein Getränk: Er ist die Art, alles zu feiern, was es wert ist, gefeiert zu werden."
+        },
+        "porQue": "Wenn Sie in Villaviciosa leben oder vorhaben, am ersten Dezemberwochenende dorthin zu kommen, haben Sie bereits ein Programm: Lichter am Freitag und Krippen am Samstag.",
+        "lugar": "Plaza del Ayuntamiento, Villaviciosa",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "brindis popular con sidra en la plaza del",
+      "popular con sidra en la plaza del ayuntamiento",
+      "con sidra en la plaza del ayuntamiento al",
+      "sidra en la plaza del ayuntamiento al dia",
+      "en la plaza del ayuntamiento al dia siguiente"
+    ]
+  },
+  {
+    "id": "villaviciosa-celebra-la-llegada-de-la-navidad-con-el-encendido-oficial",
+    "url": "/villaviciosa/villaviciosa-celebra-la-llegada-de-la-navidad-con-el-encendido-oficial/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "agenda",
+    "titular": "Villaviciosa enciende las luces y brinda en sidra",
+    "entradilla": "Este viernes arranca la Navidad en la capital del concejo con un brindis popular en la calle y la undécima edición del circuito de nacimientos.",
+    "cuerpo": [
+      "El encendido oficial del alumbrado navideño llega a Villaviciosa este viernes, acompañado de un brindis popular con sidra para quien quiera sumarse.",
+      "La undécima edición del circuito de nacimientos incorpora este año una pieza de estilo napolitano, destacada por su calidad artística y su valor histórico."
+    ],
+    "apunte": "Once años de nacimientos y la sidra de siempre: hay tradiciones que no fallan.",
+    "enVeinte": [],
+    "cifra": {
+      "numero": "11",
+      "unidad": "ediciones",
+      "glosa": "El circuito de nacimientos de Villaviciosa cumple once años seguidos. Una década larga de piezas reunidas cada Navidad en el concejo."
+    },
+    "palabra": {
+      "termino": "sidrina",
+      "como": "si-DRI-na",
+      "definicion": "Diminutivo cariñoso de sidra, muy usado en Asturias. Aquí no es menos sidra: es la misma, pero dicha con más cariño y en contexto de celebración."
+    },
+    "porQue": "Si vives en Villaviciosa o piensas acercarte este viernes, el encendido y el brindis marcan el pistoletazo de salida a la Navidad; y el nuevo nacimiento napolitano es una razón más para pasarse por el circuito.",
+    "etiquetas": [
+      "Villaviciosa",
+      "Navidad",
+      "nacimientos",
+      "sidra"
+    ],
+    "fechaEvento": "2026-12-05",
+    "tipoEvento": "fiesta",
+    "lugar": "Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/11/30/bele-R9oTpN4aNRe6ouSYGCNYjwK-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-11-30T20:00:49.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-celebra-llegada-navidad-encendido-oficial-luces-20261130210048-nt.html",
+      "titularOriginal": "Villaviciosa celebra la llegada de la Navidad con el encendido oficial de las luces y un brindis popular con sidra este viernes"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa lights up and toasts with cider",
+        "entradilla": "This Friday, Christmas begins in the municipal capital with a public toast in the street and the eleventh edition of the nativity scene circuit.",
+        "cuerpo": [
+          "The official switching-on of the Christmas lights comes to Villaviciosa this Friday, accompanied by a public toast with cider for anyone who wants to join in.",
+          "The eleventh edition of the nativity scene circuit introduces a piece in the Neapolitan style this year, noted for its artistic quality and historical value."
+        ],
+        "apunte": "Eleven years of nativity scenes and the same old cider: some traditions never fail.",
+        "enVeinte": [],
+        "cifra": {
+          "numero": "11",
+          "unidad": "editions",
+          "glosa": "Villaviciosa's nativity scene circuit reaches its eleventh consecutive year. Over a decade of pieces brought together every Christmas in the municipality."
+        },
+        "palabra": {
+          "termino": "sidrina",
+          "como": "si-DRI-na",
+          "definicion": "An affectionate diminutive of sidra (cider), widely used in Asturias. It is not less cider: it is the same drink, only said with more warmth and in a celebratory mood."
+        },
+        "porQue": "If you live in Villaviciosa or are thinking of heading over this Friday, the light switch-on and the toast mark the starting gun for Christmas; and the new Neapolitan nativity piece is one more reason to visit the circuit.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa s'illumine et trinque au cidre",
+        "entradilla": "Ce vendredi, Noël commence dans le chef-lieu de la commune avec un toast populaire dans la rue et la onzième édition du circuit de crèches.",
+        "cuerpo": [
+          "L'allumage officiel des illuminations de Noël arrive à Villaviciosa ce vendredi, accompagné d'un toast populaire au cidre pour qui veut se joindre à la fête.",
+          "La onzième édition du circuit de crèches intègre cette année une pièce de style napolitain, remarquée pour sa qualité artistique et sa valeur historique."
+        ],
+        "apunte": "Onze ans de crèches et le cidre de toujours : certaines traditions ne déçoivent jamais.",
+        "enVeinte": [],
+        "cifra": {
+          "numero": "11",
+          "unidad": "éditions",
+          "glosa": "Le circuit de crèches de Villaviciosa fête sa onzième année consécutive. Plus d'une décennie de pièces réunies chaque Noël dans la commune."
+        },
+        "palabra": {
+          "termino": "sidrina",
+          "como": "si-DRI-na",
+          "definicion": "Diminutif affectueux de sidra (cidre), très employé en Asturies. Ce n'est pas moins de cidre : c'est le même, mais dit avec plus de tendresse et dans un contexte de fête."
+        },
+        "porQue": "Si vous habitez à Villaviciosa ou envisagez de vous y rendre ce vendredi, l'allumage et le toast marquent le coup d'envoi de Noël ; et la nouvelle crèche napolitaine est une raison de plus de faire un tour sur le circuit.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa erstrahlt im Lichterglanz und stößt mit Cidre an",
+        "entradilla": "Diesen Freitag beginnt Weihnachten in der Hauptortschaft der Gemeinde mit einem öffentlichen Umtrunk auf der Straße und der elften Ausgabe des Krippenrundgangs.",
+        "cuerpo": [
+          "Die offizielle Einschaltung der Weihnachtsbeleuchtung kommt diesen Freitag nach Villaviciosa – begleitet von einem öffentlichen Umtrunk mit Cidre für alle, die mitmachen möchten.",
+          "Die elfte Ausgabe des Krippenrundgangs nimmt dieses Jahr ein Stück im neapolitanischen Stil auf, das wegen seiner künstlerischen Qualität und seines historischen Wertes hervorsticht."
+        ],
+        "apunte": "Elf Jahre Krippen und der gewohnte Cidre: Manche Traditionen lassen einfach nicht nach.",
+        "enVeinte": [],
+        "cifra": {
+          "numero": "11",
+          "unidad": "Ausgaben",
+          "glosa": "Der Krippenrundgang von Villaviciosa feiert sein elftes Jahr in Folge. Mehr als ein Jahrzehnt lang werden jedes Weihnachtsfest Krippen in der Gemeinde zusammengetragen."
+        },
+        "palabra": {
+          "termino": "sidrina",
+          "como": "si-DRI-na",
+          "definicion": "Liebevolle Verkleinerungsform von sidra (Cidre), in Asturien weit verbreitet. Es ist nicht weniger Cidre: Es ist derselbe, nur herzlicher ausgedrückt und im Rahmen eines Festes."
+        },
+        "porQue": "Wer in Villaviciosa wohnt oder diesen Freitag vorbeikommen möchte: Das Einschalten der Lichter und der gemeinsame Umtrunk geben den Startschuss für Weihnachten – und die neue neapolitanische Krippe ist ein weiterer Grund, den Rundgang zu besuchen.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "herido-leve-un-conductor-de-48-anos-tras-caer-por-un-desnivel-de-diez-",
+    "url": "/cabrales/herido-leve-un-conductor-de-48-anos-tras-caer-por-un-desnivel-de-diez-/",
+    "concejo": "Cabrales",
+    "concejoSlug": "cabrales",
+    "seccion": "actualidad",
+    "titular": "Un conductor cae diez metros en El Golondrón",
+    "entradilla": "El hombre salió por su propio pie del vehículo antes de que llegaran los bomberos.",
+    "cuerpo": [
+      "Un vecino de 48 años resultó herido leve al precipitarse su coche por un desnivel de diez metros en el puente de El Golondrón, en Cabrales.",
+      "Cuando llegaron los bomberos, el conductor ya estaba fuera del vehículo. Fue trasladado al Hospital de Arriondas para someterse a más pruebas."
+    ],
+    "apunte": "Diez metros de caída y se fue por su pie: el susto fue de los grandes.",
+    "enVeinte": [
+      "Un hombre de 48 años cayó con su coche por un desnivel de diez metros en el puente de El Golondrón, en Cabrales.",
+      "Los bomberos lo encontraron ya fuera del vehículo cuando llegaron al lugar.",
+      "Fue trasladado al Hospital de Arriondas para descartar lesiones internas."
+    ],
+    "cifra": {
+      "numero": "10",
+      "unidad": "metros",
+      "glosa": "El desnivel que salvó el vehículo en El Golondrón. Una caída de esa altura suele tener consecuencias graves, por lo que que el conductor saliera por su propio pie se considera un resultado favorable."
+    },
+    "palabra": null,
+    "porQue": "El puente de El Golondrón es un punto de paso habitual en Cabrales; el suceso recuerda lo exigente que puede ser la carretera en ese tramo.",
+    "etiquetas": [
+      "Cabrales",
+      "accidente",
+      "El Golondrón",
+      "emergencias"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/11/30/2026113010314040240.jpg",
+    "fecha": "2026-11-30T09:32:10.000Z",
+    "fuente": {
+      "nombre": "El Fielato",
+      "url": "https://www.elfielato.es/comarca-picos-europa/cabrales/herido-leve-conductor-desnivel-puente-golondron/20261130103210105992.html",
+      "titularOriginal": "Herido leve un conductor de 48 años tras caer por un desnivel de diez metros en el puente de El Golondrón"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "A driver falls ten metres at El Golondrón",
+        "entradilla": "The man walked out of the vehicle on his own before firefighters arrived.",
+        "cuerpo": [
+          "A 48-year-old local resident was slightly injured after his car plunged ten metres down an embankment at the El Golondrón bridge, in the Cabrales municipality.",
+          "When firefighters arrived, the driver was already out of the vehicle. He was taken to the Hospital de Arriondas for further tests."
+        ],
+        "apunte": "Ten metres down and he walked away: it was a very close call.",
+        "enVeinte": [
+          "A 48-year-old man fell ten metres in his car off an embankment at the El Golondrón bridge, in the Cabrales municipality.",
+          "Firefighters found him already outside the vehicle when they reached the scene.",
+          "He was taken to the Hospital de Arriondas to rule out internal injuries."
+        ],
+        "cifra": {
+          "numero": "10",
+          "unidad": "metres",
+          "glosa": "The drop the vehicle survived at El Golondrón. A fall from that height usually has serious consequences, so the fact that the driver walked away on his own is considered a fortunate outcome."
+        },
+        "palabra": null,
+        "porQue": "The El Golondrón bridge is a regular crossing point in the Cabrales area; the incident is a reminder of how demanding the road can be along that stretch.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Un conducteur fait une chute de dix mètres à El Golondrón",
+        "entradilla": "L'homme est sorti seul du véhicule avant l'arrivée des pompiers.",
+        "cuerpo": [
+          "Un habitant de 48 ans a été légèrement blessé après que sa voiture a plongé dix mètres dans un dénivelé au pont d'El Golondrón, dans la commune de Cabrales.",
+          "À l'arrivée des pompiers, le conducteur était déjà hors du véhicule. Il a été transporté à l'Hospital de Arriondas pour des examens complémentaires."
+        ],
+        "apunte": "Dix mètres de chute et il est reparti sur ses deux jambes : la frayeur a été immense.",
+        "enVeinte": [
+          "Un homme de 48 ans a chuté de dix mètres avec sa voiture dans un dénivelé au pont d'El Golondrón, dans la commune de Cabrales.",
+          "Les pompiers l'ont trouvé déjà sorti du véhicule à leur arrivée sur les lieux.",
+          "Il a été transporté à l'Hospital de Arriondas afin d'écarter toute lésion interne."
+        ],
+        "cifra": {
+          "numero": "10",
+          "unidad": "mètres",
+          "glosa": "Le dénivelé que le véhicule a parcouru à El Golondrón. Une chute de cette hauteur a généralement des conséquences graves ; que le conducteur soit sorti seul est donc considéré comme un résultat favorable."
+        },
+        "palabra": null,
+        "porQue": "Le pont d'El Golondrón est un point de passage habituel dans la commune de Cabrales ; l'incident rappelle à quel point cette route peut être exigeante sur ce tronçon.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Fahrer stürzt zehn Meter in die Tiefe an der El Golondrón-Brücke",
+        "entradilla": "Der Mann verließ das Fahrzeug aus eigener Kraft, bevor die Feuerwehr eintraf.",
+        "cuerpo": [
+          "Ein 48-jähriger Anwohner wurde leicht verletzt, nachdem sein Auto an der Brücke El Golondrón in der Gemeinde Cabrales einen zehn Meter tiefen Abhang hinunterstürzte.",
+          "Als die Feuerwehr eintraf, stand der Fahrer bereits außerhalb des Fahrzeugs. Er wurde ins Hospital de Arriondas gebracht, um weitere Untersuchungen durchzuführen."
+        ],
+        "apunte": "Zehn Meter Sturz und er ging auf eigenen Beinen davon: der Schrecken war enorm.",
+        "enVeinte": [
+          "Ein 48-jähriger Mann stürzte mit seinem Auto einen zehn Meter tiefen Abhang an der Brücke El Golondrón in der Gemeinde Cabrales hinunter.",
+          "Die Feuerwehr traf ihn bei ihrer Ankunft bereits außerhalb des Fahrzeugs an.",
+          "Er wurde ins Hospital de Arriondas gebracht, um innere Verletzungen auszuschließen."
+        ],
+        "cifra": {
+          "numero": "10",
+          "unidad": "Meter",
+          "glosa": "Die Tiefe, die das Fahrzeug an El Golondrón überwand. Ein Sturz aus dieser Höhe hat in der Regel schwere Folgen; dass der Fahrer das Fahrzeug aus eigener Kraft verlassen konnte, gilt daher als günstiger Ausgang."
+        },
+        "palabra": null,
+        "porQue": "Die Brücke El Golondrón ist ein alltäglicher Übergang in der Gemeinde Cabrales; der Vorfall erinnert daran, wie anspruchsvoll die Straße auf diesem Abschnitt sein kann.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "por un desnivel de diez metros en el",
+      "un desnivel de diez metros en el puente",
+      "desnivel de diez metros en el puente de",
+      "de diez metros en el puente de el",
+      "diez metros en el puente de el golondron"
+    ]
+  },
+  {
+    "id": "la-dop-cabrales-recibe-un-premio-por-su-labor-en-la-cultura-quesera-as",
+    "url": "/cabrales/la-dop-cabrales-recibe-un-premio-por-su-labor-en-la-cultura-quesera-as/",
+    "concejo": "Cabrales",
+    "concejoSlug": "cabrales",
+    "seccion": "agenda",
+    "titular": "La DOP Cabrales, premiada por defender el queso asturiano",
+    "entradilla": "El Consejo Regulador recoge el galardón el 9 de diciembre en el Teatro de la Laboral.",
+    "cuerpo": [
+      "El Consejo Regulador de la Denominación de Origen Protegida Cabrales ha recibido un premio por su trabajo en la protección de la cultura quesera de Asturias.",
+      "La entrega tendrá lugar el próximo 9 de diciembre en el Teatro de la Laboral."
+    ],
+    "apunte": "Al queso de Cabrales le llueven los premios casi tan fácil como le llueve la cueva.",
+    "enVeinte": [
+      "El Consejo Regulador de la DOP Cabrales ha sido galardonado por su labor en defensa de la cultura quesera asturiana.",
+      "La entrega de premios se celebra el 9 de diciembre en el Teatro de la Laboral.",
+      "El reconocimiento pone en valor el trabajo de quienes velan por que el Cabrales sea siempre lo que tiene que ser."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "DOP",
+      "como": "de-o-pe, o «Denominación de Origen Protegida»",
+      "definicion": "Es el sello europeo que garantiza que un producto viene de donde dice y se hace como manda la tradición. En el caso del Cabrales, asegura que el queso madura en cuevas naturales de los Picos de Europa y sigue el proceso de siempre."
+    },
+    "porQue": "El reconocimiento a la DOP Cabrales es un espaldarazo a los productores del concejo y refuerza el nombre del queso fuera de Asturias, lo que se acaba notando en las ventas y en el orgullo de casa.",
+    "etiquetas": [
+      "Cabrales",
+      "DOP Cabrales",
+      "queso",
+      "premio"
+    ],
+    "fechaEvento": "2026-12-09",
+    "tipoEvento": "gastro",
+    "lugar": "Teatro de la Laboral",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/la-dop-cabrales-recibe-un-premio-por-su-labor-en-la-cu-54096.jpg",
+    "fecha": "2026-11-30T07:58:48.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-asturias/la-dop-cabrales-recibe-un-premio-por-su-labor-en-la-cultura-quesera-asturiana-11277378.html",
+      "titularOriginal": "La DOP Cabrales recibe un premio por su labor en la cultura quesera asturiana"
+    },
+    "reescrito": true,
+    "trad": {},
+    "revisar": [
+      "el 9 de diciembre en el teatro de",
+      "9 de diciembre en el teatro de la",
+      "de diciembre en el teatro de la laboral"
+    ]
+  },
+  {
     "id": "el-psoe-gana-las-generales-en-pilona-con-vox-como-principal-fuerza-al-",
     "url": "/pilona/el-psoe-gana-las-generales-en-pilona-con-vox-como-principal-fuerza-al-/",
     "concejo": "Piloña",
@@ -47544,565 +48231,6 @@
         },
         "porQue": "Wenn Sie zum Fest gehen, kommt jedes Glas, das Sie bestellen, direkt der Asociación Galbán zugute – ohne Mittelsleute und ohne Abzüge: hundert Prozent der Einnahmen gehen an sie.",
         "lugar": "Villaviciosa",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "loteria-camisetas-y-mucho-trabajo-para-sacar-adelante-las-fiestas-del-",
-    "url": "/villaviciosa/loteria-camisetas-y-mucho-trabajo-para-sacar-adelante-las-fiestas-del-/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "La comisión de fiestas busca fondos más allá del Ayuntamiento",
-    "entradilla": "Lotería, camisetas y cuotas de socios completan los 30.000 euros municipales para que el Portal salga adelante.",
-    "cuerpo": [
-      "La comisión de las Fiestas del Portal de Villaviciosa, constituida en 2024, no se conforma con la aportación municipal y busca ingresos propios para cuadrar el presupuesto.",
-      "La venta de lotería, de camisetas y las cuotas de quienes se apuntan como socios son las principales vías para completar lo que pone el Ayuntamiento: 30.000 euros."
-    ],
-    "apunte": "Cuando el presupuesto no llega, toca vender camisetas y fiar en la suerte.",
-    "enVeinte": [
-      "La comisión de las Fiestas del Portal de Villaviciosa, creada en 2024, busca financiación propia para completar los 30.000 euros que aporta el Ayuntamiento.",
-      "Lotería, camisetas y cuotas de socios son las fórmulas con las que la comisión reúne lo que falta.",
-      "El objetivo es que las fiestas salgan adelante sin depender únicamente del dinero público."
-    ],
-    "cifra": {
-      "numero": "30.000",
-      "unidad": "euros",
-      "glosa": "Es lo que el Ayuntamiento de Villaviciosa destina a las Fiestas del Portal. La comisión trabaja para sumar a ese dinero los ingresos que genera ella misma."
-    },
-    "palabra": null,
-    "porQue": "Sin esta financiación mixta, las fiestas más señaladas de Villaviciosa podrían no llegar al nivel que esperan quienes las celebran cada año.",
-    "etiquetas": [
-      "Fiestas del Portal",
-      "Villaviciosa",
-      "comisión de fiestas",
-      "financiación"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "fiesta",
-    "lugar": "Villaviciosa",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/01/Imagen%20sede-portal-fiestas.jpg",
-    "fecha": "2026-09-01T21:37:52.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/loteria-camisetas-trabajo-sacar-adelante-fiestas-portal-20260901233752-nt.html",
-      "titularOriginal": "Lotería, camisetas y mucho trabajo para sacar adelante las Fiestas del Portal en Villaviciosa"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "The festival committee looks for funding beyond the council",
-        "entradilla": "A lottery, T-shirts and membership fees top up the 30,000 euros from the municipality so that the Portal festivities can go ahead.",
-        "cuerpo": [
-          "The committee of the Fiestas del Portal de Villaviciosa, set up in 2024, is not satisfied with the municipal contribution and is looking for its own income to balance the budget.",
-          "Lottery sales, T-shirts and membership fees from those who sign up as members are the main ways of topping up what the council puts in: 30,000 euros."
-        ],
-        "apunte": "When the budget falls short, it's time to sell T-shirts and trust to luck.",
-        "enVeinte": [
-          "The committee of the Fiestas del Portal de Villaviciosa, created in 2024, is seeking its own funding to complement the 30,000 euros provided by the council.",
-          "A lottery, T-shirts and membership fees are the means by which the committee raises what is missing.",
-          "The aim is for the festivities to go ahead without relying solely on public money."
-        ],
-        "cifra": {
-          "numero": "30.000",
-          "unidad": "euros",
-          "glosa": "This is what the council of Villaviciosa allocates to the Fiestas del Portal. The committee works to add to that sum the income it generates itself."
-        },
-        "palabra": null,
-        "porQue": "Without this mixed funding, the most important festivities in Villaviciosa might not reach the standard that those who celebrate them each year expect.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "La commission des fêtes cherche des fonds au-delà de la mairie",
-        "entradilla": "Loterie, T-shirts et cotisations complètent les 30 000 euros de la commune pour que le Portal puisse avoir lieu.",
-        "cuerpo": [
-          "La commission des Fiestas del Portal de Villaviciosa, constituée en 2024, ne se contente pas de l'apport municipal et cherche des revenus propres pour équilibrer le budget.",
-          "La vente de billets de loterie, de T-shirts et les cotisations de ceux qui s'inscrivent comme membres sont les principaux moyens de compléter ce que verse la mairie : 30 000 euros."
-        ],
-        "apunte": "Quand le budget ne suffit pas, il faut vendre des T-shirts et s'en remettre à la chance.",
-        "enVeinte": [
-          "La commission des Fiestas del Portal de Villaviciosa, créée en 2024, cherche un financement propre pour compléter les 30 000 euros apportés par la mairie.",
-          "Loterie, T-shirts et cotisations sont les formules avec lesquelles la commission réunit ce qui manque.",
-          "L'objectif est que les fêtes se déroulent sans dépendre uniquement de l'argent public."
-        ],
-        "cifra": {
-          "numero": "30.000",
-          "unidad": "euros",
-          "glosa": "C'est ce que la mairie de Villaviciosa consacre aux Fiestas del Portal. La commission travaille à ajouter à cette somme les revenus qu'elle génère elle-même."
-        },
-        "palabra": null,
-        "porQue": "Sans ce financement mixte, les fêtes les plus importantes de Villaviciosa risqueraient de ne pas atteindre le niveau attendu par ceux qui les célèbrent chaque année.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Der Festausschuss sucht Geldquellen jenseits des Rathauses",
-        "entradilla": "Lotterie, T-Shirts und Mitgliedsbeiträge ergänzen die 30.000 Euro der Gemeinde, damit das Portal stattfinden kann.",
-        "cuerpo": [
-          "Der Ausschuss der Fiestas del Portal de Villaviciosa, der 2024 gegründet wurde, begnügt sich nicht mit dem Beitrag der Gemeinde und sucht eigene Einnahmen, um den Haushalt auszugleichen.",
-          "Der Verkauf von Lotteriescheinen und T-Shirts sowie die Mitgliedsbeiträge derer, die sich als Mitglieder anmelden, sind die wichtigsten Wege, um das zu ergänzen, was das Rathaus beisteuert: 30.000 Euro."
-        ],
-        "apunte": "Wenn das Budget nicht reicht, heißt es T-Shirts verkaufen und auf Glück hoffen.",
-        "enVeinte": [
-          "Der Ausschuss der Fiestas del Portal de Villaviciosa, gegründet 2024, sucht eigene Finanzierungsquellen, um die 30.000 Euro zu ergänzen, die das Rathaus bereitstellt.",
-          "Lotterie, T-Shirts und Mitgliedsbeiträge sind die Mittel, mit denen der Ausschuss das Fehlende zusammenbringt.",
-          "Das Ziel ist, dass die Feste stattfinden können, ohne ausschließlich von öffentlichen Geldern abhängig zu sein."
-        ],
-        "cifra": {
-          "numero": "30.000",
-          "unidad": "euros",
-          "glosa": "Das ist der Betrag, den das Rathaus von Villaviciosa für die Fiestas del Portal bereitstellt. Der Ausschuss arbeitet daran, zu dieser Summe die Einnahmen hinzuzufügen, die er selbst erwirtschaftet."
-        },
-        "palabra": null,
-        "porQue": "Ohne diese gemischte Finanzierung könnten die wichtigsten Feste von Villaviciosa nicht das Niveau erreichen, das diejenigen erwarten, die sie jedes Jahr feiern.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "una-roca-de-300-kilos-a-punto-a-arrollar-a-una-mujer-tras-desprenderse",
-    "url": "/cabrales/una-roca-de-300-kilos-a-punto-a-arrollar-a-una-mujer-tras-desprenderse/",
-    "concejo": "Cabrales",
-    "concejoSlug": "cabrales",
-    "seccion": "actualidad",
-    "titular": "Una roca de 300 kilos casi aplasta a una vecina en Bulnes",
-    "entradilla": "La mujer logró esquivar la piedra en el último instante mientras caía a gran velocidad hacia el río Tejo.",
-    "cuerpo": [
-      "Una roca de unos 300 kilos se desprendió de una ladera en Bulnes y estuvo a punto de arrollar a una mujer que se encontraba en su trayectoria.",
-      "Ella consiguió apartarse justo a tiempo mientras la piedra bajaba a toda velocidad en dirección al río Tejo."
-    ],
-    "apunte": "Trescientos kilos de ladera y un paso atrás que lo cambia todo.",
-    "enVeinte": [
-      "Una roca de unos 300 kilos se desprendió de una ladera en Bulnes y cayó a gran velocidad hacia el río Tejo.",
-      "Una mujer que estaba en el camino de la piedra logró apartarse en el último momento.",
-      "El susto no pasó a mayores, pero el desprendimiento pone el foco en el estado de las laderas en la zona."
-    ],
-    "cifra": {
-      "numero": "300",
-      "unidad": "kilos",
-      "glosa": "Eso pesa aproximadamente la roca que bajó por la ladera. Un bloque de ese tamaño puede alcanzar una velocidad y una fuerza destructiva enormes en pocos metros de pendiente."
-    },
-    "palabra": {
-      "termino": "Bulnes",
-      "como": "Búlnes, con acento en la primera sílaba según se dice por aquí",
-      "definicion": "Pequeño pueblo del concejo de Cabrales, encajado en el desfiladero del Cares y rodeado de paredes de roca. Es uno de los pocos núcleos habitados de Asturias a los que solo se llega a pie o en funicular."
-    },
-    "porQue": "Los desprendimientos en laderas como las de Bulnes son un riesgo real para vecinos y visitantes; este aviso recuerda que conviene extremar la precaución en los caminos bajo paredes rocosas.",
-    "etiquetas": [
-      "Bulnes",
-      "desprendimiento",
-      "Cabrales",
-      "susto"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "Bulnes, Cabrales",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/01/bulnes-R4PCriNZHBK6vqnsjDooeMM-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-09-01T18:37:15.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Oriente",
-      "url": "https://www.elcomercio.es/asturias/oriente/roca-300-kilos-punto-arrollar-mujer-tras-20260901203715-nt.html",
-      "titularOriginal": "Una roca de 300 kilos, a punto a arrollar a una mujer tras desprenderse de una ladera en Bulnes"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "A 300-kilo rock nearly crushed a local woman in Bulnes",
-        "entradilla": "The woman managed to dodge the boulder at the last moment as it hurtled down towards the river Tejo.",
-        "cuerpo": [
-          "A rock weighing around 300 kilos broke away from a hillside in Bulnes and came within a hair's breadth of hitting a woman who was in its path.",
-          "She managed to get clear just in time as the boulder raced downhill towards the river Tejo."
-        ],
-        "apunte": "Three hundred kilos of hillside and one step back that changes everything.",
-        "enVeinte": [
-          "A rock weighing around 300 kilos broke away from a hillside in Bulnes and fell at speed towards the river Tejo.",
-          "A woman who was in the boulder's path managed to get clear at the last moment.",
-          "No one was hurt, but the rockfall puts the spotlight on the condition of the hillsides in the area."
-        ],
-        "cifra": {
-          "numero": "300",
-          "unidad": "kilos",
-          "glosa": "That is roughly how much the rock that came down the hillside weighed. A block that size can reach enormous speed and destructive force within just a few metres of slope."
-        },
-        "palabra": {
-          "termino": "Bulnes",
-          "como": "Búlnes, with the stress on the first syllable as locals say it",
-          "definicion": "A small village in the municipality of Cabrales, wedged into the Cares gorge and surrounded by rock faces. It is one of the few inhabited settlements in Asturias that can only be reached on foot or by cable car."
-        },
-        "porQue": "Rockfalls on hillsides like those around Bulnes are a real risk for residents and visitors alike; this report is a reminder that extra caution is advisable on paths that run beneath rocky faces.",
-        "lugar": "Bulnes, Cabrales",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Un rocher de 300 kilos a failli écraser une habitante à Bulnes",
-        "entradilla": "La femme a réussi à esquiver le bloc au dernier instant alors qu'il dévalait à grande vitesse vers la rivière Tejo.",
-        "cuerpo": [
-          "Un rocher d'environ 300 kilos s'est décroché d'un versant à Bulnes et a failli percuter une femme qui se trouvait sur sa trajectoire.",
-          "Elle a réussi à s'écarter juste à temps tandis que le bloc descendait à toute vitesse en direction de la rivière Tejo."
-        ],
-        "apunte": "Trois cents kilos de versant et un pas en arrière qui change tout.",
-        "enVeinte": [
-          "Un rocher d'environ 300 kilos s'est décroché d'un versant à Bulnes et est tombé à grande vitesse vers la rivière Tejo.",
-          "Une femme qui se trouvait sur la trajectoire du bloc a réussi à s'écarter au dernier moment.",
-          "Personne n'a été blessé, mais l'éboulement attire l'attention sur l'état des versants dans la zone."
-        ],
-        "cifra": {
-          "numero": "300",
-          "unidad": "kilos",
-          "glosa": "C'est le poids approximatif du rocher qui a dévalé le versant. Un bloc de cette taille peut atteindre une vitesse et une force destructrice considérables en quelques mètres de pente."
-        },
-        "palabra": {
-          "termino": "Bulnes",
-          "como": "Búlnes, avec l'accent tonique sur la première syllabe, comme le disent les habitants",
-          "definicion": "Petit village de la commune de Cabrales, encaissé dans les gorges du Cares et entouré de parois rocheuses. C'est l'un des rares hameaux habités des Asturies auxquels on ne peut accéder qu'à pied ou par funiculaire."
-        },
-        "porQue": "Les éboulements sur des versants comme ceux de Bulnes représentent un risque réel pour les habitants et les visiteurs ; ce reportage rappelle qu'il convient de redoubler de prudence sur les chemins qui longent des parois rocheuses.",
-        "lugar": "Bulnes, Cabrales",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Ein 300 Kilo schwerer Felsen hätte in Bulnes eine Anwohnerin fast erschlagen",
-        "entradilla": "Die Frau konnte dem Brocken im letzten Moment ausweichen, als er mit hoher Geschwindigkeit auf den Fluss Tejo zuraste.",
-        "cuerpo": [
-          "Ein etwa 300 Kilo schwerer Felsen löste sich in Bulnes von einem Hang und wäre beinahe mit einer Frau zusammengeprallt, die sich auf seiner Bahn befand.",
-          "Sie schaffte es, im allerletzten Moment zur Seite zu springen, während der Brocken in Richtung des Flusses Tejo den Hang hinunterraste."
-        ],
-        "apunte": "Dreihundert Kilo Hang und ein Schritt zurück, der alles verändert.",
-        "enVeinte": [
-          "Ein etwa 300 Kilo schwerer Felsen löste sich in Bulnes von einem Hang und fiel mit hoher Geschwindigkeit auf den Fluss Tejo zu.",
-          "Eine Frau, die sich auf der Bahn des Felsbrocke ns befand, konnte im letzten Moment ausweichen.",
-          "Es blieb beim Schrecken, doch der Steinschlag lenkt den Blick auf den Zustand der Hänge in der Gegend."
-        ],
-        "cifra": {
-          "numero": "300",
-          "unidad": "Kilo",
-          "glosa": "Ungefähr so viel wog der Felsen, der den Hang hinunterkam. Ein Block dieser Größe kann auf wenigen Metern Gefälle eine enorme Geschwindigkeit und Zerstörungskraft erreichen."
-        },
-        "palabra": {
-          "termino": "Bulnes",
-          "como": "Búlnes, mit der Betonung auf der ersten Silbe, so wie es die Einheimischen aussprechen",
-          "definicion": "Ein kleines Dorf in der Gemeinde Cabrales, eingebettet in die Cares-Schlucht und von Felswänden umgeben. Es ist eine der wenigen bewohnten Siedlungen Asturiens, die nur zu Fuß oder mit der Seilbahn erreichbar ist."
-        },
-        "porQue": "Steinschläge an Hängen wie denen rund um Bulnes sind eine reale Gefahr für Anwohner und Besucher; dieser Bericht ist eine Erinnerung daran, auf Wegen unterhalb von Felswänden besonders vorsichtig zu sein.",
-        "lugar": "Bulnes, Cabrales",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "recuperan-tres-hectareas-de-pastizal-en-la-caballar",
-    "url": "/cabrales/recuperan-tres-hectareas-de-pastizal-en-la-caballar/",
-    "concejo": "Cabrales",
-    "concejoSlug": "cabrales",
-    "seccion": "deporte-y-cultura",
-    "titular": "Sotres recupera tres hectáreas de pastu en La Caballar",
-    "entradilla": "La actuación en La Caballar ha costado alrededor de 78.000 euros.",
-    "cuerpo": [
-      "Sotres vuelve a tener pastu aprovechable donde llevaba tiempo sin haberlo. La intervención en La Caballar ha devuelto al uso más de tres hectáreas de monte alto, con un coste que ronda los 78.000 euros.",
-      "Recuperar pastu de altura no es cosa de paisaje: es lo que permite que el ganado siga subiendo en verano. Y el ganado subiendo es lo que mantiene el monte abierto y el queso donde está.",
-      "En Cabrales, tira uno del hilo que quiera y acaba siempre en el mismo sitio."
-    ],
-    "etiquetas": [
-      "Sotres",
-      "Pastos",
-      "Picos de Europa"
-    ],
-    "imagen": "",
-    "fecha": "2026-09-01T15:00:00.000Z",
-    "fechaEvento": "",
-    "fuente": {
-      "nombre": "El Fielato",
-      "url": "https://www.elfielato.es/articulo/cabrales/recuperan-hectareas-pastizales-montana-caballar-sotres/20260901170000102735.html",
-      "titularOriginal": "Recuperan más de tres hectáreas de pastizales de montaña en La Caballar, en Sotres"
-    },
-    "reescrito": true,
-    "apunte": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "trad": {
-      "en": {
-        "titular": "Sotres reclaims three hectares of pasture in La Caballar",
-        "entradilla": "The work at La Caballar has cost around 78,000 euros.",
-        "cuerpo": [
-          "Sotres has usable pastu (highland pasture) again where for some time there was none. The intervention at La Caballar has returned more than three hectares of high mountain land to use, at a cost of around 78,000 euros.",
-          "Recovering high-altitude pastu is not about landscape: it is what allows livestock to keep moving up in summer. And livestock moving up is what keeps the mountain open and the cheese where it belongs.",
-          "In Cabrales, pull any thread you like and you always end up in the same place."
-        ],
-        "apunte": "",
-        "enVeinte": [],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Sotres récupère trois hectares de pastu à La Caballar",
-        "entradilla": "Les travaux à La Caballar ont coûté environ 78 000 euros.",
-        "cuerpo": [
-          "Sotres dispose à nouveau d'un pastu (pâturage d'altitude) exploitable là où il n'y en avait plus depuis un certain temps. L'intervention à La Caballar a remis en usage plus de trois hectares de montagne haute, pour un coût avoisinant les 78 000 euros.",
-          "Récupérer du pastu en altitude, ce n'est pas une question de paysage : c'est ce qui permet au bétail de continuer à monter en été. Et le bétail qui monte, c'est ce qui maintient la montagne ouverte et le fromage là où il doit être.",
-          "En Cabrales, tirez le fil que vous voulez, vous arrivez toujours au même endroit."
-        ],
-        "apunte": "",
-        "enVeinte": [],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Sotres gewinnt drei Hektar Pastu in La Caballar zurück",
-        "entradilla": "Die Maßnahme in La Caballar hat rund 78.000 Euro gekostet.",
-        "cuerpo": [
-          "Sotres verfügt wieder über nutzbares Pastu (Hochweide), wo es lange keines gab. Der Eingriff in La Caballar hat mehr als drei Hektar Hochgebirgsland wieder nutzbar gemacht, zu einem Kostenaufwand von rund 78.000 Euro.",
-          "Pastu in der Höhe zurückzugewinnen ist keine Frage der Landschaft: Es ist das, was es dem Vieh ermöglicht, im Sommer weiterhin aufzusteigen. Und das aufsteigende Vieh hält das Gebirge offen und den Käse dort, wo er hingehört.",
-          "In Cabrales zieht man an welchem Faden auch immer und landet immer am selben Ort."
-        ],
-        "apunte": "",
-        "enVeinte": [],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "el-principado-finaliza-las-mejoras-de-conservacion-llevadas-a-cabo-en-",
-    "url": "/cabrales/el-principado-finaliza-las-mejoras-de-conservacion-llevadas-a-cabo-en-/",
-    "concejo": "Cabrales",
-    "concejoSlug": "cabrales",
-    "seccion": "actualidad",
-    "titular": "El Principado restaura pastizales de altura en Sotres",
-    "entradilla": "Más de 43.000 euros de fondos europeos han rehabilitado tres hectáreas de prados en La Caballar, dentro del Parque Nacional de los Picos de Europa.",
-    "cuerpo": [
-      "La Consejería de Movilidad ha terminado los trabajos de conservación en La Caballar, un enclave de alta montaña junto a Sotres. Los desbroces han recuperado más de tres hectáreas de pastizales que llevaban años perdiéndose por el retroceso de la ganadería extensiva.",
-      "Además del desbroce, se actuó sobre la hidrología del terreno para mejorar las condiciones del suelo y frenar la invasión del matorral. El año pasado ya se había renovado la manga ganadera del mismo enclave, también con dinero europeo, para facilitar el manejo del ganado en los puertos.",
-      "Los trabajos se pagan con fondos NextGenerationEU dentro del convenio que el Principado tiene con el Organismo Autónomo Parques Nacionales. El director general David Villar y el alcalde de Cabrales, José Sánchez, visitaron hoy las obras."
-    ],
-    "apunte": "Cuando el matorral avanza, el paisaje que todos dicen querer conservar desaparece sin que nadie lo vote.",
-    "enVeinte": [
-      "El Principado ha terminado de restaurar más de tres hectáreas de pastizales de altura en La Caballar, junto a Sotres, dentro del Parque Nacional de los Picos de Europa.",
-      "Los trabajos, que superan los 43.000 euros financiados con fondos NextGenerationEU, incluyen desbroces, mejoras hidrológicas y la renovación de la manga ganadera.",
-      "El objetivo es frenar la pérdida de hábitats de montaña causada por el abandono de la ganadería extensiva tradicional."
-    ],
-    "cifra": {
-      "numero": "43.000",
-      "unidad": "euros",
-      "glosa": "Es lo que han costado las actuaciones en La Caballar, pagadas con fondos NextGenerationEU. Con ese dinero se han recuperado más de tres hectáreas de pastizal y mejorado las condiciones ecológicas del enclave."
-    },
-    "palabra": {
-      "termino": "manga ganadera",
-      "como": "manga ganadera, igual que en castellano, pero muy de aquí",
-      "definicion": "Pasillo estrecho y cerrado, hecho con vallas o maderos, que se usa para guiar o sujetar al ganado sin esfuerzo ni riesgo. En los puertos de montaña es imprescindible para marcar, curar o cargar las reses antes de bajarlas al valle."
-    },
-    "porQue": "Mantener estos pastizales abiertos no es solo cuestión de paisaje: sin ganado que paste en los puertos, el matorral lo toma todo, aumenta el riesgo de incendio y se pierden los hábitats que sostienen la fauna y la forma de vida de los pueblos de Cabrales.",
-    "etiquetas": [
-      "Picos de Europa",
-      "Sotres",
-      "ganadería extensiva",
-      "medio ambiente"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/09/LA-CABALLAR-Sotres-Conservacion-biodiversidad-2.jpg",
-    "fecha": "2026-09-01T13:16:05.000Z",
-    "fuente": {
-      "nombre": "Cabrales · feed propio",
-      "url": "https://coperibadesella.com/01/09/2026/el-principado-finaliza-las-mejoras-de-conservacion-llevadas-a-cabo-en-la-caballar-de-sotres/",
-      "titularOriginal": "El Principado finaliza las mejoras de conservación llevadas a cabo en La Caballar de Sotres"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "The Principality restores high-altitude pastures in Sotres",
-        "entradilla": "More than 43,000 euros in European funds have rehabilitated three hectares of meadows in La Caballar, within the Parque Nacional de los Picos de Europa.",
-        "cuerpo": [
-          "The Department of Mobility has completed conservation work in La Caballar, a high-mountain site near Sotres. Clearing operations have recovered more than three hectares of pastureland that had been disappearing for years due to the decline of extensive livestock farming.",
-          "In addition to the clearing, work was carried out on the land's hydrology to improve soil conditions and halt the spread of scrubland. Last year, the livestock handling corridor at the same site had already been renewed, also with European funding, to make it easier to manage cattle on the high pastures.",
-          "The work is funded by NextGenerationEU within the agreement the Principality holds with the Organismo Autónomo Parques Nacionales. Director General David Villar and the mayor of Cabrales municipality, José Sánchez, visited the works today."
-        ],
-        "apunte": "When scrubland advances, the landscape everyone claims to want to preserve disappears without anyone voting on it.",
-        "enVeinte": [
-          "The Principality has completed the restoration of more than three hectares of high-altitude pastureland in La Caballar, near Sotres, within the Parque Nacional de los Picos de Europa.",
-          "The works, costing over 43,000 euros funded by NextGenerationEU, include clearing, hydrological improvements and the renewal of the livestock handling corridor.",
-          "The aim is to halt the loss of mountain habitats caused by the abandonment of traditional extensive livestock farming."
-        ],
-        "cifra": {
-          "numero": "43,000",
-          "unidad": "euros",
-          "glosa": "That is the cost of the works at La Caballar, paid for with NextGenerationEU funds. That money has restored more than three hectares of pastureland and improved the ecological conditions of the site."
-        },
-        "palabra": {
-          "termino": "manga ganadera",
-          "como": "manga ganadera, as in Spanish, but very much a local thing",
-          "definicion": "A narrow, enclosed corridor made of fencing or timber, used to guide or restrain livestock without effort or risk. On mountain pastures it is essential for marking, treating or loading cattle before bringing them down to the valley."
-        },
-        "porQue": "Keeping these pastures open is not just a matter of landscape: without cattle grazing on the high pastures, scrubland takes over everything, fire risk increases, and the habitats that support the wildlife and way of life of the villages of Cabrales are lost.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "La Principauté restaure des pâturages d'altitude à Sotres",
-        "entradilla": "Plus de 43 000 euros de fonds européens ont permis de réhabiliter trois hectares de prairies à La Caballar, au sein du Parque Nacional de los Picos de Europa.",
-        "cuerpo": [
-          "La Consejería de Movilidad a achevé les travaux de conservation à La Caballar, un site de haute montagne proche de Sotres. Les débroussaillages ont permis de récupérer plus de trois hectares de pâturages qui se dégradaient depuis des années en raison du recul de l'élevage extensif.",
-          "Outre le débroussaillage, des interventions ont été menées sur l'hydrologie du terrain afin d'améliorer les conditions du sol et de freiner l'envahissement par les broussailles. L'année dernière, la manga ganadera (couloir de contention pour le bétail) du même site avait déjà été rénovée, également avec des fonds européens, pour faciliter la gestion du troupeau sur les estives.",
-          "Les travaux sont financés par les fonds NextGenerationEU dans le cadre de la convention que la Principauté a conclue avec l'Organismo Autónomo Parques Nacionales. Le directeur général David Villar et le maire de la commune de Cabrales, José Sánchez, ont visité le chantier aujourd'hui."
-        ],
-        "apunte": "Quand les broussailles progressent, le paysage que tout le monde dit vouloir préserver disparaît sans que personne n'ait voté pour.",
-        "enVeinte": [
-          "La Principauté a achevé la restauration de plus de trois hectares de pâturages d'altitude à La Caballar, près de Sotres, au sein du Parque Nacional de los Picos de Europa.",
-          "Les travaux, d'un montant supérieur à 43 000 euros financés par les fonds NextGenerationEU, comprennent le débroussaillage, des améliorations hydrologiques et la rénovation de la manga ganadera.",
-          "L'objectif est de freiner la perte de milieux montagnards causée par l'abandon de l'élevage extensif traditionnel."
-        ],
-        "cifra": {
-          "numero": "43 000",
-          "unidad": "euros",
-          "glosa": "C'est ce qu'ont coûté les interventions à La Caballar, financées par les fonds NextGenerationEU. Cet argent a permis de restaurer plus de trois hectares de pâturage et d'améliorer les conditions écologiques du site."
-        },
-        "palabra": {
-          "termino": "manga ganadera",
-          "como": "manga ganadera, comme en espagnol, mais très ancré dans le territoire",
-          "definicion": "Couloir étroit et fermé, construit avec des palissades ou des madriers, utilisé pour guider ou immobiliser le bétail sans effort ni risque. Sur les estives de montagne, il est indispensable pour marquer, soigner ou charger les bêtes avant de les redescendre dans la vallée."
-        },
-        "porQue": "Maintenir ces pâturages ouverts n'est pas seulement une question de paysage : sans bétail qui broute sur les estives, les broussailles envahissent tout, le risque d'incendie augmente et les habitats qui soutiennent la faune et le mode de vie des villages de Cabrales disparaissent.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Das Fürstentum stellt Hochgebirgsweiden in Sotres wieder her",
-        "entradilla": "Mehr als 43.000 Euro aus europäischen Mitteln haben zur Sanierung von drei Hektar Wiesenflächen in La Caballar beigetragen, im Parque Nacional de los Picos de Europa.",
-        "cuerpo": [
-          "Die Consejería de Movilidad hat die Erhaltungsarbeiten in La Caballar abgeschlossen, einem Hochgebirgsstandort nahe Sotres. Durch Rodungsmaßnahmen wurden mehr als drei Hektar Weideland zurückgewonnen, das durch den Rückgang der extensiven Viehwirtschaft seit Jahren verloren ging.",
-          "Neben der Rodung wurden Maßnahmen am Wasserhaushalt des Geländes durchgeführt, um die Bodenbedingungen zu verbessern und das Vordringen der Strauchvegetation zu bremsen. Im vergangenen Jahr war bereits die manga ganadera (enger Treibgang für das Vieh) desselben Standorts erneuert worden, ebenfalls mit europäischen Mitteln, um die Handhabung des Viehs auf den Hochweiden zu erleichtern.",
-          "Die Arbeiten werden aus NextGenerationEU-Mitteln im Rahmen der Vereinbarung finanziert, die das Fürstentum mit dem Organismo Autónomo Parques Nacionales geschlossen hat. Generaldirektor David Villar und der Bürgermeister der Gemeinde Cabrales, José Sánchez, besichtigten die Arbeiten heute."
-        ],
-        "apunte": "Wenn das Gestrüpp vorrückt, verschwindet die Landschaft, die alle erhalten wollen wollen, ohne dass jemand darüber abstimmt.",
-        "enVeinte": [
-          "Das Fürstentum hat die Wiederherstellung von mehr als drei Hektar Hochgebirgsweideland in La Caballar nahe Sotres abgeschlossen, im Parque Nacional de los Picos de Europa.",
-          "Die Arbeiten, die sich auf über 43.000 Euro aus NextGenerationEU-Mitteln belaufen, umfassen Rodungen, hydrologische Verbesserungen und die Erneuerung der manga ganadera.",
-          "Ziel ist es, den durch die Aufgabe der traditionellen extensiven Weidewirtschaft verursachten Verlust von Berglebensräumen aufzuhalten."
-        ],
-        "cifra": {
-          "numero": "43.000",
-          "unidad": "Euro",
-          "glosa": "So viel haben die Maßnahmen in La Caballar gekostet, finanziert aus NextGenerationEU-Mitteln. Mit diesem Geld wurden mehr als drei Hektar Weideland wiederhergestellt und die ökologischen Bedingungen des Standorts verbessert."
-        },
-        "palabra": {
-          "termino": "manga ganadera",
-          "como": "manga ganadera, wie im Spanischen, aber sehr ortstypisch",
-          "definicion": "Ein enger, geschlossener Gang aus Zäunen oder Holzbohlen, der dazu dient, das Vieh ohne großen Aufwand und ohne Risiko zu leiten oder festzuhalten. Auf den Hochgebirgsweiden ist er unverzichtbar, um die Tiere vor dem Abtrieb ins Tal zu kennzeichnen, zu behandeln oder zu verladen."
-        },
-        "porQue": "Diese Weiden offen zu halten ist nicht nur eine Frage der Landschaft: Ohne weidendes Vieh auf den Hochweiden überwuchert das Gestrüpp alles, das Brandrisiko steigt, und die Lebensräume, die die Tierwelt und die Lebensweise der Dörfer von Cabrales erhalten, gehen verloren.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "del parque nacional de los picos de europa",
-      "en la caballar un enclave de alta montana",
-      "david villar y el alcalde de cabrales jose",
-      "villar y el alcalde de cabrales jose sanchez"
-    ]
-  },
-  {
-    "id": "pepe-figaredo-maya-la-mejor-sidra-casera-de-villaviciosa",
-    "url": "/villaviciosa/pepe-figaredo-maya-la-mejor-sidra-casera-de-villaviciosa/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "La mejor sidra casera de Villaviciosa la maya Pepe Figaredo",
-    "entradilla": "Ganó el domingo la decimonovena edición del concurso del concejo.",
-    "cuerpo": [
-      "Ya hay ganador en el concurso de sidra casera de Villaviciosa, que llegaba este año a su decimonovena edición. Se lo llevó Pepe Figaredo, en la cita celebrada el domingo.",
-      "La sidra casera es un mundo aparte del de los llagares grandes. Se hace en cantidades pequeñas, se bebe entre conocidos y se compite sobre todo por el gusto de ganarles a los del pueblo de al lado.",
-      "Diecinueve ediciones dan para muchas botellas y para bastantes más discusiones."
-    ],
-    "etiquetas": [
-      "Sidra casera",
-      "Concurso",
-      "Villaviciosa"
-    ],
-    "imagen": "",
-    "fecha": "2026-09-01T12:46:07.000Z",
-    "fechaEvento": "",
-    "fuente": {
-      "nombre": "El Fielato",
-      "url": "https://www.elfielato.es/articulo/villaviciosa/pepe-figaredo-sidra-casera-villaviciosa/20260901124127102720.html",
-      "titularOriginal": "Pepe Figaredo maya la mejor sidra casera de Villaviciosa"
-    },
-    "reescrito": true,
-    "apunte": "Yo cato todes. Por rigor, entiéndase.",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "trad": {
-      "en": {
-        "titular": "Pepe Figaredo makes the best home cider in Villaviciosa",
-        "entradilla": "He won Sunday's nineteenth edition of the municipality contest.",
-        "cuerpo": [
-          "Villaviciosa's home cider contest has a winner. The competition reached its nineteenth edition this year, and Pepe Figaredo took the prize at Sunday's event.",
-          "Home cider is a world apart from the big llagares (large cider mills). It is made in small quantities, drunk among friends, and the real point of competing is the pleasure of beating the people from the next village.",
-          "Nineteen editions is a lot of bottles — and even more arguments."
-        ],
-        "apunte": "I taste every single one. For the sake of rigour, you understand.",
-        "enVeinte": [],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Pepe Figaredo produit le meilleur cidre maison de Villaviciosa",
-        "entradilla": "Il a remporté dimanche la dix-neuvième édition du concours de la commune.",
-        "cuerpo": [
-          "Le concours de cidre maison de Villaviciosa a son vainqueur. La compétition atteignait cette année sa dix-neuvième édition, et c'est Pepe Figaredo qui s'est imposé lors de la rencontre de dimanche.",
-          "Le cidre maison est un univers à part entière, bien éloigné des grands llagares (cidreries industrielles). Il se fabrique en petites quantités, se boit entre connaissances, et l'on y participe surtout pour le plaisir de l'emporter sur les gens du village d'à côté.",
-          "Dix-neuf éditions, c'est beaucoup de bouteilles — et encore plus de discussions."
-        ],
-        "apunte": "Je goûte tout. Par rigueur professionnelle, bien entendu.",
-        "enVeinte": [],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Pepe Figaredo macht den besten Hausapfelwein von Villaviciosa",
-        "entradilla": "Er gewann am Sonntag die neunzehnte Ausgabe des Wettbewerbs der Gemeinde.",
-        "cuerpo": [
-          "Der Hausapfelwein-Wettbewerb von Villaviciosa hat seinen Sieger. Der Wettbewerb erreichte dieses Jahr seine neunzehnte Ausgabe, und Pepe Figaredo holte sich den Titel bei der Veranstaltung am Sonntag.",
-          "Hausgemachter Apfelwein ist eine eigene Welt, weit entfernt von den großen llagares (großen Apfelweinbetrieben). Er wird in kleinen Mengen hergestellt, unter Bekannten getrunken, und man tritt vor allem an, weil es so schön ist, die Leute aus dem Nachbardorf zu schlagen.",
-          "Neunzehn Ausgaben — das bedeutet viele Flaschen und noch mehr Streit."
-        ],
-        "apunte": "Ich koste alle. Der Vollständigkeit halber, versteht sich.",
-        "enVeinte": [],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "",
-        "lugar": "",
         "precio": ""
       }
     }

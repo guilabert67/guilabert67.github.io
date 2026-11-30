@@ -7,14 +7,6 @@
     "fuente": "Wikimedia Commons",
     "pie": "Ganado asturiano de montaña"
   },
-  "pepe-figaredo-maya-la-mejor-sidra-casera-de-villaviciosa": {
-    "archivo": "pepe-figaredo-maya-la-mejor-sidra-casera-de-villaviciosa.webp",
-    "autor": "Nacho",
-    "licencia": "Dominio público",
-    "origen": "https://commons.wikimedia.org/wiki/File:Sidrer%C3%ADa_Asturias_(14816510714).jpg",
-    "fuente": "Wikimedia Commons",
-    "pie": "Sidrería asturiana"
-  },
   "el-comercio-de-villaviciosa-celebra-los-40-anos-de-la-banda-de-gaites": {
     "archivo": "el-comercio-de-villaviciosa-celebra-los-40-anos-de-la-banda-de-gaites.jpg",
     "autor": "Zarateman",
@@ -156,18 +148,6 @@
     "pie": "File:SotresPanorama.jpg",
     "consulta": "picos de europa asturias Cabrales"
   },
-  "recuperan-tres-hectareas-de-pastizal-en-la-caballar": {
-    "archivo": "recuperan-tres-hectareas-de-pastizal-en-la-caballar.jpg",
-    "autor": "ROSUROB",
-    "licencia": "CC BY-SA 3.0",
-    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
-    "atribucion": true,
-    "redimensionada": true,
-    "origen": "https://commons.wikimedia.org/w/index.php?curid=40080304",
-    "fuente": "wikimedia",
-    "pie": "File:El Urriellu (el mítico 'Naranjo de Bulnes') y su sendero desde Collado Vallejo. Cabrales (Asturias). Parque Nacional Picos de Europa. ES1200001. ROSUROB.JPG",
-    "consulta": "picos de europa asturias Cabrales"
-  },
   "julio-cesar-quintes-presenta-en-villaviciosa-su-primera-exposicion-car": {
     "archivo": "julio-cesar-quintes-presenta-en-villaviciosa-su-primera-exposicion-car.jpg",
     "autor": "Ramón",
@@ -203,30 +183,6 @@
     "fuente": "wikimedia",
     "pie": "Queso Cabrales",
     "consulta": "queso cabrales asturias Cabrales"
-  },
-  "una-roca-de-300-kilos-a-punto-a-arrollar-a-una-mujer-tras-desprenderse": {
-    "archivo": "una-roca-de-300-kilos-a-punto-a-arrollar-a-una-mujer-tras-desprenderse.jpg",
-    "autor": "ROSUROB",
-    "licencia": "CC BY-SA 3.0",
-    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
-    "atribucion": true,
-    "redimensionada": true,
-    "origen": "https://commons.wikimedia.org/w/index.php?curid=40080305",
-    "fuente": "wikimedia",
-    "pie": "File:El Urriellu ('Naranjo de Bulnes') desde Tobao. Cabrales (Asturias). Parque Nacional Picos de Europa. ES1200001. ROSUROB.JPG",
-    "consulta": "picos de europa asturias Cabrales"
-  },
-  "el-principado-finaliza-las-mejoras-de-conservacion-llevadas-a-cabo-en-": {
-    "archivo": "el-principado-finaliza-las-mejoras-de-conservacion-llevadas-a-cabo-en-.jpg",
-    "autor": "ROSUROB",
-    "licencia": "CC BY-SA 3.0",
-    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
-    "atribucion": true,
-    "redimensionada": true,
-    "origen": "https://commons.wikimedia.org/w/index.php?curid=40080301",
-    "fuente": "wikimedia",
-    "pie": "File:Cara Oeste del Urriellu. Cabrales (Asturias). Parque Nacional de los Picos de Europa. ES1200001. ROSUROB.JPG",
-    "consulta": "picos de europa asturias Cabrales"
   },
   "flor-rapera": {
     "archivo": "flor-rapera.jpg",
@@ -815,5 +771,65 @@
     "fuente": "Wikimedia Commons",
     "pie": "Nava - Iglesia de San Bartolomé 1",
     "consulta": "iglesia asturias Nava"
+  },
+  "la-dop-cabrales-recibe-un-premio-por-su-labor-en-la-cultura-quesera-as": {
+    "archivo": "la-dop-cabrales-recibe-un-premio-por-su-labor-en-la-cultura-quesera-as.jpg",
+    "autor": "NACLE",
+    "licencia": "CC0",
+    "licenciaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "atribucion": false,
+    "redimensionada": true,
+    "origen": "https://commons.wikimedia.org/wiki/File:Subasta_2024_Certamen_Queso_de_Cabrales.jpg",
+    "fuente": "Wikimedia Commons",
+    "pie": "Subasta 2024 Certamen Queso de Cabrales",
+    "consulta": "queso cabrales asturias Cabrales"
+  },
+  "el-cabrales-cueva-del-molin-conquista-un-super-oro-en-los-world-cheese": {
+    "archivo": "el-cabrales-cueva-del-molin-conquista-un-super-oro-en-los-world-cheese.jpg",
+    "autor": "NACLE",
+    "licencia": "CC0",
+    "licenciaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "atribucion": false,
+    "redimensionada": true,
+    "origen": "https://commons.wikimedia.org/wiki/File:Jurado_certamen_queso_cabrales2024.jpg",
+    "fuente": "Wikimedia Commons",
+    "pie": "Jurado certamen queso cabrales2024",
+    "consulta": "queso cabrales asturias Cabrales"
+  },
+  "el-cares-recupera-su-recorrido-completo-con-pasarela-nueva-y-avisos-de": {
+    "archivo": "el-cares-recupera-su-recorrido-completo-con-pasarela-nueva-y-avisos-de.jpg",
+    "autor": "ROSUROB",
+    "licencia": "CC BY-SA 3.0",
+    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+    "atribucion": true,
+    "redimensionada": true,
+    "origen": "https://commons.wikimedia.org/w/index.php?curid=40080304",
+    "fuente": "wikimedia",
+    "pie": "File:El Urriellu (el mítico 'Naranjo de Bulnes') y su sendero desde Collado Vallejo. Cabrales (Asturias). Parque Nacional Picos de Europa. ES1200001. ROSUROB.JPG",
+    "consulta": "picos de europa asturias Cabrales"
+  },
+  "vega-de-urriellu-se-cuela-entre-las-temperaturas-mas-bajas-de-espana-c": {
+    "archivo": "vega-de-urriellu-se-cuela-entre-las-temperaturas-mas-bajas-de-espana-c.jpg",
+    "autor": "ROSUROB",
+    "licencia": "CC BY-SA 3.0",
+    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+    "atribucion": true,
+    "redimensionada": true,
+    "origen": "https://commons.wikimedia.org/w/index.php?curid=40080305",
+    "fuente": "wikimedia",
+    "pie": "File:El Urriellu ('Naranjo de Bulnes') desde Tobao. Cabrales (Asturias). Parque Nacional Picos de Europa. ES1200001. ROSUROB.JPG",
+    "consulta": "picos de europa asturias Cabrales"
+  },
+  "llanes-aprueba-la-integracion-de-sus-tres-escuelines-en-la-red-autonom": {
+    "archivo": "llanes-aprueba-la-integracion-de-sus-tres-escuelines-en-la-red-autonom.jpg",
+    "autor": "ROSUROB",
+    "licencia": "CC BY-SA 3.0",
+    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+    "atribucion": true,
+    "redimensionada": true,
+    "origen": "https://commons.wikimedia.org/w/index.php?curid=40080301",
+    "fuente": "wikimedia",
+    "pie": "File:Cara Oeste del Urriellu. Cabrales (Asturias). Parque Nacional de los Picos de Europa. ES1200001. ROSUROB.JPG",
+    "consulta": "parque asturias Cabrales"
   }
 }

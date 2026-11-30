@@ -1,15 +1,15 @@
 {
-  "actualizado": "2026-11-30T08:58:16.622Z",
+  "actualizado": "2026-11-30T22:29:32.008Z",
   "fuente": "Open-Meteo",
   "concejos": {
     "pilona": {
-      "max": 14,
+      "max": 15,
       "min": 4,
       "estado": "Nuboso",
       "lluvia": 0
     },
     "nava": {
-      "max": 13,
+      "max": 14,
       "min": 3,
       "estado": "Nuboso",
       "lluvia": 0
@@ -27,7 +27,7 @@
       "lluvia": 0
     },
     "villaviciosa": {
-      "max": 15,
+      "max": 16,
       "min": 4,
       "estado": "Nuboso",
       "lluvia": 0
