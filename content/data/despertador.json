@@ -1,20 +1,10 @@
 {
-  "fecha": "2026-11-29T18:20:02.286Z",
+  "fecha": "2026-11-30T08:58:16.459Z",
   "puntos": [
     {
       "concejo": "Piloña",
-      "frase": "Esta noche sabremos quién manda en Piloña: el recuento empieza a las 20:30.",
-      "enlace": "/pilona/resultados-elecciones-generales-29n-en-pilona-por-mesas-electorales/"
-    },
-    {
-      "concejo": "Nava",
-      "frase": "El Museo de la Sidra de Nava estrena app y portal para llagares y visitantes.",
-      "enlace": "/nava/cultura-sidrera-el-nuevo-portal-del-museo-de-la-sidra-de-asturias/"
-    },
-    {
-      "concejo": "Villaviciosa",
-      "frase": "El Gaitero Rodiles perdió en casa contra Móstoles después de ir ganando 3-1.",
-      "enlace": "/villaviciosa/dura-derrota-para-el-gaitero-rodiles-ante-mostoles/"
+      "frase": "El PSOE gana en Piloña, pero Vox sube casi seis puntos y el PP cede terreno.",
+      "enlace": "/pilona/el-psoe-gana-las-generales-en-pilona-con-vox-como-principal-fuerza-al-/"
     }
   ]
 }
