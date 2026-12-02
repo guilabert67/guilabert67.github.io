@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-01T11:14:08.935Z",
+  "fecha": "2026-12-02T09:13:56.592Z",
   "puntos": [
     {
-      "concejo": "Piloña",
-      "frase": "Las máquinas ya trabajan en El Castañeu para acabar con las riadas de Arriondas.",
-      "enlace": "/pilona/comienzan-las-obras-de-un-nuevo-colector-en-el-barrio-de-el-castaneu-e/"
-    },
-    {
-      "concejo": "Cabrales",
-      "frase": "Un conductor cae diez metros en El Golondrón y sale solo del coche.",
-      "enlace": "/cabrales/herido-leve-un-conductor-de-48-anos-tras-caer-por-un-desnivel-de-diez-/"
+      "concejo": "Villaviciosa",
+      "frase": "Villaviciosa cierra 2025 con más de diez millones en caja por primera vez.",
+      "enlace": "/villaviciosa/villaviciosa-aprueba-las-cuentas-de-2025-con-2-1-millones-de-euros-de-/"
     },
     {
       "concejo": "Piloña",
-      "frase": "El PSOE gana en Piloña, pero Vox sube casi seis puntos.",
-      "enlace": "/pilona/el-psoe-gana-las-generales-en-pilona-con-vox-como-principal-fuerza-al-/"
+      "frase": "Piloña aprueba 7,56 millones para 2027 sin endeudarse y con tasas congeladas.",
+      "enlace": "/pilona/pilona-presupuesta-7-56-millones-para-2027-sin-nueva-deuda-y-con-la-ma/"
+    },
+    {
+      "concejo": "Nava",
+      "frase": "Iker Pedrosa gana el premio de terror de Nava con una novela ambientada en Peñamayor.",
+      "enlace": "/nava/ganador-del-vii-premio-de-novela-corta-de-terror-e-historias-fantastic/"
     }
   ]
 }

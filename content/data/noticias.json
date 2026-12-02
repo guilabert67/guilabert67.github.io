@@ -1,5 +1,799 @@
 [
   {
+    "id": "villaviciosa-aprueba-las-cuentas-de-2025-con-2-1-millones-de-euros-de-",
+    "url": "/villaviciosa/villaviciosa-aprueba-las-cuentas-de-2025-con-2-1-millones-de-euros-de-/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "Villaviciosa cierra 2025 con superávit de 2,1 millones",
+    "entradilla": "Las arcas municipales superaron por primera vez los diez millones en caja, aunque PP y la concejala no adscrita se abstuvieron por el retraso en tramitar las cuentas.",
+    "cuerpo": [
+      "El pleno de Villaviciosa aprobó las cuentas del ejercicio 2025 con un superávit de 2,1 millones de euros. La tesorería del ayuntamiento cerró el año con más de diez millones disponibles.",
+      "La aprobación no fue unánime: PP y la concejala no adscrita se abstuvieron. Su queja, el tiempo que tardaron las cuentas en llegar al pleno."
+    ],
+    "apunte": "Diez millones en caja y aun así el debate fue por los plazos, no por los números.",
+    "enVeinte": [
+      "El ayuntamiento de Villaviciosa aprobó las cuentas de 2025 con 2,1 millones de euros de superávit.",
+      "La tesorería municipal superó los diez millones de euros disponibles al cierre del ejercicio.",
+      "PP y la concejala no adscrita se abstuvieron por considerar que las cuentas llegaron tarde al pleno."
+    ],
+    "cifra": {
+      "numero": "10 millones",
+      "unidad": "euros en tesorería",
+      "glosa": "Es el dinero líquido que el ayuntamiento tiene disponible en caja al cerrar el año. Superar esa cifra indica que el municipio no solo no tiene deudas pendientes de pago inmediato, sino que cuenta con colchón para afrontar imprevistos o adelantar inversiones."
+    },
+    "palabra": null,
+    "porQue": "Un ayuntamiento con superávit y tesorería saneada tiene más margen para invertir en servicios y obras sin necesidad de endeudarse, lo que afecta directamente al día a día del vecino.",
+    "etiquetas": [
+      "Villaviciosa",
+      "presupuestos",
+      "ayuntamiento",
+      "superávit"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2025/03/27/2025032712443355039.jpg",
+    "fecha": "2026-12-02T08:48:31.000Z",
+    "fuente": {
+      "nombre": "El Fielato",
+      "url": "https://www.elfielato.es/comarca-de-la-sidra/pleno-ayuntamiento-villaviciosa-aprueba-cuentas-superavit-mas-2-millones-euros/20261202094831106046.html",
+      "titularOriginal": "Villaviciosa aprueba las cuentas de 2025 con 2,1 millones de euros de superávit"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa closes 2025 with a surplus of 2.1 million",
+        "entradilla": "The municipal treasury exceeded ten million euros in cash for the first time, although the PP and the non-attached councillor abstained due to the delay in processing the accounts.",
+        "cuerpo": [
+          "The full council of Villaviciosa approved the 2025 financial accounts with a surplus of 2.1 million euros. The council's treasury closed the year with more than ten million euros available.",
+          "The approval was not unanimous: the PP and the non-attached councillor abstained. Their complaint was the time it took for the accounts to reach the full council."
+        ],
+        "apunte": "Ten million in cash, and yet the debate was about timing, not figures.",
+        "enVeinte": [
+          "Villaviciosa council approved the 2025 accounts with a surplus of 2.1 million euros.",
+          "The municipal treasury exceeded ten million euros available at the close of the financial year.",
+          "The PP and the non-attached councillor abstained, arguing that the accounts reached the full council too late."
+        ],
+        "cifra": {
+          "numero": "10 million",
+          "unidad": "euros in the treasury",
+          "glosa": "This is the liquid cash that the council has available at the close of the year. Exceeding that figure indicates that the municipality not only has no debts due for immediate payment, but also has a buffer to handle unexpected costs or bring forward investments."
+        },
+        "palabra": null,
+        "porQue": "A council with a surplus and a healthy treasury has more room to invest in services and public works without having to take on debt, which has a direct impact on residents' daily lives.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa clôture 2025 avec un excédent de 2,1 millions",
+        "entradilla": "Les caisses municipales ont dépassé pour la première fois les dix millions d'euros disponibles, bien que le PP et la conseillère non inscrite se soient abstenus en raison du retard dans la présentation des comptes.",
+        "cuerpo": [
+          "Le conseil municipal de Villaviciosa a approuvé les comptes de l'exercice 2025 avec un excédent de 2,1 millions d'euros. La trésorerie de la mairie a clôturé l'année avec plus de dix millions d'euros disponibles.",
+          "L'approbation n'a pas été unanime : le PP et la conseillère non inscrite se sont abstenus. Leur grief : le temps qu'ont mis les comptes à parvenir au conseil municipal."
+        ],
+        "apunte": "Dix millions en caisse, et pourtant le débat a porté sur les délais, pas sur les chiffres.",
+        "enVeinte": [
+          "La mairie de Villaviciosa a approuvé les comptes 2025 avec un excédent de 2,1 millions d'euros.",
+          "La trésorerie municipale a dépassé les dix millions d'euros disponibles à la clôture de l'exercice.",
+          "Le PP et la conseillère non inscrite se sont abstenus, estimant que les comptes sont arrivés trop tard au conseil municipal."
+        ],
+        "cifra": {
+          "numero": "10 millions",
+          "unidad": "euros en trésorerie",
+          "glosa": "Il s'agit des liquidités dont dispose la mairie à la clôture de l'année. Dépasser ce seuil indique que la commune n'a pas seulement aucune dette à régler immédiatement, mais qu'elle dispose également d'une réserve pour faire face à des imprévus ou anticiper des investissements."
+        },
+        "palabra": null,
+        "porQue": "Une mairie affichant un excédent et une trésorerie saine dispose de davantage de marges pour investir dans les services et les travaux sans avoir à s'endetter, ce qui a un impact direct sur le quotidien des habitants.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa schließt 2025 mit einem Überschuss von 2,1 Millionen ab",
+        "entradilla": "Die Gemeindekasse überstieg erstmals die zehn Millionen Euro an verfügbaren Mitteln, obwohl die PP und die fraktionslose Gemeinderätin wegen der verzögerten Vorlage der Haushaltsrechnung enthielten.",
+        "cuerpo": [
+          "Der Gemeinderat von Villaviciosa hat die Jahresrechnung 2025 mit einem Überschuss von 2,1 Millionen Euro genehmigt. Die Kasse des Rathauses schloss das Jahr mit mehr als zehn Millionen Euro an verfügbaren Mitteln.",
+          "Die Abstimmung war nicht einstimmig: Die PP und die fraktionslose Gemeinderätin enthielten sich. Ihr Einwand war die Zeit, die die Jahresrechnung brauchte, um dem Gemeinderat vorgelegt zu werden."
+        ],
+        "apunte": "Zehn Millionen in der Kasse – und dennoch drehte sich die Debatte um Fristen, nicht um Zahlen.",
+        "enVeinte": [
+          "Das Rathaus von Villaviciosa hat die Jahresrechnung 2025 mit einem Überschuss von 2,1 Millionen Euro genehmigt.",
+          "Die kommunale Kasse überstieg zum Jahresabschluss die zehn Millionen Euro an verfügbaren Mitteln.",
+          "Die PP und die fraktionslose Gemeinderätin enthielten sich, weil die Jahresrechnung ihrer Ansicht nach zu spät dem Gemeinderat vorgelegt wurde."
+        ],
+        "cifra": {
+          "numero": "10 Millionen",
+          "unidad": "Euro in der Kasse",
+          "glosa": "Das sind die liquiden Mittel, über die das Rathaus beim Jahresabschluss verfügt. Das Überschreiten dieser Summe zeigt, dass die Gemeinde nicht nur keine sofort fälligen Schulden hat, sondern auch einen Puffer besitzt, um unvorhergesehene Ausgaben zu decken oder Investitionen vorzuziehen."
+        },
+        "palabra": null,
+        "porQue": "Ein Rathaus mit Überschuss und gesunder Kassenlage hat mehr Spielraum, um in Dienstleistungen und Bauprojekte zu investieren, ohne Schulden aufnehmen zu müssen – was sich unmittelbar auf den Alltag der Einwohner auswirkt.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "pp y la concejala no adscrita se abstuvieron"
+    ]
+  },
+  {
+    "id": "proceso-selectivo-de-arquitecto-a-no-jefe",
+    "url": "/villaviciosa/proceso-selectivo-de-arquitecto-a-no-jefe/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "trabajo",
+    "titular": "Villaviciosa ultima el proceso para contratar arquitecto",
+    "entradilla": "El Ayuntamiento publica los criterios de corrección del segundo ejercicio y la fecha en que se leerá, último paso antes del resultado final.",
+    "cuerpo": [
+      "El proceso selectivo para cubrir una plaza de arquitecto no jefe en el Ayuntamiento de Villaviciosa está en su recta final. Ya se conocen los criterios con los que se corregirá el segundo ejercicio y el día en que los aspirantes deberán leerlo.",
+      "El procedimiento ha seguido todas sus fases: bases publicadas, listas de admitidos, primer ejercicio con cuestionario y respuestas oficiales, y ahora el segundo con sus propias instrucciones y baremo de valoración."
+    ],
+    "apunte": "Quien quiera saber si pasó la criba puede consultar ya la relación de aprobados del primer ejercicio.",
+    "enVeinte": [
+      "El Ayuntamiento de Villaviciosa está a punto de cerrar el proceso para contratar un arquitecto municipal.",
+      "Se han publicado los criterios de corrección del segundo ejercicio y la fecha en que se leerá.",
+      "Tras esa lectura llegará el anuncio del resultado final definitivo."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Cubrir esta plaza refuerza el área técnica del Ayuntamiento, lo que puede agilizar trámites de licencias y obras que afectan a cualquier vecino del concejo.",
+    "etiquetas": [
+      "Villaviciosa",
+      "empleo público",
+      "Ayuntamiento",
+      "arquitectura"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-02T07:40:15.000Z",
+    "fuente": {
+      "nombre": "Ayuntamiento de Villaviciosa",
+      "url": "https://www.villaviciosa.es:443/detalle-rss?p_p_id=56_INSTANCE_Vnc0RwLBXJby&p_p_lifecycle=0&refererPlid=1456886&_56_INSTANCE_Vnc0RwLBXJby_groupId=262722&_56_INSTANCE_Vnc0RwLBXJby_articleId=19804517",
+      "titularOriginal": "Proceso selectivo de Arquitecto/a no jefe",
+      "oficial": true
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa finalises the process to hire an architect",
+        "entradilla": "The council publishes the marking criteria for the second exercise and the date on which it will be read aloud — the last step before the final result.",
+        "cuerpo": [
+          "The selection process to fill a non-chief architect post at the Villaviciosa council is in its final stretch. The criteria for marking the second exercise are now known, as is the date on which candidates will have to read it aloud.",
+          "The procedure has followed every stage: published terms, lists of admitted candidates, a first exercise with a questionnaire and official answers, and now the second with its own instructions and scoring rubric."
+        ],
+        "apunte": "Anyone who wants to know whether they passed the initial cut can already check the list of candidates who passed the first exercise.",
+        "enVeinte": [
+          "The Villaviciosa council is about to close the process to hire a municipal architect.",
+          "The marking criteria for the second exercise and the date on which it will be read aloud have been published.",
+          "After that reading, the announcement of the final definitive result will follow."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Filling this post strengthens the council's technical department, which could speed up planning and building licence procedures that affect every resident of the municipality.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa finalise le recrutement d'un architecte",
+        "entradilla": "La mairie publie les critères de correction du deuxième exercice et la date à laquelle il sera lu — dernière étape avant le résultat final.",
+        "cuerpo": [
+          "Le processus de sélection pour pourvoir un poste d'architecte non chef à la mairie de Villaviciosa est dans sa dernière ligne droite. Les critères de correction du deuxième exercice sont désormais connus, ainsi que la date à laquelle les candidats devront le lire.",
+          "La procédure a suivi toutes ses étapes : bases publiées, listes des candidats admis, premier exercice avec questionnaire et réponses officielles, et maintenant le second avec ses propres consignes et barème d'évaluation."
+        ],
+        "apunte": "Quiconque souhaite savoir s'il a passé la première sélection peut déjà consulter la liste des reçus au premier exercice.",
+        "enVeinte": [
+          "La mairie de Villaviciosa est sur le point de clore le processus de recrutement d'un architecte municipal.",
+          "Les critères de correction du deuxième exercice et la date à laquelle il sera lu ont été publiés.",
+          "Après cette lecture, l'annonce du résultat final définitif sera communiquée."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Pourvoir ce poste renforce le service technique de la mairie, ce qui pourrait accélérer les démarches de permis et de travaux qui concernent chaque habitant de la commune.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa schließt das Verfahren zur Einstellung eines Architekten ab",
+        "entradilla": "Das Rathaus veröffentlicht die Bewertungskriterien für die zweite Prüfung und den Termin, an dem sie vorgetragen wird — der letzte Schritt vor dem endgültigen Ergebnis.",
+        "cuerpo": [
+          "Das Auswahlverfahren zur Besetzung einer Stelle als nicht leitender Architekt beim Rathaus Villaviciosa befindet sich in seiner Schlussphase. Die Kriterien für die Bewertung der zweiten Prüfung sind nun bekannt, ebenso der Termin, an dem die Bewerber diese vortragen müssen.",
+          "Das Verfahren hat alle seine Phasen durchlaufen: veröffentlichte Ausschreibungsbedingungen, Zulassungslisten, eine erste Prüfung mit Fragebogen und offiziellen Antworten, und nun die zweite mit eigenen Vorgaben und Bewertungsmaßstab."
+        ],
+        "apunte": "Wer wissen möchte, ob er die erste Hürde genommen hat, kann bereits die Liste der Bestehenden der ersten Prüfung einsehen.",
+        "enVeinte": [
+          "Das Rathaus Villaviciosa steht kurz davor, das Verfahren zur Einstellung eines Stadtarchitekten abzuschließen.",
+          "Die Bewertungskriterien für die zweite Prüfung und der Termin für deren Vortrag wurden veröffentlicht.",
+          "Nach diesem Vortrag folgt die Bekanntgabe des endgültigen Ergebnisses."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Die Besetzung dieser Stelle stärkt die technische Abteilung des Rathauses, was Genehmigungs- und Bauprozesse beschleunigen könnte, die jeden Einwohner der Gemeinde betreffen.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "las-cuentas-de-2025-de-villaviciosa-listas-para-ser-enviadas-a-la-sind",
+    "url": "/villaviciosa/las-cuentas-de-2025-de-villaviciosa-listas-para-ser-enviadas-a-la-sind/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "El pleno aprueba las cuentas de Villaviciosa para Sindicatura",
+    "entradilla": "La oposición se abstuvo y dejó pasar los números sin apoyarlos ni tumbarlos.",
+    "cuerpo": [
+      "El pleno del Ayuntamiento de Villaviciosa dio luz verde a las cuentas municipales de 2025, que ahora viajan a la Sindicatura de Cuentas del Principado para su fiscalización.",
+      "El acuerdo salió adelante con la abstención del grupo de la oposición, que ni respaldó ni vetó el expediente."
+    ],
+    "apunte": "Abstención: ni sí ni no, pero las cuentas salen igual.",
+    "enVeinte": [
+      "El pleno de Villaviciosa aprobó las cuentas de 2025 con la abstención de la oposición.",
+      "Los números pasan ahora a la Sindicatura de Cuentas para su revisión oficial.",
+      "El gobierno municipal sacó el expediente adelante sin votos en contra."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "Sindicatura",
+      "como": "Sin-di-ca-tú-ra",
+      "definicion": "Es el órgano fiscalizador de las cuentas públicas del Principado de Asturias, el equivalente asturiano al Tribunal de Cuentas estatal. Revisa que los ayuntamientos hayan gastado el dinero público conforme a la ley."
+    },
+    "porQue": "Que las cuentas pasen el filtro de la Sindicatura sin reparos es lo que garantiza que el Ayuntamiento puede seguir operando con normalidad y acceder a subvenciones del Principado.",
+    "etiquetas": [
+      "Villaviciosa",
+      "cuentas municipales",
+      "pleno",
+      "Sindicatura"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/01/consistorio-villaviciosa-RaGQQcgupjDF8PzVHuoczuM-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-01T20:14:19.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/presupuestos-2025-villaviciosa-listos-enviadas-tribunal-cuentas-20261201195041-nt.html",
+      "titularOriginal": "Las cuentas de 2025 de Villaviciosa, listas para ser enviadas a la Sindicatura"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The full council approves Villaviciosa's accounts for the Sindicatura",
+        "entradilla": "The opposition abstained, letting the figures pass without backing or blocking them.",
+        "cuerpo": [
+          "The full council of the Villaviciosa council approved the 2025 municipal accounts, which now go to the Sindicatura de Cuentas del Principado for auditing.",
+          "The motion passed thanks to the opposition group's abstention: they neither supported nor vetoed the file."
+        ],
+        "apunte": "Abstention: neither yes nor no, but the accounts pass all the same.",
+        "enVeinte": [
+          "Villaviciosa's full council approved the 2025 accounts with the opposition abstaining.",
+          "The figures now move to the Sindicatura de Cuentas for official review.",
+          "The municipal government got the file through without a single vote against."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Sindicatura",
+          "como": "Sin-di-ca-tú-ra",
+          "definicion": "The public audit body for the Principality of Asturias, the regional equivalent of the national Court of Auditors. It reviews whether councils have spent public money in accordance with the law."
+        },
+        "porQue": "Having the accounts pass the Sindicatura's scrutiny without objections is what guarantees that the council can continue operating normally and access funding from the Principality.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Le conseil plénier approuve les comptes de Villaviciosa pour la Sindicatura",
+        "entradilla": "L'opposition s'est abstenue, laissant passer les chiffres sans les soutenir ni les rejeter.",
+        "cuerpo": [
+          "Le conseil plénier de la mairie de Villaviciosa a donné son feu vert aux comptes municipaux 2025, qui partent désormais à la Sindicatura de Cuentas del Principado pour être contrôlés.",
+          "La décision a été adoptée grâce à l'abstention du groupe d'opposition, qui n'a ni soutenu ni mis son veto au dossier."
+        ],
+        "apunte": "Abstention : ni oui ni non, mais les comptes passent quand même.",
+        "enVeinte": [
+          "Le conseil plénier de Villaviciosa a approuvé les comptes 2025 avec l'abstention de l'opposition.",
+          "Les chiffres passent maintenant à la Sindicatura de Cuentas pour révision officielle.",
+          "Le gouvernement municipal a fait adopter le dossier sans aucun vote contre."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Sindicatura",
+          "como": "Sin-di-ca-tú-ra",
+          "definicion": "L'organe de contrôle des comptes publics de la Principauté des Asturies, l'équivalent régional de la Cour des comptes nationale. Il vérifie que les communes ont dépensé l'argent public conformément à la loi."
+        },
+        "porQue": "Que les comptes passent le filtre de la Sindicatura sans réserves, c'est ce qui garantit que la mairie peut continuer à fonctionner normalement et accéder aux subventions de la Principauté.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Das Plenum genehmigt die Haushaltsrechnung von Villaviciosa für die Sindicatura",
+        "entradilla": "Die Opposition enthielt sich und ließ die Zahlen passieren, ohne sie zu unterstützen oder abzulehnen.",
+        "cuerpo": [
+          "Das Plenum des Rathauses von Villaviciosa gab grünes Licht für den Gemeindehaushalt 2025, der nun zur Prüfung an die Sindicatura de Cuentas del Principado weitergeleitet wird.",
+          "Der Beschluss kam durch die Enthaltung der Oppositionsgruppe zustande, die den Vorgang weder unterstützte noch mit einem Veto belegte."
+        ],
+        "apunte": "Enthaltung: weder Ja noch Nein – aber die Haushaltsrechnung kommt trotzdem durch.",
+        "enVeinte": [
+          "Das Plenum von Villaviciosa hat den Haushalt 2025 bei Enthaltung der Opposition genehmigt.",
+          "Die Zahlen gehen nun zur offiziellen Prüfung an die Sindicatura de Cuentas.",
+          "Die Gemeindeverwaltung brachte den Vorgang ohne eine einzige Gegenstimme durch."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Sindicatura",
+          "como": "Sin-di-ca-tú-ra",
+          "definicion": "Das Rechnungsprüfungsorgan des Fürstentums Asturien, das regionale Pendant zum nationalen Rechnungshof. Es prüft, ob die Gemeinden öffentliche Gelder gesetzeskonform verwendet haben."
+        },
+        "porQue": "Dass die Haushaltsrechnung die Prüfung der Sindicatura ohne Beanstandungen besteht, ist die Voraussetzung dafür, dass das Rathaus den Betrieb normal aufrechterhalten und Fördermittel des Fürstentums abrufen kann.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "de-la-nochebuena-al-roscon-seis-citas-para-vivir-la-navidad-en-artiem-",
+    "url": "/villaviciosa/de-la-nochebuena-al-roscon-seis-citas-para-vivir-la-navidad-en-artiem-/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "Navidad en Quintueles: seis planes hasta Reyes",
+    "entradilla": "El hotel ARTIEM Asturias, en Quintueles, cubre todas las cenas y escapadas navideñas con una agenda que llega hasta el 6 de enero.",
+    "cuerpo": [
+      "Desde Nochebuena hasta el día de Reyes, el hotel de Quintueles propone seis ocasiones distintas para celebrar las fiestas: menús de temporada, escapadas con spa y sesiones de cine, y un mercadillo solidario.",
+      "La oferta abarca, por tanto, buena parte del calendario navideño y está pensada tanto para quienes buscan una cena especial como para los que quieren un par de días fuera sin salir de Asturias."
+    ],
+    "apunte": "Seis excusas para no cocinar en Nochebuena, y la última caduca el día de Reyes.",
+    "enVeinte": [
+      "El hotel ARTIEM Asturias, en Quintueles, organiza seis propuestas navideñas que van de Nochebuena al 6 de enero.",
+      "La agenda incluye menús festivos, escapadas con spa y cine, y un mercadillo solidario.",
+      "Es una opción para quien quiera celebrar las fiestas sin moverse de los alrededores de Villaviciosa."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Quien viva en Villaviciosa o los concejos vecinos tiene cerca una alternativa para las cenas y escapadas navideñas sin necesidad de desplazarse lejos.",
+    "etiquetas": [
+      "Villaviciosa",
+      "Navidad",
+      "Quintueles",
+      "hostelería"
+    ],
+    "fechaEvento": "2026-01-06",
+    "tipoEvento": "gastro",
+    "lugar": "ARTIEM Asturias, Quintueles",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/12/01/2026120117020019034.jpg",
+    "fecha": "2026-12-01T17:00:00.000Z",
+    "fuente": {
+      "nombre": "El Fielato",
+      "url": "https://www.elfielato.es/te-puede-interesar/nochebuena-roscon-citas-navidad-artiem-asturias/20261201180000106038.html",
+      "titularOriginal": "De la Nochebuena al roscón: seis citas para vivir la Navidad en ARTIEM Asturias"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Christmas in Quintueles: six plans through Three Kings' Day",
+        "entradilla": "Hotel ARTIEM Asturias, in Quintueles, covers every Christmas dinner and getaway with a programme running through 6 January.",
+        "cuerpo": [
+          "From Christmas Eve to Three Kings' Day, the hotel in Quintueles offers six different occasions to celebrate the festive season: seasonal menus, spa-and-cinema breaks, and a charity market.",
+          "The offer covers a large part of the Christmas calendar and is designed both for those looking for a special dinner and for those who want a couple of days away without leaving Asturias."
+        ],
+        "apunte": "Six excuses not to cook on Christmas Eve — and the last one expires on Three Kings' Day.",
+        "enVeinte": [
+          "Hotel ARTIEM Asturias, in Quintueles, is organising six Christmas proposals running from Christmas Eve to 6 January.",
+          "The programme includes festive menus, spa-and-cinema breaks, and a charity market.",
+          "It is an option for anyone who wants to celebrate the festive season without straying far from the Villaviciosa area."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Anyone living in the Villaviciosa municipality or the neighbouring municipalities has a nearby alternative for Christmas dinners and getaways without having to travel far.",
+        "lugar": "ARTIEM Asturias, Quintueles",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Noël à Quintueles : six idées jusqu'aux Rois mages",
+        "entradilla": "L'hôtel ARTIEM Asturias, à Quintueles, couvre tous les dîners et escapades de Noël avec un programme qui va jusqu'au 6 janvier.",
+        "cuerpo": [
+          "De la veille de Noël au jour des Rois mages, l'hôtel de Quintueles propose six occasions différentes pour fêter les fêtes : menus de saison, escapades avec spa et séances de cinéma, et un marché solidaire.",
+          "L'offre couvre une bonne partie du calendrier de Noël et est pensée aussi bien pour ceux qui cherchent un dîner spécial que pour ceux qui veulent passer quelques jours ailleurs sans quitter les Asturies."
+        ],
+        "apunte": "Six bonnes raisons de ne pas cuisiner la veille de Noël — et la dernière expire le jour des Rois.",
+        "enVeinte": [
+          "L'hôtel ARTIEM Asturias, à Quintueles, organise six propositions de Noël allant de la veille de Noël au 6 janvier.",
+          "Le programme comprend des menus festifs, des escapades avec spa et cinéma, et un marché solidaire.",
+          "C'est une option pour ceux qui souhaitent fêter les fêtes sans s'éloigner des environs de Villaviciosa."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Les habitants de la commune de Villaviciosa ou des communes voisines disposent d'une alternative proche pour les dîners et escapades de Noël, sans avoir à se déplacer loin.",
+        "lugar": "ARTIEM Asturias, Quintueles",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Weihnachten in Quintueles: sechs Pläne bis Dreikönig",
+        "entradilla": "Das Hotel ARTIEM Asturias in Quintueles deckt alle Weihnachtsabende und -ausflüge mit einem Programm ab, das bis zum 6. Januar reicht.",
+        "cuerpo": [
+          "Vom Heiligabend bis zum Dreikönigstag bietet das Hotel in Quintueles sechs verschiedene Möglichkeiten, die Feiertage zu begehen: Saisonmenüs, Kurzurlaube mit Spa und Kinoabenden sowie einen Wohltätigkeitsmarkt.",
+          "Das Angebot umfasst einen Großteil des Weihnachtskalenders und richtet sich sowohl an alle, die ein besonderes Abendessen suchen, als auch an diejenigen, die ein paar Tage Auszeit möchten, ohne Asturien zu verlassen."
+        ],
+        "apunte": "Sechs Gründe, an Heiligabend nicht zu kochen — und der letzte verfällt am Dreikönigstag.",
+        "enVeinte": [
+          "Das Hotel ARTIEM Asturias in Quintueles organisiert sechs Weihnachtsangebote, die von Heiligabend bis zum 6. Januar reichen.",
+          "Das Programm umfasst festliche Menüs, Kurzurlaube mit Spa und Kino sowie einen Wohltätigkeitsmarkt.",
+          "Es ist eine Option für alle, die die Feiertage feiern möchten, ohne weit von der Umgebung Villaviciosas wegzufahren."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Wer in der Gemeinde Villaviciosa oder den benachbarten Gemeinden lebt, hat eine nahegelegene Alternative für Weihnachtsessen und Kurzurlaube, ohne weit reisen zu müssen.",
+        "lugar": "ARTIEM Asturias, Quintueles",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "ganador-del-vii-premio-de-novela-corta-de-terror-e-historias-fantastic",
+    "url": "/nava/ganador-del-vii-premio-de-novela-corta-de-terror-e-historias-fantastic/",
+    "concejo": "Nava",
+    "concejoSlug": "nava",
+    "seccion": "deporte-y-cultura",
+    "titular": "Nava premia una novela de terror en Peñamayor",
+    "entradilla": "Iker Pedrosa Ucero se lleva el VII Premio de Novela Corta de Terror e Historias Fantásticas 'Casa de Cultura Marta Portal' con una historia ambientada en la sierra local.",
+    "cuerpo": [
+      "El jurado del certamen navegu ha elegido 'La Niebla en Peñamayor', de Iker Pedrosa Ucero, como obra ganadora de esta séptima edición del premio literario que convoca el Ayuntamiento de Nava a través de su Concejalía de Cultura.",
+      "El fallo lo hizo público el propio consistorio, que felicitó al autor y agradeció la participación de todos los que se presentaron al concurso."
+    ],
+    "apunte": "La niebla de Peñamayor siempre tuvo pinta de ocultar algo.",
+    "enVeinte": [
+      "Iker Pedrosa Ucero gana el VII Premio de Novela Corta de Terror e Historias Fantásticas de Nava.",
+      "Su obra 'La Niebla en Peñamayor' ha sido elegida por el jurado del concurso municipal.",
+      "El Ayuntamiento de Nava organiza este certamen para impulsar la escritura en el género fantástico y de terror."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "Peñamayor",
+      "como": "Pe-ña-ma-yor, con acento en la última",
+      "definicion": "Sierra que separa los concejos de Nava y Laviana, en el interior asturiano. Sus nieblas y su monte espeso la han convertido en escenario natural de leyendas y relatos de misterio de la zona."
+    },
+    "porQue": "Un premio literario en su séptima edición demuestra que Nava lleva años apostando por la cultura local; que el título ganador lleve el nombre de una sierra del concejo le da más motivo aún para tomárselo como cosa propia.",
+    "etiquetas": [
+      "Nava",
+      "literatura",
+      "premio",
+      "terror"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "letras",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-01T12:20:53.000Z",
+    "fuente": {
+      "nombre": "Ayuntamiento de Nava",
+      "url": "https://www.ayto-nava.es:443/web/ayto-nava/detalle-rss?p_p_id=56_INSTANCE_GToqljrIlzTL&p_p_lifecycle=0&refererPlid=271641&_56_INSTANCE_GToqljrIlzTL_groupId=118304&_56_INSTANCE_GToqljrIlzTL_articleId=20346315",
+      "titularOriginal": "Ganador del VII Premio de Novela Corta de Terror e Historias Fantásticas \"Casa de Cultura Marta Portal\"",
+      "oficial": true
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Nava awards a horror novel set in Peñamayor",
+        "entradilla": "Iker Pedrosa Ucero wins the VII Premio de Novela Corta de Terror e Historias Fantásticas 'Casa de Cultura Marta Portal' with a story set in the local mountain range.",
+        "cuerpo": [
+          "The jury of the Nava competition has chosen 'La Niebla en Peñamayor', by Iker Pedrosa Ucero, as the winning work in this seventh edition of the literary prize organised by the Ayuntamiento de Nava (council) through its Culture department.",
+          "The result was announced by the council itself, which congratulated the author and thanked everyone who entered the competition."
+        ],
+        "apunte": "Peñamayor's mist always looked like it was hiding something.",
+        "enVeinte": [
+          "Iker Pedrosa Ucero wins the VII Premio de Novela Corta de Terror e Historias Fantásticas de Nava.",
+          "His work 'La Niebla en Peñamayor' was chosen by the competition jury.",
+          "The Ayuntamiento de Nava organises this competition to promote writing in the fantasy and horror genres."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Peñamayor",
+          "como": "Pe-ña-ma-yor, stress on the last syllable",
+          "definicion": "A mountain range that separates the municipalities of Nava and Laviana, in inland Asturias. Its mists and dense woodland have made it a natural setting for local legends and mystery stories."
+        },
+        "porQue": "A literary prize in its seventh edition shows that Nava has spent years investing in local culture. The fact that the winning title bears the name of a mountain range in the municipality makes it all the more a matter of local pride.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Nava récompense un roman d'horreur situé à Peñamayor",
+        "entradilla": "Iker Pedrosa Ucero remporte le VII Premio de Novela Corta de Terror e Historias Fantásticas 'Casa de Cultura Marta Portal' avec une histoire se déroulant dans le massif local.",
+        "cuerpo": [
+          "Le jury du concours de Nava a choisi «La Niebla en Peñamayor», d'Iker Pedrosa Ucero, comme œuvre lauréate de cette septième édition du prix littéraire organisé par la mairie de Nava à travers sa délégation à la Culture.",
+          "Le résultat a été rendu public par la mairie elle-même, qui a félicité l'auteur et remercié tous ceux qui avaient participé au concours."
+        ],
+        "apunte": "Le brouillard de Peñamayor a toujours eu l'air de cacher quelque chose.",
+        "enVeinte": [
+          "Iker Pedrosa Ucero remporte le VII Premio de Novela Corta de Terror e Historias Fantásticas de Nava.",
+          "Son œuvre «La Niebla en Peñamayor» a été choisie par le jury du concours.",
+          "La mairie de Nava organise ce concours pour encourager l'écriture dans les genres fantastique et d'horreur."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Peñamayor",
+          "como": "Pe-ña-ma-yor, accent tonique sur la dernière syllabe",
+          "definicion": "Massif montagneux qui sépare les communes de Nava et Laviana, dans l'intérieur des Asturies. Ses brouillards et ses forêts denses en ont fait un cadre naturel pour les légendes et les récits de mystère de la région."
+        },
+        "porQue": "Un prix littéraire qui en est à sa septième édition montre que Nava mise depuis des années sur la culture locale. Le fait que le titre lauréat porte le nom d'un massif de la commune lui donne encore plus de raisons de le considérer comme une affaire qui la concerne.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Nava zeichnet einen Hororroman aus, der in Peñamayor spielt",
+        "entradilla": "Iker Pedrosa Ucero gewinnt den VII Premio de Novela Corta de Terror e Historias Fantásticas 'Casa de Cultura Marta Portal' mit einer Geschichte, die im örtlichen Gebirge angesiedelt ist.",
+        "cuerpo": [
+          "Die Jury des Wettbewerbs aus Nava hat «La Niebla en Peñamayor» von Iker Pedrosa Ucero als Siegerwerk dieser siebten Ausgabe des Literaturpreises gewählt, den das Rathaus von Nava über seine Kulturabteilung ausschreibt.",
+          "Das Ergebnis wurde vom Rathaus selbst bekannt gegeben, das dem Autor gratulierte und allen Teilnehmerinnen und Teilnehmern für ihre Einsendungen dankte."
+        ],
+        "apunte": "Der Nebel von Peñamayor sah schon immer aus, als würde er etwas verbergen.",
+        "enVeinte": [
+          "Iker Pedrosa Ucero gewinnt den VII Premio de Novela Corta de Terror e Historias Fantásticas de Nava.",
+          "Sein Werk «La Niebla en Peñamayor» wurde von der Jury des Wettbewerbs ausgewählt.",
+          "Das Rathaus von Nava veranstaltet diesen Wettbewerb, um das Schreiben in den Genres Fantasie und Horror zu fördern."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Peñamayor",
+          "como": "Pe-ña-ma-yor, Betonung auf der letzten Silbe",
+          "definicion": "Ein Gebirgszug, der die Gemeinden Nava und Laviana im Inneren Asturiens voneinander trennt. Seine Nebel und sein dichter Wald haben ihn zu einem natürlichen Schauplatz für Legenden und Mysteriengeschichten der Region gemacht."
+        },
+        "porQue": "Ein Literaturpreis in seiner siebten Ausgabe zeigt, dass Nava seit Jahren auf lokale Kultur setzt. Dass der Titel des Gewinnerwerks den Namen eines Gebirgszugs in der Gemeinde trägt, gibt noch mehr Anlass, ihn als eigene Angelegenheit zu betrachten.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "vii premio de novela corta de terror e",
+      "premio de novela corta de terror e historias",
+      "de novela corta de terror e historias fantasticas",
+      "novela corta de terror e historias fantasticas casa",
+      "corta de terror e historias fantasticas casa de",
+      "de terror e historias fantasticas casa de cultura",
+      "terror e historias fantasticas casa de cultura marta",
+      "e historias fantasticas casa de cultura marta portal",
+      "la niebla en penamayor de iker pedrosa ucero",
+      "el ayuntamiento de nava a traves de su",
+      "ayuntamiento de nava a traves de su concejalia",
+      "de nava a traves de su concejalia de",
+      "nava a traves de su concejalia de cultura"
+    ]
+  },
+  {
+    "id": "pilona-presupuesta-7-56-millones-para-2027-sin-nueva-deuda-y-con-la-ma",
+    "url": "/pilona/pilona-presupuesta-7-56-millones-para-2027-sin-nueva-deuda-y-con-la-ma/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "actualidad",
+    "titular": "Piloña aprueba 7,56 millones sin nueva deuda",
+    "entradilla": "Las cuentas de 2027 crecen respecto al año pasado y mantienen congeladas la mayoría de las tasas municipales.",
+    "cuerpo": [
+      "El pleno de Infiesto dio luz verde al presupuesto municipal para 2027 con diez votos a favor y tres abstenciones. El gasto sube un 2,47 % sobre el ejercicio anterior y llega a 7,56 millones de euros, sin añadir un euro de deuda nueva.",
+      "La mayor parte de las tasas que pagan los vecinos no cambiarán el año que viene. El Ayuntamiento también mantiene el foco en arreglar y mejorar los caminos y carreteras del concejo."
+    ],
+    "apunte": "Doce años seguidos presentando las cuentas en plazo: algo que en muchos concejos aún suena a hazaña.",
+    "enVeinte": [
+      "Piloña aprueba un presupuesto de 7,56 millones para 2027, con diez votos a favor y tres abstenciones.",
+      "Las cuentas crecen un 2,47 % sin recurrir a nueva deuda y con la mayoría de las tasas sin subir.",
+      "Es el duodécimo año consecutivo que el Ayuntamiento aprueba sus presupuestos dentro del plazo legal."
+    ],
+    "cifra": {
+      "numero": "12",
+      "unidad": "años seguidos",
+      "glosa": "Piloña lleva doce ejercicios consecutivos aprobando sus presupuestos en tiempo y forma. No es obligatorio hacerlo antes de que acabe el año, pero los ayuntamientos que no lo logran arrancan enero prorrogando las cuentas anteriores, lo que limita su capacidad de gasto e inversión."
+    },
+    "palabra": null,
+    "porQue": "Las tasas congeladas significan que el recibo del agua, la basura o las licencias no subirán en 2027; y sin nueva deuda, el concejo no hipoteca los presupuestos futuros para pagar intereses.",
+    "etiquetas": [
+      "presupuesto",
+      "Piloña",
+      "Infiesto",
+      "hacienda municipal"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/12/01/2026120113010866799.jpg",
+    "fecha": "2026-12-01T12:02:25.000Z",
+    "fuente": {
+      "nombre": "Piloña · feed propio",
+      "url": "https://www.elfielato.es/comarca-picos-europa/pilona/pilona-presupuesto-2027/20261201130225106025.html",
+      "titularOriginal": "Piloña presupuesta 7,56 millones para 2027, sin nueva deuda y con la mayoría de las tasas congeladas"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Piloña approves 7.56 million with no new debt",
+        "entradilla": "The 2027 budget grows compared to last year and keeps most municipal fees frozen.",
+        "cuerpo": [
+          "The full council in Infiesto approved the municipal budget for 2027 with ten votes in favour and three abstentions. Spending rises 2.47% on the previous year, reaching 7.56 million euros, without adding a single euro of new debt.",
+          "Most of the fees paid by residents will not change next year. The council also keeps its focus on repairing and improving the roads and tracks across the municipality."
+        ],
+        "apunte": "Twelve years in a row submitting the accounts on time: in many municipalities that still sounds like an achievement.",
+        "enVeinte": [
+          "Piloña approves a budget of 7.56 million euros for 2027, with ten votes in favour and three abstentions.",
+          "The accounts grow by 2.47% without taking on new debt and with most fees unchanged.",
+          "It is the twelfth consecutive year that the council has approved its budget within the legal deadline."
+        ],
+        "cifra": {
+          "numero": "12",
+          "unidad": "years in a row",
+          "glosa": "Piloña has now approved its budget on time for twelve consecutive years. There is no legal obligation to do so before the year ends, but councils that fail to manage it start January by rolling over the previous year's accounts, which limits their capacity for spending and investment."
+        },
+        "palabra": null,
+        "porQue": "Frozen fees mean that water, waste collection or licence bills will not go up in 2027; and with no new debt, the municipality is not mortgaging future budgets to pay interest.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Piloña approuve 7,56 millions sans nouvelle dette",
+        "entradilla": "Le budget 2027 progresse par rapport à l'année dernière et maintient la majorité des taxes municipales gelées.",
+        "cuerpo": [
+          "Le conseil municipal d'Infiesto a approuvé le budget municipal pour 2027 par dix voix pour et trois abstentions. Les dépenses augmentent de 2,47 % par rapport à l'exercice précédent et atteignent 7,56 millions d'euros, sans ajouter un seul euro de nouvelle dette.",
+          "La plupart des taxes acquittées par les habitants ne changeront pas l'année prochaine. La mairie maintient également son attention sur la réfection et l'amélioration des chemins et routes de la commune."
+        ],
+        "apunte": "Douze années consécutives à présenter les comptes dans les délais : dans bien des communes, cela reste une performance.",
+        "enVeinte": [
+          "Piloña approuve un budget de 7,56 millions d'euros pour 2027, par dix voix pour et trois abstentions.",
+          "Les comptes progressent de 2,47 % sans recourir à une nouvelle dette et avec la majorité des taxes inchangées.",
+          "C'est la douzième année consécutive que la mairie approuve son budget dans le délai légal."
+        ],
+        "cifra": {
+          "numero": "12",
+          "unidad": "années consécutives",
+          "glosa": "Piloña approuve son budget dans les délais pour la douzième année consécutive. Rien n'oblige à le faire avant la fin de l'année, mais les mairies qui n'y parviennent pas démarrent janvier en reconduisant les comptes précédents, ce qui limite leur capacité de dépense et d'investissement."
+        },
+        "palabra": null,
+        "porQue": "Des taxes gelées signifient que les factures d'eau, de collecte des ordures ou les licences n'augmenteront pas en 2027 ; et sans nouvelle dette, la commune n'hypothèque pas les budgets futurs pour payer des intérêts.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Piloña verabschiedet 7,56 Millionen ohne neue Schulden",
+        "entradilla": "Der Haushalt 2027 wächst gegenüber dem Vorjahr, und die meisten kommunalen Gebühren bleiben eingefroren.",
+        "cuerpo": [
+          "Das Plenum in Infiesto hat den Gemeindehaushalt für 2027 mit zehn Ja-Stimmen und drei Enthaltungen verabschiedet. Die Ausgaben steigen um 2,47 % gegenüber dem Vorjahr und erreichen 7,56 Millionen Euro, ohne einen einzigen Euro neue Schulden aufzunehmen.",
+          "Die meisten Gebühren, die die Einwohner zahlen, werden sich im nächsten Jahr nicht ändern. Das Rathaus setzt seinen Schwerpunkt weiterhin auf die Instandsetzung und Verbesserung der Wege und Straßen in der Gemeinde."
+        ],
+        "apunte": "Zwölf Jahre in Folge den Haushalt fristgerecht einzureichen: In vielen Gemeinden klingt das noch immer nach einer besonderen Leistung.",
+        "enVeinte": [
+          "Piloña verabschiedet einen Haushalt von 7,56 Millionen Euro für 2027, mit zehn Ja-Stimmen und drei Enthaltungen.",
+          "Der Etat wächst um 2,47 % ohne neue Schulden, und die meisten Gebühren bleiben unverändert.",
+          "Es ist das zwölfte Jahr in Folge, in dem das Rathaus seinen Haushalt innerhalb der gesetzlichen Frist verabschiedet."
+        ],
+        "cifra": {
+          "numero": "12",
+          "unidad": "Jahre in Folge",
+          "glosa": "Piloña verabschiedet seinen Haushalt nun zum zwölften Mal in Folge fristgerecht. Es besteht keine gesetzliche Pflicht, dies vor Jahresende zu tun, aber Rathäuser, denen es nicht gelingt, starten in den Januar, indem sie den Vorjahresetat fortschreiben — was ihre Ausgaben- und Investitionsmöglichkeiten einschränkt."
+        },
+        "palabra": null,
+        "porQue": "Eingefrorene Gebühren bedeuten, dass Wasser-, Müllabfuhr- oder Genehmigungsrechnungen 2027 nicht steigen werden; und ohne neue Schulden verpfändet die Gemeinde keine künftigen Haushalte für Zinszahlungen.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "con diez votos a favor y tres abstenciones"
+    ]
+  },
+  {
+    "id": "un-alumno-del-colegio-san-rafael-logra-el-primer-premio-en-el-concurso",
+    "url": "/villaviciosa/un-alumno-del-colegio-san-rafael-logra-el-primer-premio-en-el-concurso/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "Un niño del San Rafael gana la postal navideña",
+    "entradilla": "Su dibujo de la plaza del Ayuntamiento será la imagen oficial de las felicitaciones de Villaviciosa estas fiestas.",
+    "cuerpo": [
+      "Un alumno del colegio San Rafael se ha llevado el primer premio del concurso de postales navideñas de Villaviciosa. El jurado eligió su obra entre todos los trabajos presentados.",
+      "La imagen ganadora recoge la plaza del Ayuntamiento y, a partir de ahora, representa al concejo en las felicitaciones oficiales de Navidad."
+    ],
+    "apunte": "La plaza del Ayuntamiento, de fondo del belén al fondo del sobre.",
+    "enVeinte": [
+      "Un estudiante del colegio San Rafael de Villaviciosa ha ganado el concurso municipal de postales navideñas.",
+      "Su dibujo muestra la plaza del Ayuntamiento y ha convencido al jurado por encima del resto de participantes.",
+      "La obra se convierte en la imagen oficial con la que el concejo felicitará las fiestas este año."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "La cara navideña de Villaviciosa este año la pone un crío del pueblo: su dibujo llegará a todos los que reciban una felicitación oficial del concejo.",
+    "etiquetas": [
+      "Villaviciosa",
+      "Navidad",
+      "concurso",
+      "colegio San Rafael"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "feria",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/01/villaviciosa-postal-ganadora-RmqScuFYYQPBYSOzRiudp9L-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-01T10:50:41.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/alumno-primer-premio-concurso-postales-villaciciosa-20261201113726-nt.html",
+      "titularOriginal": "Un alumno del colegio San Rafael logra el primer premio en el concurso de postales navideñas de Villaviciosa"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "A San Rafael pupil wins the Christmas card contest",
+        "entradilla": "His drawing of the council square will be the official image on Villaviciosa's holiday greetings this season.",
+        "cuerpo": [
+          "A pupil from San Rafael school has taken first prize in Villaviciosa's Christmas card competition. The jury chose his work from all the entries submitted.",
+          "The winning image depicts the council square and will now represent the municipality in the official Christmas greetings."
+        ],
+        "apunte": "The council square: from nativity-scene backdrop to the back of the envelope.",
+        "enVeinte": [
+          "A student from San Rafael school in Villaviciosa has won the municipal Christmas card competition.",
+          "His drawing shows the council square and won over the jury ahead of all other entrants.",
+          "The work becomes the official image with which the municipality will send its holiday greetings this year."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "The Christmas face of Villaviciosa this year belongs to a local kid: his drawing will reach everyone who receives an official greeting from the municipality.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Un élève du San Rafael remporte le concours de carte de vœux",
+        "entradilla": "Son dessin de la place de la mairie sera l'image officielle des vœux de Villaviciosa pour ces fêtes.",
+        "cuerpo": [
+          "Un élève du collège San Rafael a remporté le premier prix du concours de cartes de vœux de Villaviciosa. Le jury a sélectionné son œuvre parmi tous les travaux présentés.",
+          "L'image gagnante représente la place de la mairie et illustrera désormais la commune dans les vœux officiels de Noël."
+        ],
+        "apunte": "La place de la mairie : du fond de la crèche au fond de l'enveloppe.",
+        "enVeinte": [
+          "Un élève du collège San Rafael de Villaviciosa a remporté le concours municipal de cartes de vœux.",
+          "Son dessin représente la place de la mairie et a convaincu le jury devant tous les autres participants.",
+          "L'œuvre devient l'image officielle avec laquelle la commune présentera ses vœux cette année."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Le visage de Noël de Villaviciosa cette année est celui d'un enfant du village : son dessin parviendra à tous ceux qui recevront un vœu officiel de la commune.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Ein Schüler des San Rafael gewinnt den Weihnachtskarten-Wettbewerb",
+        "entradilla": "Seine Zeichnung des Rathausplatzes wird das offizielle Motiv der Weihnachtsgrüße von Villaviciosa in dieser Festzeit.",
+        "cuerpo": [
+          "Ein Schüler der Schule San Rafael hat den ersten Preis des Weihnachtskarten-Wettbewerbs von Villaviciosa gewonnen. Die Jury wählte sein Werk aus allen eingereichten Arbeiten aus.",
+          "Das Siegerbild zeigt den Rathausplatz und repräsentiert die Gemeinde ab sofort in den offiziellen Weihnachtsgrüßen."
+        ],
+        "apunte": "Der Rathausplatz: vom Hintergrund der Krippe auf die Rückseite des Umschlags.",
+        "enVeinte": [
+          "Ein Schüler der Schule San Rafael in Villaviciosa hat den städtischen Weihnachtskarten-Wettbewerb gewonnen.",
+          "Seine Zeichnung zeigt den Rathausplatz und überzeugte die Jury vor allen anderen Teilnehmern.",
+          "Das Werk wird zum offiziellen Motiv, mit dem die Gemeinde in diesem Jahr ihre Weihnachtsgrüße verschickt."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Das weihnachtliche Gesicht von Villaviciosa gehört in diesem Jahr einem Kind aus dem Ort: Seine Zeichnung erreicht alle, die einen offiziellen Gruß der Gemeinde erhalten.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "mala-reputacion-iniciara-su-gira-de-despedida-en-enero-de-2027-junto-a",
     "url": "/pilona/mala-reputacion-iniciara-su-gira-de-despedida-en-enero-de-2027-junto-a/",
     "concejo": "Piloña",
@@ -47695,408 +48489,6 @@
           "definicion": "Der Ort, an dem Äpfel gepresst und Apfelwein hergestellt wird. In Asturien ist der llagar das Herzstück der Apfelweinproduktion, und viele geben den Marken, die wir kennen, ihren Namen."
         },
         "porQue": "Villaviciosa und die Apfelanbau-Gemeinden sind das Zentrum der DOP: Dass der Apfelwein mehr verkauft und eine schlechte Ernte übersteht, ist eine direkt gute Nachricht für die Produzenten und llagares hier.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "homenaje-en-casa-por-40-anos-de-arte-a-la-banda-gaites-villaviciosa-el",
-    "url": "/villaviciosa/homenaje-en-casa-por-40-anos-de-arte-a-la-banda-gaites-villaviciosa-el/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "Cuarenta años de gaites salen a escaparates",
-    "entradilla": "Las tiendas de La Villa se convierten en sala de exposición para repasar la historia de la Banda Gaites Villaviciosa-El Gaitero.",
-    "cuerpo": [
-      "La asociación Acosevi organiza una muestra repartida por los comercios del centro de Villaviciosa que recorre cuatro décadas de la Banda Gaites Villaviciosa-El Gaitero.",
-      "El Ayuntamiento, por su parte, renueva el convenio con la formación, lo que garantiza el respaldo institucional a la banda de cara al futuro."
-    ],
-    "apunte": "Cuarenta años dando por los mismos escaparates donde antes vendían queso.",
-    "enVeinte": [
-      "Acosevi monta una exposición por las tiendas de La Villa para celebrar los 40 años de la Banda Gaites Villaviciosa-El Gaitero.",
-      "Los comercios del centro actúan de sala: cada uno acoge parte de la historia de la formación.",
-      "El Ayuntamiento renueva el convenio con la banda, asegurando su apoyo institucional."
-    ],
-    "cifra": {
-      "numero": "40",
-      "unidad": "años",
-      "glosa": "Los que lleva en activo la Banda Gaites Villaviciosa-El Gaitero. Cuatro décadas tocando es tiempo suficiente para que hayan pasado por ella varias generaciones de gaiteros del concejo."
-    },
-    "palabra": {
-      "termino": "gaites",
-      "como": "gai-tes (plural de gaita, como se dice por aquí)",
-      "definicion": "La gaita asturiana es el instrumento de viento de caña que define la música tradicional de Asturias. Una banda de gaites es el conjunto que la toca en formación, habitualmente acompañada de tambor y bombo, y que ameniza fiestas, romerías y actos oficiales."
-    },
-    "porQue": "Si vives en Villaviciosa, la muestra está en los escaparates de siempre: puedes verla mientras haces la compra, sin desviarte.",
-    "etiquetas": [
-      "gaites",
-      "Villaviciosa",
-      "Acosevi",
-      "cultura"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "expo",
-    "lugar": "tiendas del centro de Villaviciosa",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/02/villaviciosa-acosevi-RtH0FbxLVgBxPvcrFSRgfGO-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-09-02T17:15:28.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/homenaje-casa-anos-arte-banda-gaites-villaviciosael-20260902190018-nt.html",
-      "titularOriginal": "Homenaje en casa por 40 años de arte a la Banda Gaites Villaviciosa-El Gaitero"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Forty years of gaites take over shop windows",
-        "entradilla": "The shops of La Villa become an exhibition space to trace the history of the Banda Gaites Villaviciosa-El Gaitero.",
-        "cuerpo": [
-          "The association Acosevi is organising a show spread across the shops in the centre of Villaviciosa, covering four decades of the Banda Gaites Villaviciosa-El Gaitero.",
-          "The council, for its part, is renewing its agreement with the group, guaranteeing institutional support for the band going forward."
-        ],
-        "apunte": "Forty years playing, and now in the same windows that used to sell cheese.",
-        "enVeinte": [
-          "Acosevi is mounting an exhibition across the shops of La Villa to celebrate the 40 years of the Banda Gaites Villaviciosa-El Gaitero.",
-          "The town-centre shops act as a gallery: each one holds part of the band's history.",
-          "The council is renewing its agreement with the band, securing its institutional support."
-        ],
-        "cifra": {
-          "numero": "40",
-          "unidad": "years",
-          "glosa": "The number of years the Banda Gaites Villaviciosa-El Gaitero has been active. Four decades of playing is time enough for several generations of gaita players from the municipality to have passed through its ranks."
-        },
-        "palabra": {
-          "termino": "gaites",
-          "como": "gai-tes (plural of gaita, as it is said around here)",
-          "definicion": "The Asturian gaita is the reed wind instrument that defines the traditional music of Asturias. A banda de gaites is the ensemble that plays it in formation, usually accompanied by snare drum and bass drum, and which enlivens festivals, pilgrimages and official events."
-        },
-        "porQue": "If you live in Villaviciosa, the show is in the usual shop windows: you can see it while you do your shopping, without going out of your way.",
-        "lugar": "shops in the centre of Villaviciosa",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Quarante ans de gaites s'invitent dans les vitrines",
-        "entradilla": "Les boutiques de La Villa se transforment en espace d'exposition pour retracer l'histoire de la Banda Gaites Villaviciosa-El Gaitero.",
-        "cuerpo": [
-          "L'association Acosevi organise une exposition répartie dans les commerces du centre de Villaviciosa, qui retrace quatre décennies de la Banda Gaites Villaviciosa-El Gaitero.",
-          "La mairie, de son côté, renouvelle la convention avec la formation, ce qui garantit le soutien institutionnel à la banda pour l'avenir."
-        ],
-        "apunte": "Quarante ans à jouer, et maintenant dans les mêmes vitrines où l'on vendait du fromage autrefois.",
-        "enVeinte": [
-          "Acosevi monte une exposition dans les boutiques de La Villa pour fêter les 40 ans de la Banda Gaites Villaviciosa-El Gaitero.",
-          "Les commerces du centre font office de galerie : chacun accueille une partie de l'histoire de la formation.",
-          "La mairie renouvelle la convention avec la banda, assurant son soutien institutionnel."
-        ],
-        "cifra": {
-          "numero": "40",
-          "unidad": "ans",
-          "glosa": "Le nombre d'années d'activité de la Banda Gaites Villaviciosa-El Gaitero. Quatre décennies de musique, c'est assez pour que plusieurs générations de joueurs de gaita de la commune soient passées dans ses rangs."
-        },
-        "palabra": {
-          "termino": "gaites",
-          "como": "gai-tes (pluriel de gaita, comme on dit ici)",
-          "definicion": "La gaita asturienne est l'instrument à vent et anche qui définit la musique traditionnelle des Asturies. Une banda de gaites est l'ensemble qui la joue en formation, habituellement accompagné d'une caisse claire et d'une grosse caisse, et qui anime fêtes, pèlerinages et manifestations officielles."
-        },
-        "porQue": "Si vous habitez Villaviciosa, l'exposition est dans les vitrines habituelles : vous pouvez la voir en faisant vos courses, sans faire de détour.",
-        "lugar": "commerces du centre de Villaviciosa",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Vierzig Jahre gaites in den Schaufenstern",
-        "entradilla": "Die Geschäfte von La Villa werden zum Ausstellungsraum und erzählen die Geschichte der Banda Gaites Villaviciosa-El Gaitero.",
-        "cuerpo": [
-          "Der Verein Acosevi organisiert eine Ausstellung, die sich über die Geschäfte im Zentrum von Villaviciosa verteilt und vier Jahrzehnte der Banda Gaites Villaviciosa-El Gaitero nachzeichnet.",
-          "Das Rathaus erneuert seinerseits die Vereinbarung mit der Formation und sichert der Banda damit auch künftig die institutionelle Unterstützung."
-        ],
-        "apunte": "Vierzig Jahre Musik – und jetzt in denselben Schaufenstern, in denen früher Käse verkauft wurde.",
-        "enVeinte": [
-          "Acosevi richtet in den Geschäften von La Villa eine Ausstellung aus, um die 40 Jahre der Banda Gaites Villaviciosa-El Gaitero zu feiern.",
-          "Die Geschäfte im Stadtzentrum dienen als Galerie: Jedes beherbergt einen Teil der Geschichte der Formation.",
-          "Das Rathaus erneuert die Vereinbarung mit der Banda und sichert ihr damit die institutionelle Unterstützung."
-        ],
-        "cifra": {
-          "numero": "40",
-          "unidad": "Jahre",
-          "glosa": "So lange ist die Banda Gaites Villaviciosa-El Gaitero bereits aktiv. Vier Jahrzehnte Musik – Zeit genug, damit mehrere Generationen von Gaita-Spielern aus der Gemeinde durch ihre Reihen gegangen sind."
-        },
-        "palabra": {
-          "termino": "gaites",
-          "como": "gai-tes (Plural von gaita, wie man hier sagt)",
-          "definicion": "Die asturische gaita ist das Rohrblattblasinstrument, das die traditionelle Musik Asturiens prägt. Eine banda de gaites ist das Ensemble, das sie in Formation spielt, üblicherweise begleitet von kleiner Trommel und großer Trommel, und das Feste, Wallfahrten und offizielle Veranstaltungen begleitet."
-        },
-        "porQue": "Wer in Villaviciosa wohnt, findet die Ausstellung in den gewohnten Schaufenstern: Man kann sie beim Einkaufen sehen, ohne einen Umweg zu machen.",
-        "lugar": "Geschäfte im Zentrum von Villaviciosa",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "la banda gaites villaviciosa el gaitero la asociacion",
-      "banda gaites villaviciosa el gaitero la asociacion acosevi",
-      "gaites villaviciosa el gaitero la asociacion acosevi organiza",
-      "villaviciosa el gaitero la asociacion acosevi organiza una",
-      "el gaitero la asociacion acosevi organiza una muestra"
-    ]
-  },
-  {
-    "id": "el-bagad-kemper-debuta-en-asturias",
-    "url": "/villaviciosa/el-bagad-kemper-debuta-en-asturias/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "El Bagad Kemper debuta en Asturias",
-    "entradilla": "La formación bretona toca por primera vez en Asturias, en la decimonovena edición del festival.",
-    "cuerpo": [
-      "Villaviciosa vuelve a juntar en septiembre a bandas que el resto del año andan repartidas por el Atlántico, y este año con estreno: el Bagad Kemper, una de las formaciones bretonas de más peso, toca por primera vez en Asturias.",
-      "El Festival Internacional de la Gaita lleva diecinueve ediciones haciendo lo mismo y funcionando. Poca fórmula y mucha constancia.",
-      "Para quien nunca haya oído un bagad de cerca, suena distinto a una banda de gaites de aquí. Merece acercarse."
-    ],
-    "etiquetas": [
-      "Festival de la Gaita",
-      "Bretaña",
-      "Música"
-    ],
-    "imagen": "",
-    "fecha": "2026-09-02T16:57:26.000Z",
-    "fechaEvento": "",
-    "fuente": {
-      "nombre": "El Fielato",
-      "url": "https://www.elfielato.es/articulo/villaviciosa/bagad-kemper-debuta-asturias-villaviciosa-reune-algunas-grandes-gaitas-europa/20260902185726102789.html",
-      "titularOriginal": "El Bagad Kemper debuta en Asturias: Villaviciosa reúne a algunas de las grandes gaitas de Europa"
-    },
-    "reescrito": true,
-    "apunte": "",
-    "enVeinte": [
-      "El Bagad Kemper, una de las formaciones bretonas más importantes, toca por primera vez en Asturias.",
-      "Lo hace en el Festival Internacional de la Gaita de Villaviciosa, que llega a su decimonovena edición.",
-      "Un bagad suena distinto a una banda de gaites de aquí: merece acercarse aunque sea por curiosidad."
-    ],
-    "cifra": {
-      "numero": "19",
-      "unidad": "ediciones del festival",
-      "glosa": "Diecinueve años seguidos juntando en septiembre a bandas de todo el arco atlántico. Poca fórmula y mucha constancia: es lo que convierte un festival en una cita."
-    },
-    "palabra": {
-      "termino": "Bagad",
-      "como": "bá-gad, plural bagadoù",
-      "definicion": "Formación musical bretona con gaitas escocesas (binioù braz), bombardas y percusión. La bombarda es la diferencia que se nota: un instrumento de lengüeta doble, potente y áspero, que no existe en las bandas asturianas."
-    },
-    "porQue": "Villaviciosa lleva casi veinte años siendo el sitio donde Asturias y Bretaña se escuchan de cerca. Este año, además, con una banda que nunca había cruzado.",
-    "tipoEvento": "concierto",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "trad": {
-      "en": {
-        "titular": "Bagad Kemper makes its Asturian debut",
-        "entradilla": "The Breton ensemble performs in Asturias for the first time, at the festival's nineteenth edition.",
-        "cuerpo": [
-          "Villaviciosa brings together in September bands that spend the rest of the year scattered across the Atlantic, and this year there is a first: Bagad Kemper, one of the most significant Breton ensembles, performs in Asturias for the first time.",
-          "The Festival Internacional de la Gaita has been doing the same thing for nineteen editions, and it works. Less formula, more consistency.",
-          "For anyone who has never heard a bagad up close, it sounds different from a local banda de gaites (Asturian bagpipe band). Worth going along."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Bagad Kemper, one of the most important Breton ensembles, performs in Asturias for the first time.",
-          "It does so at the Festival Internacional de la Gaita in Villaviciosa, now in its nineteenth edition.",
-          "A bagad sounds different from a local banda de gaites: worth going even out of curiosity."
-        ],
-        "cifra": {
-          "numero": "19",
-          "unidad": "festival editions",
-          "glosa": "Nineteen consecutive years bringing Atlantic bands together every September. Less formula, more consistency: that is what turns a festival into a fixture."
-        },
-        "palabra": {
-          "termino": "Bagad",
-          "como": "bá-gad, plural bagadoù",
-          "definicion": "A Breton musical ensemble made up of Scottish bagpipes (binioù braz), bombardes and percussion. The bombarde is the difference you notice: a loud, raw double-reed instrument that does not exist in Asturian bands."
-        },
-        "porQue": "Villaviciosa has spent nearly twenty years being the place where Asturias and Brittany listen to each other up close. This year, moreover, with a band that had never made the crossing.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Le Bagad Kemper fait ses débuts en Asturies",
-        "entradilla": "La formation bretonne se produit pour la première fois en Asturies, lors de la dix-neuvième édition du festival.",
-        "cuerpo": [
-          "Villaviciosa rassemble chaque septembre des formations qui passent le reste de l'année dispersées à travers l'Atlantique, et cette année avec une première : le Bagad Kemper, l'une des formations bretonnes les plus importantes, se produit pour la première fois en Asturies.",
-          "Le Festival Internacional de la Gaita fait la même chose depuis dix-neuf éditions, et ça fonctionne. Moins de formule, plus de constance.",
-          "Pour qui n'a jamais entendu un bagad de près, le son est différent de celui d'une banda de gaites (formation de cornemuses asturienne) d'ici. Ça vaut le déplacement."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Le Bagad Kemper, l'une des formations bretonnes les plus importantes, se produit pour la première fois en Asturies.",
-          "Il le fait lors du Festival Internacional de la Gaita de Villaviciosa, qui atteint sa dix-neuvième édition.",
-          "Un bagad sonne différemment d'une banda de gaites d'ici : ça vaut la peine d'y aller, ne serait-ce que par curiosité."
-        ],
-        "cifra": {
-          "numero": "19",
-          "unidad": "éditions du festival",
-          "glosa": "Dix-neuf années consécutives à réunir chaque septembre des formations de tout l'arc atlantique. Moins de formule, plus de constance : c'est ce qui fait d'un festival un rendez-vous incontournable."
-        },
-        "palabra": null,
-        "porQue": "Villaviciosa est depuis près de vingt ans l'endroit où les Asturies et la Bretagne s'écoutent de près. Cette année, de surcroît, avec une formation qui n'avait jamais fait la traversée.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Bagad Kemper gibt sein Debüt in Asturien",
-        "entradilla": "Das bretonische Ensemble tritt zum ersten Mal in Asturien auf, bei der neunzehnten Ausgabe des Festivals.",
-        "cuerpo": [
-          "Villaviciosa versammelt im September Ensembles, die den Rest des Jahres über den gesamten Atlantikraum verteilt sind – und dieses Jahr gibt es eine Premiere: Bagad Kemper, eines der bedeutendsten bretonischen Ensembles, tritt zum ersten Mal in Asturien auf.",
-          "Das Festival Internacional de la Gaita macht seit neunzehn Ausgaben dasselbe, und es funktioniert. Weniger Formel, mehr Beständigkeit.",
-          "Wer einen Bagad noch nie aus der Nähe gehört hat: Er klingt anders als eine banda de gaites (asturische Dudelsackkapelle) von hier. Es lohnt sich, hinzugehen."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Bagad Kemper, eines der wichtigsten bretonischen Ensembles, tritt zum ersten Mal in Asturien auf.",
-          "Es geschieht beim Festival Internacional de la Gaita in Villaviciosa, das seine neunzehnte Ausgabe erreicht.",
-          "Ein Bagad klingt anders als eine banda de gaites von hier: Es lohnt sich hinzugehen, und sei es nur aus Neugier."
-        ],
-        "cifra": {
-          "numero": "19",
-          "unidad": "Festivalausgaben",
-          "glosa": "Neunzehn Jahre in Folge, in denen jeden September Ensembles aus dem gesamten Atlantikraum zusammenkommen. Weniger Formel, mehr Beständigkeit: Das macht aus einem Festival einen festen Termin."
-        },
-        "palabra": null,
-        "porQue": "Villaviciosa ist seit fast zwanzig Jahren der Ort, an dem Asturien und die Bretagne einander aus der Nähe zuhören. Dieses Jahr zudem mit einem Ensemble, das die Überfahrt noch nie gemacht hatte.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "villaviciosa-renueva-los-5000-euros-de-la-banda-de-gaites",
-    "url": "/villaviciosa/villaviciosa-renueva-los-5000-euros-de-la-banda-de-gaites/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "5.000 euros más para la escuela de la Banda de Gaites",
-    "entradilla": "Cuarta renovación seguida del convenio, que mantiene además el local de las Escuelas Graduadas.",
-    "cuerpo": [
-      "Villaviciosa vuelve a firmar con la Banda de Gaites: cinco mil euros para sostener la escuela de música y el local de las Escuelas Graduadas, que sigue cedido como hasta ahora.",
-      "Es la cuarta vez seguida que se renueva, y ahí está la gracia. Una escuela de música local no vive de una subvención suelta, sino de saber en septiembre que en enero seguirá abierta.",
-      "Con cuarenta años de banda a la espalda, la escuela es la parte que garantiza que haya cuarenta más."
-    ],
-    "etiquetas": [
-      "Ayuntamiento",
-      "Banda de Gaites",
-      "Música"
-    ],
-    "imagen": "",
-    "fecha": "2026-09-02T16:44:52.000Z",
-    "fechaEvento": "",
-    "fuente": {
-      "nombre": "El Fielato",
-      "url": "https://www.elfielato.es/articulo/villaviciosa/villaviciosa-garantiza-5000-euros-banda-gaites-sostener-escuela-musica/20260902184452102788.html",
-      "titularOriginal": "Villaviciosa garantiza 5.000 euros a la Banda de Gaites para sostener su escuela de música"
-    },
-    "reescrito": true,
-    "apunte": "",
-    "enVeinte": [
-      "Villaviciosa renueva el convenio con la Banda de Gaites: 5.000 euros para la escuela de música.",
-      "Mantiene además cedido el local de las Escuelas Graduadas donde ensayan.",
-      "Es la cuarta renovación seguida, y en eso está la gracia: la escuela puede planificar el curso."
-    ],
-    "cifra": {
-      "numero": "5.000",
-      "unidad": "euros al año",
-      "glosa": "No es una cifra grande para un ayuntamiento, pero es la que sostiene el curso entero de una escuela de música pequeña: profesorado, instrumentos de préstamo y material."
-    },
-    "palabra": {
-      "termino": "Convenio",
-      "como": "convenio nominativo",
-      "definicion": "La fórmula por la que un ayuntamiento financia directamente a una entidad concreta, sin concurso, porque presta un servicio que nadie más presta en el concejo. Se renueva año a año, y ahí está su fragilidad y su virtud."
-    },
-    "porQue": "Una escuela de música local no vive de una subvención suelta: vive de saber en septiembre que en enero seguirá abierta. Cuatro renovaciones seguidas son eso.",
-    "tipoEvento": "concierto",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "trad": {
-      "en": {
-        "titular": "5,000 euros more for the Banda de Gaites school",
-        "entradilla": "Fourth consecutive renewal of the agreement, which also keeps the Escuelas Graduadas premises.",
-        "cuerpo": [
-          "Villaviciosa signs again with the Banda de Gaites: five thousand euros to support the music school and the Escuelas Graduadas premises, which remain on loan as before.",
-          "This is the fourth consecutive renewal, and that is the point. A local music school does not survive on a one-off grant — it survives on knowing in September that it will still be open in January.",
-          "With forty years of band behind it, the school is the part that guarantees forty more."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Villaviciosa renews the agreement with the Banda de Gaites: 5,000 euros for the music school.",
-          "The Escuelas Graduadas premises where they rehearse also remain on loan.",
-          "It is the fourth consecutive renewal, and that is the point: the school can plan the year ahead."
-        ],
-        "cifra": {
-          "numero": "5.000",
-          "unidad": "euros per year",
-          "glosa": "It is not a large sum for a council, but it is what keeps a small music school running for an entire year: teaching staff, instruments on loan and materials."
-        },
-        "palabra": {
-          "termino": "Convenio",
-          "como": "convenio nominativo",
-          "definicion": "The arrangement by which a council funds a specific organisation directly, without a public tender, because it provides a service that no one else provides in the municipality. It is renewed year by year — and that is both its weakness and its strength."
-        },
-        "porQue": "A local music school does not survive on a one-off grant: it survives on knowing in September that it will still be open in January. Four consecutive renewals are exactly that.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "5 000 euros de plus pour l'école de la Banda de Gaites",
-        "entradilla": "Quatrième renouvellement consécutif de la convention, qui maintient également la mise à disposition des locaux des Escuelas Graduadas.",
-        "cuerpo": [
-          "Villaviciosa signe à nouveau avec la Banda de Gaites : cinq mille euros pour soutenir l'école de musique et les locaux des Escuelas Graduadas, qui restent mis à disposition comme auparavant.",
-          "C'est le quatrième renouvellement consécutif, et c'est là tout l'intérêt. Une école de musique locale ne vit pas d'une subvention isolée, mais de la certitude qu'en septembre elle saura qu'elle sera encore ouverte en janvier.",
-          "Avec quarante ans de fanfare dans le dos, l'école est la partie qui garantit qu'il y en aura quarante de plus."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Villaviciosa renouvelle la convention avec la Banda de Gaites : 5 000 euros pour l'école de musique.",
-          "Les locaux des Escuelas Graduadas où ils répètent restent également mis à disposition.",
-          "C'est le quatrième renouvellement consécutif, et c'est là l'essentiel : l'école peut planifier l'année scolaire."
-        ],
-        "cifra": {
-          "numero": "5.000",
-          "unidad": "euros par an",
-          "glosa": "Ce n'est pas une somme importante pour une mairie, mais c'est elle qui fait tenir toute l'année une petite école de musique : personnel enseignant, instruments en prêt et matériel."
-        },
-        "palabra": {
-          "termino": "Convenio",
-          "como": "convenio nominativo",
-          "definicion": "La formule par laquelle une mairie finance directement une entité précise, sans appel d'offres, parce qu'elle fournit un service que personne d'autre ne fournit dans la commune. Il se renouvelle d'année en année — et c'est là à la fois sa fragilité et sa vertu."
-        },
-        "porQue": "Une école de musique locale ne vit pas d'une subvention isolée : elle vit de la certitude qu'en septembre elle saura qu'elle sera encore ouverte en janvier. Quatre renouvellements consécutifs, c'est exactement cela.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "5.000 Euro mehr für die Schule der Banda de Gaites",
-        "entradilla": "Vierte aufeinanderfolgende Verlängerung der Vereinbarung, die außerdem die Räumlichkeiten der Escuelas Graduadas beibehält.",
-        "cuerpo": [
-          "Villaviciosa unterzeichnet erneut mit der Banda de Gaites: fünftausend Euro zur Unterstützung der Musikschule und der Räumlichkeiten der Escuelas Graduadas, die wie bisher zur Verfügung gestellt bleiben.",
-          "Es ist die vierte aufeinanderfolgende Verlängerung, und darin liegt der Witz. Eine lokale Musikschule lebt nicht von einer einzelnen Förderung, sondern davon, im September zu wissen, dass sie im Januar noch offen sein wird.",
-          "Mit vierzig Jahren Kapelle im Rücken ist die Schule der Teil, der garantiert, dass noch vierzig weitere folgen."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Villaviciosa verlängert die Vereinbarung mit der Banda de Gaites: 5.000 Euro für die Musikschule.",
-          "Die Räumlichkeiten der Escuelas Graduadas, wo geprobt wird, bleiben ebenfalls zur Verfügung gestellt.",
-          "Es ist die vierte aufeinanderfolgende Verlängerung, und darin liegt der Kern: Die Schule kann das Schuljahr planen."
-        ],
-        "cifra": {
-          "numero": "5.000",
-          "unidad": "Euro pro Jahr",
-          "glosa": "Für ein Rathaus ist das keine große Summe, aber sie hält eine kleine Musikschule das gesamte Jahr am Laufen: Lehrkräfte, Leihinstru­mente und Material."
-        },
-        "palabra": {
-          "termino": "Convenio",
-          "como": "convenio nominativo",
-          "definicion": "Die Regelung, durch die ein Rathaus eine bestimmte Einrichtung direkt finanziert, ohne Ausschreibung, weil diese eine Leistung erbringt, die in der Gemeinde sonst niemand erbringt. Es wird von Jahr zu Jahr verlängert — darin liegt sowohl seine Schwäche als auch sein Wert."
-        },
-        "porQue": "Eine lokale Musikschule lebt nicht von einer einzelnen Förderung: Sie lebt davon, im September zu wissen, dass sie im Januar noch offen sein wird. Vier aufeinanderfolgende Verlängerungen sind genau das.",
         "lugar": "",
         "precio": ""
       }

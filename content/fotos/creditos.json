@@ -52,18 +52,6 @@
     "pie": "Villaviciosa - Monumento a José Cardín",
     "consulta": "parque asturias Villaviciosa"
   },
-  "el-bagad-kemper-debuta-en-asturias": {
-    "archivo": "el-bagad-kemper-debuta-en-asturias.jpg",
-    "autor": "Édouard Hue ( User:EdouardHue )",
-    "licencia": "CC BY-SA 3.0",
-    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "atribucion": true,
-    "redimensionada": true,
-    "origen": "https://commons.wikimedia.org/wiki/File:FIL_2012_-_Arriv%C3%A9e_de_la_grande_parade_des_nations_celtes_-_Banda_de_gaitas_Villaviciosa_-_el_gaitero.jpg",
-    "fuente": "Wikimedia Commons",
-    "pie": "FIL 2012 - Arrivée de la grande parade des nations celtes - Banda de gaitas Villaviciosa - el gaitero",
-    "consulta": "gaita banda asturias Villaviciosa"
-  },
   "corte-total-en-la-as-264-en-cabrales-por-obras-en-la-central-hidraulic": {
     "archivo": "corte-total-en-la-as-264-en-cabrales-por-obras-en-la-central-hidraulic.jpg",
     "autor": "No machine-readable author provided",
@@ -243,18 +231,6 @@
     "fuente": "Wikimedia Commons",
     "pie": "Ría de Villaviciosa",
     "consulta": "ria villaviciosa asturias Villaviciosa"
-  },
-  "homenaje-en-casa-por-40-anos-de-arte-a-la-banda-gaites-villaviciosa-el": {
-    "archivo": "homenaje-en-casa-por-40-anos-de-arte-a-la-banda-gaites-villaviciosa-el.jpg",
-    "autor": "José Luis Filpo Cabana",
-    "licencia": "CC BY-SA 4.0",
-    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "atribucion": true,
-    "redimensionada": true,
-    "origen": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Mar%C3%ADa_de_la_Oliva_(Villaviciosa).jpg",
-    "fuente": "Wikimedia Commons",
-    "pie": "Iglesia de Santa María de la Oliva (Villaviciosa)",
-    "consulta": "iglesia asturias Villaviciosa"
   },
   "villar-de-guergu-pide-recuperar-los-indicadores-del-pueblo-en-la-n-634": {
     "archivo": "villar-de-guergu-pide-recuperar-los-indicadores-del-pueblo-en-la-n-634.jpg",
@@ -831,5 +807,29 @@
     "fuente": "wikimedia",
     "pie": "File:Cara Oeste del Urriellu. Cabrales (Asturias). Parque Nacional de los Picos de Europa. ES1200001. ROSUROB.JPG",
     "consulta": "parque asturias Cabrales"
+  },
+  "pilona-presupuesta-7-56-millones-para-2027-sin-nueva-deuda-y-con-la-ma": {
+    "archivo": "pilona-presupuesta-7-56-millones-para-2027-sin-nueva-deuda-y-con-la-ma.jpg",
+    "autor": "StudioNuage",
+    "licencia": "CC BY-SA 4.0",
+    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "atribucion": true,
+    "redimensionada": true,
+    "origen": "https://commons.wikimedia.org/w/index.php?curid=200132545",
+    "fuente": "wikimedia",
+    "pie": "Ayuntamiento de Infiesto, Asturias",
+    "consulta": "casa consistorial asturias Piloña"
+  },
+  "cuarenta-anos-de-gaita-y-cantera-la-banda-villaviciosa-el-gaiteru-reci": {
+    "archivo": "cuarenta-anos-de-gaita-y-cantera-la-banda-villaviciosa-el-gaiteru-reci.jpg",
+    "autor": "Édouard Hue ( User:EdouardHue )",
+    "licencia": "CC BY-SA 3.0",
+    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "atribucion": true,
+    "redimensionada": true,
+    "origen": "https://commons.wikimedia.org/wiki/File:FIL_2012_-_Arriv%C3%A9e_de_la_grande_parade_des_nations_celtes_-_Banda_de_gaitas_Villaviciosa_-_el_gaitero.jpg",
+    "fuente": "Wikimedia Commons",
+    "pie": "FIL 2012 - Arrivée de la grande parade des nations celtes - Banda de gaitas Villaviciosa - el gaitero",
+    "consulta": "gaita banda asturias Villaviciosa"
   }
 }

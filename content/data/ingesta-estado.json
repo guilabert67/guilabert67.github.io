@@ -1006,6 +1006,16 @@
       "motivo": "mismo hecho que /cabrales/de-la-sidra-y-la-gaita-a-la-memoria-minera-nacen-los-premios-del-patri/",
       "fecha": "2026-11-29T18:15:48.878Z",
       "titulo": "Cabrales protagonista en la I edición de los premios al Patrimonio Cultural de Asturias"
+    },
+    "ayto-nava.es/web/ayto-nava/detalle-rss?articleid=20346288": {
+      "motivo": "el material no da para una noticia",
+      "fecha": "2026-12-02T09:10:43.654Z",
+      "titulo": "Programación del mes de diciembre en la Casa de Cultura \"Marta Portal\""
+    },
+    "elfielato.es/comarca-de-la-sidra/villaviciosa/villaviciosa-vuelve-descorchar-navidad-sidra/20261201092149106001.html": {
+      "motivo": "duplicado de /villaviciosa/villaviciosa-enciende-la-navidad-el-4-de-diciembre-y-estrena-la-xi-rut/",
+      "fecha": "2026-12-02T09:13:54.582Z",
+      "titulo": "Villaviciosa vuelve de descorchar la Navidad brindando con sidra"
     }
   },
   "juicios": {
@@ -1204,6 +1214,10 @@
     "rtpa.es/noticias-sociedad/2026-11-29/cabrales-protagonista-en-la-i-edicion-de-los-premios-al-patrimonio-cultural-de-asturias_111795969609.html|de-la-sidra-y-la-gaita-a-la-memoria-minera-nacen-los-premios-del-patri": {
       "r": "mismo",
       "fecha": "2026-11-29T18:15:48.878Z"
+    },
+    "ayto-nava.es/web/ayto-nava/detalle-rss?articleid=20346315|abierto-el-plazo-para-el-vii-premio-de-novela-corta-de-terror-e-histor": {
+      "r": "distinto",
+      "fecha": "2026-12-02T09:10:07.699Z"
     }
   }
 }
