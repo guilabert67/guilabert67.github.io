@@ -1,5 +1,723 @@
 [
   {
+    "id": "la-exposicion-itinerante-bosq-aire-del-centro-niemeyer-desembarca-en-n",
+    "url": "/nava/la-exposicion-itinerante-bosq-aire-del-centro-niemeyer-desembarca-en-n/",
+    "concejo": "Nava",
+    "concejoSlug": "nava",
+    "seccion": "deporte-y-cultura",
+    "titular": "La exposición 'BOSQ_AIRE' del Niemeyer llega a Nava",
+    "entradilla": "Cuatro fotógrafos retratan el territorio asturiano en una muestra itinerante que recala ahora en la capital del concejo.",
+    "cuerpo": [
+      "La exposición 'BOSQ_AIRE', impulsada por el Centro Niemeyer, llega a Nava. La muestra reúne el trabajo de cuatro fotógrafos con miradas distintas sobre el paisaje y el territorio de Asturias.",
+      "El proyecto es itinerante, lo que significa que ya ha pasado por otros lugares antes de hacer escala en Nava."
+    ],
+    "apunte": "Cuatro ojos sobre Asturias, ahora al alcance de la mano.",
+    "enVeinte": [
+      "La exposición fotográfica 'BOSQ_AIRE' del Centro Niemeyer llega a Nava.",
+      "La muestra recoge cuatro visiones fotográficas distintas sobre el territorio asturiano.",
+      "Se trata de una exhibición itinerante que ya ha visitado otros lugares antes de recalar en el concejo."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Los vecinos de Nava pueden acercarse a ver una muestra del Centro Niemeyer sin tener que desplazarse hasta Avilés.",
+    "etiquetas": [
+      "Nava",
+      "Centro Niemeyer",
+      "fotografía",
+      "exposición"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "expo",
+    "lugar": "Nava",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/12/03/2026120311472328008.jpg",
+    "fecha": "2026-12-03T10:50:51.000Z",
+    "fuente": {
+      "nombre": "Nava · feed propio",
+      "url": "https://www.elfielato.es/comarca-de-la-sidra/nava/exposicion-bosq-aire-nava/20261203115051106067.html",
+      "titularOriginal": "La exposición itinerante ‘BOSQ_AIRE’ del Centro Niemeyer desembarca en Nava"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The 'BOSQ_AIRE' exhibition from Niemeyer arrives in Nava",
+        "entradilla": "Four photographers capture the Asturian landscape in a travelling show that now stops in the municipality's capital.",
+        "cuerpo": [
+          "The 'BOSQ_AIRE' exhibition, launched by the Centro Niemeyer, has arrived in Nava. The show brings together the work of four photographers with different perspectives on the landscape and territory of Asturias.",
+          "The project is a travelling exhibition, which means it has already visited other places before making its stop in Nava."
+        ],
+        "apunte": "Four eyes on Asturias, now within reach.",
+        "enVeinte": [
+          "The 'BOSQ_AIRE' photography exhibition from the Centro Niemeyer arrives in Nava.",
+          "The show gathers four different photographic visions of the Asturian landscape.",
+          "It is a travelling exhibition that has already visited other places before stopping in the municipality."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Residents of Nava can see a Centro Niemeyer exhibition without having to travel to Avilés.",
+        "lugar": "Nava",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "L'exposition 'BOSQ_AIRE' du Niemeyer arrive à Nava",
+        "entradilla": "Quatre photographes portraiturent le territoire asturien dans une exposition itinérante qui fait désormais étape dans le chef-lieu de la commune.",
+        "cuerpo": [
+          "L'exposition 'BOSQ_AIRE', portée par le Centro Niemeyer, arrive à Nava. La manifestation réunit le travail de quatre photographes aux regards différents sur le paysage et le territoire des Asturies.",
+          "Le projet est itinérant, ce qui signifie qu'il est déjà passé par d'autres endroits avant de faire escale à Nava."
+        ],
+        "apunte": "Quatre regards sur les Asturies, désormais à portée de main.",
+        "enVeinte": [
+          "L'exposition photographique 'BOSQ_AIRE' du Centro Niemeyer arrive à Nava.",
+          "La manifestation rassemble quatre visions photographiques différentes du territoire asturien.",
+          "Il s'agit d'une exposition itinérante qui a déjà visité d'autres lieux avant de faire escale dans la commune."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Les habitants de Nava peuvent découvrir une exposition du Centro Niemeyer sans avoir à se déplacer jusqu'à Avilés.",
+        "lugar": "Nava",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Die Ausstellung 'BOSQ_AIRE' des Niemeyer kommt nach Nava",
+        "entradilla": "Vier Fotografen porträtieren das asturische Territorium in einer Wanderausstellung, die nun in der Hauptstadt der Gemeinde Halt macht.",
+        "cuerpo": [
+          "Die Ausstellung 'BOSQ_AIRE', die vom Centro Niemeyer ins Leben gerufen wurde, kommt nach Nava. Die Schau vereint die Arbeiten von vier Fotografen mit unterschiedlichen Blicken auf Landschaft und Territorium Asturiens.",
+          "Das Projekt ist eine Wanderausstellung, was bedeutet, dass sie bereits andere Orte besucht hat, bevor sie in Nava Station macht."
+        ],
+        "apunte": "Vier Augen auf Asturien – jetzt zum Greifen nah.",
+        "enVeinte": [
+          "Die Fotoausstellung 'BOSQ_AIRE' des Centro Niemeyer kommt nach Nava.",
+          "Die Schau vereint vier verschiedene fotografische Perspektiven auf das asturische Territorium.",
+          "Es handelt sich um eine Wanderausstellung, die bereits andere Orte besucht hat, bevor sie in der Gemeinde Halt machte."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Die Bewohner von Nava können eine Ausstellung des Centro Niemeyer besuchen, ohne nach Avilés fahren zu müssen.",
+        "lugar": "Nava",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "el-ayuntamiento-de-villaviciosa-abandona-el-foro-de-la-ria-tras-vetar-",
+    "url": "/villaviciosa/el-ayuntamiento-de-villaviciosa-abandona-el-foro-de-la-ria-tras-vetar-/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "Villaviciosa rompe con el Foro de la Ría",
+    "entradilla": "El Ayuntamiento se va de este órgano después de que el Principado dejara fuera a las asociaciones locales.",
+    "cuerpo": [
+      "El Ayuntamiento de Villaviciosa ha decidido abandonar el Foro de la Ría tras el veto del Principado de Asturias a la participación de las asociaciones locales en ese espacio.",
+      "El conflicto se produce en torno a una zona que tiene la condición de Reserva Natural Parcial, lo que añade peso institucional a la disputa sobre quién tiene voz en su gestión."
+    ],
+    "apunte": "Cuando te echan a los vecinos de la mesa, la mesa sobra.",
+    "enVeinte": [
+      "El Ayuntamiento de Villaviciosa ha abandonado el Foro de la Ría en protesta por la exclusión de las asociaciones locales.",
+      "El Principado vetó la presencia de esas asociaciones en el órgano que gestiona el espacio.",
+      "La zona en disputa es una Reserva Natural Parcial, lo que convierte el conflicto en algo más que un roce burocrático."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "Reserva Natural Parcial",
+      "como": "tal cual, sin variante local",
+      "definicion": "Figura de protección del derecho asturiano que ampara espacios naturales concretos dentro de un territorio más amplio. En este caso se aplica a la Ría de Villaviciosa, uno de los estuarios mejor conservados del Cantábrico."
+    },
+    "porQue": "Si el Ayuntamiento está fuera del Foro de la Ría, Villaviciosa pierde representación en las decisiones sobre uno de los espacios naturales más importantes del concejo.",
+    "etiquetas": [
+      "Villaviciosa",
+      "Foro de la Ría",
+      "Principado",
+      "medio ambiente"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/12/03/2026120310014515493.jpg",
+    "fecha": "2026-12-03T09:01:57.000Z",
+    "fuente": {
+      "nombre": "Villaviciosa · feed propio",
+      "url": "https://www.elfielato.es/comarca-de-la-sidra/villaviciosa/ayuntamiento-villaviciosa-abandona-foro-ria/20261203100157106057.html",
+      "titularOriginal": "El Ayuntamiento de Villaviciosa abandona el Foro de la Ría tras vetar el Principado a las asociaciones locales"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa breaks with the Foro de la Ría",
+        "entradilla": "The council has left this body after the Principality excluded local associations.",
+        "cuerpo": [
+          "Villaviciosa council has decided to leave the Foro de la Ría following the Principality of Asturias's veto on the participation of local associations in that body.",
+          "The conflict centres on an area with the status of Reserva Natural Parcial, which adds institutional weight to the dispute over who has a say in its management."
+        ],
+        "apunte": "When the neighbours are thrown out of the table, the table is pointless.",
+        "enVeinte": [
+          "Villaviciosa council has left the Foro de la Ría in protest at the exclusion of local associations.",
+          "The Principality vetoed the presence of those associations in the body that manages the area.",
+          "The disputed zone is a Reserva Natural Parcial, which makes the conflict something more than a bureaucratic disagreement."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Reserva Natural Parcial",
+          "como": "as written, no local variant",
+          "definicion": "A category of protection under Asturian law that covers specific natural spaces within a broader territory. In this case it applies to the Ría de Villaviciosa, one of the best-preserved estuaries on the Cantabrian coast."
+        },
+        "porQue": "With the council outside the Foro de la Ría, Villaviciosa loses representation in decisions about one of the most important natural spaces in the municipality.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa rompt avec le Foro de la Ría",
+        "entradilla": "La mairie a quitté cet organe après que la Principauté en a exclu les associations locales.",
+        "cuerpo": [
+          "La mairie de Villaviciosa a décidé de quitter le Foro de la Ría à la suite du veto opposé par la Principauté des Asturies à la participation des associations locales à cet organe.",
+          "Le conflit porte sur une zone qui a le statut de Reserva Natural Parcial, ce qui donne un poids institutionnel supplémentaire au différend sur la question de savoir qui a voix au chapitre dans sa gestion."
+        ],
+        "apunte": "Quand on chasse les habitants de la table, la table ne sert plus à rien.",
+        "enVeinte": [
+          "La mairie de Villaviciosa a quitté le Foro de la Ría pour protester contre l'exclusion des associations locales.",
+          "La Principauté a opposé son veto à la présence de ces associations dans l'organe qui gère cet espace.",
+          "La zone en litige est une Reserva Natural Parcial, ce qui fait de ce conflit bien plus qu'un simple désaccord bureaucratique."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Reserva Natural Parcial",
+          "como": "tel quel, sans variante locale",
+          "definicion": "Catégorie de protection du droit asturien qui couvre des espaces naturels précis au sein d'un territoire plus vaste. Elle s'applique ici à la Ría de Villaviciosa, l'un des estuaires les mieux préservés de la côte cantabrique."
+        },
+        "porQue": "Si la mairie est exclue du Foro de la Ría, Villaviciosa perd sa représentation dans les décisions concernant l'un des espaces naturels les plus importants de la commune.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa verlässt das Foro de la Ría",
+        "entradilla": "Das Rathaus hat dieses Gremium verlassen, nachdem das Fürstentum die lokalen Vereine ausgeschlossen hatte.",
+        "cuerpo": [
+          "Das Rathaus von Villaviciosa hat beschlossen, das Foro de la Ría zu verlassen, nachdem das Fürstentum Asturien der Teilnahme lokaler Vereine an diesem Gremium ein Veto erteilt hatte.",
+          "Der Konflikt dreht sich um ein Gebiet mit dem Status einer Reserva Natural Parcial, was dem Streit darüber, wer bei der Verwaltung des Gebiets mitentscheiden darf, zusätzliches institutionelles Gewicht verleiht."
+        ],
+        "apunte": "Wenn man die Anwohner vom Tisch vertreibt, braucht man keinen Tisch mehr.",
+        "enVeinte": [
+          "Das Rathaus von Villaviciosa hat das Foro de la Ría aus Protest gegen den Ausschluss lokaler Vereine verlassen.",
+          "Das Fürstentum hatte die Anwesenheit dieser Vereine in dem Gremium, das das Gebiet verwaltet, per Veto abgelehnt.",
+          "Das umstrittene Gebiet ist eine Reserva Natural Parcial, was den Konflikt zu mehr als einem bürokratischen Reibungspunkt macht."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Reserva Natural Parcial",
+          "como": "wie geschrieben, ohne lokale Variante",
+          "definicion": "Eine Schutzkategorie des asturischen Rechts, die bestimmte Naturräume innerhalb eines größeren Gebiets unter Schutz stellt. Im vorliegenden Fall gilt sie für die Ría de Villaviciosa, eine der am besten erhaltenen Flussmündungen der kantabrischen Küste."
+        },
+        "porQue": "Wenn das Rathaus außerhalb des Foro de la Ría steht, verliert Villaviciosa seine Vertretung bei Entscheidungen über einen der bedeutendsten Naturräume der Gemeinde.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "villaviciosa-enciende-la-navidad-con-mas-de-35-citas-belenes-magia-sid",
+    "url": "/villaviciosa/villaviciosa-enciende-la-navidad-con-mas-de-35-citas-belenes-magia-sid/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "Villaviciosa programa más de 35 actos navideños",
+    "entradilla": "El encendido de luces de este viernes abre una agenda que llega hasta la Cabalgata del 5 de enero.",
+    "cuerpo": [
+      "Villaviciosa arranca la Navidad con un programa que supera las 35 citas: música, magia, belenes, sidra y deporte llenarán la Villa durante todo el mes.",
+      "El calendario va del encendido de este viernes hasta la Cabalgata de Reyes, con la plaza como escenario habitual y propuestas para todos los públicos."
+    ],
+    "apunte": "Treinta y cinco citas: que nadie diga luego que no había planes.",
+    "enVeinte": [
+      "Villaviciosa pone en marcha su programación navideña con más de 35 actos.",
+      "El encendido de luces de este viernes da el pistoletazo de salida.",
+      "La agenda se cierra el 5 de enero con la Cabalgata de Reyes."
+    ],
+    "cifra": {
+      "numero": "35",
+      "unidad": "actos",
+      "glosa": "El programa navideño de Villaviciosa reúne más de 35 citas entre el encendido de luces de diciembre y la Cabalgata del 5 de enero. Música, magia, deporte y sidra se reparten por ese calendario."
+    },
+    "palabra": null,
+    "porQue": "Un mes con agenda llena significa que los vecinos tienen dónde ir y los comercios de la Villa cuentan con gente en la calle hasta el final de las fiestas.",
+    "etiquetas": [
+      "Villaviciosa",
+      "Navidad",
+      "agenda",
+      "cabalgata"
+    ],
+    "fechaEvento": "2025-12-05",
+    "tipoEvento": "fiesta",
+    "lugar": "Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/12/03/2026120308423139936.jpg",
+    "fecha": "2026-12-03T07:43:05.000Z",
+    "fuente": {
+      "nombre": "Villaviciosa · feed propio",
+      "url": "https://www.elfielato.es/comarca-de-la-sidra/villaviciosa/villaviciosa-enciende-navidad-mas-35-citas-belenes-magia-sidra-principe-muy-esperado/20261203084305106054.html",
+      "titularOriginal": "Villaviciosa enciende la Navidad con más de 35 citas: belenes, magia, sidra y un príncipe muy esperado"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa programmes more than 35 Christmas events",
+        "entradilla": "This Friday's light switch-on opens a programme that runs through to the Cabalgata on 5 January.",
+        "cuerpo": [
+          "Villaviciosa kicks off Christmas with a programme of more than 35 events: music, magic, nativity scenes, cider and sport will fill the Villa throughout the month.",
+          "The calendar runs from this Friday's switch-on to the Cabalgata de Reyes, with the main square as the usual venue and something for every audience."
+        ],
+        "apunte": "Thirty-five events — so nobody can say there was nothing to do.",
+        "enVeinte": [
+          "Villaviciosa launches its Christmas programme with more than 35 events.",
+          "This Friday's light switch-on fires the starting gun.",
+          "The programme closes on 5 January with the Cabalgata de Reyes."
+        ],
+        "cifra": {
+          "numero": "35",
+          "unidad": "events",
+          "glosa": "Villaviciosa's Christmas programme brings together more than 35 events between the December light switch-on and the Cabalgata on 5 January. Music, magic, sport and cider are spread across that calendar."
+        },
+        "palabra": null,
+        "porQue": "A month with a full programme means residents have somewhere to go and the Villa's shops can count on people in the streets right through to the end of the festivities.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa programme plus de 35 événements de Noël",
+        "entradilla": "L'illumination de ce vendredi ouvre un agenda qui court jusqu'à la Cabalgata du 5 janvier.",
+        "cuerpo": [
+          "Villaviciosa lance Noël avec un programme de plus de 35 rendez-vous : musique, magie, crèches, cidre et sport animeront la Villa tout au long du mois.",
+          "Le calendrier va de l'illumination de ce vendredi à la Cabalgata de Reyes, avec la place comme scène habituelle et des propositions pour tous les publics."
+        ],
+        "apunte": "Trente-cinq rendez-vous — que personne ne dise ensuite qu'il n'y avait rien à faire.",
+        "enVeinte": [
+          "Villaviciosa lance sa programmation de Noël avec plus de 35 événements.",
+          "L'illumination de ce vendredi donne le coup d'envoi.",
+          "L'agenda se clôture le 5 janvier avec la Cabalgata de Reyes."
+        ],
+        "cifra": {
+          "numero": "35",
+          "unidad": "événements",
+          "glosa": "Le programme de Noël de Villaviciosa réunit plus de 35 rendez-vous entre l'illumination de décembre et la Cabalgata du 5 janvier. Musique, magie, sport et cidre se répartissent tout au long de ce calendrier."
+        },
+        "palabra": null,
+        "porQue": "Un mois avec un agenda bien rempli, c'est l'assurance que les habitants ont où aller et que les commerces de la Villa comptent sur du monde dans les rues jusqu'à la fin des fêtes.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa plant mehr als 35 Weihnachtsveranstaltungen",
+        "entradilla": "Die Lichtereinschaltung diesen Freitag eröffnet ein Programm, das bis zur Cabalgata am 5. Januar reicht.",
+        "cuerpo": [
+          "Villaviciosa startet in die Weihnachtszeit mit einem Programm von mehr als 35 Terminen: Musik, Zauberei, Krippenausstellungen, Cidre und Sport werden die Villa den ganzen Monat über beleben.",
+          "Der Kalender reicht von der Lichtereinschaltung diesen Freitag bis zur Cabalgata de Reyes, mit dem Hauptplatz als gewohntem Veranstaltungsort und Angeboten für alle."
+        ],
+        "apunte": "Fünfunddreißig Termine — damit niemand hinterher sagen kann, es habe nichts gegeben.",
+        "enVeinte": [
+          "Villaviciosa startet sein Weihnachtsprogramm mit mehr als 35 Veranstaltungen.",
+          "Die Lichtereinschaltung diesen Freitag gibt den Startschuss.",
+          "Das Programm endet am 5. Januar mit der Cabalgata de Reyes."
+        ],
+        "cifra": {
+          "numero": "35",
+          "unidad": "Veranstaltungen",
+          "glosa": "Das Weihnachtsprogramm von Villaviciosa umfasst mehr als 35 Termine zwischen der Lichtereinschaltung im Dezember und der Cabalgata am 5. Januar. Musik, Zauberei, Sport und Cidre verteilen sich über diesen Kalender."
+        },
+        "palabra": null,
+        "porQue": "Ein Monat mit vollem Programm bedeutet, dass die Bewohner etwas unternehmen können und die Geschäfte der Villa bis zum Ende der Festtage auf Kundschaft in den Straßen zählen dürfen.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "la-elevada-contaminacion-de-la-ria-de-villaviciosa-impide-reabrir-al-m",
+    "url": "/villaviciosa/la-elevada-contaminacion-de-la-ria-de-villaviciosa-impide-reabrir-al-m/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "La ría de Villaviciosa sigue cerrada al marisqueo",
+    "entradilla": "El Principado admite que los niveles de bacterias en los moluscos siguen siendo demasiado altos para levantar el veto.",
+    "cuerpo": [
+      "La ría de Villaviciosa no puede reabrirse al marisqueo por la elevada contaminación bacteriana que registran sus aguas. El Principado lo reconoce con datos: en julio de este año se detectaron 16.000 bacterias E. coli por cada cien gramos de carne de molusco.",
+      "Esa cifra explica por qué la extracción sigue prohibida y da idea de la magnitud del problema que arrastra la ría."
+    ],
+    "apunte": "16.000 bacterias por cada cien gramos: hay números que no necesitan comentario.",
+    "enVeinte": [
+      "La ría de Villaviciosa sigue cerrada al marisqueo por contaminación bacteriana.",
+      "El Principado admite que en julio se midieron 16.000 bacterias E. coli por cada cien gramos de carne de molusco.",
+      "Mientras esos niveles no bajen, no hay posibilidad de reabrir la ría a la extracción."
+    ],
+    "cifra": {
+      "numero": "16.000",
+      "unidad": "bacterias E. coli por 100 g de carne de molusco",
+      "glosa": "Es la concentración registrada en la ría en julio de 2025, según el Principado. La normativa sanitaria fija límites muy por debajo de ese umbral para permitir el marisqueo, de ahí que la zona siga vedada."
+    },
+    "palabra": null,
+    "porQue": "Mientras la ría no recupere la calidad del agua, quienes viven del marisqueo en Villaviciosa no pueden faenar ni vender lo que crían en ella.",
+    "etiquetas": [
+      "ría de Villaviciosa",
+      "marisqueo",
+      "contaminación",
+      "E. coli"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/02/Imagen%20ria-villavicisa-reunion-grupo-Rje0LTIRZ9rZNdCNqFIANnN-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-02T18:27:15.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/elevada-contaminacion-ria-villaviciosa-impide-reabrir-marisqueo-20261202192714-nt.html",
+      "titularOriginal": "La «elevada» contaminación de la ría de Villaviciosa impide reabrir al marisqueo"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The Villaviciosa estuary remains closed to shellfish harvesting",
+        "entradilla": "The Principality admits that bacteria levels in molluscs are still too high to lift the ban.",
+        "cuerpo": [
+          "The Villaviciosa estuary cannot be reopened to shellfish harvesting due to the high bacterial contamination recorded in its waters. The Principality acknowledges this with figures: in July of this year, 16,000 E. coli bacteria were detected per hundred grams of mollusc flesh.",
+          "That figure explains why extraction remains prohibited and gives a sense of the scale of the problem the estuary is facing."
+        ],
+        "apunte": "16,000 bacteria per hundred grams: some numbers speak for themselves.",
+        "enVeinte": [
+          "The Villaviciosa estuary remains closed to shellfish harvesting due to bacterial contamination.",
+          "The Principality admits that in July, 16,000 E. coli bacteria per hundred grams of mollusc flesh were recorded.",
+          "Until those levels drop, there is no possibility of reopening the estuary to extraction."
+        ],
+        "cifra": {
+          "numero": "16,000",
+          "unidad": "E. coli bacteria per 100 g of mollusc flesh",
+          "glosa": "This is the concentration recorded in the estuary in July 2025, according to the Principality. Health regulations set limits well below that threshold before shellfish harvesting can be permitted, which is why the area remains closed."
+        },
+        "palabra": null,
+        "porQue": "Until the estuary recovers its water quality, those who make a living from shellfish harvesting in Villaviciosa can neither work nor sell what they raise there.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La ría de Villaviciosa reste fermée à la pêche aux coquillages",
+        "entradilla": "La Principauté reconnaît que les niveaux de bactéries dans les mollusques sont encore trop élevés pour lever l'interdiction.",
+        "cuerpo": [
+          "La ría de Villaviciosa ne peut pas être rouverte à la pêche aux coquillages en raison de la forte contamination bactérienne enregistrée dans ses eaux. La Principauté le reconnaît chiffres à l'appui : en juillet de cette année, on a détecté 16 000 bactéries E. coli pour cent grammes de chair de mollusque.",
+          "Ce chiffre explique pourquoi l'extraction reste interdite et donne une idée de l'ampleur du problème que connaît la ría."
+        ],
+        "apunte": "16 000 bactéries pour cent grammes : certains chiffres se passent de commentaire.",
+        "enVeinte": [
+          "La ría de Villaviciosa reste fermée à la pêche aux coquillages en raison d'une contamination bactérienne.",
+          "La Principauté reconnaît qu'en juillet, on a mesuré 16 000 bactéries E. coli pour cent grammes de chair de mollusque.",
+          "Tant que ces niveaux ne baissent pas, il n'est pas possible de rouvrir la ría à l'extraction."
+        ],
+        "cifra": {
+          "numero": "16 000",
+          "unidad": "bactéries E. coli pour 100 g de chair de mollusque",
+          "glosa": "C'est la concentration enregistrée dans la ría en juillet 2025, selon la Principauté. La réglementation sanitaire fixe des seuils bien en deçà de ce niveau pour autoriser la pêche aux coquillages, ce qui explique que la zone reste interdite."
+        },
+        "palabra": null,
+        "porQue": "Tant que la ría ne retrouve pas une bonne qualité d'eau, ceux qui vivent de la pêche aux coquillages à Villaviciosa ne peuvent ni travailler ni vendre ce qu'ils y élèvent.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Die Ría de Villaviciosa bleibt für den Muschelabbau gesperrt",
+        "entradilla": "Das Fürstentum räumt ein, dass die Bakterienwerte in den Muscheln nach wie vor zu hoch sind, um das Verbot aufzuheben.",
+        "cuerpo": [
+          "Die Ría de Villaviciosa kann wegen der hohen bakteriellen Belastung ihres Wassers nicht für den Muschelabbau wiedereröffnet werden. Das Fürstentum bestätigt dies mit Zahlen: Im Juli dieses Jahres wurden 16.000 E.-coli-Bakterien pro hundert Gramm Muschelfleisch nachgewiesen.",
+          "Diese Zahl erklärt, warum die Entnahme weiterhin verboten ist, und verdeutlicht das Ausmaß des Problems, mit dem die Ría zu kämpfen hat."
+        ],
+        "apunte": "16.000 Bakterien pro hundert Gramm – manche Zahlen brauchen keinen Kommentar.",
+        "enVeinte": [
+          "Die Ría de Villaviciosa bleibt wegen bakterieller Verunreinigung für den Muschelabbau gesperrt.",
+          "Das Fürstentum räumt ein, dass im Juli 16.000 E.-coli-Bakterien pro hundert Gramm Muschelfleisch gemessen wurden.",
+          "Solange diese Werte nicht sinken, ist eine Wiedereröffnung der Ría für den Abbau ausgeschlossen."
+        ],
+        "cifra": {
+          "numero": "16.000",
+          "unidad": "E.-coli-Bakterien pro 100 g Muschelfleisch",
+          "glosa": "Dies ist die im Juli 2025 in der Ría gemessene Konzentration laut dem Fürstentum. Die gesundheitlichen Vorschriften legen Grenzwerte fest, die weit unter diesem Schwellenwert liegen, bevor der Muschelabbau erlaubt werden kann – daher bleibt das Gebiet gesperrt."
+        },
+        "palabra": null,
+        "porQue": "Solange die Ría ihre Wasserqualität nicht wiederherstellt, können diejenigen, die in Villaviciosa vom Muschelabbau leben, weder arbeiten noch das verkaufen, was sie dort aufziehen.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "16 000 bacterias e coli por cada cien",
+      "000 bacterias e coli por cada cien gramos",
+      "bacterias e coli por cada cien gramos de",
+      "e coli por cada cien gramos de carne",
+      "coli por cada cien gramos de carne de",
+      "por cada cien gramos de carne de molusco"
+    ]
+  },
+  {
+    "id": "ctic-acerca-la-inteligencia-artificial-al-medio-rural-asturiano-con-nu",
+    "url": "/cabranes/ctic-acerca-la-inteligencia-artificial-al-medio-rural-asturiano-con-nu/",
+    "concejo": "Cabranes",
+    "concejoSlug": "cabranes",
+    "seccion": "agenda",
+    "titular": "IA para el rural: jornadas en Cabranes el 17",
+    "entradilla": "El proyecto europeo RURALITIES lleva la inteligencia artificial a concejos como el nuestro.",
+    "cuerpo": [
+      "CTIC Centro Tecnológico organiza dos jornadas sobre inteligencia artificial en el marco del proyecto europeo RURALITIES: la primera en Llanes el 16 de diciembre y la segunda en Cabranes el día 17.",
+      "El objetivo es acercar estas herramientas a la gente del medio rural asturiano, que suele quedar al margen de este tipo de formación."
+    ],
+    "apunte": "El rural asturiano no va a llegar tarde a esto si CTIC puede evitarlo.",
+    "enVeinte": [
+      "CTIC Centro Tecnológico imparte una jornada sobre inteligencia artificial en Cabranes el 17 de diciembre.",
+      "La actividad se enmarca en el proyecto europeo RURALITIES, pensado para llevar tecnología al medio rural.",
+      "El día anterior hay otra jornada similar en Llanes."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "RURALITIES",
+      "como": "ru-ra-li-ties",
+      "definicion": "Nombre del proyecto europeo que financia estas jornadas. Su foco es reducir la brecha digital entre el rural y las ciudades, llevando formación tecnológica a concejos pequeños como Cabranes."
+    },
+    "porQue": "Vecinos de Cabranes tendrán la oportunidad, sin salir del concejo, de conocer de primera mano qué es la inteligencia artificial y cómo puede afectar a su día a día.",
+    "etiquetas": [
+      "inteligencia artificial",
+      "formación",
+      "Cabranes",
+      "RURALITIES"
+    ],
+    "fechaEvento": "2026-12-17",
+    "tipoEvento": "taller",
+    "lugar": "Cabranes",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/ctic-acerca-la-inteligencia-artificial-al-medio-ru-77cd25d6.jpg",
+    "fecha": "2026-12-02T17:29:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/oriente-de-asturias/ctic-acerca-la-inteligencia-artificial-al-medio-rural-asturiano-con-nuevas-jornadas-formativas-11277412.html",
+      "titularOriginal": "CTIC acerca la inteligencia artificial al medio rural asturiano con nuevas jornadas formativas"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "AI for rural areas: workshops in Cabranes on the 17th",
+        "entradilla": "The European project RURALITIES brings artificial intelligence to municipalities like ours.",
+        "cuerpo": [
+          "CTIC Centro Tecnológico is organising two workshops on artificial intelligence as part of the European project RURALITIES: the first in Llanes on 16 December and the second in Cabranes on the 17th.",
+          "The aim is to bring these tools closer to people in rural Asturias, who are often left out of this kind of training."
+        ],
+        "apunte": "Rural Asturias will not be left behind on this — not if CTIC has anything to say about it.",
+        "enVeinte": [
+          "CTIC Centro Tecnológico is running a workshop on artificial intelligence in Cabranes on 17 December.",
+          "The event is part of the European project RURALITIES, designed to bring technology to rural areas.",
+          "A similar workshop takes place the day before in Llanes."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "RURALITIES",
+          "como": "ru-ra-li-ties",
+          "definicion": "Name of the European project funding these workshops. Its focus is on closing the digital divide between rural areas and cities by bringing technology training to small municipalities like Cabranes."
+        },
+        "porQue": "Residents of Cabranes will have the chance, without leaving the municipality, to find out first-hand what artificial intelligence is and how it could affect their daily lives.",
+        "lugar": "Cabranes",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "L'IA pour les zones rurales : ateliers à Cabranes le 17",
+        "entradilla": "Le projet européen RURALITIES apporte l'intelligence artificielle à des communes comme la nôtre.",
+        "cuerpo": [
+          "CTIC Centro Tecnológico organise deux ateliers sur l'intelligence artificielle dans le cadre du projet européen RURALITIES : le premier à Llanes le 16 décembre et le second à Cabranes le 17.",
+          "L'objectif est de rapprocher ces outils des habitants du monde rural asturien, souvent laissés à l'écart de ce type de formation."
+        ],
+        "apunte": "Le monde rural asturien n'arrivera pas en retard sur ce sujet, pas si CTIC peut l'éviter.",
+        "enVeinte": [
+          "CTIC Centro Tecnológico anime un atelier sur l'intelligence artificielle à Cabranes le 17 décembre.",
+          "L'activité s'inscrit dans le projet européen RURALITIES, conçu pour apporter la technologie au monde rural.",
+          "La veille, un atelier similaire se tient à Llanes."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "RURALITIES",
+          "como": "ru-ra-li-ties",
+          "definicion": "Nom du projet européen qui finance ces ateliers. Son objectif est de réduire la fracture numérique entre les zones rurales et les villes, en apportant une formation technologique à de petites communes comme Cabranes."
+        },
+        "porQue": "Les habitants de Cabranes auront l'occasion, sans quitter leur commune, de découvrir de première main ce qu'est l'intelligence artificielle et comment elle pourrait influencer leur quotidien.",
+        "lugar": "Cabranes",
+        "precio": ""
+      },
+      "de": {
+        "titular": "KI für den ländlichen Raum: Veranstaltungen in Cabranes am 17.",
+        "entradilla": "Das europäische Projekt RURALITIES bringt künstliche Intelligenz in Gemeinden wie unsere.",
+        "cuerpo": [
+          "CTIC Centro Tecnológico veranstaltet im Rahmen des europäischen Projekts RURALITIES zwei Workshops über künstliche Intelligenz: den ersten in Llanes am 16. Dezember und den zweiten in Cabranes am 17.",
+          "Ziel ist es, diese Werkzeuge den Menschen im ländlichen Asturien näherzubringen, die von solchen Weiterbildungsangeboten häufig ausgeschlossen sind."
+        ],
+        "apunte": "Der ländliche Raum Asturiens wird bei diesem Thema nicht zu spät kommen — zumindest nicht, wenn CTIC es verhindern kann.",
+        "enVeinte": [
+          "CTIC Centro Tecnológico hält am 17. Dezember einen Workshop über künstliche Intelligenz in Cabranes ab.",
+          "Die Veranstaltung ist Teil des europäischen Projekts RURALITIES, das Technologie in den ländlichen Raum bringen soll.",
+          "Am Tag zuvor findet ein ähnlicher Workshop in Llanes statt."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "RURALITIES",
+          "como": "ru-ra-li-ties",
+          "definicion": "Name des europäischen Projekts, das diese Workshops finanziert. Sein Schwerpunkt liegt darauf, die digitale Kluft zwischen dem ländlichen Raum und den Städten zu verringern, indem technologische Weiterbildung in kleine Gemeinden wie Cabranes gebracht wird."
+        },
+        "porQue": "Die Bewohnerinnen und Bewohner von Cabranes haben die Möglichkeit, ohne ihre Gemeinde zu verlassen, aus erster Hand zu erfahren, was künstliche Intelligenz ist und wie sie ihren Alltag beeinflussen könnte.",
+        "lugar": "Cabranes",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "sidrastur-guarda-la-memoria-de-las-botellas",
+    "url": "/nava/sidrastur-guarda-la-memoria-de-las-botellas/",
+    "concejo": "Nava",
+    "concejoSlug": "nava",
+    "seccion": "deporte-y-cultura",
+    "titular": "Sidrastur colecciona etiquetas y cuida el diseño sidreru",
+    "entradilla": "El colectivo, con sede en Xixón, tiene treinta socios y lleva desde 2009 rescatando lo que suele acabar en el contenedor.",
+    "cuerpo": [
+      "Sidrastur nació en 2009 con diecisiete personas que decidieron tomarse en serio un material que nadie guardaba: las etiquetas de los llagares, los corchos, los pequeños objetos que acompañan a cada botella de sidra. Hoy son treinta socios y operan desde La Calzada, en Xixón.",
+      "El sistema es sencillo: cuando alguien consigue un diseño nuevo, lo comparte con el resto. Los socios mantienen trato directo con los llagares para no perderse ninguna novedad. Con ese fondo organizan exposiciones y charlas donde las etiquetas se miran como piezas de diseño, no como envoltorios.",
+      "En los festivales de Nava, Xixón y Villaviciosa, Sidrastur entrega el premio a la Etiqueta Más Guapina. Su presidente, Raúl Moro, anima a quien quiera sumarse a ponerse en contacto con el colectivo."
+    ],
+    "apunte": "Alguien tenía que guardar los corchos. Por suerte, hay treinta.",
+    "enVeinte": [
+      "Sidrastur es un colectivo de treinta personas que lleva desde 2009 coleccionando etiquetas, corchos y otros materiales de los llagares asturianos.",
+      "Los socios se reparten los diseños nuevos entre sí, organizan exposiciones y entregan el premio a la Etiqueta Más Guapina en los festivales de Nava, Xixón y Villaviciosa.",
+      "Su presidente, Raúl Moro, invita a quien quiera a incorporarse al colectivo."
+    ],
+    "cifra": {
+      "numero": "30",
+      "unidad": "socios",
+      "glosa": "Sidrastur arrancó con diecisiete coleccionistas en 2009 y hoy reúne a treinta. Cada socio actúa como nodo: consigue etiquetas nuevas y las distribuye al resto, de modo que el archivo colectivo crece más rápido que el de cualquiera por su cuenta."
+    },
+    "palabra": {
+      "termino": "llagar",
+      "como": "llagar (la elle suena como en castellano; el acento, en la primera sílaba)",
+      "definicion": "Lugar donde se elabora la sidra: se recibe la manzana, se muele, se prensa y fermenta el mosto hasta convertirse en sidra natural. En Asturias hay llagares artesanos y también grandes instalaciones industriales, y cada uno diseña su propia etiqueta."
+    },
+    "porQue": "Nava acoge uno de los festivales donde Sidrastur entrega su premio, así que el diseño de los llagares del concejo tiene aquí escaparate propio cada año.",
+    "etiquetas": [
+      "sidra",
+      "Nava",
+      "cultura sidreru",
+      "coleccionismo"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-02T11:00:13.000Z",
+    "fuente": {
+      "nombre": "La Sidra",
+      "url": "https://www.lasidra.net/es/sidrastur-guarda-la-memoria-de-las-botellas/",
+      "titularOriginal": "Sidrastur guarda la memoria de las botellas"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Sidrastur collects labels and looks after cider design",
+        "entradilla": "The collective, based in Xixón, has thirty members and has been rescuing what usually ends up in the bin since 2009.",
+        "cuerpo": [
+          "Sidrastur was born in 2009 with seventeen people who decided to take seriously a kind of material nobody kept: labels from the llagares (cider-making premises), corks, the small objects that come with every cider bottle. Today they have thirty members and operate from La Calzada, in Xixón.",
+          "The system is simple: when someone gets hold of a new design, they share it with the rest. Members stay in direct contact with the llagares so as not to miss any new release. With that collection they organise exhibitions and talks where the labels are treated as design pieces, not as packaging.",
+          "At the festivals in Nava, Xixón and Villaviciosa, Sidrastur presents the prize for the Etiqueta Más Guapina. Its president, Raúl Moro, encourages anyone who wants to join to get in touch with the collective."
+        ],
+        "apunte": "Someone had to keep the corks. Luckily, thirty people did.",
+        "enVeinte": [
+          "Sidrastur is a collective of thirty people that has been collecting labels, corks and other materials from Asturian llagares since 2009.",
+          "Members share new designs among themselves, organise exhibitions and present the prize for the Etiqueta Más Guapina at the festivals in Nava, Xixón and Villaviciosa.",
+          "Its president, Raúl Moro, invites anyone who wishes to join the collective."
+        ],
+        "cifra": {
+          "numero": "30",
+          "unidad": "members",
+          "glosa": "Sidrastur started with seventeen collectors in 2009 and now brings together thirty. Each member acts as a node: they obtain new labels and distribute them to the rest, so the collective archive grows faster than any individual's could on their own."
+        },
+        "palabra": {
+          "termino": "llagar",
+          "como": "llagar (the ll is pronounced as in Spanish; the stress falls on the first syllable)",
+          "definicion": "A place where cider is made: apples are received, milled, pressed and the juice ferments until it becomes natural cider. In Asturias there are artisan llagares as well as large industrial facilities, and each one designs its own label."
+        },
+        "porQue": "Nava hosts one of the festivals where Sidrastur presents its prize, so the label design of the municipality's llagares has its own showcase here every year.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Sidrastur collectionne les étiquettes et prend soin du design sidrero",
+        "entradilla": "Le collectif, dont le siège est à Xixón, compte trente membres et sauve depuis 2009 ce qui finit généralement à la poubelle.",
+        "cuerpo": [
+          "Sidrastur est né en 2009 avec dix-sept personnes qui ont décidé de prendre au sérieux un type de matériau que personne ne conservait : les étiquettes des llagares (pressoirs à cidre), les bouchons, les petits objets qui accompagnent chaque bouteille de cidre. Aujourd'hui, ils sont trente membres et opèrent depuis La Calzada, à Xixón.",
+          "Le fonctionnement est simple : lorsqu'un membre obtient un nouveau design, il le partage avec les autres. Les membres entretiennent un contact direct avec les llagares pour ne manquer aucune nouveauté. Avec ce fonds, ils organisent des expositions et des conférences où les étiquettes sont regardées comme des pièces de design, non comme de simples emballages.",
+          "Lors des festivals de Nava, Xixón et Villaviciosa, Sidrastur remet le prix de la Etiqueta Más Guapina. Son président, Raúl Moro, encourage quiconque souhaite rejoindre le collectif à se manifester."
+        ],
+        "apunte": "Il fallait bien que quelqu'un garde les bouchons. Heureusement, ils sont trente.",
+        "enVeinte": [
+          "Sidrastur est un collectif de trente personnes qui collectionne depuis 2009 étiquettes, bouchons et autres matériaux des llagares asturiens.",
+          "Les membres se partagent les nouveaux designs, organisent des expositions et remettent le prix de la Etiqueta Más Guapina lors des festivals de Nava, Xixón et Villaviciosa.",
+          "Son président, Raúl Moro, invite toute personne intéressée à rejoindre le collectif."
+        ],
+        "cifra": {
+          "numero": "30",
+          "unidad": "membres",
+          "glosa": "Sidrastur a démarré avec dix-sept collectionneurs en 2009 et réunit aujourd'hui trente membres. Chacun fonctionne comme un nœud : il obtient de nouvelles étiquettes et les distribue aux autres, si bien que les archives collectives grossissent plus vite que celles de n'importe quel membre pris isolément."
+        },
+        "palabra": {
+          "termino": "llagar",
+          "como": "llagar (le ll se prononce comme en espagnol ; l'accent tombe sur la première syllabe)",
+          "definicion": "Lieu où l'on fabrique le cidre : les pommes y sont réceptionnées, broyées, pressées, et le moût fermente jusqu'à devenir du cidre naturel. En Asturias, il existe des llagares artisanaux ainsi que de grandes installations industrielles, et chacun conçoit sa propre étiquette."
+        },
+        "porQue": "Nava accueille l'un des festivals où Sidrastur remet son prix, si bien que le design des étiquettes des llagares de la commune y bénéficie chaque année d'une vitrine.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Sidrastur sammelt Etiketten und pflegt das Sidra-Design",
+        "entradilla": "Das Kollektiv mit Sitz in Xixón hat dreißig Mitglieder und rettet seit 2009, was sonst im Container landet.",
+        "cuerpo": [
+          "Sidrastur entstand 2009 mit siebzehn Personen, die beschlossen, ein Material ernst zu nehmen, das niemand aufbewahrte: die Etiketten der llagares (Apfelwein-Keltereien), Korken und die kleinen Gegenstände, die zu jeder Sidra-Flasche gehören. Heute zählt das Kollektiv dreißig Mitglieder und arbeitet von La Calzada in Xixón aus.",
+          "Das Prinzip ist einfach: Wer ein neues Design auftreibt, teilt es mit den anderen. Die Mitglieder pflegen direkten Kontakt zu den llagares, um keine Neuheit zu verpassen. Mit diesem Fundus organisieren sie Ausstellungen und Vorträge, bei denen die Etiketten als Designobjekte betrachtet werden – nicht als bloße Verpackung.",
+          "Bei den Festivals in Nava, Xixón und Villaviciosa verleiht Sidrastur den Preis für die Etiqueta Más Guapina. Präsident Raúl Moro ermutigt alle Interessierten, mit dem Kollektiv in Kontakt zu treten."
+        ],
+        "apunte": "Irgendjemand musste die Korken aufheben. Zum Glück sind es dreißig.",
+        "enVeinte": [
+          "Sidrastur ist ein Kollektiv aus dreißig Personen, das seit 2009 Etiketten, Korken und andere Materialien aus asturischen llagares sammelt.",
+          "Die Mitglieder verteilen neue Designs untereinander, organisieren Ausstellungen und verleihen den Preis für die Etiqueta Más Guapina bei den Festivals in Nava, Xixón und Villaviciosa.",
+          "Präsident Raúl Moro lädt alle Interessierten ein, sich dem Kollektiv anzuschließen."
+        ],
+        "cifra": {
+          "numero": "30",
+          "unidad": "Mitglieder",
+          "glosa": "Sidrastur startete 2009 mit siebzehn Sammlern und vereint heute dreißig Mitglieder. Jedes Mitglied funktioniert als Knotenpunkt: Es besorgt neue Etiketten und gibt sie an die anderen weiter, sodass das gemeinsame Archiv schneller wächst, als es ein Einzelner je könnte."
+        },
+        "palabra": {
+          "termino": "llagar",
+          "como": "llagar (das ll wird wie im Spanischen ausgesprochen; die Betonung liegt auf der ersten Silbe)",
+          "definicion": "Ein Ort, an dem Sidra hergestellt wird: Die Äpfel werden angeliefert, gemahlen, gepresst, und der Most gärt, bis er zu natürlichem Apfelwein wird. In Asturias gibt es handwerkliche llagares ebenso wie große Industriebetriebe – und jeder gestaltet sein eigenes Etikett."
+        },
+        "porQue": "Nava beherbergt eines der Festivals, bei denen Sidrastur seinen Preis verleiht; das Etikettendesign der llagares dieser Gemeinde bekommt hier also jedes Jahr seine eigene Bühne.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "en los festivales de nava xixon y villaviciosa",
+      "entrega el premio a la etiqueta mas guapina"
+    ]
+  },
+  {
     "id": "villaviciosa-aprueba-las-cuentas-de-2025-con-2-1-millones-de-euros-de-",
     "url": "/villaviciosa/villaviciosa-aprueba-las-cuentas-de-2025-con-2-1-millones-de-euros-de-/",
     "concejo": "Villaviciosa",
@@ -691,107 +1409,6 @@
     "revisar": [
       "con diez votos a favor y tres abstenciones"
     ]
-  },
-  {
-    "id": "un-alumno-del-colegio-san-rafael-logra-el-primer-premio-en-el-concurso",
-    "url": "/villaviciosa/un-alumno-del-colegio-san-rafael-logra-el-primer-premio-en-el-concurso/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "Un niño del San Rafael gana la postal navideña",
-    "entradilla": "Su dibujo de la plaza del Ayuntamiento será la imagen oficial de las felicitaciones de Villaviciosa estas fiestas.",
-    "cuerpo": [
-      "Un alumno del colegio San Rafael se ha llevado el primer premio del concurso de postales navideñas de Villaviciosa. El jurado eligió su obra entre todos los trabajos presentados.",
-      "La imagen ganadora recoge la plaza del Ayuntamiento y, a partir de ahora, representa al concejo en las felicitaciones oficiales de Navidad."
-    ],
-    "apunte": "La plaza del Ayuntamiento, de fondo del belén al fondo del sobre.",
-    "enVeinte": [
-      "Un estudiante del colegio San Rafael de Villaviciosa ha ganado el concurso municipal de postales navideñas.",
-      "Su dibujo muestra la plaza del Ayuntamiento y ha convencido al jurado por encima del resto de participantes.",
-      "La obra se convierte en la imagen oficial con la que el concejo felicitará las fiestas este año."
-    ],
-    "cifra": null,
-    "palabra": null,
-    "porQue": "La cara navideña de Villaviciosa este año la pone un crío del pueblo: su dibujo llegará a todos los que reciban una felicitación oficial del concejo.",
-    "etiquetas": [
-      "Villaviciosa",
-      "Navidad",
-      "concurso",
-      "colegio San Rafael"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "feria",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/01/villaviciosa-postal-ganadora-RmqScuFYYQPBYSOzRiudp9L-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-12-01T10:50:41.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/alumno-primer-premio-concurso-postales-villaciciosa-20261201113726-nt.html",
-      "titularOriginal": "Un alumno del colegio San Rafael logra el primer premio en el concurso de postales navideñas de Villaviciosa"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "A San Rafael pupil wins the Christmas card contest",
-        "entradilla": "His drawing of the council square will be the official image on Villaviciosa's holiday greetings this season.",
-        "cuerpo": [
-          "A pupil from San Rafael school has taken first prize in Villaviciosa's Christmas card competition. The jury chose his work from all the entries submitted.",
-          "The winning image depicts the council square and will now represent the municipality in the official Christmas greetings."
-        ],
-        "apunte": "The council square: from nativity-scene backdrop to the back of the envelope.",
-        "enVeinte": [
-          "A student from San Rafael school in Villaviciosa has won the municipal Christmas card competition.",
-          "His drawing shows the council square and won over the jury ahead of all other entrants.",
-          "The work becomes the official image with which the municipality will send its holiday greetings this year."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "The Christmas face of Villaviciosa this year belongs to a local kid: his drawing will reach everyone who receives an official greeting from the municipality.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Un élève du San Rafael remporte le concours de carte de vœux",
-        "entradilla": "Son dessin de la place de la mairie sera l'image officielle des vœux de Villaviciosa pour ces fêtes.",
-        "cuerpo": [
-          "Un élève du collège San Rafael a remporté le premier prix du concours de cartes de vœux de Villaviciosa. Le jury a sélectionné son œuvre parmi tous les travaux présentés.",
-          "L'image gagnante représente la place de la mairie et illustrera désormais la commune dans les vœux officiels de Noël."
-        ],
-        "apunte": "La place de la mairie : du fond de la crèche au fond de l'enveloppe.",
-        "enVeinte": [
-          "Un élève du collège San Rafael de Villaviciosa a remporté le concours municipal de cartes de vœux.",
-          "Son dessin représente la place de la mairie et a convaincu le jury devant tous les autres participants.",
-          "L'œuvre devient l'image officielle avec laquelle la commune présentera ses vœux cette année."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Le visage de Noël de Villaviciosa cette année est celui d'un enfant du village : son dessin parviendra à tous ceux qui recevront un vœu officiel de la commune.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Ein Schüler des San Rafael gewinnt den Weihnachtskarten-Wettbewerb",
-        "entradilla": "Seine Zeichnung des Rathausplatzes wird das offizielle Motiv der Weihnachtsgrüße von Villaviciosa in dieser Festzeit.",
-        "cuerpo": [
-          "Ein Schüler der Schule San Rafael hat den ersten Preis des Weihnachtskarten-Wettbewerbs von Villaviciosa gewonnen. Die Jury wählte sein Werk aus allen eingereichten Arbeiten aus.",
-          "Das Siegerbild zeigt den Rathausplatz und repräsentiert die Gemeinde ab sofort in den offiziellen Weihnachtsgrüßen."
-        ],
-        "apunte": "Der Rathausplatz: vom Hintergrund der Krippe auf die Rückseite des Umschlags.",
-        "enVeinte": [
-          "Ein Schüler der Schule San Rafael in Villaviciosa hat den städtischen Weihnachtskarten-Wettbewerb gewonnen.",
-          "Seine Zeichnung zeigt den Rathausplatz und überzeugte die Jury vor allen anderen Teilnehmern.",
-          "Das Werk wird zum offiziellen Motiv, mit dem die Gemeinde in diesem Jahr ihre Weihnachtsgrüße verschickt."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Das weihnachtliche Gesicht von Villaviciosa gehört in diesem Jahr einem Kind aus dem Ort: Seine Zeichnung erreicht alle, die einen offiziellen Gruß der Gemeinde erhalten.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
   },
   {
     "id": "mala-reputacion-iniciara-su-gira-de-despedida-en-enero-de-2027-junto-a",
@@ -48079,416 +48696,6 @@
           "definicion": "In Asturien ist eine parroquia nicht nur eine kirchliche Angelegenheit: Sie ist die kleinste territoriale Einheit, in die eine Gemeinde aufgeteilt ist, mit eigenem Namen, eigenen Gehöften und eigener Identität. Villaviciosa hat mehr als dreißig davon. Wenn jemand von hier gefragt wird, woher er stammt, nennt er oft zuerst seine parroquia und dann erst seine Gemeinde."
         },
         "porQue": "Das Gedächtnis einer Gemeinde ist nirgendwo aufgeschrieben: Es lebt in den Menschen, die seit achtzig Jahren denselben Weg vor Augen haben. Jede Hundertjährige ist eine unkatalogisierte Bibliothek.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "rescatados-dos-escaladores-atascados-en-la-pared-del-cuetu-ardinosu-en",
-    "url": "/cabrales/rescatados-dos-escaladores-atascados-en-la-pared-del-cuetu-ardinosu-en/",
-    "concejo": "Cabrales",
-    "concejoSlug": "cabrales",
-    "seccion": "actualidad",
-    "titular": "Dos escaladores rescatados en el Cuetu Ardinosu",
-    "entradilla": "Las cuerdas enredadas en la vía Aurora y Gonza los dejaron sin salida esta tarde; el helicóptero del SEPA los sacó ilesos.",
-    "cuerpo": [
-      "Dos escaladores se quedaron bloqueados esta tarde en el Cuetu Ardinosu, en Cabrales, con las cuerdas enredadas en la vía Aurora y Gonza. Salieron sin un rasguño.",
-      "El rescate lo hizo el equipo del helicóptero medicalizado del SEPA mediante maniobras de grúa a más de 65 metros de altura, en plena pared.",
-      "Una vez en tierra, los dos escaladores fueron trasladados a Poncebos."
-    ],
-    "apunte": "Sesenta y cinco metros de grúa para un enredo de cuerdas: sale más barato revisar el equipo antes de salir.",
-    "enVeinte": [
-      "Dos escaladores quedaron atascados esta tarde en la pared del Cuetu Ardinosu, en Cabrales, con las cuerdas enredadas en la vía Aurora y Gonza.",
-      "El helicóptero medicalizado del SEPA los rescató con maniobras de grúa a más de 65 metros de altura.",
-      "Ambos fueron evacuados a Poncebos sin heridas."
-    ],
-    "cifra": {
-      "numero": "65",
-      "unidad": "metros",
-      "glosa": "A esa altura operó la grúa del helicóptero para alcanzar a los dos escaladores. Es como colgar de un cable a la altura de un edificio de unos veinte pisos."
-    },
-    "palabra": {
-      "termino": "Cuetu",
-      "como": "cuetu (con u final, como se dice por aquí)",
-      "definicion": "En asturiano, 'cuetu' es un cerro o peñasco de cumbre redondeada. Aparece en topónimos de toda la región para señalar elevaciones rocosas destacadas en el paisaje."
-    },
-    "porQue": "Cabrales tiene paredes muy frecuentadas por escaladores de fuera y de casa; un rescate de este tipo recuerda que el terreno exige preparación y que el SEPA puede tener que intervenir a gran altura en cualquier momento.",
-    "etiquetas": [
-      "rescate",
-      "Cabrales",
-      "escalada",
-      "SEPA"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/09/HRUQ5QgacAAVe6A.jpeg",
-    "fecha": "2026-09-03T20:24:31.000Z",
-    "fuente": {
-      "nombre": "Cabrales · feed propio",
-      "url": "https://coperibadesella.com/03/09/2026/rescatados-dos-escaladores-atascados-en-la-pared-del-cuetu-ardinosu-en-cabrales/",
-      "titularOriginal": "Rescatados dos escaladores atascados en la pared del Cuetu Ardinosu, en Cabrales"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Two climbers rescued on Cuetu Ardinosu",
-        "entradilla": "Tangled ropes on the Aurora y Gonza route left them stranded this afternoon; the SEPA helicopter brought them out unharmed.",
-        "cuerpo": [
-          "Two climbers became stuck this afternoon on Cuetu Ardinosu, in the Cabrales municipality, with their ropes tangled on the Aurora y Gonza route. They came away without a scratch.",
-          "The rescue was carried out by the crew of the SEPA air ambulance helicopter using winch manoeuvres at more than 65 metres above the ground, on the open rock face.",
-          "Once on the ground, both climbers were taken to Poncebos."
-        ],
-        "apunte": "Sixty-five metres of winch work for a rope tangle: checking your gear before you set off is considerably cheaper.",
-        "enVeinte": [
-          "Two climbers became stuck this afternoon on the rock face of Cuetu Ardinosu, in the Cabrales municipality, with their ropes tangled on the Aurora y Gonza route.",
-          "The SEPA air ambulance helicopter rescued them using winch manoeuvres at more than 65 metres above the ground.",
-          "Both were evacuated to Poncebos without injuries."
-        ],
-        "cifra": {
-          "numero": "65",
-          "unidad": "metres",
-          "glosa": "That is the height at which the helicopter winch operated to reach the two climbers. It is the equivalent of hanging from a cable at the height of a twenty-storey building."
-        },
-        "palabra": {
-          "termino": "Cuetu",
-          "como": "cuetu (with a final u, as it is said around here)",
-          "definicion": "In Asturian, cuetu is a hill or crag with a rounded summit. It appears in place names throughout the region to denote prominent rocky outcrops in the landscape."
-        },
-        "porQue": "Cabrales has rock faces that are heavily used by climbers from near and far; a rescue of this kind is a reminder that the terrain demands preparation and that the SEPA may need to intervene at great height at any time.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Deux grimpeurs secourus sur le Cuetu Ardinosu",
-        "entradilla": "Des cordes emmêlées dans la voie Aurora y Gonza les ont bloqués cet après-midi ; l'hélicoptère du SEPA les a sortis indemnes.",
-        "cuerpo": [
-          "Deux grimpeurs se sont retrouvés bloqués cet après-midi sur le Cuetu Ardinosu, dans la commune de Cabrales, les cordes emmêlées dans la voie Aurora y Gonza. Ils s'en sont sortis sans une égratignure.",
-          "Le sauvetage a été effectué par l'équipe de l'hélicoptère médicalisé du SEPA au moyen de manœuvres de treuil à plus de 65 mètres de hauteur, en pleine paroi.",
-          "Une fois au sol, les deux grimpeurs ont été transportés à Poncebos."
-        ],
-        "apunte": "Soixante-cinq mètres de treuil pour un emmêlement de cordes : vérifier son matériel avant de partir revient bien moins cher.",
-        "enVeinte": [
-          "Deux grimpeurs se sont retrouvés bloqués cet après-midi sur la paroi du Cuetu Ardinosu, dans la commune de Cabrales, les cordes emmêlées dans la voie Aurora y Gonza.",
-          "L'hélicoptère médicalisé du SEPA les a secourus au moyen de manœuvres de treuil à plus de 65 mètres de hauteur.",
-          "Tous deux ont été évacués vers Poncebos sans blessures."
-        ],
-        "cifra": {
-          "numero": "65",
-          "unidad": "mètres",
-          "glosa": "C'est à cette hauteur qu'a opéré le treuil de l'hélicoptère pour atteindre les deux grimpeurs. C'est comme être suspendu à un câble à la hauteur d'un immeuble d'une vingtaine d'étages."
-        },
-        "palabra": {
-          "termino": "Cuetu",
-          "como": "cuetu (avec un u final, comme on le dit par ici)",
-          "definicion": "En asturien, cuetu désigne une colline ou un rocher à sommet arrondi. On le retrouve dans des toponymes de toute la région pour indiquer des élévations rocheuses marquantes dans le paysage."
-        },
-        "porQue": "Cabrales possède des parois très fréquentées par des grimpeurs venus de partout ; un sauvetage de ce type rappelle que le terrain exige une préparation sérieuse et que le SEPA peut être amené à intervenir à grande hauteur à tout moment.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Zwei Kletterer am Cuetu Ardinosu gerettet",
-        "entradilla": "Verhakte Seile in der Route Aurora y Gonza steckten sie heute Nachmittag fest; der Hubschrauber des SEPA brachte sie unverletzt heraus.",
-        "cuerpo": [
-          "Zwei Kletterer saßen heute Nachmittag am Cuetu Ardinosu in der Gemeinde Cabrales fest, nachdem sich ihre Seile in der Route Aurora y Gonza verhakt hatten. Sie kamen ohne einen Kratzer davon.",
-          "Die Rettung übernahm die Besatzung des Rettungshubschraubers des SEPA mit Windenmanövern in mehr als 65 Metern Höhe, mitten in der Wand.",
-          "Nach der Landung wurden beide Kletterer nach Poncebos gebracht."
-        ],
-        "apunte": "Fünfundsechzig Meter Windeneinsatz wegen verhakter Seile: Die Ausrüstung vor dem Aufstieg zu prüfen kommt deutlich günstiger.",
-        "enVeinte": [
-          "Zwei Kletterer saßen heute Nachmittag in der Wand des Cuetu Ardinosu in der Gemeinde Cabrales fest, nachdem sich ihre Seile in der Route Aurora y Gonza verhakt hatten.",
-          "Der Rettungshubschrauber des SEPA holte sie mit Windenmanövern in mehr als 65 Metern Höhe heraus.",
-          "Beide wurden unverletzt nach Poncebos ausgeflogen."
-        ],
-        "cifra": {
-          "numero": "65",
-          "unidad": "Meter",
-          "glosa": "In dieser Höhe arbeitete die Winde des Hubschraubers, um die beiden Kletterer zu erreichen. Das entspricht in etwa der Höhe eines zwanzigstöckigen Gebäudes."
-        },
-        "palabra": {
-          "termino": "Cuetu",
-          "como": "cuetu (mit finalem u, so wie man es hier ausspricht)",
-          "definicion": "Im Asturischen bezeichnet cuetu einen Hügel oder Felsen mit abgerundetem Gipfel. Das Wort taucht in Ortsnamen der gesamten Region auf und weist auf markante Felserhebungen in der Landschaft hin."
-        },
-        "porQue": "Cabrales verfügt über Felswände, die von Kletterern aus nah und fern stark frequentiert werden; ein Rettungseinsatz wie dieser erinnert daran, dass das Gelände gute Vorbereitung erfordert und der SEPA jederzeit in großer Höhe eingreifen muss.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "las cuerdas enredadas en la via aurora y",
-      "cuerdas enredadas en la via aurora y gonza",
-      "con las cuerdas enredadas en la via aurora"
-    ]
-  },
-  {
-    "id": "el-comercio-de-villaviciosa-celebra-los-40-anos-de-la-banda-de-gaites",
-    "url": "/villaviciosa/el-comercio-de-villaviciosa-celebra-los-40-anos-de-la-banda-de-gaites/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "El comercio se suma a los 40 años de la Banda de Gaites",
-    "entradilla": "Exposición fotográfica en los escaparates de la villa y pines conmemorativos, coincidiendo con el Festival de la Gaita.",
-    "cuerpo": [
-      "La Asociación de Autónomos, Comerciantes y Servicios de Villaviciosa se ha propuesto que el 40 aniversario de la Banda de Gaites no pase de largo por la villa. Habrá exposición fotográfica repartida por el comercio y pines conmemorativos.",
-      "La cosa cuadra con el Festival Internacional de la Gaita, que este año vuelve a llenar Villaviciosa de música. Cuarenta años de banda son cuarenta años de chavales aprendiendo a soplar en un local prestado.",
-      "Quien se dé una vuelta por la villa estos días verá la historia de la banda repartida entre escaparates."
-    ],
-    "etiquetas": [
-      "Banda de Gaites",
-      "Comercio",
-      "Aniversario"
-    ],
-    "imagen": "",
-    "fecha": "2026-09-03T11:27:24.000Z",
-    "fechaEvento": "",
-    "fuente": {
-      "nombre": "El Fielato",
-      "url": "https://www.elfielato.es/articulo/villaviciosa/comercio-villaviciosa-banda-gaites-40-aniversario/20260903132724102810.html",
-      "titularOriginal": "El comercio de Villaviciosa homenajea a la Banda Gaites por su 40 aniversario"
-    },
-    "reescrito": true,
-    "apunte": "",
-    "enVeinte": [
-      "Los comercios de Villaviciosa van a celebrar los 40 años de la Banda de Gaites del concejo.",
-      "Habrá exposición fotográfica repartida por los escaparates de la villa y pines conmemorativos.",
-      "Coincide con el Festival Internacional de la Gaita, que vuelve a llenar la villa de música."
-    ],
-    "cifra": {
-      "numero": "40",
-      "unidad": "años de banda",
-      "glosa": "Cuarenta años son unas cuatro generaciones de músicos: los chavales que empezaron en 1986 hoy pueden estar enseñando a los nietos de sus primeros compañeros de fila."
-    },
-    "palabra": {
-      "termino": "Banda de gaites",
-      "como": "gai-tes, en asturiano",
-      "definicion": "Agrupación de gaita asturiana, caja y bombo, con formación y repertorio propios. No es lo mismo que una banda de música ni que un bagad bretón: cambia el instrumento, la afinación y la manera de marchar."
-    },
-    "porQue": "Que el comercio pague la fiesta de la banda dice algo del concejo: aquí la cultura local no vive solo de subvención, vive de que el de la ferretería ponga una foto en el escaparate.",
-    "tipoEvento": "concierto",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "trad": {
-      "en": {
-        "titular": "Local businesses join the 40th anniversary of the Banda de Gaites",
-        "entradilla": "A photographic exhibition in the shop windows of the town and commemorative pins, coinciding with the Festival de la Gaita.",
-        "cuerpo": [
-          "The Asociación de Autónomos, Comerciantes y Servicios de Villaviciosa has decided that the 40th anniversary of the Banda de Gaites should not pass unnoticed in the town. There will be a photographic exhibition spread across local shops and commemorative pins.",
-          "It fits neatly with the Festival Internacional de la Gaita, which this year once again fills Villaviciosa with music. Forty years of a band means forty years of young people learning to blow in a borrowed rehearsal room.",
-          "Anyone walking around town these days will find the band's history scattered across shop windows."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "The shops of Villaviciosa are going to celebrate the 40th anniversary of the municipality's Banda de Gaites.",
-          "There will be a photographic exhibition spread across the town's shop windows and commemorative pins.",
-          "It coincides with the Festival Internacional de la Gaita, which once again fills the town with music."
-        ],
-        "cifra": {
-          "numero": "40",
-          "unidad": "years of the band",
-          "glosa": "Forty years is roughly four generations of musicians: the young people who started in 1986 may now be teaching the grandchildren of their first fellow bandmates."
-        },
-        "palabra": {
-          "termino": "Banda de gaites",
-          "como": "gai-tes, in Asturian",
-          "definicion": "An ensemble built around the Asturian bagpipe, snare drum and bass drum, with its own training tradition and repertoire. It is not the same as a brass band or a Breton bagad: the instrument, the tuning and the marching style are all different."
-        },
-        "porQue": "The fact that local businesses are footing the bill for the band's celebration says something about the municipality: here, local culture does not survive on public subsidies alone — it survives because the ironmonger puts a photo in his window.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Les commerces s'associent aux 40 ans de la Banda de Gaites",
-        "entradilla": "Une exposition photographique dans les vitrines de la ville et des pins commémoratifs, à l'occasion du Festival de la Gaita.",
-        "cuerpo": [
-          "L'Asociación de Autónomos, Comerciantes y Servicios de Villaviciosa a décidé que le 40e anniversaire de la Banda de Gaites ne passerait pas inaperçu dans la ville. Une exposition photographique sera répartie dans les commerces, accompagnée de pins commémoratifs.",
-          "L'initiative s'inscrit parfaitement dans le Festival Internacional de la Gaita, qui remplit à nouveau Villaviciosa de musique cette année. Quarante ans de groupe, c'est quarante ans de jeunes qui ont appris à souffler dans une salle prêtée.",
-          "Quiconque se promène dans la ville ces jours-ci découvrira l'histoire du groupe répartie entre les vitrines."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Les commerces de Villaviciosa vont célébrer les 40 ans de la Banda de Gaites de la commune.",
-          "Une exposition photographique sera répartie dans les vitrines de la ville, accompagnée de pins commémoratifs.",
-          "L'événement coïncide avec le Festival Internacional de la Gaita, qui remplit à nouveau la ville de musique."
-        ],
-        "cifra": {
-          "numero": "40",
-          "unidad": "ans de groupe",
-          "glosa": "Quarante ans, c'est à peu près quatre générations de musiciens : les jeunes qui ont commencé en 1986 peuvent aujourd'hui enseigner aux petits-enfants de leurs premiers camarades de rang."
-        },
-        "palabra": {
-          "termino": "Banda de gaites",
-          "como": "gai-tes, en asturien",
-          "definicion": "Formation organisée autour de la cornemuse asturienne, de la caisse claire et de la grosse caisse, avec sa propre tradition de formation et son propre répertoire. Ce n'est ni un orchestre d'harmonie ni un bagad breton : l'instrument, l'accord et la façon de défiler sont différents."
-        },
-        "porQue": "Que ce soient les commerces qui financent la fête du groupe en dit long sur la commune : ici, la culture locale ne vit pas que de subventions — elle vit parce que le quincaillier met une photo dans sa vitrine.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Die Geschäfte feiern mit: 40 Jahre Banda de Gaites",
-        "entradilla": "Eine Fotoausstellung in den Schaufenstern der Stadt und Anstecknadeln zum Jubiläum, anlässlich des Festival de la Gaita.",
-        "cuerpo": [
-          "Die Asociación de Autónomos, Comerciantes y Servicios de Villaviciosa hat sich vorgenommen, dass das 40-jährige Bestehen der Banda de Gaites in der Stadt nicht unbemerkt vorüberzieht. In den Geschäften wird eine Fotoausstellung zu sehen sein, dazu gibt es Anstecknadeln zum Jubiläum.",
-          "Das passt gut zum Festival Internacional de la Gaita, das Villaviciosa auch dieses Jahr wieder mit Musik füllt. Vierzig Jahre Band bedeuten vierzig Jahre junge Leute, die in einem geliehenen Probenraum das Blasen gelernt haben.",
-          "Wer in diesen Tagen durch die Stadt spaziert, findet die Geschichte der Band auf die Schaufenster verteilt."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Die Geschäfte von Villaviciosa feiern das 40-jährige Bestehen der Banda de Gaites der Gemeinde.",
-          "In den Schaufenstern der Stadt wird eine Fotoausstellung gezeigt, ergänzt durch Anstecknadeln zum Jubiläum.",
-          "Die Aktion fällt mit dem Festival Internacional de la Gaita zusammen, das die Stadt wieder mit Musik erfüllt."
-        ],
-        "cifra": {
-          "numero": "40",
-          "unidad": "Jahre Band",
-          "glosa": "Vierzig Jahre entsprechen ungefähr vier Musikergenerationen: Die Jugendlichen, die 1986 anfingen, könnten heute den Enkeln ihrer ersten Reihenkameraden das Spielen beibringen."
-        },
-        "palabra": {
-          "termino": "Banda de gaites",
-          "como": "gai-tes, auf Asturisch",
-          "definicion": "Eine Formation rund um den asturischen Dudelsack, die kleine Trommel und die große Trommel, mit einer eigenen Ausbildungstradition und einem eigenen Repertoire. Sie ist weder eine Blaskapelle noch ein bretonisches Bagad: Instrument, Stimmung und Marschstil sind verschieden."
-        },
-        "porQue": "Dass die Geschäfte das Fest der Band finanzieren, sagt etwas über die Gemeinde aus: Hier lebt die lokale Kultur nicht allein von Subventionen — sie lebt davon, dass der Eisenwarenhändler ein Foto ins Schaufenster stellt.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "la-sidra-de-asturias-dop-multiplica-por-tres-sus-ventas-en-una-decada-",
-    "url": "/villaviciosa/la-sidra-de-asturias-dop-multiplica-por-tres-sus-ventas-en-una-decada-/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "actualidad",
-    "titular": "La sidra DOP asturiana vende cinco millones de botellas",
-    "entradilla": "En diez años ha triplicado sus ventas, y el sector asegura que habrá sidra este año pese a una cosecha golpeada por la sequía y el calor.",
-    "cuerpo": [
-      "La sidra de Asturias con Denominación de Origen Protegida ha pasado de vender poco más de millón y medio de botellas a rozar los cinco millones en una década, según recoge El Comercio.",
-      "El crecimiento no ha llegado sin dificultades: la sequía y las altas temperaturas han mermado la cosecha de este año. Aun así, el sector garantiza que el abastecimiento está cubierto."
-    ],
-    "apunte": "Cinco millones de botellas y la sequía sin poder con ellas: la sidra DOP tira fuerte.",
-    "enVeinte": [
-      "La sidra asturiana con DOP ha triplicado sus ventas en diez años y ya supera los cinco millones de botellas anuales.",
-      "La sequía y el calor han dañado la cosecha de este año, pero el sector asegura que no faltará sidra.",
-      "El dato consolida a Asturias como referencia de la sidra con denominación de origen en España."
-    ],
-    "cifra": {
-      "numero": "5.000.000",
-      "unidad": "botellas al año",
-      "glosa": "La sidra DOP asturiana vende ahora cinco millones de botellas al año, tres veces más que hace una década. Es el mejor registro de su historia."
-    },
-    "palabra": {
-      "termino": "llagar",
-      "como": "llagar (con ll asturiana, como en llagares)",
-      "definicion": "Lugar donde se prensa la manzana y se elabora la sidra. En Asturias, el llagar es el corazón de la producción sidrería, y muchos dan nombre a las marcas que conocemos."
-    },
-    "porQue": "Villaviciosa y los concejos de la manzana son el centro de la DOP: que la sidra venda más y aguante una mala cosecha es buena noticia directa para los productores y los llagares de aquí.",
-    "etiquetas": [
-      "sidra DOP",
-      "Villaviciosa",
-      "cosecha",
-      "manzana"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/03/sidra-escanciado-RsDrnr0rQktvPtxIrlImvGI-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-09-03T10:02:32.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/sidra-dop-multiplica-tres-ventas-decada-botellas-20260903115205-nt.html",
-      "titularOriginal": "La sidra de Asturias DOP multiplica por tres sus ventas en una década y alcanza los cinco millones de botellas en un año"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Asturian DOP cider sells five million bottles",
-        "entradilla": "In ten years it has tripled its sales, and the sector says there will be cider this year despite a harvest hit by drought and heat.",
-        "cuerpo": [
-          "Asturian cider with Protected Designation of Origin has gone from selling just over one and a half million bottles to nearly five million in a decade, according to El Comercio.",
-          "The growth has not come without difficulties: drought and high temperatures have reduced this year's harvest. Even so, the sector guarantees that supply is covered."
-        ],
-        "apunte": "Five million bottles, and the drought could not stop them: DOP cider is going strong.",
-        "enVeinte": [
-          "Asturian cider with DOP has tripled its sales in ten years and now exceeds five million bottles a year.",
-          "Drought and heat have damaged this year's harvest, but the sector says cider will not run short.",
-          "The figure consolidates Asturias as a benchmark for designation-of-origin cider in Spain."
-        ],
-        "cifra": {
-          "numero": "5.000.000",
-          "unidad": "bottles a year",
-          "glosa": "Asturian DOP cider now sells five million bottles a year, three times more than a decade ago. It is the best figure in its history."
-        },
-        "palabra": {
-          "termino": "llagar",
-          "como": "llagar (with the Asturian ll, as in llagares)",
-          "definicion": "The place where apples are pressed and cider is made. In Asturias, the llagar is the heart of cider production, and many give their name to the brands we know."
-        },
-        "porQue": "Villaviciosa and the apple-growing municipalities are the centre of the DOP: cider selling more and holding up through a bad harvest is directly good news for the producers and llagares here.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Le cidre asturien DOP vend cinq millions de bouteilles",
-        "entradilla": "En dix ans, ses ventes ont triplé, et le secteur assure qu'il y aura du cidre cette année malgré une récolte touchée par la sécheresse et la chaleur.",
-        "cuerpo": [
-          "Le cidre des Asturies avec Appellation d'Origine Protégée est passé de vendre à peine plus d'un million et demi de bouteilles à frôler les cinq millions en une décennie, selon El Comercio.",
-          "Cette croissance n'est pas venue sans difficultés : la sécheresse et les fortes températures ont réduit la récolte de cette année. Malgré tout, le secteur garantit que l'approvisionnement est assuré."
-        ],
-        "apunte": "Cinq millions de bouteilles et la sécheresse n'y a rien pu : le cidre DOP se porte bien.",
-        "enVeinte": [
-          "Le cidre asturien avec DOP a triplé ses ventes en dix ans et dépasse désormais les cinq millions de bouteilles par an.",
-          "La sécheresse et la chaleur ont endommagé la récolte de cette année, mais le secteur assure que le cidre ne manquera pas.",
-          "Ce chiffre consolide les Asturies comme référence du cidre à appellation d'origine en Espagne."
-        ],
-        "cifra": {
-          "numero": "5.000.000",
-          "unidad": "bouteilles par an",
-          "glosa": "Le cidre asturien DOP vend désormais cinq millions de bouteilles par an, soit trois fois plus qu'il y a dix ans. C'est le meilleur résultat de son histoire."
-        },
-        "palabra": {
-          "termino": "llagar",
-          "como": "llagar (avec le ll asturien, comme dans llagares)",
-          "definicion": "L'endroit où les pommes sont pressées et où le cidre est élaboré. Aux Asturies, le llagar est le cœur de la production cidrière, et beaucoup donnent leur nom aux marques que nous connaissons."
-        },
-        "porQue": "Villaviciosa et les communes de la pomme sont au centre de la DOP : que le cidre vende davantage et résiste à une mauvaise récolte est une bonne nouvelle directe pour les producteurs et les llagares d'ici.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Asturischer DOP-Apfelwein verkauft fünf Millionen Flaschen",
-        "entradilla": "In zehn Jahren hat er seinen Absatz verdreifacht, und die Branche versichert, dass es in diesem Jahr trotz einer durch Dürre und Hitze beeinträchtigten Ernte Apfelwein geben wird.",
-        "cuerpo": [
-          "Asturischer Apfelwein mit geschützter Ursprungsbezeichnung hat seinen Absatz in einem Jahrzehnt von knapp über anderthalb Millionen Flaschen auf fast fünf Millionen gesteigert, wie El Comercio berichtet.",
-          "Das Wachstum kam nicht ohne Schwierigkeiten: Dürre und hohe Temperaturen haben die diesjährige Ernte geschmälert. Dennoch garantiert die Branche, dass die Versorgung gesichert ist."
-        ],
-        "apunte": "Fünf Millionen Flaschen, und die Dürre konnte nichts dagegen ausrichten: Der DOP-Apfelwein läuft rund.",
-        "enVeinte": [
-          "Asturischer Apfelwein mit DOP hat seinen Absatz in zehn Jahren verdreifacht und übersteigt nun fünf Millionen Flaschen pro Jahr.",
-          "Dürre und Hitze haben die diesjährige Ernte beschädigt, aber die Branche versichert, dass es keinen Mangel geben wird.",
-          "Die Zahl festigt Asturiens Stellung als Referenz für Apfelwein mit Ursprungsbezeichnung in Spanien."
-        ],
-        "cifra": {
-          "numero": "5.000.000",
-          "unidad": "Flaschen pro Jahr",
-          "glosa": "Asturischer DOP-Apfelwein verkauft inzwischen fünf Millionen Flaschen pro Jahr, dreimal mehr als vor einem Jahrzehnt. Es ist das beste Ergebnis seiner Geschichte."
-        },
-        "palabra": {
-          "termino": "llagar",
-          "como": "llagar (mit dem asturischen ll, wie in llagares)",
-          "definicion": "Der Ort, an dem Äpfel gepresst und Apfelwein hergestellt wird. In Asturien ist der llagar das Herzstück der Apfelweinproduktion, und viele geben den Marken, die wir kennen, ihren Namen."
-        },
-        "porQue": "Villaviciosa und die Apfelanbau-Gemeinden sind das Zentrum der DOP: Dass der Apfelwein mehr verkauft und eine schlechte Ernte übersteht, ist eine direkt gute Nachricht für die Produzenten und llagares hier.",
         "lugar": "",
         "precio": ""
       }

@@ -7,15 +7,6 @@
     "fuente": "Wikimedia Commons",
     "pie": "Ganado asturiano de montaña"
   },
-  "el-comercio-de-villaviciosa-celebra-los-40-anos-de-la-banda-de-gaites": {
-    "archivo": "el-comercio-de-villaviciosa-celebra-los-40-anos-de-la-banda-de-gaites.jpg",
-    "autor": "Zarateman",
-    "licencia": "CC0",
-    "origen": "https://commons.wikimedia.org/w/index.php?curid=136471512",
-    "fuente": "wikimedia",
-    "pie": "Puelles, Villaviciosa - Iglesia de San Salvador de Valdediós 01",
-    "consulta": "iglesia asturias Villaviciosa"
-  },
   "sotres-celebra-este-sabado-el-tardiu-su-mercado-tradicional-de-product": {
     "archivo": "sotres-celebra-este-sabado-el-tardiu-su-mercado-tradicional-de-product.jpg",
     "autor": "Tamorlan",
@@ -831,5 +822,17 @@
     "fuente": "Wikimedia Commons",
     "pie": "FIL 2012 - Arrivée de la grande parade des nations celtes - Banda de gaitas Villaviciosa - el gaitero",
     "consulta": "gaita banda asturias Villaviciosa"
+  },
+  "la-exposicion-itinerante-bosq-aire-del-centro-niemeyer-desembarca-en-n": {
+    "archivo": "la-exposicion-itinerante-bosq-aire-del-centro-niemeyer-desembarca-en-n.jpg",
+    "autor": "Zarateman",
+    "licencia": "CC BY-SA 3.0",
+    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "atribucion": true,
+    "redimensionada": true,
+    "origen": "https://commons.wikimedia.org/wiki/File:Nava_-_Iglesia_de_San_Bartolom%C3%A9_3.jpg",
+    "fuente": "Wikimedia Commons",
+    "pie": "Nava - Iglesia de San Bartolomé 3",
+    "consulta": "iglesia asturias Nava"
   }
 }

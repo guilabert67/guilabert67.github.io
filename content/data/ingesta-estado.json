@@ -1016,6 +1016,26 @@
       "motivo": "duplicado de /villaviciosa/villaviciosa-enciende-la-navidad-el-4-de-diciembre-y-estrena-la-xi-rut/",
       "fecha": "2026-12-02T09:13:54.582Z",
       "titulo": "Villaviciosa vuelve de descorchar la Navidad brindando con sidra"
+    },
+    "elcomercio.es/area-metropolitana-asturias/villaviciosa/alumno-primer-premio-concurso-postales-villaciciosa-20261201113726-nt.html": {
+      "motivo": "mismo hecho que /villaviciosa/un-dibujo-de-la-plaza-del-ayuntamiento-ilustrara-la-postal-navidena-de/",
+      "fecha": "2026-12-03T11:46:57.100Z",
+      "titulo": "Un niño del San Rafael gana la postal navideña"
+    },
+    "elbuscolu.com/noticias-villaviciosa/villaviciosa-abandona-el-foro-de-participacion-de-la-ria-tras-impedirse-la-asistencia-de-varias-asociaciones-11277416.html": {
+      "motivo": "duplicado de /villaviciosa/el-ayuntamiento-de-villaviciosa-abandona-el-foro-de-la-ria-tras-vetar-/",
+      "fecha": "2026-12-03T11:49:46.931Z",
+      "titulo": "Villaviciosa abandona el Foro de Participación de la Ría tras impedirse la asistencia de varias asociaciones"
+    },
+    "elbuscolu.com/noticias-villaviciosa/navidad-en-villaviciosa-2026-mas-de-35-actividades-entre-belenes-mercadillos-musica-y-magia-11277410.html": {
+      "motivo": "duplicado de /villaviciosa/villaviciosa-enciende-la-navidad-con-mas-de-35-citas-belenes-magia-sid/",
+      "fecha": "2026-12-03T11:50:27.494Z",
+      "titulo": "Navidad en Villaviciosa 2026: más de 35 actividades entre belenes, mercadillos, música y magia"
+    },
+    "elcomercio.es/area-metropolitana-asturias/villaviciosa/cuenta-atras-navidena-villaviciosa-fechas-horas-escenarios-20261202171351-nt.html": {
+      "motivo": "el material no da para una noticia",
+      "fecha": "2026-12-03T11:50:29.100Z",
+      "titulo": "Cuenta atrás navideña en Villaviciosa: fechas, horas y escenarios de todas las actividades"
     }
   },
   "juicios": {
@@ -1218,6 +1238,10 @@
     "ayto-nava.es/web/ayto-nava/detalle-rss?articleid=20346315|abierto-el-plazo-para-el-vii-premio-de-novela-corta-de-terror-e-histor": {
       "r": "distinto",
       "fecha": "2026-12-02T09:10:07.699Z"
+    },
+    "elcomercio.es/area-metropolitana-asturias/villaviciosa/alumno-primer-premio-concurso-postales-villaciciosa-20261201113726-nt.html|un-dibujo-de-la-plaza-del-ayuntamiento-ilustrara-la-postal-navidena-de": {
+      "r": "mismo",
+      "fecha": "2026-12-03T11:46:57.100Z"
     }
   }
 }
