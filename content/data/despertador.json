@@ -1,19 +1,19 @@
 {
-  "fecha": "2026-12-04T16:25:16.758Z",
+  "fecha": "2026-12-04T23:34:02.134Z",
   "puntos": [
     {
-      "concejo": "Cabrales",
-      "frase": "Tito Parra, de Arenas, gana una ultratrail de 643 km por los Alpes.",
-      "enlace": "/cabrales/tito-parra-ganador-de-la-swiss-peak-trail-es-la-carrera-en-la-que-mas-/"
-    },
-    {
-      "concejo": "Cabrales",
-      "frase": "Dos kilos de queso de Tielve se pagaron a 37.500 euros en Xixón.",
-      "enlace": "/cabrales/nueve-meses-en-los-mazos-y-doce-minutos-de-puja-por-el-cabrales-de-37-/"
+      "concejo": "Villaviciosa",
+      "frase": "Tres heridos en un choque en Careñes; dos quedaron atrapados en el vehículo.",
+      "enlace": "/villaviciosa/tres-heridos-leves-en-un-accidente-entre-dos-turismos-en-carenes-villa/"
     },
     {
       "concejo": "Piloña",
-      "frase": "Carballeira publica un libro nuevo con cuentos inéditos de L'Ablanera.",
+      "frase": "El puente de Ribadesella hormigona de madrugada; el alcalde pide acelerar las obras.",
+      "enlace": "/pilona/manana-de-gran-actividad-en-ambas-margenes-del-puente-de-ribadesella/"
+    },
+    {
+      "concejo": "Piloña",
+      "frase": "Carballeira publica nuevos cuentos de L'Ablanera con la leyenda original a todo color.",
       "enlace": "/pilona/nueva-historia-de-l-ablanera-de-enrique-carballeira-para-regalar-en-na/"
     }
   ]

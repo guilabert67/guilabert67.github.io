@@ -1,5 +1,556 @@
 [
   {
+    "id": "villaviciosa-brinda-por-la-navidad",
+    "url": "/villaviciosa/villaviciosa-brinda-por-la-navidad/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "Villaviciosa enciende las luces de Navidad",
+    "entradilla": "El alumbrado navideño marca el arranque oficial de las fiestas en el concejo maliayo.",
+    "cuerpo": [
+      "Villaviciosa ha puesto en marcha su campaña navideña con el encendido del alumbrado en la villa.",
+      "Con este gesto, el concejo maliayo da la señal de que las Navidades han comenzado oficialmente en la capital del concejo."
+    ],
+    "apunte": "Ya hay luz al final del otoño.",
+    "enVeinte": [
+      "Villaviciosa ha encendido sus luces navideñas y da por inaugurada la temporada de Navidad.",
+      "El alumbrado marca el pistoletazo de salida de la campaña festiva en el concejo maliayo.",
+      "Sin más datos por ahora sobre actos concretos en el programa navideño."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "maliayo",
+      "como": "ma-LIA-yo",
+      "definicion": "Gentilicio y adjetivo que identifica todo lo perteneciente al concejo de Villaviciosa. Su origen está en Maliayo, el nombre histórico asturiano del territorio. Quien diga que algo es 'maliayo' está hablando de Villaviciosa y su concejo."
+    },
+    "porQue": "El encendido del alumbrado es la señal práctica de que la temporada navideña arranca en Villaviciosa: comercios, hostelería y vecinos saben que ya es tiempo de fiestas.",
+    "etiquetas": [
+      "Villaviciosa",
+      "Navidad",
+      "luces",
+      "maliayo"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "fiesta",
+    "lugar": "Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/04/villaviciosa-luces-navidad%20(13)-k90-R5vbNjCf98V8InofNGVC6iL-1200x840@El%20Comercio.jpeg",
+    "fecha": "2026-12-04T20:50:25.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-brinda-navidad-20261204214602-nt.html",
+      "titularOriginal": "Villaviciosa brinda por la Navidad"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa switches on its Christmas lights",
+        "entradilla": "The Christmas illuminations mark the official start of the festive season in the maliayo municipality.",
+        "cuerpo": [
+          "Villaviciosa has launched its Christmas campaign with the switching-on of the lights in the town.",
+          "With this gesture, the maliayo municipality signals that Christmas has officially begun in the county seat."
+        ],
+        "apunte": "There is light at the end of autumn.",
+        "enVeinte": [
+          "Villaviciosa has switched on its Christmas lights and declared the festive season open.",
+          "The illuminations fire the starting gun on the Christmas campaign in the maliayo municipality.",
+          "No further details yet on specific events in the Christmas programme."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "maliayo",
+          "como": "ma-LIA-yo",
+          "definicion": "Demonym and adjective identifying everything belonging to the municipality of Villaviciosa. Its origin lies in Maliayo, the historic Asturian name for the territory. Anyone who says something is 'maliayo' is talking about Villaviciosa and its municipality."
+        },
+        "porQue": "The switching-on of the lights is the practical signal that the Christmas season is getting under way in Villaviciosa: shops, hospitality businesses and residents all know the festive time has arrived.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa allume ses lumières de Noël",
+        "entradilla": "L'illumination de Noël marque le début officiel des fêtes dans la commune maliayo.",
+        "cuerpo": [
+          "Villaviciosa a lancé sa campagne de Noël avec l'allumage des illuminations dans la ville.",
+          "Par ce geste, la commune maliayo annonce que Noël a officiellement commencé dans le chef-lieu de la commune."
+        ],
+        "apunte": "La lumière arrive à la fin de l'automne.",
+        "enVeinte": [
+          "Villaviciosa a allumé ses illuminations de Noël et inaugure officiellement la saison des fêtes.",
+          "L'illumination donne le coup d'envoi de la campagne festive dans la commune maliayo.",
+          "Aucune autre précision pour l'instant sur les événements du programme de Noël."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "maliayo",
+          "como": "ma-LIA-yo",
+          "definicion": "Gentilé et adjectif qui désigne tout ce qui appartient à la commune de Villaviciosa. Son origine vient de Maliayo, le nom historique asturien du territoire. Dire que quelque chose est «maliayo», c'est parler de Villaviciosa et de sa commune."
+        },
+        "porQue": "L'allumage des illuminations est le signal concret que la saison de Noël commence à Villaviciosa : commerces, restaurateurs et habitants savent que le temps des fêtes est arrivé.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa schaltet seine Weihnachtsbeleuchtung ein",
+        "entradilla": "Die Weihnachtsbeleuchtung markiert den offiziellen Beginn der Festzeit in der maliayo-Gemeinde.",
+        "cuerpo": [
+          "Villaviciosa hat seine Weihnachtskampagne mit dem Einschalten der Beleuchtung in der Stadt gestartet.",
+          "Mit dieser Geste gibt die maliayo-Gemeinde das Signal, dass Weihnachten im Hauptort der Gemeinde offiziell begonnen hat."
+        ],
+        "apunte": "Am Ende des Herbstes gibt es Licht.",
+        "enVeinte": [
+          "Villaviciosa hat seine Weihnachtsbeleuchtung eingeschaltet und die Festsaison offiziell eröffnet.",
+          "Die Beleuchtung gibt den Startschuss für die Weihnachtskampagne in der maliayo-Gemeinde.",
+          "Zu konkreten Veranstaltungen im Weihnachtsprogramm liegen bislang keine weiteren Angaben vor."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "maliayo",
+          "como": "ma-LIA-yo",
+          "definicion": "Einwohnername und Adjektiv, das alles bezeichnet, was zur Gemeinde Villaviciosa gehört. Der Ursprung liegt in Maliayo, dem historischen asturischen Namen für das Gebiet. Wer etwas als «maliayo» bezeichnet, spricht von Villaviciosa und seiner Gemeinde."
+        },
+        "porQue": "Das Einschalten der Beleuchtung ist das praktische Signal dafür, dass die Weihnachtssaison in Villaviciosa beginnt: Geschäfte, Gastronomiebetriebe und Anwohner wissen, dass die Festzeit angebrochen ist.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "ribadesella-entra-en-la-navidad-a-ritmo-de-violin-y-violonchelo",
+    "url": "/pilona/ribadesella-entra-en-la-navidad-a-ritmo-de-violin-y-violonchelo/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "deporte-y-cultura",
+    "titular": "Ribadesella enciende la Navidad con violines",
+    "entradilla": "Los niños pulsaron el interruptor ante unos 300 vecinos congregados en la Plaza de la Reina María Cristina.",
+    "cuerpo": [
+      "Este viernes, al caer la tarde, Ribadesella dio el pistoletazo oficial a la Navidad. La plaza principal de la villa se llenó de familias y visitantes que aguardaban el encendido del alumbrado ornamental, animados por el Dúo Amati, dos músicos de violín y violonchelo que pusieron la banda sonora a la espera.",
+      "Antes del gran momento, se repartieron cerca de 300 raciones de chocolate con bizcochos y unos 50 litros de vino especiado con higos. Cuando ya anochecía del todo, fueron los niños quienes accionaron el interruptor, aunque los fuegos artificiales y la lluvia de confetis tardaron un poco en seguirles el ritmo.",
+      "La agenda navideña arranca ya este sábado 5 de diciembre en la misma plaza con el Árbol de los Deseos, una propuesta en la que los más pequeños cuelgan peticiones pensadas para ayudar a otras personas. También empieza la campaña 'La Magia de la Navidad está en Ribadesella', impulsada por 68 comercios locales y con más de 8.000 euros en premios. Hasta el martes, además, muchos negocios tienen stands en la calle."
+    ],
+    "apunte": "Los fuegos llegaron tarde, pero el chocolate llegó a tiempo.",
+    "enVeinte": [
+      "Ribadesella encendió este viernes su alumbrado navideño en la Plaza de la Reina María Cristina con música en directo a cargo del Dúo Amati.",
+      "Los niños protagonizaron el encendido y se repartieron 300 raciones de chocolate y 50 litros de vino especiado entre los asistentes.",
+      "Este sábado arranca el Árbol de los Deseos y la campaña comercial navideña, respaldada por 68 establecimientos y más de 8.000 euros en premios."
+    ],
+    "cifra": {
+      "numero": "8.000",
+      "unidad": "euros en premios",
+      "glosa": "La campaña 'La Magia de la Navidad está en Ribadesella' reparte ese importe entre los participantes. La respaldan 68 comercios locales, lo que da idea del peso que tiene el consumo navideño para la economía del concejo."
+    },
+    "palabra": null,
+    "porQue": "Si vives cerca de Ribadesella o piensas acercarte estos días, hay actividades gratuitas en la calle y una campaña de compras local con premios durante todo el período festivo.",
+    "etiquetas": [
+      "Navidad",
+      "Ribadesella",
+      "comercio local",
+      "Dúo Amati"
+    ],
+    "fechaEvento": "2024-12-05",
+    "tipoEvento": "fiesta",
+    "lugar": "Plaza de la Reina María Cristina, Ribadesella",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/NAVIDAD-RIBADESELLA-2026-encendido-2.jpg",
+    "fecha": "2026-12-04T19:51:00.000Z",
+    "fuente": {
+      "nombre": "COPE Ribadesella",
+      "url": "https://coperibadesella.com/04/12/2026/ribadesella-entra-en-la-navidad-a-ritmo-de-violin-y-violonchelo/",
+      "titularOriginal": "Ribadesella entra en la Navidad a ritmo de violín y violonchelo"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Ribadesella lights up Christmas with violins",
+        "entradilla": "Children flipped the switch in front of around 300 residents gathered in Plaza de la Reina María Cristina.",
+        "cuerpo": [
+          "This Friday, as evening fell, Ribadesella officially launched the Christmas season. The town's main square filled with families and visitors waiting for the ornamental lights to be switched on, entertained by Dúo Amati, two musicians playing violin and cello who provided the soundtrack to the wait.",
+          "Before the big moment, nearly 300 portions of hot chocolate with sponge cakes and around 50 litres of spiced wine with figs were handed out. As darkness finally settled, it was the children who flipped the switch — though the fireworks and confetti shower took a little while to keep up.",
+          "The Christmas programme begins this Saturday, 5 December, in the same square with the Árbol de los Deseos, an event where the youngest visitors hang wishes designed to help other people. The campaign 'La Magia de la Navidad está en Ribadesella' also kicks off, backed by 68 local businesses and with more than 8,000 euros in prizes. Until Tuesday, many of those businesses also have stalls out on the street."
+        ],
+        "apunte": "The fireworks were late. The hot chocolate was not.",
+        "enVeinte": [
+          "Ribadesella switched on its Christmas lights this Friday in Plaza de la Reina María Cristina, with live music from Dúo Amati.",
+          "Children took centre stage at the switch-on, while 300 portions of hot chocolate and 50 litres of spiced wine were served to those present.",
+          "This Saturday sees the launch of the Árbol de los Deseos and the Christmas shopping campaign, backed by 68 businesses and more than 8,000 euros in prizes."
+        ],
+        "cifra": {
+          "numero": "8,000",
+          "unidad": "euros in prizes",
+          "glosa": "The campaign 'La Magia de la Navidad está en Ribadesella' distributes that amount among participants. It is backed by 68 local businesses, which gives a sense of how important Christmas spending is to the economy of the municipality."
+        },
+        "palabra": null,
+        "porQue": "If you live near Ribadesella or are thinking of visiting over the coming days, there are free outdoor events and a local shopping campaign with prizes running throughout the festive period.",
+        "lugar": "Plaza de la Reina María Cristina, Ribadesella",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Ribadesella allume Noël aux sons des violons",
+        "entradilla": "Des enfants ont actionné l'interrupteur devant quelque 300 habitants réunis sur la Plaza de la Reina María Cristina.",
+        "cuerpo": [
+          "Ce vendredi, à la tombée du soir, Ribadesella a officiellement lancé la saison de Noël. La place principale de la ville s'est remplie de familles et de visiteurs qui attendaient l'illumination du décor lumineux, animés par le Dúo Amati, deux musiciens jouant du violon et du violoncelle, qui ont fourni la bande-son de l'attente.",
+          "Avant le grand moment, près de 300 portions de chocolat chaud avec des biscuits et une cinquantaine de litres de vin épicé aux figues ont été distribués. À la nuit tombée, ce sont les enfants qui ont actionné l'interrupteur — même si le feu d'artifice et la pluie de confettis ont mis un peu de temps à suivre.",
+          "Le programme de Noël commence dès ce samedi 5 décembre sur la même place avec l'Árbol de los Deseos, une proposition où les plus jeunes accrochent des vœux destinés à aider les autres. La campagne « La Magia de la Navidad está en Ribadesella » démarre également, soutenue par 68 commerces locaux et dotée de plus de 8 000 euros de prix. Jusqu'à mardi, de nombreux commerces disposent en outre de stands en plein air."
+        ],
+        "apunte": "Le feu d'artifice est arrivé en retard. Le chocolat chaud, lui, était à l'heure.",
+        "enVeinte": [
+          "Ribadesella a allumé ses illuminations de Noël ce vendredi sur la Plaza de la Reina María Cristina, avec la musique en direct du Dúo Amati.",
+          "Les enfants ont été les protagonistes de l'illumination, tandis que 300 portions de chocolat chaud et 50 litres de vin épicé étaient distribués aux participants.",
+          "Ce samedi débute l'Árbol de los Deseos ainsi que la campagne commerciale de Noël, soutenue par 68 établissements et dotée de plus de 8 000 euros de prix."
+        ],
+        "cifra": {
+          "numero": "8 000",
+          "unidad": "euros de prix",
+          "glosa": "La campagne « La Magia de la Navidad está en Ribadesella » distribue cette somme entre les participants. Elle est soutenue par 68 commerces locaux, ce qui donne une idée du poids que représente la consommation de Noël pour l'économie de la commune."
+        },
+        "palabra": null,
+        "porQue": "Si vous habitez près de Ribadesella ou envisagez de vous y rendre ces prochains jours, des animations gratuites se tiennent en plein air et une campagne d'achats locale avec des prix se déroule tout au long de la période des fêtes.",
+        "lugar": "Plaza de la Reina María Cristina, Ribadesella",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Ribadesella leuchtet zu Weihnachten auf — mit Geigenklang",
+        "entradilla": "Kinder drückten den Schalter vor rund 300 Bewohnern, die sich auf der Plaza de la Reina María Cristina versammelt hatten.",
+        "cuerpo": [
+          "An diesem Freitag, als der Abend hereinbrach, eröffnete Ribadesella offiziell die Weihnachtszeit. Der Hauptplatz des Ortes füllte sich mit Familien und Besuchern, die auf das Einschalten der Lichtdekoration warteten — begleitet vom Dúo Amati, zwei Musikern mit Geige und Cello, die den Wartenden die musikalische Untermalung lieferten.",
+          "Vor dem großen Moment wurden rund 300 Portionen Trinkschokolade mit Biskuits und etwa 50 Liter Gewürzwein mit Feigen verteilt. Als es vollständig dunkel war, drückten die Kinder den Schalter — wenngleich das Feuerwerk und der Konfettiregen ein wenig brauchten, um hinterherzukommen.",
+          "Das Weihnachtsprogramm beginnt bereits an diesem Samstag, dem 5. Dezember, auf demselben Platz mit dem Árbol de los Deseos, einer Aktion, bei der die Jüngsten Wünsche aufhängen, die anderen Menschen helfen sollen. Zugleich startet die Kampagne «La Magia de la Navidad está en Ribadesella», die von 68 lokalen Geschäften getragen wird und mehr als 8.000 Euro an Preisen bietet. Bis Dienstag haben viele Betriebe außerdem Stände auf der Straße."
+        ],
+        "apunte": "Das Feuerwerk kam zu spät. Die Trinkschokolade pünktlich.",
+        "enVeinte": [
+          "Ribadesella hat an diesem Freitag auf der Plaza de la Reina María Cristina seine Weihnachtsbeleuchtung eingeschaltet — mit Live-Musik des Dúo Amati.",
+          "Die Kinder standen im Mittelpunkt der Einschaltung; 300 Portionen Trinkschokolade und 50 Liter Gewürzwein wurden an die Anwesenden verteilt.",
+          "Am Samstag beginnen der Árbol de los Deseos und die weihnachtliche Einkaufskampagne, die von 68 Geschäften und mehr als 8.000 Euro an Preisen unterstützt wird."
+        ],
+        "cifra": {
+          "numero": "8.000",
+          "unidad": "Euro an Preisen",
+          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt diesen Betrag unter den Teilnehmenden. Sie wird von 68 lokalen Geschäften getragen, was zeigt, welches Gewicht der Weihnachtskonsum für die Wirtschaft der Gemeinde hat."
+        },
+        "palabra": null,
+        "porQue": "Wer in der Nähe von Ribadesella wohnt oder in den nächsten Tagen vorbeikommen möchte: Es gibt kostenlose Veranstaltungen im Freien und eine lokale Einkaufskampagne mit Preisen, die die gesamte Festzeit über läuft.",
+        "lugar": "Plaza de la Reina María Cristina, Ribadesella",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "se repartieron cerca de 300 raciones de chocolate",
+      "repartieron cerca de 300 raciones de chocolate con",
+      "cerca de 300 raciones de chocolate con bizcochos",
+      "de 300 raciones de chocolate con bizcochos y",
+      "los fuegos artificiales y la lluvia de confetis",
+      "la magia de la navidad esta en ribadesella",
+      "con mas de 8 000 euros en premios"
+    ]
+  },
+  {
+    "id": "tres-heridos-leves-en-un-accidente-entre-dos-turismos-en-carenes-villa",
+    "url": "/villaviciosa/tres-heridos-leves-en-un-accidente-entre-dos-turismos-en-carenes-villa/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "Tres heridos en un choque en Careñes",
+    "entradilla": "Los bomberos tuvieron que sacar a dos de los ocupantes atrapados entre los hierros.",
+    "cuerpo": [
+      "Un accidente entre dos coches en Careñes, Villaviciosa, dejó tres heridos leves: dos mujeres y un hombre que acabaron en el Hospital de Cabueñes.",
+      "Los bomberos tuvieron que excarcelar a dos de los implicados, lo que da idea de la violencia del impacto pese a que ninguna de las lesiones resultó grave."
+    ],
+    "apunte": "",
+    "enVeinte": [
+      "Un choque entre dos turismos en Careñes, Villaviciosa, dejó tres heridos leves el 4 de diciembre.",
+      "Dos mujeres y un hombre fueron trasladados al Hospital de Cabueñes.",
+      "Los bomberos tuvieron que excarcelar a dos de los ocupantes atrapados en los vehículos."
+    ],
+    "cifra": {
+      "numero": "3",
+      "unidad": "heridos leves",
+      "glosa": "Los tres ocupantes implicados recibieron asistencia hospitalaria en Cabueñes. Ninguno sufrió lesiones graves, aunque dos de ellos tuvieron que ser liberados por los bomberos."
+    },
+    "palabra": null,
+    "porQue": "La carretera de Careñes es un acceso habitual para vecinos del oriente de Villaviciosa; un siniestro que requiere excarcelación avisa de que el tramo no perdona un descuido.",
+    "etiquetas": [
+      "accidente",
+      "Careñes",
+      "Villaviciosa",
+      "bomberos"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "Careñes, Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/tres-personas-resultan-heridas-leves-en-una-colisi-b227582c.jpg",
+    "fecha": "2026-12-04T19:51:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/sucesos/tres-heridos-leves-en-un-accidente-entre-dos-turismos-en-carenes-villaviciosa-11277451.html",
+      "titularOriginal": "Tres heridos leves en un accidente entre dos turismos en Careñes, Villaviciosa"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Three injured in a crash in Careñes",
+        "entradilla": "Firefighters had to cut two of the occupants free from the wreckage.",
+        "cuerpo": [
+          "A collision between two cars in Careñes, Villaviciosa, left three people with minor injuries: two women and a man who were taken to the Hospital de Cabueñes.",
+          "Firefighters had to extricate two of those involved, which gives an idea of the force of the impact, even though none of the injuries turned out to be serious."
+        ],
+        "apunte": "",
+        "enVeinte": [
+          "A collision between two cars in Careñes, Villaviciosa, left three people with minor injuries on 4 December.",
+          "Two women and a man were taken to the Hospital de Cabueñes.",
+          "Firefighters had to extricate two of the occupants who were trapped in the vehicles."
+        ],
+        "cifra": {
+          "numero": "3",
+          "unidad": "minor injuries",
+          "glosa": "All three occupants involved received hospital treatment at Cabueñes. None suffered serious injuries, although two of them had to be freed by firefighters."
+        },
+        "palabra": null,
+        "porQue": "The Careñes road is a regular route for residents in the eastern part of the Villaviciosa municipality; a crash serious enough to require extrication is a reminder that this stretch of road leaves no room for a moment's inattention.",
+        "lugar": "Careñes, Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Trois blessés dans une collision à Careñes",
+        "entradilla": "Les pompiers ont dû désincarcérer deux des occupants coincés dans les véhicules.",
+        "cuerpo": [
+          "Un accident entre deux voitures à Careñes, Villaviciosa, a fait trois blessés légers : deux femmes et un homme, transportés à l'Hospital de Cabueñes.",
+          "Les pompiers ont dû désincarcérer deux des personnes impliquées, ce qui donne une idée de la violence du choc, même si aucune des blessures n'a été jugée grave."
+        ],
+        "apunte": "",
+        "enVeinte": [
+          "Une collision entre deux véhicules à Careñes, Villaviciosa, a fait trois blessés légers le 4 décembre.",
+          "Deux femmes et un homme ont été transportés à l'Hospital de Cabueñes.",
+          "Les pompiers ont dû désincarcérer deux des occupants coincés dans les véhicules."
+        ],
+        "cifra": {
+          "numero": "3",
+          "unidad": "blessés légers",
+          "glosa": "Les trois occupants impliqués ont reçu des soins à l'Hospital de Cabueñes. Aucun n'a subi de blessures graves, bien que deux d'entre eux aient dû être désincarcérés par les pompiers."
+        },
+        "palabra": null,
+        "porQue": "La route de Careñes est un axe habituel pour les habitants de l'est de la commune de Villaviciosa ; un accident nécessitant une désincarcération rappelle que ce tronçon ne pardonne pas la moindre inattention.",
+        "lugar": "Careñes, Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Drei Verletzte bei Unfall in Careñes",
+        "entradilla": "Die Feuerwehr musste zwei der eingeklemmten Insassen aus den Fahrzeugen befreien.",
+        "cuerpo": [
+          "Bei einem Zusammenstoß zweier Autos in Careñes, Villaviciosa, wurden drei Personen leicht verletzt: zwei Frauen und ein Mann, die ins Hospital de Cabueñes gebracht wurden.",
+          "Die Feuerwehr musste zwei der Beteiligten aus den Fahrzeugen befreien, was die Heftigkeit des Aufpralls verdeutlicht – auch wenn keine der Verletzungen schwerwiegend war."
+        ],
+        "apunte": "",
+        "enVeinte": [
+          "Bei einem Zusammenstoß zweier Fahrzeuge in Careñes, Villaviciosa, wurden am 4. Dezember drei Personen leicht verletzt.",
+          "Zwei Frauen und ein Mann wurden ins Hospital de Cabueñes gebracht.",
+          "Die Feuerwehr musste zwei der in den Fahrzeugen eingeklemmten Insassen befreien."
+        ],
+        "cifra": {
+          "numero": "3",
+          "unidad": "Leichtverletzte",
+          "glosa": "Alle drei beteiligten Insassen wurden im Hospital de Cabueñes behandelt. Niemand erlitt schwere Verletzungen, obwohl zwei von ihnen von der Feuerwehr befreit werden mussten."
+        },
+        "palabra": null,
+        "porQue": "Die Straße nach Careñes ist für die Bewohner im östlichen Teil der Gemeinde Villaviciosa eine gewöhnliche Verbindungsroute; ein Unfall, der einen Feuerwehreinsatz zur Befreiung von Eingeklemmten erfordert, mahnt daran, dass dieser Streckenabschnitt keine Unachtsamkeit verzeiht.",
+        "lugar": "Careñes, Villaviciosa",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "los bomberos tuvieron que excarcelar a dos de"
+    ]
+  },
+  {
+    "id": "el-ateneo-obrero-de-villaviciosa-abre-la-muestra-del-premio-nacional-d",
+    "url": "/villaviciosa/el-ateneo-obrero-de-villaviciosa-abre-la-muestra-del-premio-nacional-d/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "El Ateneo Obrero expone el premio nacional de pintura",
+    "entradilla": "David Martínez Calderón se lleva el galardón con 'Lo que sostiene la imagen'.",
+    "cuerpo": [
+      "El Ateneo Obrero de Villaviciosa abre sus puertas a la muestra del premio nacional de pintura de esta edición. El ganador es David Martínez Calderón, que ya recogió el galardón por su obra 'Lo que sostiene la imagen'.",
+      "El material disponible no detalla fechas de visita, horarios ni precio de entrada."
+    ],
+    "apunte": "Un cuadro que sostiene la imagen… y el premio también.",
+    "enVeinte": [
+      "El Ateneo Obrero de Villaviciosa inaugura la exposición del premio nacional de pintura.",
+      "David Martínez Calderón gana esta edición con la obra 'Lo que sostiene la imagen'.",
+      "No se han publicado horarios ni precio de entrada."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Los vecinos de Villaviciosa tienen en el Ateneo Obrero una muestra de pintura de alcance nacional en casa, sin salir del concejo.",
+    "etiquetas": [
+      "pintura",
+      "Ateneo Obrero",
+      "Villaviciosa",
+      "premio nacional"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "expo",
+    "lugar": "Ateneo Obrero de Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/04/pintura-ganador-RHlXXHQQtZlvivuEXrRvQbI-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-04T19:49:36.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/ateneo-obrero-villaviciosa-abre-muestra-premio-nacional-20261204204936-nt.html",
+      "titularOriginal": "El Ateneo Obrero de Villaviciosa abre la muestra del premio nacional de pintura"
+    },
+    "reescrito": true,
+    "trad": {}
+  },
+  {
+    "id": "manana-de-gran-actividad-en-ambas-margenes-del-puente-de-ribadesella",
+    "url": "/pilona/manana-de-gran-actividad-en-ambas-margenes-del-puente-de-ribadesella/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "avisos",
+    "titular": "El puente de Ribadesella hormigona su segundo tramo",
+    "entradilla": "Las obras arrancaron antes del amanecer y el alcalde pide más turnos y trabajo en Navidades.",
+    "cuerpo": [
+      "Las obras de reconstrucción del viejo viaducto sobre el río Sella, en el PK 3 de la N-632, sumaron este jueves un nuevo hito: tres cubas de hormigón vertidas sobre el vano 13, el segundo tramo completado. Los trabajos empezaron de madrugada y terminaron antes de las diez.",
+      "Al mismo tiempo, en el extremo opuesto del puente, junto a la glorieta, arrancó la reconstrucción del vano 1. Una grúa instaló cuatro vigas para recibir las prelosas y el encofrado, aunque la jornada se detuvo después. Quedan doce vanos por hormigonar.",
+      "El alcalde volvió a agradecer el ritmo actual, pero exigió más turnos y mayor agilidad. Quiere que las cuadrillas trabajen los sábados y el máximo de días posible durante las fiestas. El puente lleva cuarenta días con el tráfico rodado cortado."
+    ],
+    "apunte": "Cuarenta días sin cruzar el Sella en coche, y aún quedan doce vanos por hormigonar.",
+    "enVeinte": [
+      "Las obras del puente de Ribadesella hormigonaron el vano 13, el segundo tramo completado, y comenzaron a montar las vigas del vano 1 en el otro extremo.",
+      "El alcalde celebra el ritmo pero pide más turnos, trabajo los sábados y continuidad durante las Navidades.",
+      "El puente lleva cuarenta días cerrado al tráfico rodado y quedan doce vanos por hormigonar."
+    ],
+    "cifra": {
+      "numero": "12",
+      "unidad": "vanos pendientes",
+      "glosa": "Un puente se divide en vanos, que son los tramos apoyados entre dos pilas o estribos. De los catorce del viaducto sobre el Sella, solo dos están ya hormigonados: quedan doce por completar antes de que se pueda reabrir al tráfico."
+    },
+    "palabra": {
+      "termino": "prelosas",
+      "como": "pre-lo-sas",
+      "definicion": "Piezas prefabricadas de hormigón que se colocan sobre las vigas y sirven de base al tablero definitivo del puente. Actúan como molde perdido y luego quedan integradas en la estructura."
+    },
+    "porQue": "El puente de Ribadesella lleva cuarenta días cortado, y quienes cruzan el Sella a diario necesitan saber si las obras van a buen ritmo o si el desvío se alargará más de lo previsto.",
+    "etiquetas": [
+      "Ribadesella",
+      "obras",
+      "N-632",
+      "puente Sella"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "Puente de Ribadesella, N-632 PK 3",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/PUENTE-RIBADESELA-04.12.2026-Demolicion-10-scaled.jpg",
+    "fecha": "2026-12-04T16:30:47.000Z",
+    "fuente": {
+      "nombre": "COPE Ribadesella",
+      "url": "https://coperibadesella.com/04/12/2026/manana-de-gran-actividad-en-ambas-margenes-del-puente-de-ribadesella/",
+      "titularOriginal": "Mañana de gran actividad en ambas márgenes del puente de Ribadesella"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The Ribadesella bridge concretes its second span",
+        "entradilla": "Work began before dawn and the mayor is calling for more shifts and work over Christmas.",
+        "cuerpo": [
+          "The reconstruction of the old viaduct over the river Sella, at kilometre marker 3 of the N-632, reached a new milestone on Thursday: three concrete mixer trucks poured over span 13, the second section to be completed. Work began in the early hours and finished before ten.",
+          "At the same time, at the opposite end of the bridge, next to the roundabout, reconstruction of span 1 got under way. A crane installed four beams to receive the prelosas and the formwork, though work stopped there for the day. Twelve spans remain to be concreted.",
+          "The mayor again thanked the current pace but demanded more shifts and greater speed. He wants the crews to work on Saturdays and as many days as possible during the holidays. The bridge has had road traffic cut off for forty days."
+        ],
+        "apunte": "Forty days without crossing the Sella by car, and twelve spans still to be concreted.",
+        "enVeinte": [
+          "Work on the Ribadesella bridge concreted span 13, the second section completed, and began fitting the beams for span 1 at the other end.",
+          "The mayor welcomes the pace but calls for more shifts, Saturday working and continuity over Christmas.",
+          "The bridge has been closed to road traffic for forty days and twelve spans remain to be concreted."
+        ],
+        "cifra": {
+          "numero": "12",
+          "unidad": "spans remaining",
+          "glosa": "A bridge is divided into spans — the sections supported between two piers or abutments. Of the fourteen spans on the Sella viaduct, only two have been concreted so far: twelve remain to be completed before the bridge can reopen to traffic."
+        },
+        "palabra": {
+          "termino": "prelosas",
+          "como": "pre-lo-sas",
+          "definicion": "Prefabricated concrete slabs placed on top of the beams to form the base for the bridge's final deck. They act as permanent lost formwork and are later integrated into the structure."
+        },
+        "porQue": "The Ribadesella bridge has been closed for forty days, and those who cross the Sella daily need to know whether work is on track or whether the diversion will last longer than expected.",
+        "lugar": "Ribadesella bridge, N-632 km 3",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Le pont de Ribadesella bétonne son deuxième tronçon",
+        "entradilla": "Les travaux ont débuté avant l'aube et le maire réclame davantage de rotations et du travail pendant les fêtes.",
+        "cuerpo": [
+          "La reconstruction du vieux viaduc sur le río Sella, au point kilométrique 3 de la N-632, a franchi une nouvelle étape ce jeudi : trois toupies de béton ont été déversées sur la travée 13, le deuxième tronçon achevé. Les travaux ont commencé de nuit et se sont terminés avant dix heures.",
+          "Au même moment, à l'autre extrémité du pont, à côté du rond-point, la reconstruction de la travée 1 a démarré. Une grue a installé quatre poutres pour recevoir les prelosas et le coffrage, bien que le chantier se soit arrêté peu après. Il reste douze travées à bétonner.",
+          "Le maire a de nouveau salué le rythme actuel, mais il a exigé davantage de rotations et plus de réactivité. Il souhaite que les équipes travaillent le samedi et le plus grand nombre de jours possible pendant les fêtes. Le pont est fermé à la circulation automobile depuis quarante jours."
+        ],
+        "apunte": "Quarante jours sans traverser le Sella en voiture, et il reste encore douze travées à bétonner.",
+        "enVeinte": [
+          "Le chantier du pont de Ribadesella a bétonné la travée 13, deuxième tronçon achevé, et a commencé à poser les poutres de la travée 1 à l'autre extrémité.",
+          "Le maire se félicite du rythme mais réclame plus de rotations, du travail le samedi et une continuité pendant les fêtes de Noël.",
+          "Le pont est fermé à la circulation depuis quarante jours et il reste douze travées à bétonner."
+        ],
+        "cifra": {
+          "numero": "12",
+          "unidad": "travées restantes",
+          "glosa": "Un pont se divise en travées, qui sont les tronçons portés entre deux piles ou culées. Sur les quatorze travées du viaduc sur le Sella, deux seulement ont été bétonnées à ce jour : il en reste douze à achever avant que le pont puisse rouvrir à la circulation."
+        },
+        "palabra": {
+          "termino": "prelosas",
+          "como": "pre-lo-sas",
+          "definicion": "Dalles préfabriquées en béton posées sur les poutres pour servir de base au tablier définitif du pont. Elles font office de coffrage perdu et sont ensuite intégrées à la structure."
+        },
+        "porQue": "Le pont de Ribadesella est fermé depuis quarante jours, et ceux qui traversent le Sella quotidiennement ont besoin de savoir si les travaux avancent bien ou si la déviation durera plus longtemps que prévu.",
+        "lugar": "Pont de Ribadesella, N-632 PK 3",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Die Brücke von Ribadesella betoniert ihr zweites Teilstück",
+        "entradilla": "Die Arbeiten begannen vor Tagesanbruch, und der Bürgermeister fordert mehr Schichten und Arbeit über Weihnachten.",
+        "cuerpo": [
+          "Die Wiederherstellung des alten Viadukts über den río Sella, an Streckenkilometer 3 der N-632, erreichte diesen Donnerstag einen neuen Meilenstein: Drei Betonmischfahrzeuge gossen ihr Material über Feld 13, dem zweiten fertiggestellten Abschnitt. Die Arbeiten begannen in den frühen Morgenstunden und waren vor zehn Uhr abgeschlossen.",
+          "Gleichzeitig begann am gegenüberliegenden Ende der Brücke, neben dem Kreisverkehr, die Wiederherstellung von Feld 1. Ein Kran setzte vier Träger ein, um die prelosas und die Schalung aufzunehmen, doch die Arbeiten ruhten danach für den Rest des Tages. Zwölf Felder müssen noch betoniert werden.",
+          "Der Bürgermeister dankte erneut für das aktuelle Tempo, forderte jedoch mehr Schichten und mehr Tempo. Er möchte, dass die Kolonnen samstags arbeiten und während der Feiertage so viele Tage wie möglich. Die Brücke ist seit vierzig Tagen für den Fahrzeugverkehr gesperrt."
+        ],
+        "apunte": "Vierzig Tage ohne Überquerung des Sella mit dem Auto, und noch zwölf Felder müssen betoniert werden.",
+        "enVeinte": [
+          "Die Bauarbeiten an der Brücke von Ribadesella betonierten Feld 13, den zweiten fertiggestellten Abschnitt, und begannen mit dem Einsetzen der Träger für Feld 1 am anderen Ende.",
+          "Der Bürgermeister begrüßt das Tempo, fordert aber mehr Schichten, Samstagsarbeit und Kontinuität über Weihnachten.",
+          "Die Brücke ist seit vierzig Tagen für den Fahrzeugverkehr gesperrt, und zwölf Felder müssen noch betoniert werden."
+        ],
+        "cifra": {
+          "numero": "12",
+          "unidad": "ausstehende Felder",
+          "glosa": "Eine Brücke gliedert sich in Felder — die Abschnitte, die zwischen zwei Pfeilern oder Widerlagern aufliegen. Von den vierzehn Feldern des Viadukts über den Sella sind bisher nur zwei betoniert: Zwölf müssen noch fertiggestellt werden, bevor die Brücke wieder für den Verkehr geöffnet werden kann."
+        },
+        "palabra": {
+          "termino": "prelosas",
+          "como": "pre-lo-sas",
+          "definicion": "Vorgefertigte Betonplatten, die auf die Träger gelegt werden und als Grundlage für die endgültige Brückenfahrbahn dienen. Sie fungieren als verlorene Schalung und werden anschließend in die Konstruktion integriert."
+        },
+        "porQue": "Die Brücke von Ribadesella ist seit vierzig Tagen gesperrt, und alle, die den Sella täglich überqueren, müssen wissen, ob die Arbeiten gut vorankommen oder ob die Umleitung länger dauern wird als erwartet.",
+        "lugar": "Brücke von Ribadesella, N-632 km 3",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "el rio sella en el pk 3 de",
+      "rio sella en el pk 3 de la"
+    ]
+  },
+  {
     "id": "nueve-meses-en-los-mazos-y-doce-minutos-de-puja-por-el-cabrales-de-37-",
     "url": "/cabrales/nueve-meses-en-los-mazos-y-doce-minutos-de-puja-por-el-cabrales-de-37-/",
     "concejo": "Cabrales",
@@ -430,30 +981,30 @@
     "concejo": "Piloña",
     "concejoSlug": "pilona",
     "seccion": "deporte-y-cultura",
-    "titular": "Carballeira regala más L'Ablanera por Navidad",
-    "entradilla": "El escritor publica un libro a todo color con la leyenda original del personaje navideño asturiano y varios cuentos inéditos.",
+    "titular": "Carballeira regala más L'Ablanera estas Navidades",
+    "entradilla": "El escritor publica un libro a todo color con la leyenda original del personaje y varios cuentos inéditos.",
     "cuerpo": [
-      "Enrique Carballeira vuelve a L'Ablanera con un nuevo volumen que recupera la historia que dio origen a esta figura de la tradición navideña asturiana, acompañada de relatos que no habían visto la imprenta hasta ahora.",
-      "El libro sale a tiempo para las fiestas y se presenta como opción de regalo para estas fechas."
+      "Enrique Carballeira vuelve a L'Ablanera con un libro nuevo pensado para estas fechas: recupera la historia que está en el origen de este personaje navideño asturiano y añade cuentos que nunca habían visto la letra impresa.",
+      "La edición es a todo color, lo que lo convierte en una opción de regalo para quien quiera poner algo de aquí bajo el árbol."
     ],
-    "apunte": "Un cuento asturiano que ya tenía fans… y ahora tiene más páginas.",
+    "apunte": "Para quien ya tiene el belén puesto y solo le falta el libro.",
     "enVeinte": [
-      "Enrique Carballeira publica un libro nuevo sobre L'Ablanera, el personaje navideño asturiano.",
-      "El volumen, a todo color, incluye la leyenda original y cuentos que no se habían publicado antes.",
-      "Llega a tiempo para ser regalo de Navidad."
+      "Enrique Carballeira publica un nuevo libro sobre L'Ablanera, el personaje navideño asturiano.",
+      "La obra recoge la leyenda original del personaje y varios cuentos inéditos, todo a todo color.",
+      "Llega a tiempo para las Navidades y se perfila como opción de regalo con sello asturiano."
     ],
     "cifra": null,
     "palabra": {
       "termino": "L'Ablanera",
-      "como": "l'a-BLA-ne-ra",
-      "definicion": "Personaje de la tradición navideña asturiana cuya leyenda ha sido recuperada y difundida en los últimos años a través de la literatura. El nombre viene del avellano, árbol muy presente en el paisaje de Asturias."
+      "como": "L'a-bla-NE-ra",
+      "definicion": "Personaje navideño de la tradición asturiana, ligado al folclore de estas tierras. Su nombre viene de 'ablano', el avellano en asturiano, árbol muy presente en el paisaje del concejo."
     },
-    "porQue": "Para las familias de Piloña y los concejos vecinos que buscan un regalo con raíces asturianas estas Navidades, este libro es una opción directa y cercana.",
+    "porQue": "Un libro de estas características da visibilidad a la tradición navideña asturiana desde dentro, con nombres y relatos propios, en lugar de recurrir a referentes de fuera.",
     "etiquetas": [
       "L'Ablanera",
-      "Navidad",
       "Enrique Carballeira",
-      "literatura asturiana"
+      "libros",
+      "Navidad"
     ],
     "fechaEvento": "",
     "tipoEvento": "letras",
@@ -471,71 +1022,71 @@
     "reescrito": true,
     "trad": {
       "en": {
-        "titular": "Carballeira gives us more L'Ablanera for Christmas",
-        "entradilla": "The writer publishes a full-colour book with the original legend of the Asturian Christmas character and several previously unpublished stories.",
+        "titular": "Carballeira gives us more L'Ablanera this Christmas",
+        "entradilla": "The writer publishes a full-colour book with the original legend of the character and several previously unpublished stories.",
         "cuerpo": [
-          "Enrique Carballeira returns to L'Ablanera with a new volume that brings back the story behind this figure from Asturian Christmas tradition, accompanied by tales that had never appeared in print until now.",
-          "The book arrives in time for the festivities and is presented as a gift option for the season."
+          "Enrique Carballeira returns to L'Ablanera with a new book timed for the season: it recovers the story at the origin of this Asturian Christmas character and adds tales that had never made it into print.",
+          "The edition is full colour, which makes it a gift option for anyone who wants to put something local under the tree."
         ],
-        "apunte": "An Asturian tale that already had fans… and now has more pages.",
+        "apunte": "For those who already have the nativity scene up and just need the book.",
         "enVeinte": [
           "Enrique Carballeira publishes a new book about L'Ablanera, the Asturian Christmas character.",
-          "The full-colour volume includes the original legend and stories that had never been published before.",
-          "It arrives in time to be a Christmas gift."
+          "The work brings together the original legend of the character and several previously unpublished stories, all in full colour.",
+          "It arrives in time for Christmas and stands out as a gift option with an Asturian stamp."
         ],
         "cifra": null,
         "palabra": {
           "termino": "L'Ablanera",
-          "como": "l'a-BLA-ne-ra",
-          "definicion": "A character from Asturian Christmas tradition whose legend has been recovered and popularised in recent years through literature. The name comes from the hazel tree, which is very much part of the Asturian landscape."
+          "como": "L'a-bla-NE-ra",
+          "definicion": "A Christmas character from the Asturian tradition, rooted in the folklore of this land. The name comes from 'ablano', the word for hazel tree in Asturian, a tree very much part of the landscape of the municipality."
         },
-        "porQue": "For families in Piloña and the neighbouring municipalities looking for a gift with Asturian roots this Christmas, this book is a direct and close-to-home option.",
+        "porQue": "A book of this kind brings visibility to the Asturian Christmas tradition from the inside, with its own names and stories, rather than drawing on references from elsewhere.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
-        "titular": "Carballeira offre encore plus de L'Ablanera pour Noël",
-        "entradilla": "L'écrivain publie un livre en couleurs avec la légende originale du personnage de Noël asturien et plusieurs contes inédits.",
+        "titular": "Carballeira offre encore plus de L'Ablanera pour ces fêtes",
+        "entradilla": "L'écrivain publie un livre en couleurs intégrales avec la légende originale du personnage et plusieurs contes inédits.",
         "cuerpo": [
-          "Enrique Carballeira revient à L'Ablanera avec un nouveau volume qui remet en lumière l'histoire à l'origine de cette figure de la tradition de Noël asturienne, accompagnée de récits qui n'étaient jamais parus jusqu'à présent.",
-          "Le livre arrive à temps pour les fêtes et se présente comme une option de cadeau pour cette période."
+          "Enrique Carballeira revient à L'Ablanera avec un nouveau livre pensé pour cette période : il retrouve l'histoire à l'origine de ce personnage de Noël asturien et y ajoute des contes qui n'avaient jamais été imprimés.",
+          "L'édition est en couleurs intégrales, ce qui en fait une option cadeau pour quiconque souhaite glisser quelque chose d'ici sous le sapin."
         ],
-        "apunte": "Un conte asturien qui avait déjà ses fans… et qui a maintenant plus de pages.",
+        "apunte": "Pour ceux qui ont déjà installé la crèche et n'attendent plus que le livre.",
         "enVeinte": [
           "Enrique Carballeira publie un nouveau livre sur L'Ablanera, le personnage de Noël asturien.",
-          "Le volume en couleurs inclut la légende originale et des contes qui n'avaient jamais été publiés auparavant.",
-          "Il arrive à temps pour être offert en cadeau de Noël."
+          "L'ouvrage rassemble la légende originale du personnage et plusieurs contes inédits, le tout en couleurs intégrales.",
+          "Il arrive à temps pour Noël et s'impose comme option cadeau à l'empreinte asturienne."
         ],
         "cifra": null,
         "palabra": {
           "termino": "L'Ablanera",
-          "como": "l'a-BLA-ne-ra",
-          "definicion": "Personnage de la tradition de Noël asturienne dont la légende a été redécouverte et diffusée ces dernières années à travers la littérature. Le nom vient du noisetier, arbre très présent dans le paysage des Asturies."
+          "como": "L'a-bla-NE-ra",
+          "definicion": "Personnage de Noël issu de la tradition asturienne, ancré dans le folklore de ces terres. Son nom vient de «ablano», le noisetier en asturien, un arbre très présent dans le paysage de la commune."
         },
-        "porQue": "Pour les familles de Piloña et des communes voisines qui cherchent un cadeau aux racines asturiennes en ce Noël, ce livre est une option directe et de proximité.",
+        "porQue": "Un livre de ce type donne de la visibilité à la tradition de Noël asturienne de l'intérieur, avec ses propres noms et récits, plutôt que de recourir à des références venues d'ailleurs.",
         "lugar": "",
         "precio": ""
       },
       "de": {
         "titular": "Carballeira schenkt uns zu Weihnachten noch mehr L'Ablanera",
-        "entradilla": "Der Schriftsteller veröffentlicht ein vollfarbiges Buch mit der ursprünglichen Legende der asturischen Weihnachtsfigur und mehreren bislang unveröffentlichten Geschichten.",
+        "entradilla": "Der Schriftsteller veröffentlicht ein vollfarbiges Buch mit der Originallegende der Figur und mehreren bislang unveröffentlichten Geschichten.",
         "cuerpo": [
-          "Enrique Carballeira kehrt zu L'Ablanera zurück mit einem neuen Band, der die Geschichte aufgreift, die dieser Figur der asturischen Weihnachtstradition zugrunde liegt, begleitet von Erzählungen, die bisher nicht gedruckt worden waren.",
-          "Das Buch erscheint rechtzeitig zu den Feiertagen und wird als Geschenkidee für diese Zeit angeboten."
+          "Enrique Carballeira kehrt zu L'Ablanera zurück – mit einem neuen Buch, das eigens für die Festtage gedacht ist: Er trägt die Geschichte zusammen, die am Ursprung dieser asturischen Weihnachtsfigur steht, und ergänzt sie um Erzählungen, die bislang nie gedruckt worden waren.",
+          "Die Ausgabe erscheint vollfarbig, was sie zu einer Geschenkoption macht für alle, die etwas Hiesiges unter den Baum legen möchten."
         ],
-        "apunte": "Eine asturische Geschichte, die schon ihre Fans hatte… und jetzt mehr Seiten hat.",
+        "apunte": "Für alle, die die Krippe schon aufgebaut haben und nur noch das Buch brauchen.",
         "enVeinte": [
           "Enrique Carballeira veröffentlicht ein neues Buch über L'Ablanera, die asturische Weihnachtsfigur.",
-          "Der vollfarbige Band enthält die ursprüngliche Legende und Geschichten, die zuvor nie veröffentlicht worden waren.",
-          "Er erscheint rechtzeitig, um als Weihnachtsgeschenk zu dienen."
+          "Das Werk versammelt die Originallegende der Figur und mehrere unveröffentlichte Geschichten – alles in vollem Farbdruck.",
+          "Es erscheint rechtzeitig zu Weihnachten und empfiehlt sich als Geschenk mit asturischer Prägung."
         ],
         "cifra": null,
         "palabra": {
           "termino": "L'Ablanera",
-          "como": "l'a-BLA-ne-ra",
-          "definicion": "Eine Figur der asturischen Weihnachtstradition, deren Legende in den letzten Jahren durch die Literatur wiederentdeckt und verbreitet wurde. Der Name leitet sich vom Haselstrauch ab, einem Baum, der in der Landschaft Asturiens allgegenwärtig ist."
+          "como": "L'a-bla-NE-ra",
+          "definicion": "Eine Weihnachtsfigur aus der asturischen Tradition, verwurzelt im Volksglauben dieser Gegend. Der Name leitet sich von «ablano» ab, dem asturischen Wort für Haselstrauch – ein Baum, der die Landschaft der Gemeinde prägt."
         },
-        "porQue": "Für Familien in Piloña und den benachbarten Gemeinden, die zu Weihnachten ein Geschenk mit asturischen Wurzeln suchen, ist dieses Buch eine naheliegende und bodenständige Option.",
+        "porQue": "Ein Buch dieser Art macht die asturische Weihnachtstradition von innen heraus sichtbar, mit eigenen Namen und Geschichten, statt auf Vorbilder von anderswo zurückzugreifen.",
         "lugar": "",
         "precio": ""
       }
@@ -7231,403 +7782,6 @@
       "a la consejeria de medio rural y politica",
       "la consejeria de medio rural y politica agraria",
       "consejeria de medio rural y politica agraria que"
-    ]
-  },
-  {
-    "id": "procedimiento-selectivo-de-coordinador-a-de-informatica-del-ayuntamien",
-    "url": "/villaviciosa/procedimiento-selectivo-de-coordinador-a-de-informatica-del-ayuntamien/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "trabajo",
-    "titular": "Villaviciosa busca coordinador de informática",
-    "entradilla": "El plazo para apuntarse cierra el 17 de diciembre y ya está abierto desde el 18 de noviembre.",
-    "cuerpo": [
-      "El Ayuntamiento de Villaviciosa convoca una plaza de Coordinador/a de Informática mediante concurso de méritos, dentro de la Oferta de Empleo Público de 2026.",
-      "Quien quiera optar tiene hasta el 17 de diciembre para presentar la solicitud. La convocatoria está publicada tanto en el BOPA como en el BOE."
-    ],
-    "apunte": "Si el ordenador del consistorio va lento, ya tienen excusa para arreglarlo.",
-    "enVeinte": [
-      "El Ayuntamiento de Villaviciosa saca a concurso una plaza de Coordinador/a de Informática.",
-      "El proceso se basa en un concurso específico de méritos, enmarcado en la Oferta de Empleo Público de 2026.",
-      "El plazo para solicitar la plaza va del 18 de noviembre al 17 de diciembre de 2026."
-    ],
-    "cifra": null,
-    "palabra": null,
-    "porQue": "Una plaza pública en el concejo es una oportunidad de empleo estable para quien tenga perfil técnico en informática y viva o quiera asentarse en la zona.",
-    "etiquetas": [
-      "empleo público",
-      "Villaviciosa",
-      "informática",
-      "concurso de méritos"
-    ],
-    "fechaEvento": "2026-12-17",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "",
-    "fecha": "2026-11-24T16:26:20.000Z",
-    "fuente": {
-      "nombre": "Ayuntamiento de Villaviciosa",
-      "url": "https://www.villaviciosa.es:443/detalle-rss?p_p_id=56_INSTANCE_Vnc0RwLBXJby&p_p_lifecycle=0&refererPlid=1456886&_56_INSTANCE_Vnc0RwLBXJby_groupId=262722&_56_INSTANCE_Vnc0RwLBXJby_articleId=20224914",
-      "titularOriginal": "Procedimiento selectivo de Coordinador/a de Informática del Ayuntamiento de Villaviciosa",
-      "oficial": true
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa seeks an IT coordinator",
-        "entradilla": "The application window closes on 17 December and has been open since 18 November.",
-        "cuerpo": [
-          "The Villaviciosa council is advertising an IT Coordinator post through a merit-based competition, as part of the 2026 Public Employment Offer.",
-          "Anyone interested has until 17 December to submit an application. The call has been published in both the BOPA and the BOE."
-        ],
-        "apunte": "If the council's computers are running slowly, they now have a good reason to fix them.",
-        "enVeinte": [
-          "The Villaviciosa council is opening a competition for an IT Coordinator post.",
-          "The process is a specific merit-based competition, forming part of the 2026 Public Employment Offer.",
-          "Applications are accepted from 18 November to 17 December 2026."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "A public post in the municipality is a stable employment opportunity for anyone with a technical IT background who lives in the area or is thinking of settling here.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Villaviciosa recherche un coordinateur informatique",
-        "entradilla": "Le délai pour postuler se clôture le 17 décembre et est ouvert depuis le 18 novembre.",
-        "cuerpo": [
-          "La mairie de Villaviciosa ouvre un poste de Coordinateur/trice informatique par voie de concours sur titres, dans le cadre de l'Offre d'emploi public 2026.",
-          "Les candidats ont jusqu'au 17 décembre pour déposer leur dossier. L'appel à candidatures est publié aussi bien au BOPA qu'au BOE."
-        ],
-        "apunte": "Si les ordinateurs de la mairie rament, ils ont désormais une bonne raison de les remettre en état.",
-        "enVeinte": [
-          "La mairie de Villaviciosa ouvre un concours pour un poste de Coordinateur/trice informatique.",
-          "La procédure repose sur un concours spécifique sur titres, inscrit dans l'Offre d'emploi public 2026.",
-          "Les candidatures sont acceptées du 18 novembre au 17 décembre 2026."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Un poste public dans la commune représente une opportunité d'emploi stable pour toute personne ayant un profil technique en informatique et vivant dans la zone ou souhaitant s'y installer.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Villaviciosa sucht eine IT-Koordinatorin oder einen IT-Koordinator",
-        "entradilla": "Die Bewerbungsfrist endet am 17. Dezember und ist seit dem 18. November geöffnet.",
-        "cuerpo": [
-          "Das Rathaus von Villaviciosa schreibt im Rahmen des öffentlichen Stellenangebots 2026 eine Stelle als IT-Koordinatorin bzw. IT-Koordinator im Leistungswettbewerb aus.",
-          "Interessierte können sich bis zum 17. Dezember bewerben. Die Ausschreibung ist sowohl im BOPA als auch im BOE veröffentlicht."
-        ],
-        "apunte": "Falls die Computer des Rathauses langsam laufen, haben sie jetzt einen guten Grund, das zu beheben.",
-        "enVeinte": [
-          "Das Rathaus von Villaviciosa schreibt eine Stelle als IT-Koordinatorin bzw. IT-Koordinator im Wettbewerbsverfahren aus.",
-          "Das Verfahren basiert auf einem spezifischen Leistungswettbewerb im Rahmen des öffentlichen Stellenangebots 2026.",
-          "Bewerbungen sind vom 18. November bis zum 17. Dezember 2026 möglich."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Eine öffentliche Stelle in der Gemeinde bietet eine stabile Beschäftigungsmöglichkeit für Personen mit technischem IT-Profil, die in der Region leben oder sich hier niederlassen möchten.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "cuenta-general-2025",
-    "url": "/villaviciosa/cuenta-general-2025/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "avisos",
-    "titular": "Villaviciosa abre sus cuentas de 2025 a consulta",
-    "entradilla": "Los vecinos tienen 15 días para revisar y presentar alegaciones a la Cuenta General desde que se publicó en el BOPA el 3 de noviembre.",
-    "cuerpo": [
-      "El Ayuntamiento de Villaviciosa aprobó en comisión la Cuenta General del ejercicio 2025 el 26 de octubre, con seis votos a favor del grupo socialista y cinco abstenciones —cuatro del PP y una de la concejal no adscrita— y la sometió a información pública en el plazo reglamentario.",
-      "El anuncio salió en el Boletín Oficial del Principado de Asturias el martes 3 de noviembre, lo que abre un período de 15 días hábiles para que cualquier ciudadano consulte el documento y, si lo considera oportuno, presente alegaciones.",
-      "Una vez cerrado ese plazo, las cuentas subirán al Pleno para resolver las alegaciones que haya y dar la aprobación definitiva antes de remitirlas a la Sindicatura de Cuentas del Principado de Asturias."
-    ],
-    "apunte": "Quince días para mirar las cuentas: pocas veces el Ayuntamiento te lo pone tan en bandeja.",
-    "enVeinte": [
-      "El Ayuntamiento de Villaviciosa ha hecho públicas sus cuentas de 2025 y abre un plazo de 15 días para que los vecinos las consulten y aleguen lo que crean conveniente.",
-      "La Cuenta General fue dictaminada favorablemente en comisión el 26 de octubre, con los votos del PSOE y las abstenciones del PP y la concejal no adscrita.",
-      "Tras el período de consulta pública, el documento pasará al Pleno y, después, a la Sindicatura de Cuentas del Principado de Asturias."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "Sindicatura de Cuentas",
-      "como": "tal cual, Sindicatura de Cuentas",
-      "definicion": "Es el órgano fiscalizador externo de la actividad económica y financiera del sector público asturiano, equivalente al Tribunal de Cuentas pero a escala del Principado. Los ayuntamientos están obligados a enviarle sus cuentas anuales una vez aprobadas por el pleno."
-    },
-    "porQue": "Cualquier vecino de Villaviciosa puede revisar cómo se ha gestionado el dinero público en 2025 y presentar alegaciones antes de que el Pleno las apruebe definitivamente: es el momento de hacerlo.",
-    "etiquetas": [
-      "Villaviciosa",
-      "cuentas municipales",
-      "hacienda",
-      "BOPA"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "",
-    "fecha": "2026-11-24T16:26:07.000Z",
-    "fuente": {
-      "nombre": "Ayuntamiento de Villaviciosa",
-      "url": "https://www.villaviciosa.es:443/detalle-rss?p_p_id=56_INSTANCE_Vnc0RwLBXJby&p_p_lifecycle=0&refererPlid=1456886&_56_INSTANCE_Vnc0RwLBXJby_groupId=262722&_56_INSTANCE_Vnc0RwLBXJby_articleId=20199103",
-      "titularOriginal": "CUENTA GENERAL 2025",
-      "oficial": true
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa opens its 2025 accounts for public review",
-        "entradilla": "Residents have 15 days to review and submit objections to the Cuenta General from the date it was published in the BOPA on 3 November.",
-        "cuerpo": [
-          "The council of Villaviciosa approved the Cuenta General for the 2025 financial year in committee on 26 October, with six votes in favour from the socialist group and five abstentions — four from the PP and one from the non-attached councillor — and submitted it for public information within the statutory period.",
-          "The notice was published in the Boletín Oficial del Principado de Asturias on Tuesday 3 November, opening a period of 15 working days during which any resident may consult the document and, if they see fit, submit objections.",
-          "Once that period closes, the accounts will go before the Full Council to resolve any objections received and give final approval before being sent to the Sindicatura de Cuentas del Principado de Asturias."
-        ],
-        "apunte": "Fifteen days to look at the accounts: the council rarely makes it this easy.",
-        "enVeinte": [
-          "The council of Villaviciosa has made its 2025 accounts public and is opening a 15-day period for residents to consult them and raise any objections they see fit.",
-          "The Cuenta General was approved in committee on 26 October, with votes from the PSOE and abstentions from the PP and the non-attached councillor.",
-          "After the public consultation period, the document will go to the Full Council and then to the Sindicatura de Cuentas del Principado de Asturias."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Sindicatura de Cuentas",
-          "como": "as written, Sindicatura de Cuentas",
-          "definicion": "The external audit body responsible for scrutinising the economic and financial activity of the Asturian public sector. It is the regional equivalent of the national Tribunal de Cuentas. Local councils are required to submit their annual accounts to it once these have been approved by the full council."
-        },
-        "porQue": "Any resident of Villaviciosa can review how public money was managed in 2025 and submit objections before the Full Council gives its final approval: now is the time to do so.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Villaviciosa ouvre ses comptes 2025 à la consultation publique",
-        "entradilla": "Les habitants disposent de 15 jours pour consulter la Cuenta General et déposer des observations, à compter de sa publication au BOPA le 3 novembre.",
-        "cuerpo": [
-          "La mairie de Villaviciosa a approuvé en commission la Cuenta General de l'exercice 2025 le 26 octobre, avec six voix pour du groupe socialiste et cinq abstentions — quatre du PP et une de la conseillère non inscrite — et l'a soumise à information publique dans le délai réglementaire.",
-          "L'avis a été publié au Boletín Oficial del Principado de Asturias le mardi 3 novembre, ouvrant un délai de 15 jours ouvrables pendant lequel tout citoyen peut consulter le document et, s'il le juge utile, déposer des observations.",
-          "Une fois ce délai écoulé, les comptes seront soumis au Conseil municipal pour traiter les observations reçues et donner l'approbation définitive avant d'être transmis à la Sindicatura de Cuentas del Principado de Asturias."
-        ],
-        "apunte": "Quinze jours pour examiner les comptes : la mairie facilite rarement autant les choses.",
-        "enVeinte": [
-          "La mairie de Villaviciosa a rendu publics ses comptes 2025 et ouvre un délai de 15 jours pour que les habitants les consultent et formulent les observations qu'ils jugent utiles.",
-          "La Cuenta General a été approuvée en commission le 26 octobre, avec les voix du PSOE et les abstentions du PP et de la conseillère non inscrite.",
-          "Après la période de consultation publique, le document sera soumis au Conseil municipal, puis transmis à la Sindicatura de Cuentas del Principado de Asturias."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Sindicatura de Cuentas",
-          "como": "tel quel, Sindicatura de Cuentas",
-          "definicion": "L'organe de contrôle externe de l'activité économique et financière du secteur public asturien, équivalent régional du Tribunal de Cuentas national. Les communes sont tenues de lui transmettre leurs comptes annuels une fois approuvés par le conseil municipal."
-        },
-        "porQue": "Tout habitant de Villaviciosa peut vérifier comment l'argent public a été géré en 2025 et déposer des observations avant que le Conseil municipal ne les approuve définitivement : c'est le moment de le faire.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Villaviciosa öffnet seine Jahresrechnung 2025 zur öffentlichen Einsichtnahme",
-        "entradilla": "Die Bewohner haben 15 Tage Zeit, die Cuenta General einzusehen und Einwendungen einzureichen, gerechnet ab der Veröffentlichung im BOPA am 3. November.",
-        "cuerpo": [
-          "Das Rathaus von Villaviciosa hat die Cuenta General für das Haushaltsjahr 2025 am 26. Oktober im Ausschuss genehmigt — mit sechs Ja-Stimmen der sozialistischen Fraktion und fünf Enthaltungen (vier von der PP und eine von der fraktionslosen Stadträtin) — und sie innerhalb der vorgeschriebenen Frist zur öffentlichen Einsichtnahme ausgelegt.",
-          "Die Bekanntmachung erschien am Dienstag, dem 3. November, im Boletín Oficial del Principado de Asturias. Damit beginnt eine Frist von 15 Werktagen, in der jeder Bürger das Dokument einsehen und gegebenenfalls Einwendungen einreichen kann.",
-          "Nach Ablauf dieser Frist werden die Konten dem Stadtrat zur Abstimmung vorgelegt, um die eingegangenen Einwendungen zu behandeln und die endgültige Genehmigung zu erteilen, bevor sie an die Sindicatura de Cuentas del Principado de Asturias weitergeleitet werden."
-        ],
-        "apunte": "Fünfzehn Tage, um die Konten zu prüfen: selten macht es das Rathaus so einfach.",
-        "enVeinte": [
-          "Das Rathaus von Villaviciosa hat seine Jahresrechnung 2025 veröffentlicht und eröffnet eine 15-tägige Frist, in der die Bewohner Einsicht nehmen und Einwendungen erheben können.",
-          "Die Cuenta General wurde am 26. Oktober im Ausschuss genehmigt, mit den Stimmen der PSOE und den Enthaltungen der PP sowie der fraktionslosen Stadträtin.",
-          "Nach der öffentlichen Konsultationsphase wird das Dokument dem Stadtrat vorgelegt und anschließend an die Sindicatura de Cuentas del Principado de Asturias weitergeleitet."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Sindicatura de Cuentas",
-          "como": "unverändert, Sindicatura de Cuentas",
-          "definicion": "Das externe Prüforgan für die wirtschaftliche und finanzielle Tätigkeit des asturischen öffentlichen Sektors. Es entspricht auf Ebene des Fürstentums dem nationalen Tribunal de Cuentas. Die Gemeinden sind verpflichtet, ihre Jahresabschlüsse nach der Genehmigung durch den Stadtrat dorthin einzureichen."
-        },
-        "porQue": "Jeder Bewohner von Villaviciosa kann nachvollziehen, wie öffentliche Gelder im Jahr 2025 verwendet wurden, und Einwendungen einreichen, bevor der Stadtrat die endgültige Genehmigung erteilt: Jetzt ist der richtige Zeitpunkt dafür.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "en el boletin oficial del principado de asturias",
-      "a la sindicatura de cuentas del principado de",
-      "la sindicatura de cuentas del principado de asturias"
-    ]
-  },
-  {
-    "id": "noticia-ruta-belenes-26",
-    "url": "/villaviciosa/noticia-ruta-belenes-26/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "agenda",
-    "titular": "La Ruta de Belenes de Villaviciosa llega a su undécima edición",
-    "entradilla": "Por primera vez, la iglesia de Santa María de la Oliva abre sus puertas al recorrido con un belén napolitano.",
-    "cuerpo": [
-      "El próximo sábado 5 de diciembre, a las 12:00 horas, arranca en la Fundación José Cardín Fernández la undécima edición de la Ruta de los Belenes de Villaviciosa. El recorrido, que mezcla belenes tradicionales, monumentales, artesanales y en movimiento, podrá visitarse hasta el 5 de enero de 2027.",
-      "La novedad de este año es la incorporación de la iglesia de Santa María de la Oliva —joya del románico maliayés, declarada Bien de Interés Cultural— como nueva sede. Allí se expondrá un belén napolitano, una forma de belenismo de origen italiano conocida por la riqueza de sus figuras y la recreación detallada de escenas de la vida cotidiana.",
-      "Detrás de la iniciativa están el Ayuntamiento de Villaviciosa, la Fundación José Cardín Fernández, la Parroquia de Santa María y la Cofradía de Jesús Nazareno, además de belenistas, asociaciones y particulares que cada año mantienen viva la tradición."
-    ],
-    "apunte": "Once años de belenes y aún quedan iglesias por estrenar.",
-    "enVeinte": [
-      "La Ruta de los Belenes de Villaviciosa celebra su undécima edición con inauguración el 5 de diciembre a las 12:00 en la Fundación José Cardín Fernández.",
-      "La gran novedad es la iglesia de Santa María de la Oliva, que se suma al recorrido con un belén napolitano.",
-      "La ruta reúne belenes de distintos tipos y puede visitarse hasta el 5 de enero de 2027."
-    ],
-    "cifra": {
-      "numero": "11",
-      "unidad": "ediciones",
-      "glosa": "La Ruta de los Belenes de Villaviciosa lleva once años seguidos celebrándose en Navidad. Es una de las citas más consolidadas de la villa maliayesa en estas fechas."
-    },
-    "palabra": {
-      "termino": "maliayés",
-      "como": "ma-lia-yés",
-      "definicion": "Gentilicio de Villaviciosa, que en asturiano se llama Maliaya. Quien nace o vive allí es maliayés o maliayesa."
-    },
-    "porQue": "La ruta crece con una sede nueva —y singular— en pleno centro histórico, así que este año el paseo navideño por Villaviciosa tiene un motivo más para hacerse.",
-    "etiquetas": [
-      "Villaviciosa",
-      "Navidad",
-      "belenes",
-      "patrimonio"
-    ],
-    "fechaEvento": "2026-12-05",
-    "tipoEvento": "expo",
-    "lugar": "Fundación José Cardín Fernández (inauguración); iglesia de Santa María de la Oliva y otras sedes en Villaviciosa",
-    "hora": "12:00",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "",
-    "fecha": "2026-11-24T16:25:41.000Z",
-    "fuente": {
-      "nombre": "Ayuntamiento de Villaviciosa",
-      "url": "https://www.villaviciosa.es:443/detalle-rss?p_p_id=56_INSTANCE_Vnc0RwLBXJby&p_p_lifecycle=0&refererPlid=1456886&_56_INSTANCE_Vnc0RwLBXJby_groupId=262722&_56_INSTANCE_Vnc0RwLBXJby_articleId=20311263",
-      "titularOriginal": "noticia: Ruta Belenes 26",
-      "oficial": true
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "The Ruta de Belenes de Villaviciosa reaches its eleventh edition",
-        "entradilla": "For the first time, the church of Santa María de la Oliva opens its doors to the route, with a Neapolitan nativity scene.",
-        "cuerpo": [
-          "This Saturday, 5 December, at 12:00, the eleventh edition of the Ruta de los Belenes de Villaviciosa gets under way at the Fundación José Cardín Fernández. The route, which mixes traditional, monumental, handcrafted and moving nativity scenes, can be visited until 5 January 2027.",
-          "This year's novelty is the addition of the church of Santa María de la Oliva — a gem of maliayés Romanesque architecture, listed as a Bien de Interés Cultural — as a new venue. It will host a Neapolitan nativity scene, a form of nativity art of Italian origin known for the richness of its figures and the detailed recreation of everyday life.",
-          "Behind the initiative are the Ayuntamiento (council) of Villaviciosa, the Fundación José Cardín Fernández, the Parroquia de Santa María and the Cofradía de Jesús Nazareno, along with nativity-scene makers, associations and individuals who keep the tradition alive year after year."
-        ],
-        "apunte": "Eleven years of nativity scenes, and there are still churches yet to make their debut.",
-        "enVeinte": [
-          "The Ruta de los Belenes de Villaviciosa celebrates its eleventh edition, opening on 5 December at 12:00 at the Fundación José Cardín Fernández.",
-          "The main novelty is the church of Santa María de la Oliva, joining the route with a Neapolitan nativity scene.",
-          "The route brings together nativity scenes of different kinds and can be visited until 5 January 2027."
-        ],
-        "cifra": {
-          "numero": "11",
-          "unidad": "editions",
-          "glosa": "The Ruta de los Belenes de Villaviciosa has been held every Christmas for eleven years running. It is one of the most established fixtures in the maliayés town at this time of year."
-        },
-        "palabra": {
-          "termino": "maliayés",
-          "como": "ma-lia-yés",
-          "definicion": "Demonym for Villaviciosa, which in Asturian is called Maliaya. Anyone born or living there is maliayés (masculine) or maliayesa (feminine)."
-        },
-        "porQue": "The route grows with a new — and singular — venue right in the historic centre, so this year the Christmas stroll through Villaviciosa has one more reason to be made.",
-        "lugar": "Fundación José Cardín Fernández (opening); church of Santa María de la Oliva and other venues in Villaviciosa",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "La Ruta de Belenes de Villaviciosa arrive à sa onzième édition",
-        "entradilla": "Pour la première fois, l'église de Santa María de la Oliva ouvre ses portes au parcours avec une crèche napolitaine.",
-        "cuerpo": [
-          "Ce samedi 5 décembre, à 12 h 00, la onzième édition de la Ruta de los Belenes de Villaviciosa sera inaugurée à la Fundación José Cardín Fernández. Le parcours, qui mêle crèches traditionnelles, monumentales, artisanales et animées, pourra être visité jusqu'au 5 janvier 2027.",
-          "La nouveauté de cette année est l'intégration de l'église de Santa María de la Oliva — joyau du roman maliayés, classée Bien de Interés Cultural — comme nouveau site. On y exposera une crèche napolitaine, une forme d'art de la crèche d'origine italienne, connue pour la richesse de ses figurines et la reconstitution détaillée de scènes de la vie quotidienne.",
-          "Derrière l'initiative se trouvent l'Ayuntamiento (mairie) de Villaviciosa, la Fundación José Cardín Fernández, la Parroquia de Santa María et la Cofradía de Jesús Nazareno, ainsi que des artisans de crèches, des associations et des particuliers qui maintiennent la tradition vivante chaque année."
-        ],
-        "apunte": "Onze ans de crèches, et il reste encore des églises à inaugurer.",
-        "enVeinte": [
-          "La Ruta de los Belenes de Villaviciosa fête sa onzième édition avec une inauguration le 5 décembre à 12 h 00 à la Fundación José Cardín Fernández.",
-          "La grande nouveauté est l'église de Santa María de la Oliva, qui rejoint le parcours avec une crèche napolitaine.",
-          "Le parcours rassemble des crèches de différents types et peut être visité jusqu'au 5 janvier 2027."
-        ],
-        "cifra": {
-          "numero": "11",
-          "unidad": "éditions",
-          "glosa": "La Ruta de los Belenes de Villaviciosa se tient chaque Noël depuis onze ans sans interruption. C'est l'un des rendez-vous les mieux établis de la ville maliayesa à cette période de l'année."
-        },
-        "palabra": {
-          "termino": "maliayés",
-          "como": "ma-lia-yés",
-          "definicion": "Gentilé de Villaviciosa, qui s'appelle Maliaya en asturien. Celui qui y est né ou qui y vit est maliayés (masculin) ou maliayesa (féminin)."
-        },
-        "porQue": "Le parcours s'agrandit avec un nouveau site — singulier — en plein centre historique, ce qui donne cette année une raison de plus de se promener dans Villaviciosa à Noël.",
-        "lugar": "Fundación José Cardín Fernández (inauguration) ; église de Santa María de la Oliva et autres sites à Villaviciosa",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Die Ruta de Belenes de Villaviciosa erreicht ihre elfte Ausgabe",
-        "entradilla": "Erstmals öffnet die Kirche Santa María de la Oliva ihre Türen für die Route — mit einer neapolitanischen Krippe.",
-        "cuerpo": [
-          "An diesem Samstag, dem 5. Dezember, um 12:00 Uhr startet die elfte Ausgabe der Ruta de los Belenes de Villaviciosa in der Fundación José Cardín Fernández. Die Route, die traditionelle, monumentale, handwerkliche und bewegliche Krippen vereint, kann bis zum 5. Januar 2027 besichtigt werden.",
-          "Die Neuerung dieses Jahres ist die Aufnahme der Kirche Santa María de la Oliva — ein Juwel der maliayésischen Romanik, als Bien de Interés Cultural ausgezeichnet — als neuen Veranstaltungsort. Dort wird eine neapolitanische Krippe gezeigt, eine Krippenkunstform italienischen Ursprungs, die für den Reichtum ihrer Figuren und die detaillierte Nachbildung von Szenen des Alltagslebens bekannt ist.",
-          "Hinter der Initiative stehen das Ayuntamiento (Rathaus) von Villaviciosa, die Fundación José Cardín Fernández, die Parroquia de Santa María und die Cofradía de Jesús Nazareno sowie Krippenbauer, Vereine und Einzelpersonen, die die Tradition Jahr für Jahr lebendig halten."
-        ],
-        "apunte": "Elf Jahre Krippen — und es gibt noch Kirchen, die ihr Debüt vor sich haben.",
-        "enVeinte": [
-          "Die Ruta de los Belenes de Villaviciosa feiert ihre elfte Ausgabe mit der Eröffnung am 5. Dezember um 12:00 Uhr in der Fundación José Cardín Fernández.",
-          "Die große Neuerung ist die Kirche Santa María de la Oliva, die mit einer neapolitanischen Krippe zur Route stößt.",
-          "Die Route versammelt Krippen verschiedener Art und kann bis zum 5. Januar 2027 besichtigt werden."
-        ],
-        "cifra": {
-          "numero": "11",
-          "unidad": "Ausgaben",
-          "glosa": "Die Ruta de los Belenes de Villaviciosa wird seit elf Jahren ununterbrochen zu Weihnachten veranstaltet. Sie ist eines der beständigsten Ereignisse der maliayésischen Stadt in dieser Jahreszeit."
-        },
-        "palabra": {
-          "termino": "maliayés",
-          "como": "ma-lia-yés",
-          "definicion": "Einwohnerbezeichnung für Villaviciosa, das auf Asturisch Maliaya heißt. Wer dort geboren ist oder dort lebt, ist maliayés (männlich) oder maliayesa (weiblich)."
-        },
-        "porQue": "Die Route wächst um einen neuen — und besonderen — Veranstaltungsort mitten in der Altstadt, sodass der Weihnachtsspaziergang durch Villaviciosa dieses Jahr einen weiteren Grund hat, unternommen zu werden.",
-        "lugar": "Fundación José Cardín Fernández (Eröffnung); Kirche Santa María de la Oliva und weitere Veranstaltungsorte in Villaviciosa",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "la iglesia de santa maria de la oliva",
-      "el proximo sabado 5 de diciembre a las",
-      "proximo sabado 5 de diciembre a las 12",
-      "sabado 5 de diciembre a las 12 00",
-      "5 de diciembre a las 12 00 horas",
-      "podra visitarse hasta el 5 de enero de",
-      "visitarse hasta el 5 de enero de 2027",
-      "novedad de este ano es la incorporacion de",
-      "de este ano es la incorporacion de la",
-      "este ano es la incorporacion de la iglesia",
-      "ano es la incorporacion de la iglesia de",
-      "es la incorporacion de la iglesia de santa",
-      "la incorporacion de la iglesia de santa maria",
-      "incorporacion de la iglesia de santa maria de",
-      "de la iglesia de santa maria de la",
-      "el ayuntamiento de villaviciosa la fundacion jose cardin",
-      "ayuntamiento de villaviciosa la fundacion jose cardin fernandez",
-      "de villaviciosa la fundacion jose cardin fernandez la",
-      "villaviciosa la fundacion jose cardin fernandez la parroquia",
-      "la fundacion jose cardin fernandez la parroquia de",
-      "fundacion jose cardin fernandez la parroquia de santa",
-      "jose cardin fernandez la parroquia de santa maria",
-      "cardin fernandez la parroquia de santa maria y",
-      "fernandez la parroquia de santa maria y la",
-      "la parroquia de santa maria y la cofradia",
-      "parroquia de santa maria y la cofradia de",
-      "de santa maria y la cofradia de jesus",
-      "santa maria y la cofradia de jesus nazareno"
     ]
   },
   {
