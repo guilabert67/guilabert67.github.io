@@ -1,5 +1,276 @@
 [
   {
+    "id": "el-engelen-guia-una-exposicion-en-el-museo-naval-de-madrid-sobre-la-ll",
+    "url": "/villaviciosa/el-engelen-guia-una-exposicion-en-el-museo-naval-de-madrid-sobre-la-ll/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "El 'Engelen' protagoniza una expo en Madrid",
+    "entradilla": "La llegada de Carlos I a Villaviciosa en 1517 centra una muestra en el Museo Naval de la capital.",
+    "cuerpo": [
+      "El barco que trajo a Carlos I hasta la costa asturiana en septiembre de 1517 sirve de hilo conductor a una exposición en el Museo Naval de Madrid. La muestra se llama 'De duque a rey 1517: el primer viaje de Carlos' y repasa el viaje que convirtió al joven duque en rey de España.",
+      "El eje de la exposición no es solo el viaje en sí, sino los avatares políticos que lo rodearon: la herencia de los Reyes Católicos, los equilibrios de poder y la irrupción de un monarca extranjero en tierras asturianas."
+    ],
+    "apunte": "Que un barco fondeado en Villaviciosa acabe en portada de Madrid no pasa todos los días.",
+    "enVeinte": [
+      "El Museo Naval de Madrid acoge una exposición sobre el primer viaje de Carlos I a España, con el desembarco en Villaviciosa como momento central.",
+      "La muestra usa el 'Engelen', el barco que transportó al futuro rey, como eje narrativo para contar los movimientos políticos de 1517.",
+      "La exposición se titula 'De duque a rey 1517: el primer viaje de Carlos' y conecta directamente la historia de Villaviciosa con la gran historia de España."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "Engelen",
+      "como": "En-gue-len",
+      "definicion": "Nombre del barco flamenco que en septiembre de 1517 desembarcó a Carlos de Habsburgo en la costa asturiana, cerca de Villaviciosa. Ese momento marca el inicio del reinado de Carlos I de España y V del Sacro Imperio Romano Germánico."
+    },
+    "porQue": "Villaviciosa fue el primer suelo español que pisó Carlos I, y esa historia vuelve a ponerse en el escaparate nacional gracias a esta exposición en Madrid.",
+    "etiquetas": [
+      "Villaviciosa",
+      "Carlos I",
+      "historia",
+      "exposición"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "expo",
+    "lugar": "Museo Naval de Madrid",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/03/bombarda-rosita-RHvjO3QNmaSs6B8P86qjLLP-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-04T07:10:59.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/engelen-guia-exposicion-museo-naval-madrid-villaviciosa-20261203081031-nt.html",
+      "titularOriginal": "El 'Engelen' guía una exposición en el Museo Naval de Madrid sobre la llegada de Carlos I a Villaviciosa y España"
+    },
+    "reescrito": true,
+    "trad": {},
+    "revisar": [
+      "una exposicion en el museo naval de madrid",
+      "de duque a rey 1517 el primer viaje",
+      "duque a rey 1517 el primer viaje de",
+      "a rey 1517 el primer viaje de carlos"
+    ]
+  },
+  {
+    "id": "cabranes-acogera-una-jornada-sobre-proteccion-de-datos-para-pymes-y-au",
+    "url": "/cabranes/cabranes-acogera-una-jornada-sobre-proteccion-de-datos-para-pymes-y-au/",
+    "concejo": "Cabranes",
+    "concejoSlug": "cabranes",
+    "seccion": "agenda",
+    "titular": "Cabranes acoge una jornada de protección de datos",
+    "entradilla": "La Cámara de Comercio de Oviedo organiza el encuentro para ayudar a pymes, autónomos y emprendedores a ponerse al día con la normativa.",
+    "cuerpo": [
+      "El 15 de diciembre, Cabranes será la sede de una jornada práctica sobre protección de datos dirigida a pequeñas empresas, trabajadores por cuenta propia y personas que quieran arrancar un negocio.",
+      "La iniciativa parte de la Cámara de Comercio de Oviedo, que lleva este tipo de formación al concejo para que no haga falta desplazarse a la capital."
+    ],
+    "apunte": "El RGPD llega a Santolaya, que ya era hora.",
+    "enVeinte": [
+      "La Cámara de Comercio de Oviedo organiza el 15 de diciembre una jornada sobre protección de datos en Cabranes.",
+      "Está pensada para pymes, autónomos y emprendedores que necesiten conocer la normativa vigente.",
+      "No se han publicado hora ni precio."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Cumplir con la normativa de protección de datos es obligatorio para cualquier negocio, y tener la formación a un paso de casa ahorra tiempo y dinero al comercio y los autónomos del concejo.",
+    "etiquetas": [
+      "Cabranes",
+      "protección de datos",
+      "pymes",
+      "autónomos"
+    ],
+    "fechaEvento": "2026-12-15",
+    "tipoEvento": "taller",
+    "lugar": "Cabranes",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/cabranes-acogera-una-jornada-sobre-proteccion-de-d-1d4d22d1.jpg",
+    "fecha": "2026-12-03T15:33:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-cabranes/cabranes-acogera-una-jornada-sobre-proteccion-de-datos-para-pymes-y-autonomos-11277424.html",
+      "titularOriginal": "Cabranes acogerá una jornada sobre protección de datos para pymes y autónomos"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Cabranes hosts a data protection workshop",
+        "entradilla": "The Cámara de Comercio de Oviedo is organising the event to help small businesses, the self-employed and entrepreneurs get up to speed with the regulations.",
+        "cuerpo": [
+          "On 15 December, Cabranes will host a practical workshop on data protection aimed at small businesses, self-employed workers and people looking to start a business.",
+          "The initiative comes from the Cámara de Comercio de Oviedo, which is bringing this type of training to the municipality so that residents do not need to travel to the capital."
+        ],
+        "apunte": "The GDPR arrives in Santolaya — and not before time.",
+        "enVeinte": [
+          "The Cámara de Comercio de Oviedo is organising a data protection workshop in Cabranes on 15 December.",
+          "It is aimed at small businesses, the self-employed and entrepreneurs who need to get to grips with the current regulations.",
+          "No time or price has been announced."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Complying with data protection regulations is compulsory for any business, and having training close to home saves time and money for traders and self-employed workers in the municipality.",
+        "lugar": "Cabranes",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Cabranes accueille une journée sur la protection des données",
+        "entradilla": "La Cámara de Comercio de Oviedo organise la rencontre pour aider les PME, les indépendants et les créateurs d'entreprise à se mettre à jour avec la réglementation.",
+        "cuerpo": [
+          "Le 15 décembre, Cabranes sera le siège d'une journée pratique sur la protection des données, destinée aux petites entreprises, aux travailleurs indépendants et aux personnes souhaitant lancer une activité.",
+          "L'initiative vient de la Cámara de Comercio de Oviedo, qui apporte ce type de formation dans la commune afin d'éviter aux participants de devoir se déplacer jusqu'à la capitale."
+        ],
+        "apunte": "Le RGPD arrive à Santolaya — il était temps.",
+        "enVeinte": [
+          "La Cámara de Comercio de Oviedo organise le 15 décembre une journée sur la protection des données à Cabranes.",
+          "Elle est destinée aux PME, aux indépendants et aux créateurs d'entreprise qui ont besoin de connaître la réglementation en vigueur.",
+          "L'heure et le tarif n'ont pas encore été communiqués."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Le respect de la réglementation sur la protection des données est obligatoire pour toute entreprise, et disposer d'une formation à deux pas de chez soi fait gagner du temps et de l'argent aux commerçants et aux indépendants de la commune.",
+        "lugar": "Cabranes",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Cabranes ist Gastgeber eines Datenschutztages",
+        "entradilla": "Die Cámara de Comercio de Oviedo organisiert die Veranstaltung, um kleinen Unternehmen, Selbstständigen und Gründerinnen und Gründern zu helfen, sich mit den geltenden Vorschriften vertraut zu machen.",
+        "cuerpo": [
+          "Am 15. Dezember wird Cabranes Austragungsort eines praktischen Datenschutztages sein, der sich an kleine Unternehmen, Selbstständige und Personen richtet, die ein Unternehmen gründen möchten.",
+          "Die Initiative geht von der Cámara de Comercio de Oviedo aus, die diese Art von Schulung in die Gemeinde bringt, damit die Teilnehmenden nicht in die Hauptstadt fahren müssen."
+        ],
+        "apunte": "Die DSGVO kommt nach Santolaya — und das wird auch Zeit.",
+        "enVeinte": [
+          "Die Cámara de Comercio de Oviedo veranstaltet am 15. Dezember einen Datenschutztag in Cabranes.",
+          "Er richtet sich an kleine Unternehmen, Selbstständige und Gründerinnen und Gründer, die die geltenden Vorschriften kennenlernen müssen.",
+          "Uhrzeit und Preis wurden noch nicht bekannt gegeben."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Die Einhaltung der Datenschutzvorschriften ist für jedes Unternehmen verpflichtend, und eine Schulung in der Nähe spart dem Handel und den Selbstständigen der Gemeinde Zeit und Geld.",
+        "lugar": "Cabranes",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "la camara de comercio de oviedo organiza el",
+      "para ayudar a pymes autonomos y emprendedores a"
+    ]
+  },
+  {
+    "id": "nueva-historia-de-l-ablanera-de-enrique-carballeira-para-regalar-en-na",
+    "url": "/pilona/nueva-historia-de-l-ablanera-de-enrique-carballeira-para-regalar-en-na/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "deporte-y-cultura",
+    "titular": "Carballeira regala más L'Ablanera por Navidad",
+    "entradilla": "El escritor publica un libro a todo color con la leyenda original del personaje navideño asturiano y varios cuentos inéditos.",
+    "cuerpo": [
+      "Enrique Carballeira vuelve a L'Ablanera con un nuevo volumen que recupera la historia que dio origen a esta figura de la tradición navideña asturiana, y lo hace con cuentos que hasta ahora no habían visto la letra impresa.",
+      "El libro sale en formato ilustrado a todo color, en una edición pensada para las fechas que se acercan."
+    ],
+    "apunte": "Si la Navidad llegara sin L'Ablanera, ya no sería lo mismo por aquí.",
+    "enVeinte": [
+      "Enrique Carballeira publica un nuevo libro sobre L'Ablanera, el personaje navideño asturiano.",
+      "El volumen, a todo color, recoge la leyenda original y cuentos inéditos hasta ahora.",
+      "Sale a tiempo para regalar en estas fechas."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "L'Ablanera",
+      "como": "l'a-BLA-ne-ra",
+      "definicion": "Personaje de la tradición navideña asturiana, vinculado al pueblo de L'Ablana (Piloña). Forma parte del imaginario navideño de Asturias de un modo parecido a como otros territorios tienen sus propias figuras de estas fechas."
+    },
+    "porQue": "Para quien quiera un regalo con raíces de aquí, este libro llega justo a tiempo y pone en papel una figura que muchos en el concejo conocen de toda la vida.",
+    "etiquetas": [
+      "L'Ablanera",
+      "Navidad",
+      "Enrique Carballeira",
+      "literatura asturiana"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "letras",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/12/03/2026120312310963070.jpg",
+    "fecha": "2026-12-03T12:16:45.000Z",
+    "fuente": {
+      "nombre": "El Fielato",
+      "url": "https://www.elfielato.es/comarca-picos-europa/pilona/nueva-historia-lablanera-carballeira/20261203131645106074.html",
+      "titularOriginal": "Nueva historia de L'Ablanera, de Enrique Carballeira, para regalar en Navidad"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Carballeira gives more L'Ablanera as a Christmas gift",
+        "entradilla": "The writer publishes a full-colour book with the original legend of the Asturian Christmas character and several previously unpublished stories.",
+        "cuerpo": [
+          "Enrique Carballeira returns to L'Ablanera with a new volume that recovers the story behind this figure from Asturian Christmas tradition, and does so with tales that had never before appeared in print.",
+          "The book is published as a full-colour illustrated edition, designed with the approaching season in mind."
+        ],
+        "apunte": "If Christmas came without L'Ablanera, things just wouldn't be the same around here.",
+        "enVeinte": [
+          "Enrique Carballeira publishes a new book about L'Ablanera, the Asturian Christmas character.",
+          "The full-colour volume brings together the original legend and previously unpublished stories.",
+          "It arrives in time to give as a gift this season."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "L'Ablanera",
+          "como": "l'a-BLA-ne-ra",
+          "definicion": "A figure from Asturian Christmas tradition, linked to the village of L'Ablana (Piloña municipality). She holds a place in Asturias's Christmas imagination much like the distinctive seasonal figures found in other parts of the world."
+        },
+        "porQue": "For anyone looking for a gift with roots from this area, this book arrives just in time and puts down on paper a figure that many people in the municipality have known all their lives.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Carballeira offre encore plus de L'Ablanera pour Noël",
+        "entradilla": "L'écrivain publie un livre en couleurs avec la légende originale du personnage de Noël asturien et plusieurs contes inédits.",
+        "cuerpo": [
+          "Enrique Carballeira revient à L'Ablanera avec un nouveau volume qui retrouve l'histoire à l'origine de cette figure de la tradition de Noël asturienne, et le fait avec des contes qui n'avaient jusqu'ici jamais vu l'impression.",
+          "Le livre paraît en format illustré tout en couleurs, dans une édition pensée pour les fêtes qui approchent."
+        ],
+        "apunte": "Si Noël arrivait sans L'Ablanera, les choses ne seraient plus pareilles par ici.",
+        "enVeinte": [
+          "Enrique Carballeira publie un nouveau livre sur L'Ablanera, le personnage de Noël asturien.",
+          "Le volume, tout en couleurs, rassemble la légende originale et des contes inédits.",
+          "Il sort à temps pour être offert en cadeau à cette période."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "L'Ablanera",
+          "como": "l'a-BLA-ne-ra",
+          "definicion": "Personnage de la tradition de Noël asturienne, lié au village de L'Ablana (commune de Piloña). Elle fait partie de l'imaginaire de Noël des Asturies d'une façon comparable à celle dont d'autres territoires ont leurs propres figures de cette période."
+        },
+        "porQue": "Pour qui cherche un cadeau ancré dans les racines d'ici, ce livre arrive juste à temps et met sur papier une figure que beaucoup de gens dans la commune connaissent depuis toujours.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Carballeira schenkt zu Weihnachten noch mehr L'Ablanera",
+        "entradilla": "Der Schriftsteller veröffentlicht ein vollfarbiges Buch mit der ursprünglichen Legende der asturischen Weihnachtsfigur und mehreren bisher unveröffentlichten Geschichten.",
+        "cuerpo": [
+          "Enrique Carballeira kehrt zu L'Ablanera zurück: Ein neuer Band bringt die Geschichte ans Licht, aus der diese Figur der asturischen Weihnachtstradition entstanden ist – mit Erzählungen, die bisher nie gedruckt worden waren.",
+          "Das Buch erscheint als vollfarbige Bilderbuchausgabe, die eigens für die bevorstehende Jahreszeit konzipiert wurde."
+        ],
+        "apunte": "Käme Weihnachten ohne L'Ablanera, wäre es hier einfach nicht mehr dasselbe.",
+        "enVeinte": [
+          "Enrique Carballeira veröffentlicht ein neues Buch über L'Ablanera, die asturische Weihnachtsfigur.",
+          "Der vollfarbige Band vereint die ursprüngliche Legende und bisher unveröffentlichte Geschichten.",
+          "Es erscheint rechtzeitig, um in dieser Zeit verschenkt zu werden."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Wer ein Geschenk mit echten Wurzeln aus dieser Gegend sucht, findet hier genau das Richtige – und das Buch erscheint just zur rechten Zeit. Es hält eine Figur fest, die viele Menschen in der Gemeinde ihr ganzes Leben lang kennen.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "la-exposicion-itinerante-bosq-aire-del-centro-niemeyer-desembarca-en-n",
     "url": "/nava/la-exposicion-itinerante-bosq-aire-del-centro-niemeyer-desembarca-en-n/",
     "concejo": "Nava",
@@ -99,6 +370,127 @@
         "precio": ""
       }
     }
+  },
+  {
+    "id": "procedimiento-selectivo-de-jefe-a-administrativo-a-de-urbanismo",
+    "url": "/villaviciosa/procedimiento-selectivo-de-jefe-a-administrativo-a-de-urbanismo/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "avisos",
+    "titular": "Villaviciosa busca jefe de Urbanismo por méritos",
+    "entradilla": "El Ayuntamiento ya tiene la lista definitiva de candidatos y el tribunal formado para valorarlos.",
+    "cuerpo": [
+      "El concejo saca a concurso el puesto de Jefe o Jefa Administrativo/a de Urbanismo, una plaza incluida en la Oferta de Empleo Público de 2026 que se cubre por el sistema de concurso específico de méritos.",
+      "El proceso ya ha superado las primeras fases: la lista de admitidos y excluidos es definitiva, el tribunal está constituido y tiene fecha marcada para reunirse a valorar los méritos de quienes aspiran al cargo."
+    ],
+    "apunte": "El que lleva los papeles de las licencias también necesita sus papeles en regla.",
+    "enVeinte": [
+      "El Ayuntamiento de Villaviciosa convoca un concurso de méritos para cubrir la jefatura administrativa de Urbanismo.",
+      "La plaza sale de la Oferta de Empleo Público de 2026 y el proceso de selección ya está en marcha.",
+      "La lista definitiva de candidatos y la composición del tribunal ya están fijadas; queda la valoración de méritos."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "concurso de méritos",
+      "como": "concurso de méritos",
+      "definicion": "Sistema de selección para plazas públicas en el que no hay oposición: quien gana es quien acredita más formación, experiencia y trayectoria profesional relacionadas con el puesto. A diferencia de la oposición, aquí no se examinan con pruebas, sino que se puntúa el historial de cada candidato."
+    },
+    "porQue": "La persona que ocupe este puesto gestionará los trámites de licencias y permisos de obra en el concejo, así que su perfil afecta directamente a quienes quieran construir, reformar o regularizar una vivienda en Villaviciosa.",
+    "etiquetas": [
+      "Villaviciosa",
+      "empleo público",
+      "Urbanismo",
+      "concurso de méritos"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-03T09:49:08.000Z",
+    "fuente": {
+      "nombre": "Ayuntamiento de Villaviciosa",
+      "url": "https://www.villaviciosa.es:443/detalle-rss?p_p_id=56_INSTANCE_Vnc0RwLBXJby&p_p_lifecycle=0&refererPlid=1456886&_56_INSTANCE_Vnc0RwLBXJby_groupId=262722&_56_INSTANCE_Vnc0RwLBXJby_articleId=19850211",
+      "titularOriginal": "Procedimiento selectivo de Jefe/a Administrativo/a de Urbanismo",
+      "oficial": true
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa seeks a Planning chief on merit",
+        "entradilla": "The council already has the final list of candidates and the panel formed to assess them.",
+        "cuerpo": [
+          "The municipality is opening a competition for the post of Administrative Head of Planning, a position included in the 2026 Public Employment Offer to be filled through a specific merit-based competition.",
+          "The process has already cleared its first stages: the list of admitted and excluded candidates is final, the panel has been constituted and has a date set to meet and assess the merits of those applying for the post."
+        ],
+        "apunte": "The person who handles the paperwork for licences needs their own paperwork in order too.",
+        "enVeinte": [
+          "The Villaviciosa council is holding a merit-based competition to fill the administrative head of Planning post.",
+          "The position comes from the 2026 Public Employment Offer and the selection process is already under way.",
+          "The final list of candidates and the composition of the panel are set; the merit assessment still lies ahead."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "concurso de méritos",
+          "como": "concurso de méritos",
+          "definicion": "A selection system for public posts in which there is no competitive examination: the winner is whoever can demonstrate the most relevant training, experience and professional background for the role. Unlike a traditional public exam, candidates are not tested; instead, each person's professional record is scored."
+        },
+        "porQue": "The person in this post will manage planning licence and building permit procedures in the municipality, so their profile directly affects anyone who wants to build, renovate or regularise a property in Villaviciosa.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa cherche un chef de l'Urbanisme sur dossier",
+        "entradilla": "La mairie dispose déjà de la liste définitive des candidats et du jury constitué pour les évaluer.",
+        "cuerpo": [
+          "La commune lance un concours pour le poste de responsable administratif ou administrative de l'Urbanisme, un poste inscrit dans l'Offre d'Emploi Public 2026 et pourvu par la voie d'un concours spécifique sur titres et travaux.",
+          "Le processus a déjà franchi ses premières étapes : la liste des candidats admis et exclus est définitive, le jury est constitué et a une date fixée pour se réunir et évaluer les dossiers des candidats."
+        ],
+        "apunte": "Celui qui instruit les dossiers de permis doit aussi avoir ses propres papiers en règle.",
+        "enVeinte": [
+          "La mairie de Villaviciosa organise un concours sur titres pour pourvoir le poste de responsable administratif de l'Urbanisme.",
+          "Ce poste est issu de l'Offre d'Emploi Public 2026 et la procédure de sélection est déjà engagée.",
+          "La liste définitive des candidats et la composition du jury sont arrêtées ; reste l'évaluation des dossiers."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "concurso de méritos",
+          "como": "concurso de méritos",
+          "definicion": "Système de sélection pour des postes publics dans lequel il n'y a pas d'examen écrit : c'est le candidat qui justifie de la formation, de l'expérience et du parcours professionnel les plus pertinents qui l'emporte. Contrairement au concours classique, les candidats ne passent pas d'épreuves ; c'est leur historique professionnel qui est noté."
+        },
+        "porQue": "La personne qui occupera ce poste gérera les démarches de permis et d'autorisations de travaux dans la commune, ce qui touche directement quiconque souhaite construire, rénover ou régulariser un logement à Villaviciosa.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa sucht einen Stadtplanungschef nach Leistungsprinzip",
+        "entradilla": "Das Rathaus hat bereits die endgültige Bewerberliste und das Auswahlgremium zusammengestellt.",
+        "cuerpo": [
+          "Die Gemeinde schreibt die Stelle des administrativen Leiters bzw. der administrativen Leiterin der Stadtplanung aus — eine Stelle aus dem Öffentlichen Stellenangebot 2026, die im Wege eines spezifischen Leistungswettbewerbs besetzt wird.",
+          "Das Verfahren hat seine ersten Phasen bereits durchlaufen: Die Liste der zugelassenen und ausgeschlossenen Bewerber ist endgültig, das Gremium ist konstituiert und hat einen Termin festgelegt, um die Nachweise der Bewerber zu bewerten."
+        ],
+        "apunte": "Wer die Genehmigungsunterlagen anderer bearbeitet, braucht auch die eigenen Unterlagen in Ordnung.",
+        "enVeinte": [
+          "Das Rathaus von Villaviciosa schreibt einen Leistungswettbewerb aus, um die administrative Leitung der Stadtplanung zu besetzen.",
+          "Die Stelle stammt aus dem Öffentlichen Stellenangebot 2026 und das Auswahlverfahren ist bereits im Gange.",
+          "Die endgültige Bewerberliste und die Zusammensetzung des Gremiums stehen fest; die Leistungsbewertung steht noch aus."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "concurso de méritos",
+          "como": "concurso de méritos",
+          "definicion": "Ein Auswahlverfahren für öffentliche Stellen, bei dem keine Prüfung abgelegt wird: Wer die meiste einschlägige Ausbildung, Erfahrung und berufliche Laufbahn für die Stelle nachweisen kann, gewinnt. Anders als bei einem klassischen Staatsexamen werden die Bewerber nicht geprüft, sondern ihr beruflicher Werdegang wird bewertet."
+        },
+        "porQue": "Die Person, die diese Stelle bekleidet, wird in der Gemeinde die Verfahren für Baugenehmigungen und Bauerlaubnisse bearbeiten — das betrifft unmittelbar alle, die in Villaviciosa bauen, renovieren oder eine Wohnsituation regularisieren möchten.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "por el sistema de concurso especifico de meritos"
+    ]
   },
   {
     "id": "el-ayuntamiento-de-villaviciosa-abandona-el-foro-de-la-ria-tras-vetar-",
@@ -7931,108 +8323,6 @@
         "palabra": null,
         "porQue": "Wer zu Bürozeiten arbeitet oder nicht früh morgens auf den Markt kommen kann, muss nicht länger auf den Kauf frischer Produkte in der Plaza de Abastos verzichten: Man holt die Waren ab, wenn es passt – nicht wenn der Stand geöffnet ist.",
         "lugar": "Plaza de Abastos de Villaviciosa",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "contratos-formativos-para-adquisicion-de-practica-profesional-2026-202",
-    "url": "/nava/contratos-formativos-para-adquisicion-de-practica-profesional-2026-202/",
-    "concejo": "Nava",
-    "concejoSlug": "nava",
-    "seccion": "avisos",
-    "titular": "Nava abre contratos de prácticas profesionales para 2026-2027",
-    "entradilla": "El Ayuntamiento convoca plazas formativas en el área administrativa con plazo abierto de solicitud.",
-    "cuerpo": [
-      "El Ayuntamiento de Nava ha puesto en marcha contratos formativos para la adquisición de práctica profesional en el perfil administrativo, con vigencia para el período 2026-2027.",
-      "Quien esté interesado puede consultar las bases y descargar la instancia de solicitud a través del propio Ayuntamiento, aunque el material disponible no detalla plazo concreto de presentación ni condiciones específicas de acceso."
-    ],
-    "apunte": "Si andas buscando dónde meter el pie en lo administrativo, igual es el momento.",
-    "enVeinte": [
-      "El Ayuntamiento de Nava convoca contratos formativos de práctica profesional en el área administrativa para 2026-2027.",
-      "Las bases y la instancia de solicitud están disponibles en el propio Ayuntamiento.",
-      "El material publicado no recoge ni plazo ni condiciones de acceso concretas."
-    ],
-    "cifra": null,
-    "palabra": null,
-    "porQue": "Estos contratos abren una vía de entrada al mercado laboral para vecinos del concejo que buscan su primera experiencia en gestión administrativa.",
-    "etiquetas": [
-      "empleo",
-      "formación",
-      "Nava",
-      "contratos"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "",
-    "fecha": "2026-11-23T12:53:44.000Z",
-    "fuente": {
-      "nombre": "Ayuntamiento de Nava",
-      "url": "https://www.ayto-nava.es:443/web/ayto-nava/detalle-rss?p_p_id=56_INSTANCE_GToqljrIlzTL&p_p_lifecycle=0&refererPlid=271641&_56_INSTANCE_GToqljrIlzTL_groupId=118304&_56_INSTANCE_GToqljrIlzTL_articleId=20303303",
-      "titularOriginal": "Contratos formativos para adquisicion de practica profesional 2026-2027",
-      "oficial": true
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Nava opens professional training contracts for 2026-2027",
-        "entradilla": "The council is offering training posts in administration, with applications currently open.",
-        "cuerpo": [
-          "The council of Nava has launched training contracts for the acquisition of professional practice in administrative roles, covering the 2026-2027 period.",
-          "Anyone interested can consult the terms and download the application form directly from the council, although the available material does not specify a submission deadline or specific eligibility conditions."
-        ],
-        "apunte": "If you are looking to get a foot in the door in administration, this might be the moment.",
-        "enVeinte": [
-          "The council of Nava is offering professional training contracts in administration for 2026-2027.",
-          "The terms and application form are available directly from the council.",
-          "The published material includes neither a deadline nor specific eligibility conditions."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "These contracts open a path into the job market for residents of the municipality who are looking for their first experience in administrative management.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Nava lance des contrats de formation professionnelle pour 2026-2027",
-        "entradilla": "La mairie propose des postes en formation administrative, les candidatures étant actuellement ouvertes.",
-        "cuerpo": [
-          "La mairie de Nava a lancé des contrats de formation pour l'acquisition d'une pratique professionnelle dans le domaine administratif, valables pour la période 2026-2027.",
-          "Les personnes intéressées peuvent consulter le règlement et télécharger le formulaire de candidature directement auprès de la mairie, bien que les documents disponibles ne précisent ni délai de dépôt ni conditions d'accès spécifiques."
-        ],
-        "apunte": "Si vous cherchez à mettre le pied à l'étrier dans l'administration, c'est peut-être le bon moment.",
-        "enVeinte": [
-          "La mairie de Nava propose des contrats de formation professionnelle dans le domaine administratif pour 2026-2027.",
-          "Le règlement et le formulaire de candidature sont disponibles directement auprès de la mairie.",
-          "Les documents publiés ne précisent ni délai ni conditions d'accès spécifiques."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Ces contrats ouvrent une voie d'entrée sur le marché du travail aux habitants de la commune qui cherchent leur première expérience en gestion administrative.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Nava schreibt Ausbildungsverträge für 2026-2027 aus",
-        "entradilla": "Das Rathaus vergibt Ausbildungsstellen im Verwaltungsbereich, Bewerbungen sind derzeit möglich.",
-        "cuerpo": [
-          "Das Rathaus von Nava hat Ausbildungsverträge zum Erwerb beruflicher Praxis im Verwaltungsbereich für den Zeitraum 2026-2027 ins Leben gerufen.",
-          "Interessierte können die Bedingungen einsehen und das Bewerbungsformular direkt beim Rathaus herunterladen, obwohl die verfügbaren Unterlagen weder eine konkrete Einreichungsfrist noch spezifische Zugangsbedingungen nennen."
-        ],
-        "apunte": "Wer im Verwaltungsbereich Fuß fassen möchte, findet hier vielleicht die richtige Gelegenheit.",
-        "enVeinte": [
-          "Das Rathaus von Nava schreibt Ausbildungsverträge im Verwaltungsbereich für 2026-2027 aus.",
-          "Die Bedingungen und das Bewerbungsformular sind direkt beim Rathaus erhältlich.",
-          "Die veröffentlichten Unterlagen enthalten weder eine Frist noch konkrete Zugangsbedingungen."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Diese Verträge eröffnen Bewohnern der Gemeinde, die ihre ersten Erfahrungen in der Verwaltung sammeln möchten, einen Einstieg in den Arbeitsmarkt.",
-        "lugar": "",
         "precio": ""
       }
     }
@@ -48060,643 +48350,6 @@
         },
         "porQue": "Wer in der Gemeinde oder in der Nähe lebt, hat heute ein Fest, Apfelwein und Denkmäler vor der Haustür; wer Besuch aus der Ferne erwartet, dem ist der Tag gemacht.",
         "lugar": "Villaviciosa",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "tito-parra-ganador-de-la-swiss-peak-trail-es-la-carrera-en-la-que-mas-",
-    "url": "/cabrales/tito-parra-ganador-de-la-swiss-peak-trail-es-la-carrera-en-la-que-mas-/",
-    "concejo": "Cabrales",
-    "concejoSlug": "cabrales",
-    "seccion": "deporte-y-cultura",
-    "titular": "Tito Parra gana la carrera de montaña más larga de Suiza",
-    "entradilla": "El vecino de Arenas de Cabrales se impuso en una prueba de 643 kilómetros que él mismo describe como la más dura y la más bonita de su vida.",
-    "cuerpo": [
-      "Tito Parra, madrileño que lleva años viviendo en Arenas de Cabrales, ganó la Swiss Peak Trail, una de las carreras de montaña más exigentes del mundo.",
-      "La prueba suma 643 kilómetros y casi 44.000 metros de desnivel positivo: una barbaridad para cualquier corredor, por curtido que esté."
-    ],
-    "apunte": "643 kilómetros suizos, un cabraliegu en lo más alto.",
-    "enVeinte": [
-      "Tito Parra, vecino de Arenas de Cabrales, ganó la Swiss Peak Trail, una carrera de 643 kilómetros por montaña.",
-      "La prueba acumula casi 44.000 metros de desnivel, lo que la convierte en una de las más duras del calendario mundial.",
-      "Parra la definió como la carrera en la que más sufrió y más disfrutó a la vez."
-    ],
-    "cifra": {
-      "numero": "43.800",
-      "unidad": "metros de desnivel positivo",
-      "glosa": "Eso equivale a subir el Everest desde el nivel del mar casi cinco veces seguidas. En una sola carrera. Sin billete de vuelta en helicóptero."
-    },
-    "palabra": {
-      "termino": "desnivel positivo",
-      "como": "el desnivel de subida",
-      "definicion": "En carreras de montaña se miden por separado los metros que se sube y los que se baja. El desnivel positivo es solo la ganancia de altura acumulada: cuanto más alto, más castiga las piernas y los pulmones."
-    },
-    "porQue": "Cuando alguien de Arenas gana en Suiza una carrera de esa envergadura, el nombre de Cabrales sale en medios de todo el mundo de montaña.",
-    "etiquetas": [
-      "trail",
-      "Cabrales",
-      "Arenas de Cabrales",
-      "montaña"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/sociedad/2026/09/05/223043165-U201605486924lAE--1200x840@El%20Comercio.jpg",
-    "fecha": "2026-09-05T06:50:22.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Oriente",
-      "url": "https://www.elcomercio.es/asturias/oriente/tito-parra-ganador-swiss-peak-trail-carrera-asturiano-arenas-cabrales-20260905084012-nt.html",
-      "titularOriginal": "Tito Parra, ganador de la Swiss Peak Trail: «Es la carrera en la que más sufrí y más disfruté»"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Tito Parra wins Switzerland's longest mountain race",
-        "entradilla": "The Arenas de Cabrales resident triumphed in a 643-kilometre race that he himself describes as the hardest and most beautiful of his life.",
-        "cuerpo": [
-          "Tito Parra, a Madrid native who has been living in Arenas de Cabrales for years, won the Swiss Peak Trail, one of the most demanding mountain races in the world.",
-          "The race covers 643 kilometres and nearly 44,000 metres of positive elevation gain — a staggering feat for any runner, no matter how seasoned."
-        ],
-        "apunte": "643 Swiss kilometres, a cabraliegu at the very top.",
-        "enVeinte": [
-          "Tito Parra, a resident of Arenas de Cabrales, won the Swiss Peak Trail, a 643-kilometre mountain race.",
-          "The race accumulates nearly 44,000 metres of elevation gain, making it one of the toughest on the world calendar.",
-          "Parra described it as the race in which he suffered the most and enjoyed himself the most at the same time."
-        ],
-        "cifra": {
-          "numero": "43.800",
-          "unidad": "metres of positive elevation gain",
-          "glosa": "That is the equivalent of climbing Everest from sea level almost five times in a row. In a single race. With no helicopter return ticket."
-        },
-        "palabra": {
-          "termino": "desnivel positivo",
-          "como": "el desnivel de subida",
-          "definicion": "In mountain racing, the metres climbed and the metres descended are measured separately. The desnivel positivo is only the accumulated height gained: the higher it goes, the harder it punishes the legs and the lungs."
-        },
-        "porQue": "When someone from Arenas wins a race of that scale in Switzerland, the name of Cabrales appears in mountain media all over the world.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Tito Parra remporte la course de montagne la plus longue de Suisse",
-        "entradilla": "Le résident d'Arenas de Cabrales s'est imposé dans une épreuve de 643 kilomètres qu'il décrit lui-même comme la plus dure et la plus belle de sa vie.",
-        "cuerpo": [
-          "Tito Parra, Madrilène installé depuis des années à Arenas de Cabrales, a remporté la Swiss Peak Trail, l'une des courses de montagne les plus exigeantes au monde.",
-          "L'épreuve totalise 643 kilomètres et près de 44 000 mètres de dénivelé positif : une performance vertigineuse pour n'importe quel coureur, aussi aguerri soit-il."
-        ],
-        "apunte": "643 kilomètres suisses, un cabraliegu tout en haut.",
-        "enVeinte": [
-          "Tito Parra, résident d'Arenas de Cabrales, a remporté la Swiss Peak Trail, une course de montagne de 643 kilomètres.",
-          "L'épreuve cumule près de 44 000 mètres de dénivelé, ce qui en fait l'une des plus dures du calendrier mondial.",
-          "Parra l'a décrite comme la course où il a le plus souffert et le plus savouré en même temps."
-        ],
-        "cifra": {
-          "numero": "43.800",
-          "unidad": "mètres de dénivelé positif",
-          "glosa": "C'est l'équivalent de gravir l'Everest depuis le niveau de la mer presque cinq fois de suite. En une seule course. Sans billet retour en hélicoptère."
-        },
-        "palabra": {
-          "termino": "desnivel positivo",
-          "como": "el desnivel de subida",
-          "definicion": "Dans les courses de montagne, les mètres montés et les mètres descendus sont comptabilisés séparément. Le desnivel positivo représente uniquement le cumul de hauteur gagnée : plus il est élevé, plus il éprouve les jambes et les poumons."
-        },
-        "porQue": "Quand quelqu'un d'Arenas remporte en Suisse une course d'une telle envergure, le nom de Cabrales apparaît dans les médias de montagne du monde entier.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Tito Parra gewinnt das längste Bergrennen der Schweiz",
-        "entradilla": "Der Bewohner von Arenas de Cabrales setzte sich in einem 643 Kilometer langen Rennen durch, das er selbst als das härteste und schönste seines Lebens bezeichnet.",
-        "cuerpo": [
-          "Tito Parra, ein gebürtiger Madrider, der seit Jahren in Arenas de Cabrales lebt, gewann den Swiss Peak Trail, eines der anspruchsvollsten Bergrennen der Welt.",
-          "Das Rennen umfasst 643 Kilometer und knapp 44.000 Höhenmeter im Aufstieg — eine ungeheure Leistung für jeden Läufer, egal wie erfahren er ist."
-        ],
-        "apunte": "643 Schweizer Kilometer, ein cabraliegu ganz oben.",
-        "enVeinte": [
-          "Tito Parra, Bewohner von Arenas de Cabrales, gewann den Swiss Peak Trail, ein 643 Kilometer langes Bergrennen.",
-          "Das Rennen summiert knapp 44.000 Höhenmeter im Aufstieg und gehört damit zu den härtesten im Weltkalender.",
-          "Parra beschrieb es als das Rennen, bei dem er am meisten gelitten und gleichzeitig am meisten genossen hat."
-        ],
-        "cifra": {
-          "numero": "43.800",
-          "unidad": "Höhenmeter im Aufstieg",
-          "glosa": "Das entspricht dem Besteigen des Everest vom Meeresspiegel aus fast fünfmal hintereinander. In einem einzigen Rennen. Ohne Rückflugticket per Hubschrauber."
-        },
-        "palabra": {
-          "termino": "desnivel positivo",
-          "como": "el desnivel de subida",
-          "definicion": "Bei Bergrennen werden die zurückgelegten Aufstiegs- und Abstiegsmeter getrennt erfasst. Der desnivel positivo bezeichnet ausschließlich die kumulierten Höhenmeter bergauf: Je höher dieser Wert, desto mehr fordern die Beine und die Lungen."
-        },
-        "porQue": "Wenn jemand aus Arenas in der Schweiz ein Rennen dieser Größenordnung gewinnt, taucht der Name Cabrales in Bergmedien auf der ganzen Welt auf.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "villaviciosa-mantiene-vivo-el-portal-con-un-homenaje-al-mundo-rural",
-    "url": "/villaviciosa/villaviciosa-mantiene-vivo-el-portal-con-un-homenaje-al-mundo-rural/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "El Portal se queda sin concurso ganadero, pero no sin fiesta",
-    "entradilla": "En lugar del concurso ganadero, que este año no puede celebrarse, habrá una jornada dedicada al campo.",
-    "cuerpo": [
-      "No habrá Concurso Ganadero del Portal. Lo impiden las restricciones sanitarias por la dermatosis nodular, así que Villaviciosa ha buscado la vuelta: una jornada dedicada al campo y a quienes viven de él.",
-      "El concurso es una de esas citas que ordenan el calendario de un concejo entero, y quedarse sin él un año se nota más allá del día de la fiesta. La alternativa mantiene la cita viva mientras dure la restricción.",
-      "Quien tenga el Portal marcado en el calendario que no lo borre: cambia el formato, no la fecha."
-    ],
-    "etiquetas": [
-      "El Portal",
-      "Ganadería",
-      "Fiestas"
-    ],
-    "imagen": "",
-    "fecha": "2026-09-05T06:26:58.000Z",
-    "fechaEvento": "",
-    "fuente": {
-      "nombre": "El Fielato",
-      "url": "https://www.elfielato.es/articulo/villaviciosa/villaviciosa-portal-homenaje-mundo-rural/20260905082658102864.html",
-      "titularOriginal": "Villaviciosa mantiene vivo el espíritu del Portal con una jornada de homenaje al mundo rural"
-    },
-    "reescrito": true,
-    "apunte": "Sin vaques nel prau, pero con xente na plaza. Menos da una piedra.",
-    "enVeinte": [
-      "Este año no hay Concurso Ganadero del Portal: lo impiden las restricciones sanitarias por la dermatosis nodular.",
-      "Villaviciosa no cancela la fecha: la sustituye por una jornada dedicada al campo y a quien vive de él.",
-      "El día sigue en el calendario; lo que cambia es lo que pasa dentro."
-    ],
-    "cifra": {
-      "numero": "0",
-      "unidad": "reses en la pista",
-      "glosa": "Por primera vez en muchos años el concurso se queda sin animales. La restricción sanitaria prohíbe concentrar ganado de distintas explotaciones, que es exactamente lo que es un concurso."
-    },
-    "palabra": {
-      "termino": "Dermatosis nodular",
-      "como": "la nodular",
-      "definicion": "Enfermedad vírica del ganado bovino que se transmite sobre todo por insectos. No afecta a las personas ni a la carne o la leche, pero obliga a prohibir el movimiento y la concentración de animales, y por eso tumba ferias y concursos enteros."
-    },
-    "porQue": "El Portal ordena el calendario de medio concejo: hoteles, sidrerías, tratantes y familias que vuelven ese fin de semana. Que la fecha aguante aunque cambie el formato es la diferencia entre una pausa y una costumbre perdida.",
-    "tipoEvento": "feria",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "trad": {
-      "en": {
-        "titular": "El Portal loses its livestock show, but not its festival",
-        "entradilla": "Instead of the livestock show, which cannot be held this year, there will be a day dedicated to the countryside.",
-        "cuerpo": [
-          "There will be no Concurso Ganadero del Portal. Sanitary restrictions due to lumpy skin disease are preventing it, so Villaviciosa has found a way around it: a day dedicated to the land and to those who live from it.",
-          "The show is one of those fixtures that organises the entire calendar of a municipality, and going without it for a year is felt well beyond the day itself. The alternative keeps the date alive for as long as the restriction lasts.",
-          "Anyone who has El Portal marked in their calendar should keep it there: the format changes, not the date."
-        ],
-        "apunte": "Sin vaques nel prau (no cows in the meadow), but with people in the square. Better than nothing.",
-        "enVeinte": [
-          "This year there is no Concurso Ganadero del Portal: sanitary restrictions due to lumpy skin disease are preventing it.",
-          "Villaviciosa is not cancelling the date: it is replacing the show with a day dedicated to the countryside and to those who live from it.",
-          "The day stays in the calendar; what changes is what happens on it."
-        ],
-        "cifra": {
-          "numero": "0",
-          "unidad": "animals on the show ground",
-          "glosa": "For the first time in many years the show has no animals. The sanitary restriction prohibits gathering livestock from different holdings in one place — which is exactly what a show is."
-        },
-        "palabra": {
-          "termino": "Dermatosis nodular",
-          "como": "la nodular",
-          "definicion": "A viral disease of cattle spread mainly by insects. It does not affect people or the safety of meat and milk, but it requires a ban on the movement and concentration of animals — which is why it can shut down entire fairs and livestock shows."
-        },
-        "porQue": "El Portal organises the calendar for half the municipality: hotels, cider houses, dealers and families who come back for that weekend. Keeping the date even when the format changes is the difference between a pause and a lost tradition.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "El Portal perd son concours d'élevage, mais pas sa fête",
-        "entradilla": "À la place du concours d'élevage, qui ne peut pas avoir lieu cette année, une journée dédiée au monde rural sera organisée.",
-        "cuerpo": [
-          "Il n'y aura pas de Concurso Ganadero del Portal. Les restrictions sanitaires liées à la dermatose nodulaire l'en empêchent, aussi Villaviciosa a-t-elle trouvé une solution de rechange : une journée dédiée à la terre et à ceux qui en vivent.",
-          "Le concours est l'un de ces rendez-vous qui structurent le calendrier d'une commune entière, et son absence pendant un an se fait sentir bien au-delà du jour de la fête. L'alternative maintient le rendez-vous vivant le temps que dure la restriction.",
-          "Ceux qui ont El Portal marqué dans leur agenda n'ont pas à l'effacer : c'est le format qui change, pas la date."
-        ],
-        "apunte": "Sin vaques nel prau (pas de vaches dans le pré), mais du monde sur la place. C'est toujours mieux que rien.",
-        "enVeinte": [
-          "Cette année, il n'y a pas de Concurso Ganadero del Portal : les restrictions sanitaires liées à la dermatose nodulaire l'en empêchent.",
-          "Villaviciosa n'annule pas la date : elle la remplace par une journée dédiée au monde rural et à ceux qui en vivent.",
-          "La journée reste au calendrier ; ce qui change, c'est ce qui s'y passe."
-        ],
-        "cifra": {
-          "numero": "0",
-          "unidad": "animaux sur la piste",
-          "glosa": "Pour la première fois depuis de nombreuses années, le concours se tient sans animaux. La restriction sanitaire interdit de rassembler du bétail provenant de différentes exploitations — ce qui est précisément la définition d'un concours."
-        },
-        "palabra": {
-          "termino": "Dermatosis nodular",
-          "como": "la nodular",
-          "definicion": "Maladie virale des bovins transmise principalement par des insectes. Elle ne présente aucun risque pour les personnes ni pour la viande ou le lait, mais elle oblige à interdire les mouvements et les rassemblements d'animaux — c'est pourquoi elle peut annuler des foires et des concours entiers."
-        },
-        "porQue": "El Portal structure le calendrier de la moitié de la commune : hôtels, cidreries, négociants et familles qui rentrent pour ce week-end. Que la date tienne, même si le format change, c'est la différence entre une pause et une tradition perdue.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "El Portal verliert seinen Viehwettbewerb, aber nicht sein Fest",
-        "entradilla": "Anstelle des Viehwettbewerbs, der dieses Jahr nicht stattfinden kann, wird ein dem ländlichen Leben gewidmeter Tag veranstaltet.",
-        "cuerpo": [
-          "Der Concurso Ganadero del Portal fällt aus. Gesundheitliche Auflagen wegen der Nodulären Dermatose machen ihn unmöglich, deshalb hat Villaviciosa einen Ausweg gesucht: einen Tag, der dem Land und den Menschen gewidmet ist, die von ihm leben.",
-          "Der Wettbewerb ist einer jener Termine, die den Kalender einer ganzen Gemeinde strukturieren, und ein Jahr ohne ihn auszukommen, macht sich weit über den Festtag hinaus bemerkbar. Die Alternative hält den Termin lebendig, solange die Einschränkung andauert.",
-          "Wer El Portal im Kalender stehen hat, sollte ihn nicht streichen: Das Format ändert sich, nicht das Datum."
-        ],
-        "apunte": "Sin vaques nel prau (keine Kühe auf der Wiese), aber Menschen auf dem Platz. Besser als nichts.",
-        "enVeinte": [
-          "In diesem Jahr gibt es keinen Concurso Ganadero del Portal: Gesundheitliche Auflagen wegen der Nodulären Dermatose machen ihn unmöglich.",
-          "Villaviciosa sagt den Termin nicht ab, sondern ersetzt den Wettbewerb durch einen Tag, der dem ländlichen Leben und denen gewidmet ist, die davon leben.",
-          "Der Tag bleibt im Kalender; was sich ändert, ist das, was an ihm stattfindet."
-        ],
-        "cifra": {
-          "numero": "0",
-          "unidad": "Tiere auf dem Ausstellungsgelände",
-          "glosa": "Zum ersten Mal seit vielen Jahren findet der Wettbewerb ohne Tiere statt. Die Gesundheitsauflage verbietet es, Vieh aus verschiedenen Betrieben an einem Ort zu versammeln — was genau das ist, was einen Wettbewerb ausmacht."
-        },
-        "palabra": {
-          "termino": "Dermatosis nodular",
-          "como": "la nodular",
-          "definicion": "Eine Viruserkrankung des Rindes, die vor allem durch Insekten übertragen wird. Sie ist weder für Menschen noch für Fleisch oder Milch gefährlich, zwingt aber dazu, Tierbewegungen und -ansammlungen zu untersagen — weshalb sie ganze Märkte und Wettbewerbe zum Erliegen bringen kann."
-        },
-        "porQue": "El Portal strukturiert den Kalender der halben Gemeinde: Hotels, Sidrerien, Händler und Familien, die an diesem Wochenende zurückkehren. Dass der Termin gehalten wird, auch wenn das Format sich ändert, ist der Unterschied zwischen einer Pause und einer verlorenen Tradition.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "el-ritmo-breton-conquista-villaviciosa",
-    "url": "/villaviciosa/el-ritmo-breton-conquista-villaviciosa/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "Bagad Kemper llena Villaviciosa al ritmo bretón",
-    "entradilla": "La banda escocesa-bretona es uno de los grandes atractivos del Festival Internacional de la Gaita en la capital maliaya.",
-    "cuerpo": [
-      "Bagad Kemper, formación llegada desde Bretaña, fue el gran reclamo del Festival Internacional de la Gaita de Villaviciosa, que llenó la ciudad.",
-      "La gaita, instrumento que aquí se siente como propio, tiende ese puente natural con las músicas célticas del Atlántico europeo, y los bretones lo saben bien."
-    ],
-    "apunte": "Bretaña desembarcó en Villaviciosa y la villa les devolvió el lleno.",
-    "enVeinte": [
-      "La formación bretona Bagad Kemper actuó en el Festival Internacional de la Gaita de Villaviciosa.",
-      "Su presencia llenó la capital maliaya y fue el plato fuerte del certamen.",
-      "El festival refuerza año tras año el vínculo entre la gaita asturiana y las músicas atlánticas."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "maliaya",
-      "como": "ma-LLA-ya",
-      "definicion": "Gentilicio popular de Villaviciosa. Viene del nombre asturiano de la villa, Maliaya, que es como la llaman los de aquí y como aparece en muchos textos históricos."
-    },
-    "porQue": "El Festival Internacional de la Gaita pone a Villaviciosa en el mapa de las músicas atlánticas y atrae visitantes de fuera del concejo cada edición.",
-    "etiquetas": [
-      "Festival de la Gaita",
-      "Villaviciosa",
-      "Bagad Kemper",
-      "música celta"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "concierto",
-    "lugar": "Villaviciosa",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/04/bretones-gaitas-R8CCNmspdXnSN5SyGeIpJyH-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-09-04T19:04:15.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/ritmo-breton-conquista-villaviciosa-20260904210414-nt.html",
-      "titularOriginal": "El ritmo bretón conquista Villaviciosa"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Bagad Kemper fills Villaviciosa to a Breton beat",
-        "entradilla": "The Scottish-Breton band is one of the star attractions of the Festival Internacional de la Gaita in the maliaya capital.",
-        "cuerpo": [
-          "Bagad Kemper, a formation from Brittany, was the main draw of the Festival Internacional de la Gaita de Villaviciosa, which filled the town.",
-          "The bagpipe, an instrument that feels like its own here, builds that natural bridge with the Celtic music of the European Atlantic, and the Bretons know it well."
-        ],
-        "apunte": "Brittany landed in Villaviciosa, and the town gave them a full house in return.",
-        "enVeinte": [
-          "The Breton formation Bagad Kemper performed at the Festival Internacional de la Gaita de Villaviciosa.",
-          "Their presence filled the maliaya capital and was the highlight of the event.",
-          "The festival strengthens year after year the bond between the Asturian bagpipe and Atlantic music."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "maliaya",
-          "como": "ma-LYA-ya",
-          "definicion": "The popular demonym for Villaviciosa. It comes from the Asturian name of the town, Maliaya, which is what locals call it and how it appears in many historical texts."
-        },
-        "porQue": "The Festival Internacional de la Gaita puts Villaviciosa on the map of Atlantic music and draws visitors from outside the municipality every edition.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Bagad Kemper remplit Villaviciosa au rythme breton",
-        "entradilla": "La formation écosse-bretonne est l'une des grandes attractions du Festival Internacional de la Gaita dans la capitale maliaya.",
-        "cuerpo": [
-          "Bagad Kemper, formation venue de Bretagne, a été le grand attrait du Festival Internacional de la Gaita de Villaviciosa, qui a rempli la ville.",
-          "La cornemuse, instrument que l'on ressent ici comme le sien, tisse ce pont naturel avec les musiques celtiques de l'Atlantique européen, et les Bretons le savent bien."
-        ],
-        "apunte": "La Bretagne a débarqué à Villaviciosa, et la ville leur a rendu la pareille avec une salle comble.",
-        "enVeinte": [
-          "La formation bretonne Bagad Kemper s'est produite au Festival Internacional de la Gaita de Villaviciosa.",
-          "Sa présence a rempli la capitale maliaya et a constitué le clou du certamen.",
-          "Le festival renforce année après année le lien entre la cornemuse asturienne et les musiques atlantiques."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "maliaya",
-          "como": "ma-LYA-ya",
-          "definicion": "Le gentilé populaire de Villaviciosa. Il vient du nom asturien de la ville, Maliaya, c'est ainsi que l'appellent les gens d'ici et que le nom apparaît dans de nombreux textes historiques."
-        },
-        "porQue": "Le Festival Internacional de la Gaita place Villaviciosa sur la carte des musiques atlantiques et attire des visiteurs venant de l'extérieur de la commune à chaque édition.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Bagad Kemper füllt Villaviciosa im bretonischen Rhythmus",
-        "entradilla": "Die schottisch-bretonische Formation ist eine der großen Attraktionen des Festival Internacional de la Gaita in der maliaya-Hauptstadt.",
-        "cuerpo": [
-          "Bagad Kemper, eine Formation aus der Bretagne, war das große Zugpferd des Festival Internacional de la Gaita de Villaviciosa, das die Stadt füllte.",
-          "Der Dudelsack, ein Instrument, das man hier als das eigene empfindet, schlägt diese natürliche Brücke zur keltischen Musik des europäischen Atlantiks – und die Bretonen wissen das sehr gut."
-        ],
-        "apunte": "Die Bretagne landete in Villaviciosa, und die Stadt gab ihnen ein volles Haus zurück.",
-        "enVeinte": [
-          "Die bretonische Formation Bagad Kemper trat beim Festival Internacional de la Gaita de Villaviciosa auf.",
-          "Ihre Anwesenheit füllte die maliaya-Hauptstadt und war der Höhepunkt des Certamens.",
-          "Das Festival stärkt Jahr für Jahr die Verbindung zwischen dem asturischen Dudelsack und der atlantischen Musik."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "maliaya",
-          "como": "ma-LJA-ya",
-          "definicion": "Der volkstümliche Einwohnername für Villaviciosa. Er leitet sich vom asturischen Namen der Stadt ab, Maliaya, wie die Einheimischen sie nennen und wie er in vielen historischen Texten erscheint."
-        },
-        "porQue": "Das Festival Internacional de la Gaita setzt Villaviciosa auf die Landkarte der atlantischen Musik und zieht bei jeder Ausgabe Besucher von außerhalb der Gemeinde an.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "villaviciosa-organiza-tierra-ganadera-un-homenaje-al-sector-como-alter",
-    "url": "/villaviciosa/villaviciosa-organiza-tierra-ganadera-un-homenaje-al-sector-como-alter/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "Villaviciosa crea 'Tierra Ganadera' por la dermatosis nodular",
-    "entradilla": "La enfermedad que obliga a suspender el concurso del Portal da paso a un programa con deporte tradicional, música y pulpo.",
-    "cuerpo": [
-      "El concurso ganadero del Portal no se celebra este año. La dermatosis nodular, enfermedad que afecta al ganado bovino, ha forzado su suspensión y el Ayuntamiento de Villaviciosa ha respondido con un evento alternativo llamado 'Tierra Ganadera', pensado para no dejar al sector sin su homenaje anual.",
-      "El programa combina exhibiciones de deporte rural tradicional, actuaciones musicales en directo y jornadas gastronómicas centradas en el pulpo."
-    ],
-    "apunte": "Cuando la enfermedad cancela la fiesta, el concejo inventa otra.",
-    "enVeinte": [
-      "La dermatosis nodular obliga a suspender el tradicional concurso ganadero del Portal en Villaviciosa.",
-      "El Ayuntamiento organiza 'Tierra Ganadera' como alternativa, con deporte tradicional, música en directo y jornadas de pulpo.",
-      "El sector ganadero tendrá igualmente su homenaje, aunque en un formato distinto al de siempre."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "dermatosis nodular",
-      "como": "dermatosis nodular (se dice igual en todas partes)",
-      "definicion": "Enfermedad vírica que afecta al ganado bovino y provoca nódulos en la piel. Se transmite por insectos picadores y puede obligar a restringir movimientos de animales y suspender concentraciones ganaderas, como ha ocurrido aquí con el concurso del Portal."
-    },
-    "porQue": "El concurso del Portal es una de las citas ganaderas más arraigadas del concejo; su sustitución por 'Tierra Ganadera' decide cómo se reconoce al sector este año y marca un precedente si la enfermedad persiste.",
-    "etiquetas": [
-      "ganadería",
-      "Villaviciosa",
-      "dermatosis nodular",
-      "Tierra Ganadera"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "feria",
-    "lugar": "Villaviciosa",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/04/villaviciosa-ganadero-RiidbERYCIUhU3adw83BqBO-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-09-04T17:25:59.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-tierra-ganadera-homenaje-sector-20260904191507-nt.html",
-      "titularOriginal": "Villaviciosa organiza 'Tierra Ganadera', un homenaje al sector, como alternativa al tradicional concurso del Portal"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa creates 'Tierra Ganadera' in response to lumpy skin disease",
-        "entradilla": "The disease that forces the Portal livestock show to be cancelled makes way for a programme featuring traditional sport, music and octopus.",
-        "cuerpo": [
-          "The Portal livestock show will not take place this year. Lumpy skin disease, which affects cattle, has forced its cancellation, and the Villaviciosa council has responded with an alternative event called 'Tierra Ganadera', designed to ensure the sector does not go without its annual tribute.",
-          "The programme combines displays of traditional rural sport, live music performances and gastronomic days centred on octopus."
-        ],
-        "apunte": "When disease cancels the festival, the municipality invents another one.",
-        "enVeinte": [
-          "Lumpy skin disease forces the cancellation of the traditional Portal livestock show in Villaviciosa.",
-          "The council is organising 'Tierra Ganadera' as an alternative, with traditional sport, live music and octopus days.",
-          "The livestock sector will still receive its annual tribute, albeit in a different format from usual."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "dermatosis nodular",
-          "como": "dermatosis nodular (pronounced the same everywhere)",
-          "definicion": "A viral disease affecting cattle that causes nodules on the skin. It is transmitted by biting insects and can force restrictions on animal movement and the suspension of livestock gatherings — as has happened here with the Portal show."
-        },
-        "porQue": "The Portal show is one of the most deep-rooted livestock events in the municipality; its replacement by 'Tierra Ganadera' determines how the sector is recognised this year and sets a precedent should the disease persist.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Villaviciosa crée 'Tierra Ganadera' en réponse à la dermatose nodulaire",
-        "entradilla": "La maladie qui contraint à suspendre le concours du Portal laisse place à un programme alliant sport traditionnel, musique et poulpe.",
-        "cuerpo": [
-          "Le concours d'élevage du Portal n'aura pas lieu cette année. La dermatose nodulaire, maladie qui touche les bovins, a entraîné sa suspension, et la mairie de Villaviciosa a répondu en organisant un événement alternatif baptisé 'Tierra Ganadera', conçu pour que le secteur ne soit pas privé de son hommage annuel.",
-          "Le programme associe des démonstrations de sport rural traditionnel, des concerts en direct et des journées gastronomiques consacrées au poulpe."
-        ],
-        "apunte": "Quand la maladie annule la fête, la commune en invente une autre.",
-        "enVeinte": [
-          "La dermatose nodulaire contraint à suspendre le traditionnel concours d'élevage du Portal à Villaviciosa.",
-          "La mairie organise 'Tierra Ganadera' en remplacement, avec sport traditionnel, concerts en direct et journées poulpe.",
-          "Le secteur de l'élevage aura tout de même son hommage, dans un format différent de l'habituel."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "dermatosis nodular",
-          "como": "dermatosis nodular (se prononce de la même façon partout)",
-          "definicion": "Maladie virale affectant les bovins, qui provoque des nodules sur la peau. Elle se transmet par des insectes piqueurs et peut contraindre à restreindre les mouvements d'animaux et à suspendre les rassemblements d'élevage — comme cela s'est produit ici avec le concours du Portal."
-        },
-        "porQue": "Le concours du Portal est l'un des rendez-vous d'élevage les plus ancrés de la commune ; son remplacement par 'Tierra Ganadera' détermine la façon dont le secteur est reconnu cette année et crée un précédent si la maladie persiste.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Villaviciosa schafft 'Tierra Ganadera' wegen der Lumpy-skin-Krankheit",
-        "entradilla": "Die Krankheit, die zur Absage des Wettbewerbs am Portal zwingt, macht den Weg frei für ein Programm mit traditionellem Sport, Musik und Tintenfisch.",
-        "cuerpo": [
-          "Der Viehwettbewerb am Portal findet dieses Jahr nicht statt. Die Lumpy-skin-Krankheit, die Rinder befällt, hat seine Absage erzwungen, und das Rathaus von Villaviciosa hat mit einer Alternativveranstaltung namens 'Tierra Ganadera' reagiert, die dafür sorgen soll, dass dem Sektor seine jährliche Würdigung nicht fehlt.",
-          "Das Programm verbindet Vorführungen traditioneller ländlicher Sportarten, Live-Musikauftritte und gastronomische Tage rund um Tintenfisch."
-        ],
-        "apunte": "Wenn eine Krankheit das Fest absagt, erfindet die Gemeinde ein neues.",
-        "enVeinte": [
-          "Die Lumpy-skin-Krankheit zwingt zur Absage des traditionellen Viehwettbewerbs am Portal in Villaviciosa.",
-          "Das Rathaus organisiert 'Tierra Ganadera' als Alternative, mit traditionellem Sport, Live-Musik und Tintenfischtagen.",
-          "Der Viehsektor erhält seine jährliche Würdigung dennoch — wenn auch in einem anderen Format als gewohnt."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "dermatosis nodular",
-          "como": "dermatosis nodular (wird überall gleich ausgesprochen)",
-          "definicion": "Eine Viruserkrankung, die Rinder befällt und Knoten auf der Haut verursacht. Sie wird durch stechende Insekten übertragen und kann dazu zwingen, Tierbewegungen einzuschränken und Viehversammlungen abzusagen — wie es hier beim Wettbewerb am Portal geschehen ist."
-        },
-        "porQue": "Der Wettbewerb am Portal ist eine der verwurzeltsten Viehveranstaltungen der Gemeinde; seine Ablösung durch 'Tierra Ganadera' bestimmt, wie der Sektor in diesem Jahr gewürdigt wird, und schafft einen Präzedenzfall, sollte die Krankheit anhalten.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "cien-anos-en-coru",
-    "url": "/villaviciosa/cien-anos-en-coru/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "actualidad",
-    "titular": "Cien años en Coru",
-    "entradilla": "Irene ha vivido toda su vida en la misma parroquia maliaya, y este mes cumple el siglo.",
-    "cuerpo": [
-      "Hay quien mide su vida en mudanzas. Irene la ha medido en la misma parroquia: Coru, en Villaviciosa, donde ha vivido siempre y donde acaba de cumplir cien años.",
-      "Un siglo en el mismo sitio es una manera de conocer un concejo que no está a la venta en ninguna guía. Se sabe qué año heló la manzana, qué año se arregló el camino y quién vivía en cada casa antes de que la casa cambiara de nombre.",
-      "Enhorabuena desde aquí."
-    ],
-    "etiquetas": [
-      "Coru",
-      "Centenaria",
-      "Vecinos"
-    ],
-    "imagen": "",
-    "fecha": "2026-09-04T17:16:49.000Z",
-    "fechaEvento": "",
-    "fuente": {
-      "nombre": "El Fielato",
-      "url": "https://www.elfielato.es/articulo/villaviciosa/centenaria-villaviciosa/20260904172949102845.html",
-      "titularOriginal": "Cien años en Coru-Villaviciosa"
-    },
-    "reescrito": true,
-    "apunte": "",
-    "enVeinte": [
-      "Irene, de la parroquia de Coru (Villaviciosa), acaba de cumplir cien años.",
-      "Ha vivido toda su vida en la misma parroquia, algo cada vez más raro en el concejo.",
-      "Un siglo en el mismo sitio es un archivo andante: qué año heló la manzana, quién vivía en cada casa."
-    ],
-    "cifra": {
-      "numero": "100",
-      "unidad": "años en la misma parroquia",
-      "glosa": "En España viven unas 20.000 personas de cien años o más, y la mayoría ha cambiado de casa varias veces. Cumplirlos sin haberse movido de la parroquia en la que naciste es lo verdaderamente infrecuente."
-    },
-    "palabra": {
-      "termino": "Parroquia",
-      "como": "parroquia, con acento en la o",
-      "definicion": "En Asturias no es solo lo de la iglesia: es la unidad de territorio en la que se divide un concejo, con su nombre, sus caserías y su identidad. Villaviciosa tiene más de treinta. Cuando alguien de aquí dice de dónde es, muchas veces dice la parroquia antes que el concejo."
-    },
-    "porQue": "La memoria de un concejo no está escrita en ningún sitio: está en la gente que lleva ochenta años viendo el mismo camino. Cada centenaria es una biblioteca sin catalogar.",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "trad": {
-      "en": {
-        "titular": "One hundred years in Coru",
-        "entradilla": "Irene has spent her whole life in the same parish in Maliaya, and this month she turns a hundred.",
-        "cuerpo": [
-          "Some people measure their lives in house moves. Irene has measured hers in the same parish: Coru, in Villaviciosa, where she has always lived and where she has just turned one hundred.",
-          "A century in the same place is a way of knowing a municipality that no guidebook can sell you. You know which year the apple crop froze, which year the road was fixed, and who lived in each house before the house changed its name.",
-          "Congratulations from all of us."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Irene, from the parish of Coru (Villaviciosa), has just turned one hundred.",
-          "She has spent her whole life in the same parish — something increasingly rare in the municipality.",
-          "A century in the same place is a living archive: which year the apple crop froze, who lived in each house."
-        ],
-        "cifra": {
-          "numero": "100",
-          "unidad": "years in the same parish",
-          "glosa": "Around 20,000 people aged one hundred or more live in Spain, and most of them have moved house several times. Reaching that age without ever leaving the parish where you were born is what is truly uncommon."
-        },
-        "palabra": {
-          "termino": "Parroquia",
-          "como": "pa-RRO-kya, stress on the o",
-          "definicion": "In Asturias, a parroquia is not just a church matter: it is the basic territorial unit into which a municipality is divided, with its own name, its farmsteads, and its own identity. Villaviciosa has more than thirty. When someone from here is asked where they are from, they will often name their parroquia before their municipality."
-        },
-        "porQue": "The memory of a municipality is not written down anywhere: it lives in the people who have been watching the same road for eighty years. Every centenarian is an uncatalogued library.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Cent ans à Coru",
-        "entradilla": "Irene a passé toute sa vie dans la même paroisse de Maliaya, et elle fête son siècle ce mois-ci.",
-        "cuerpo": [
-          "Certains mesurent leur vie en déménagements. Irene a mesuré la sienne dans la même paroisse : Coru, à Villaviciosa, où elle a toujours vécu et où elle vient de fêter ses cent ans.",
-          "Un siècle au même endroit, c'est une façon de connaître une commune qu'aucun guide touristique ne peut vous offrir. On sait quelle année le gel a brûlé les pommes, quelle année le chemin a été réparé, et qui vivait dans chaque maison avant que la maison change de nom.",
-          "Toutes nos félicitations."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Irene, de la paroisse de Coru (Villaviciosa), vient de fêter ses cent ans.",
-          "Elle a passé toute sa vie dans la même paroisse, ce qui devient de plus en plus rare dans la commune.",
-          "Un siècle au même endroit, c'est une archive vivante : quelle année le gel a brûlé les pommes, qui vivait dans chaque maison."
-        ],
-        "cifra": {
-          "numero": "100",
-          "unidad": "ans dans la même paroisse",
-          "glosa": "En Espagne, environ 20 000 personnes ont cent ans ou plus, et la plupart ont déménagé plusieurs fois. Atteindre cet âge sans jamais avoir quitté la paroisse où l'on est né, voilà ce qui est véritablement rare."
-        },
-        "palabra": {
-          "termino": "Parroquia",
-          "como": "pa-RRO-kia, accent tonique sur le o",
-          "definicion": "En Asturies, une parroquia n'est pas seulement une affaire d'église : c'est l'unité territoriale de base en laquelle se divise une commune, avec son nom propre, ses fermes et son identité. Villaviciosa en compte plus de trente. Quand quelqu'un d'ici répond à la question « d'où es-tu ? », il cite souvent sa parroquia avant sa commune."
-        },
-        "porQue": "La mémoire d'une commune n'est écrite nulle part : elle vit dans les personnes qui regardent le même chemin depuis quatre-vingts ans. Chaque centenaire est une bibliothèque sans catalogue.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Hundert Jahre in Coru",
-        "entradilla": "Irene hat ihr ganzes Leben in derselben Pfarrgemeinde von Maliaya verbracht, und diesen Monat wird sie hundert.",
-        "cuerpo": [
-          "Manche Menschen messen ihr Leben in Umzügen. Irene hat ihres in derselben Pfarrgemeinde gemessen: Coru, in Villaviciosa, wo sie immer gelebt hat und wo sie gerade hundert Jahre alt geworden ist.",
-          "Ein Jahrhundert am selben Ort zu verbringen ist eine Art, eine Gemeinde kennenzulernen, die in keinem Reiseführer zu kaufen ist. Man weiß, in welchem Jahr der Frost die Äpfel vernichtete, in welchem Jahr der Weg ausgebessert wurde und wer in jedem Haus wohnte, bevor das Haus seinen Namen wechselte.",
-          "Herzlichen Glückwunsch von uns allen."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Irene aus der Pfarrgemeinde Coru (Villaviciosa) ist gerade hundert Jahre alt geworden.",
-          "Sie hat ihr ganzes Leben in derselben Pfarrgemeinde verbracht — etwas, das in der Gemeinde immer seltener wird.",
-          "Ein Jahrhundert am selben Ort ist ein lebendes Archiv: in welchem Jahr der Frost die Äpfel vernichtete, wer in jedem Haus wohnte."
-        ],
-        "cifra": {
-          "numero": "100",
-          "unidad": "Jahre in derselben Pfarrgemeinde",
-          "glosa": "In Spanien leben rund 20.000 Menschen im Alter von hundert Jahren oder mehr, und die meisten sind mehrmals umgezogen. Dieses Alter zu erreichen, ohne jemals die Pfarrgemeinde verlassen zu haben, in der man geboren wurde — das ist das eigentlich Seltene."
-        },
-        "palabra": {
-          "termino": "Parroquia",
-          "como": "pa-RRO-kja, Betonung auf dem o",
-          "definicion": "In Asturien ist eine parroquia nicht nur eine kirchliche Angelegenheit: Sie ist die kleinste territoriale Einheit, in die eine Gemeinde aufgeteilt ist, mit eigenem Namen, eigenen Gehöften und eigener Identität. Villaviciosa hat mehr als dreißig davon. Wenn jemand von hier gefragt wird, woher er stammt, nennt er oft zuerst seine parroquia und dann erst seine Gemeinde."
-        },
-        "porQue": "Das Gedächtnis einer Gemeinde ist nirgendwo aufgeschrieben: Es lebt in den Menschen, die seit achtzig Jahren denselben Weg vor Augen haben. Jede Hundertjährige ist eine unkatalogisierte Bibliothek.",
-        "lugar": "",
         "precio": ""
       }
     }
