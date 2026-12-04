@@ -211,18 +211,6 @@
     "pie": "Madrid - Queso de Cabrales y Picón Asturiano",
     "consulta": "queso cabrales asturias Cabrales"
   },
-  "el-plan-gastronomico-en-asturias-villaviciosa-sidra-huerta-ria-y-prerr": {
-    "archivo": "el-plan-gastronomico-en-asturias-villaviciosa-sidra-huerta-ria-y-prerr.jpg",
-    "autor": "Adolfobrigido",
-    "licencia": "CC BY-SA 4.0",
-    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "atribucion": true,
-    "redimensionada": true,
-    "origen": "https://commons.wikimedia.org/wiki/File:R%C3%ADa_de_Villaviciosa.jpg",
-    "fuente": "Wikimedia Commons",
-    "pie": "Ría de Villaviciosa",
-    "consulta": "ria villaviciosa asturias Villaviciosa"
-  },
   "villar-de-guergu-pide-recuperar-los-indicadores-del-pueblo-en-la-n-634": {
     "archivo": "villar-de-guergu-pide-recuperar-los-indicadores-del-pueblo-en-la-n-634.jpg",
     "autor": "Rodelar",
@@ -846,5 +834,17 @@
     "fuente": "Wikimedia Commons",
     "pie": "Iglesia de Santa María de la Oliva (Villaviciosa)",
     "consulta": "iglesia asturias Villaviciosa"
+  },
+  "el-ayuntamiento-de-villaviciosa-abandona-el-foro-de-la-ria-tras-vetar-": {
+    "archivo": "el-ayuntamiento-de-villaviciosa-abandona-el-foro-de-la-ria-tras-vetar-.jpg",
+    "autor": "Adolfobrigido",
+    "licencia": "CC BY-SA 4.0",
+    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "atribucion": true,
+    "redimensionada": true,
+    "origen": "https://commons.wikimedia.org/wiki/File:R%C3%ADa_de_Villaviciosa.jpg",
+    "fuente": "Wikimedia Commons",
+    "pie": "Ría de Villaviciosa",
+    "consulta": "ria villaviciosa asturias Villaviciosa"
   }
 }

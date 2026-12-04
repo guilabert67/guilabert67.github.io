@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T07:28:44.786Z",
+  "actualizado": "2026-12-04T16:25:16.854Z",
   "fuente": "Open-Meteo",
   "concejos": {
     "pilona": {
@@ -21,7 +21,7 @@
       "lluvia": 0
     },
     "cabrales": {
-      "max": 13,
+      "max": 12,
       "min": 5,
       "estado": "Nuboso",
       "lluvia": 0

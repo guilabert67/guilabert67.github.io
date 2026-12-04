@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-04T07:28:44.667Z",
+  "fecha": "2026-12-04T16:25:16.758Z",
   "puntos": [
     {
+      "concejo": "Cabrales",
+      "frase": "Tito Parra, de Arenas, gana una ultratrail de 643 km por los Alpes.",
+      "enlace": "/cabrales/tito-parra-ganador-de-la-swiss-peak-trail-es-la-carrera-en-la-que-mas-/"
+    },
+    {
+      "concejo": "Cabrales",
+      "frase": "Dos kilos de queso de Tielve se pagaron a 37.500 euros en Xixón.",
+      "enlace": "/cabrales/nueve-meses-en-los-mazos-y-doce-minutos-de-puja-por-el-cabrales-de-37-/"
+    },
+    {
       "concejo": "Piloña",
-      "frase": "Carballeira publica nuevos cuentos de L'Ablanera a tiempo para Navidad.",
+      "frase": "Carballeira publica un libro nuevo con cuentos inéditos de L'Ablanera.",
       "enlace": "/pilona/nueva-historia-de-l-ablanera-de-enrique-carballeira-para-regalar-en-na/"
-    },
-    {
-      "concejo": "Villaviciosa",
-      "frase": "Villaviciosa ya tiene candidatos y tribunal para elegir jefe de Urbanismo.",
-      "enlace": "/villaviciosa/procedimiento-selectivo-de-jefe-a-administrativo-a-de-urbanismo/"
-    },
-    {
-      "concejo": "Villaviciosa",
-      "frase": "La llegada de Carlos I a Villaviciosa en 1517 llega al Museo Naval de Madrid.",
-      "enlace": "/villaviciosa/el-engelen-guia-una-exposicion-en-el-museo-naval-de-madrid-sobre-la-ll/"
     }
   ]
 }
