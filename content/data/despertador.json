@@ -1,20 +1,15 @@
 {
-  "fecha": "2026-12-04T23:34:02.134Z",
+  "fecha": "2026-12-05T04:44:28.535Z",
   "puntos": [
     {
-      "concejo": "Villaviciosa",
-      "frase": "Tres heridos en un choque en Careñes; dos quedaron atrapados en el vehículo.",
-      "enlace": "/villaviciosa/tres-heridos-leves-en-un-accidente-entre-dos-turismos-en-carenes-villa/"
-    },
-    {
       "concejo": "Piloña",
-      "frase": "El puente de Ribadesella hormigona de madrugada; el alcalde pide acelerar las obras.",
-      "enlace": "/pilona/manana-de-gran-actividad-en-ambas-margenes-del-puente-de-ribadesella/"
-    },
-    {
-      "concejo": "Piloña",
-      "frase": "Carballeira publica nuevos cuentos de L'Ablanera con la leyenda original a todo color.",
+      "frase": "Carballeira publica nuevos cuentos de L'Ablanera justo a tiempo para Navidad.",
       "enlace": "/pilona/nueva-historia-de-l-ablanera-de-enrique-carballeira-para-regalar-en-na/"
+    },
+    {
+      "concejo": "Piloña",
+      "frase": "Ribadesella encendió sus luces navideñas ante unos 300 vecinos en la plaza.",
+      "enlace": "/pilona/ribadesella-entra-en-la-navidad-a-ritmo-de-violin-y-violonchelo/"
     }
   ]
 }
