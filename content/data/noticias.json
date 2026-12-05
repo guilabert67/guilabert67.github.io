@@ -122,18 +122,18 @@
     "concejo": "Piloña",
     "concejoSlug": "pilona",
     "seccion": "deporte-y-cultura",
-    "titular": "Ribadesella enciende la Navidad con violín",
-    "entradilla": "Los niños pulsaron el interruptor ante unos 300 vecinos y visitantes reunidos en la Plaza de la Reina María Cristina.",
+    "titular": "Ribadesella encendió la Navidad con violines y chocolate",
+    "entradilla": "La Plaza de la Reina María Cristina reunió a vecinos y familias el viernes al caer la tarde para el encendido oficial de las luces.",
     "cuerpo": [
-      "Este viernes, al caer la tarde, Ribadesella dio la bienvenida oficial a la Navidad. El Dúo Amati, con Ana Fernández al violín e Ignacio Alonso al violonchelo, puso música al momento previo al encendido mientras la gente se iba arrimando a la plaza. Los más pequeños fueron quienes dieron al interruptor, aunque los fuegos artificiales y el confeti tardaron un poco más en arrancar.",
-      "Mientras sonaban las cuerdas, circularon casi 300 raciones de chocolate con bizcochos y unos 50 litros de vino especiado con higos. El frío era soportable y la plaza aguantó bien el peso de la tarde.",
-      "La agenda navideña continúa este sábado 5 de diciembre en la misma plaza con la instalación del Árbol de los Deseos, donde los niños podrán colgar peticiones solidarias. También arranca la campaña «La Magia de la Navidad está en Ribadesella», respaldada por 68 comercios locales y con más de 8.000 euros en premios. Durante el puente, los establecimientos han sacado stands a la calle hasta el martes."
+      "Los niños fueron quienes pulsaron el interruptor que iluminó el casco urbano de Ribadesella poco después de las cinco y media de la tarde del viernes. Antes del encendido, el Dúo Amati —Ana Fernández al violín e Ignacio Alonso al violonchelo— puso la música mientras la gente se congregaba en la plaza. Se repartieron cerca de 300 raciones de chocolate con bizcochos y unos 50 litros de vino especiado con higos.",
+      "El momento tuvo un pequeño tropiezo: los fuegos artificiales y la lluvia de confeti llegaron con ligero retraso respecto al instante del encendido, lo que deslució algo la sincronización.",
+      "La programación navideña arranca ya este sábado 5 de diciembre en la misma plaza con el Árbol de los Deseos, donde los niños podrán colgar peticiones solidarias. También se pone en marcha la campaña comercial «La Magia de la Navidad está en Ribadesella», respaldada por 68 establecimientos locales y con más de 8.000 euros en premios. Durante el puente, el comercio ha instalado stands en la calle hasta el martes."
     ],
     "apunte": "Los fuegos llegaron tarde, pero el chocolate llegó a tiempo.",
     "enVeinte": [
-      "Ribadesella encendió las luces de Navidad el viernes en la Plaza de la Reina María Cristina con música en directo a cargo del Dúo Amati.",
-      "Los niños dieron al interruptor y se repartieron 300 raciones de chocolate y 50 litros de vino especiado entre los asistentes.",
-      "Este sábado arranca el Árbol de los Deseos y la campaña comercial navideña con 68 negocios y más de 8.000 euros en premios."
+      "Ribadesella inauguró oficialmente la Navidad el viernes con un encendido de luces en la Plaza de la Reina María Cristina protagonizado por los niños.",
+      "El Dúo Amati amenizó el acto con violín y violonchelo mientras se repartían chocolate y vino especiado entre los asistentes.",
+      "La programación continúa este sábado con el Árbol de los Deseos y una campaña comercial con 68 negocios participantes y más de 8.000 euros en premios."
     ],
     "cifra": {
       "numero": "8.000",
@@ -141,14 +141,14 @@
       "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte ese importe entre los participantes a través de 68 establecimientos locales. Es una forma de que el gasto navideño se quede en el concejo."
     },
     "palabra": null,
-    "porQue": "Si tienes pensado acercarte a Ribadesella estos días de puente, la plaza y el comercio local tienen plan preparado hasta el martes.",
+    "porQue": "Si piensas acercarte a Ribadesella estas fiestas, el comercio local lleva stands en la calle hasta el martes y la agenda de actos se prolonga hasta enero.",
     "etiquetas": [
       "Ribadesella",
       "Navidad",
-      "comercio local",
-      "Dúo Amati"
+      "luces navideñas",
+      "comercio local"
     ],
-    "fechaEvento": "2024-12-05",
+    "fechaEvento": "2025-12-05",
     "tipoEvento": "fiesta",
     "lugar": "Plaza de la Reina María Cristina, Ribadesella",
     "hora": "",
@@ -162,13 +162,96 @@
       "titularOriginal": "Ribadesella entra en la Navidad a ritmo de violín y violonchelo"
     },
     "reescrito": true,
-    "trad": {},
+    "trad": {
+      "en": {
+        "titular": "Ribadesella lit up Christmas with violins and chocolate",
+        "entradilla": "Plaza de la Reina María Cristina brought together residents and families on Friday evening for the official switching-on of the lights.",
+        "cuerpo": [
+          "It was the children who pressed the switch that lit up the town centre of Ribadesella shortly after half past five on Friday afternoon. Before the switch-on, the Dúo Amati — Ana Fernández on violin and Ignacio Alonso on cello — provided the music as people gathered in the square. Around 300 servings of hot chocolate with sponge fingers were handed out, along with some 50 litres of spiced wine with figs.",
+          "The moment had a small hiccup: the fireworks and confetti shower arrived with a slight delay after the lights came on, which took some of the shine off the timing.",
+          "The Christmas programme begins this Saturday, 5 December, in the same square with the Árbol de los Deseos, where children can hang charitable wishes. The commercial campaign «La Magia de la Navidad está en Ribadesella» also gets under way, backed by 68 local businesses and with more than 8,000 euros in prizes. Over the long weekend, shops have set up street stands until Tuesday."
+        ],
+        "apunte": "The fireworks were late, but the chocolate was right on time.",
+        "enVeinte": [
+          "Ribadesella officially opened Christmas on Friday with a lights switch-on at Plaza de la Reina María Cristina, with children taking centre stage.",
+          "The Dúo Amati entertained the crowd with violin and cello while hot chocolate and spiced wine were handed out to those present.",
+          "The programme continues this Saturday with the Árbol de los Deseos and a commercial campaign involving 68 businesses and more than 8,000 euros in prizes."
+        ],
+        "cifra": {
+          "numero": "8.000",
+          "unidad": "euros in prizes",
+          "glosa": "The campaign «La Magia de la Navidad está en Ribadesella» distributes that amount among participants through 68 local businesses. It is a way of keeping Christmas spending within the municipality."
+        },
+        "palabra": null,
+        "porQue": "If you are thinking of visiting Ribadesella over the holidays, local shops have street stands until Tuesday and the events calendar runs through to January.",
+        "lugar": "Plaza de la Reina María Cristina, Ribadesella",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Ribadesella a allumé Noël avec des violons et du chocolat",
+        "entradilla": "La Plaza de la Reina María Cristina a réuni habitants et familles vendredi en fin d'après-midi pour l'allumage officiel des illuminations.",
+        "cuerpo": [
+          "Ce sont les enfants qui ont appuyé sur l'interrupteur illuminant le centre-ville de Ribadesella peu après dix-sept heures trente le vendredi. Avant l'allumage, le Dúo Amati — Ana Fernández au violon et Ignacio Alonso au violoncelle — a assuré l'animation musicale pendant que la foule se rassemblait sur la place. Près de 300 portions de chocolat chaud avec des biscuits ont été distribuées, ainsi qu'une cinquantaine de litres de vin épicé aux figues.",
+          "Le moment a connu un petit accroc : les feux d'artifice et la pluie de confettis sont arrivés avec un léger retard par rapport à l'instant de l'allumage, ce qui a quelque peu gâché la synchronisation.",
+          "La programmation de Noël commence dès ce samedi 5 décembre sur la même place avec l'Árbol de los Deseos, où les enfants pourront accrocher des vœux solidaires. La campagne commerciale «La Magia de la Navidad está en Ribadesella» est également lancée, soutenue par 68 commerces locaux et dotée de plus de 8 000 euros de prix. Durant le pont, les commerces ont installé des stands dans la rue jusqu'à mardi."
+        ],
+        "apunte": "Les feux d'artifice sont arrivés en retard, mais le chocolat, lui, était à l'heure.",
+        "enVeinte": [
+          "Ribadesella a inauguré officiellement Noël vendredi avec un allumage des illuminations sur la Plaza de la Reina María Cristina, dont les enfants ont été les acteurs principaux.",
+          "Le Dúo Amati a animé l'événement au violon et au violoncelle pendant que du chocolat chaud et du vin épicé étaient distribués aux participants.",
+          "La programmation se poursuit ce samedi avec l'Árbol de los Deseos et une campagne commerciale réunissant 68 enseignes et plus de 8 000 euros de prix."
+        ],
+        "cifra": {
+          "numero": "8.000",
+          "unidad": "euros de prix",
+          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» distribue cette somme entre les participants par l'intermédiaire de 68 commerces locaux. C'est une façon de maintenir les dépenses de Noël au sein de la commune."
+        },
+        "palabra": null,
+        "porQue": "Si vous envisagez de vous rendre à Ribadesella pendant les fêtes, les commerces locaux ont des stands dans la rue jusqu'à mardi et le programme d'animations se prolonge jusqu'en janvier.",
+        "lugar": "Plaza de la Reina María Cristina, Ribadesella",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Ribadesella eröffnete die Weihnachtszeit mit Geigen und Schokolade",
+        "entradilla": "Die Plaza de la Reina María Cristina versammelte am Freitagabend Anwohner und Familien zur offiziellen Einschaltung der Weihnachtsbeleuchtung.",
+        "cuerpo": [
+          "Es waren die Kinder, die kurz nach halb sechs am Freitagnachmittag den Schalter drückten und das Stadtzentrum von Ribadesella erleuchten ließen. Vor der Einschaltung sorgte das Dúo Amati — Ana Fernández an der Geige und Ignacio Alonso am Cello — für die musikalische Begleitung, während sich die Menschen auf dem Platz versammelten. Rund 300 Portionen heißer Schokolade mit Biskuits wurden verteilt, dazu etwa 50 Liter Glühwein mit Feigen.",
+          "Der Moment hatte einen kleinen Schönheitsfehler: Feuerwerk und Konfettiregen setzten mit leichter Verzögerung nach dem Einschalten ein, was der Synchronisation etwas den Glanz nahm.",
+          "Das Weihnachtsprogramm beginnt bereits an diesem Samstag, dem 5. Dezember, auf demselben Platz mit dem Árbol de los Deseos, wo Kinder solidarische Wünsche aufhängen können. Ebenfalls startet die Handelskampagne «La Magia de la Navidad está en Ribadesella», die von 68 lokalen Geschäften getragen wird und Preise im Wert von mehr als 8.000 Euro bietet. Über das lange Wochenende haben die Geschäfte bis Dienstag Stände auf der Straße aufgestellt."
+        ],
+        "apunte": "Das Feuerwerk kam zu spät — die Schokolade dafür pünktlich.",
+        "enVeinte": [
+          "Ribadesella eröffnete Weihnachten offiziell am Freitag mit einer Lichteinschaltung auf der Plaza de la Reina María Cristina, bei der die Kinder im Mittelpunkt standen.",
+          "Das Dúo Amati unterhielt die Menge mit Geige und Cello, während heiße Schokolade und Glühwein an die Anwesenden verteilt wurden.",
+          "Das Programm geht an diesem Samstag mit dem Árbol de los Deseos weiter, dazu startet eine Handelskampagne mit 68 teilnehmenden Betrieben und Preisen im Wert von mehr als 8.000 Euro."
+        ],
+        "cifra": {
+          "numero": "8.000",
+          "unidad": "Euro an Preisen",
+          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt diesen Betrag über 68 lokale Geschäfte unter den Teilnehmern. So soll sichergestellt werden, dass die Weihnachtsausgaben in der Gemeinde bleiben."
+        },
+        "palabra": null,
+        "porQue": "Wer Ribadesella in der Weihnachtszeit besuchen möchte: Die lokalen Geschäfte haben bis Dienstag Stände auf der Straße, und das Veranstaltungsprogramm läuft bis in den Januar.",
+        "lugar": "Plaza de la Reina María Cristina, Ribadesella",
+        "precio": ""
+      }
+    },
     "revisar": [
-      "con la instalacion del arbol de los deseos",
+      "de las cinco y media de la tarde",
+      "se repartieron cerca de 300 raciones de chocolate",
+      "repartieron cerca de 300 raciones de chocolate con",
+      "cerca de 300 raciones de chocolate con bizcochos",
+      "de 300 raciones de chocolate con bizcochos y",
+      "la campana comercial la magia de la navidad",
+      "campana comercial la magia de la navidad esta",
+      "comercial la magia de la navidad esta en",
       "la magia de la navidad esta en ribadesella",
       "magia de la navidad esta en ribadesella respaldada",
       "de la navidad esta en ribadesella respaldada por",
       "la navidad esta en ribadesella respaldada por 68",
+      "navidad esta en ribadesella respaldada por 68 establecimientos",
+      "esta en ribadesella respaldada por 68 establecimientos locales",
+      "en ribadesella respaldada por 68 establecimientos locales y",
       "con mas de 8 000 euros en premios"
     ]
   },
@@ -7144,108 +7227,6 @@
         "palabra": null,
         "porQue": "Die Brücke bleibt gesperrt und es gibt kein gesichertes Wiedereröffnungsdatum: Wer hier den Sella überqueren möchte, muss den Umweg weiter in Kauf nehmen, bis die Arbeiten abgeschlossen sind — möglicherweise erst im Frühjahr 2027.",
         "lugar": "Puente de Ribadesella, km 3 de la N-632",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "proceso-selectivo-de-trabajador-a-social",
-    "url": "/villaviciosa/proceso-selectivo-de-trabajador-a-social/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "trabajo",
-    "titular": "Villaviciosa busca trabajador/a social",
-    "entradilla": "El Ayuntamiento ha publicado las listas provisionales de admitidos y excluidos en el proceso selectivo para cubrir esta plaza.",
-    "cuerpo": [
-      "El Ayuntamiento de Villaviciosa está en marcha con la selección de un trabajador o trabajadora social. Ya hay listas provisionales que dicen quién entra en la criba y quién ha quedado fuera de momento.",
-      "Las bases del proceso se publicaron en el BOPA y la convocatoria oficial en el BOE. Quien esté en el proceso puede consultar si figura como admitido o excluido en esas listas provisionales."
-    ],
-    "apunte": "",
-    "enVeinte": [
-      "Villaviciosa convoca una plaza de trabajador/a social por proceso selectivo público.",
-      "Las bases salieron en el BOPA y la convocatoria en el BOE.",
-      "Ya están publicadas las listas provisionales de admitidos y excluidos."
-    ],
-    "cifra": null,
-    "palabra": null,
-    "porQue": "Si solicitaste la plaza, ahora toca revisar si apareces como admitido o excluido en las listas provisionales para saber si sigues en el proceso.",
-    "etiquetas": [
-      "Villaviciosa",
-      "empleo público",
-      "servicios sociales",
-      "oposiciones"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "",
-    "fecha": "2026-11-25T12:41:14.000Z",
-    "fuente": {
-      "nombre": "Ayuntamiento de Villaviciosa",
-      "url": "https://www.villaviciosa.es:443/detalle-rss?p_p_id=56_INSTANCE_Vnc0RwLBXJby&p_p_lifecycle=0&refererPlid=1456886&_56_INSTANCE_Vnc0RwLBXJby_groupId=262722&_56_INSTANCE_Vnc0RwLBXJby_articleId=19804552",
-      "titularOriginal": "Proceso selectivo de Trabajador/a social",
-      "oficial": true
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa seeks a social worker",
-        "entradilla": "The council has published the provisional lists of admitted and excluded candidates in the selection process to fill this post.",
-        "cuerpo": [
-          "The council of Villaviciosa is underway with the selection of a social worker. Provisional lists have already been published stating who makes it through the initial screening and who has been left out for now.",
-          "The terms of the process were published in the BOPA and the official call in the BOE. Anyone taking part in the process can check whether they appear as admitted or excluded on those provisional lists."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Villaviciosa is opening a social worker post through a public selection process.",
-          "The terms were published in the BOPA and the official call in the BOE.",
-          "The provisional lists of admitted and excluded candidates have already been published."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "If you applied for the post, now is the time to check whether you appear as admitted or excluded on the provisional lists to find out whether you are still in the running.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Villaviciosa recherche un(e) travailleur/travailleuse social(e)",
-        "entradilla": "La mairie a publié les listes provisoires des candidats admis et exclus dans le cadre du processus de sélection pour pourvoir ce poste.",
-        "cuerpo": [
-          "La mairie de Villaviciosa est lancée dans la sélection d'un travailleur ou d'une travailleuse sociale. Les listes provisoires indiquant qui passe la première sélection et qui en est exclu pour l'instant ont déjà été publiées.",
-          "Les bases du processus ont été publiées au BOPA et l'avis officiel au BOE. Toute personne participant au processus peut vérifier si elle figure comme admise ou exclue sur ces listes provisoires."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Villaviciosa ouvre un poste de travailleur/travailleuse social(e) par voie de sélection publique.",
-          "Les bases ont été publiées au BOPA et l'avis officiel au BOE.",
-          "Les listes provisoires des candidats admis et exclus ont déjà été publiées."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Si vous avez postulé à ce poste, il est maintenant temps de vérifier si vous figurez comme admis ou exclu sur les listes provisoires afin de savoir si vous poursuivez le processus.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Villaviciosa sucht eine Sozialarbeiterin oder einen Sozialarbeiter",
-        "entradilla": "Das Rathaus hat die vorläufigen Listen der zugelassenen und ausgeschlossenen Bewerber im Auswahlverfahren für diese Stelle veröffentlicht.",
-        "cuerpo": [
-          "Das Rathaus von Villaviciosa hat das Auswahlverfahren für eine Stelle als Sozialarbeiterin oder Sozialarbeiter eingeleitet. Die vorläufigen Listen, aus denen hervorgeht, wer die erste Auswahl besteht und wer vorerst ausgeschieden ist, sind bereits veröffentlicht.",
-          "Die Ausschreibungsunterlagen wurden im BOPA und die offizielle Bekanntmachung im BOE veröffentlicht. Wer am Verfahren teilnimmt, kann in diesen vorläufigen Listen nachsehen, ob er oder sie als zugelassen oder ausgeschlossen geführt wird."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Villaviciosa schreibt eine Stelle als Sozialarbeiterin oder Sozialarbeiter im öffentlichen Auswahlverfahren aus.",
-          "Die Unterlagen wurden im BOPA und die offizielle Bekanntmachung im BOE veröffentlicht.",
-          "Die vorläufigen Listen der zugelassenen und ausgeschlossenen Bewerber sind bereits veröffentlicht."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Wer sich auf die Stelle beworben hat, sollte jetzt prüfen, ob er oder sie in den vorläufigen Listen als zugelassen oder ausgeschlossen aufgeführt ist, um zu wissen, ob das Verfahren weitergeht.",
-        "lugar": "",
         "precio": ""
       }
     }
