@@ -1,9 +1,14 @@
 {
-  "fecha": "2026-12-05T13:54:39.764Z",
+  "fecha": "2026-12-05T21:54:26.486Z",
   "puntos": [
     {
+      "concejo": "Villaviciosa",
+      "frase": "La Ruta de los Belenes de Villaviciosa estrena parada en Santa María de la Oliva.",
+      "enlace": "/villaviciosa/en-villaviciosa-el-belen-esta-en-las-casas-pero-tambien-en-las-calles/"
+    },
+    {
       "concejo": "Piloña",
-      "frase": "Ribadesella estrenó luces navideñas el viernes con violines y chocolate en la plaza.",
+      "frase": "Ribadesella encendió la Navidad con violín, chocolate y niños al mando del interruptor.",
       "enlace": "/pilona/ribadesella-entra-en-la-navidad-a-ritmo-de-violin-y-violonchelo/"
     }
   ]

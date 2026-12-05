@@ -1,5 +1,142 @@
 [
   {
+    "id": "en-villaviciosa-el-belen-esta-en-las-casas-pero-tambien-en-las-calles",
+    "url": "/villaviciosa/en-villaviciosa-el-belen-esta-en-las-casas-pero-tambien-en-las-calles/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "La Ruta de los Belenes de Villaviciosa cumple once ediciones",
+    "entradilla": "Este año se incorpora la iglesia de Santa María de la Oliva al recorrido por los nacimientos del concejo maliayo.",
+    "cuerpo": [
+      "La Ruta de los Belenes de Villaviciosa llega a su undécima edición con una novedad: la iglesia de Santa María de la Oliva se une por primera vez al itinerario que cada diciembre lleva los nacimientos más allá de los salones particulares.",
+      "La iniciativa lleva once años acercando los belenes del concejo maliayo al espacio público, con paradas tanto en casas como en calles y edificios del municipio."
+    ],
+    "apunte": "Once años y la iglesia mayor por fin se apunta.",
+    "enVeinte": [
+      "La Ruta de los Belenes de Villaviciosa celebra su undécima edición en diciembre.",
+      "La iglesia de Santa María de la Oliva se incorpora al recorrido por primera vez este año.",
+      "El itinerario combina nacimientos en domicilios privados y en espacios públicos del concejo."
+    ],
+    "cifra": {
+      "numero": "11",
+      "unidad": "ediciones",
+      "glosa": "La Ruta de los Belenes lleva once años recorriendo el concejo maliayo. Es una de las iniciativas navideñas con más recorrido del municipio."
+    },
+    "palabra": {
+      "termino": "maliayo",
+      "como": "ma-LIA-yo",
+      "definicion": "Gentilicio y adjetivo tradicional referido a Villaviciosa y su concejo. Viene del latín Maliacum, nombre antiguo del territorio. Por aquí se usa con naturalidad para hablar de lo que es de Villaviciosa."
+    },
+    "porQue": "Si tienes pensado ver belenes estas fiestas, este año el recorrido incluye un punto nuevo en pleno centro: la iglesia de Santa María de la Oliva.",
+    "etiquetas": [
+      "Villaviciosa",
+      "Ruta de los Belenes",
+      "Navidad",
+      "Santa María de la Oliva"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "expo",
+    "lugar": "Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/05/belen%201-RVAMyL5RiFBSs1JqcqjVBnJ-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-05T18:40:05.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-belen-casas-calles-20261205183245-nt.html",
+      "titularOriginal": "«En Villaviciosa el belén está en las casas, pero también en las calles»"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "La Ruta de los Belenes de Villaviciosa reaches its eleventh edition",
+        "entradilla": "This year the church of Santa María de la Oliva joins the nativity scene trail through the maliayo municipality.",
+        "cuerpo": [
+          "La Ruta de los Belenes de Villaviciosa reaches its eleventh edition with something new: the church of Santa María de la Oliva joins the itinerary for the first time — the route that every December takes nativity scenes beyond private living rooms.",
+          "The initiative has spent eleven years bringing the nativity scenes of the maliayo municipality into public spaces, with stops in private homes as well as streets and buildings across the area."
+        ],
+        "apunte": "Eleven years in, and the main church finally signs up.",
+        "enVeinte": [
+          "La Ruta de los Belenes de Villaviciosa celebrates its eleventh edition in December.",
+          "The church of Santa María de la Oliva joins the route for the first time this year.",
+          "The itinerary combines nativity scenes in private homes and public spaces across the municipality."
+        ],
+        "cifra": {
+          "numero": "11",
+          "unidad": "editions",
+          "glosa": "La Ruta de los Belenes has been touring the maliayo municipality for eleven years. It is one of the Christmas initiatives with the longest track record in the area."
+        },
+        "palabra": {
+          "termino": "maliayo",
+          "como": "ma-LIA-yo",
+          "definicion": "Traditional demonym and adjective referring to Villaviciosa and its municipality. It comes from the Latin Maliacum, the old name for the territory. Around here it is used naturally to describe anything from Villaviciosa."
+        },
+        "porQue": "If you are planning to visit nativity scenes this Christmas, this year the route includes a new stop right in the centre: the church of Santa María de la Oliva.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La Ruta de los Belenes de Villaviciosa fête sa onzième édition",
+        "entradilla": "Cette année, l'église Santa María de la Oliva rejoint le parcours des crèches de la commune maliayo.",
+        "cuerpo": [
+          "La Ruta de los Belenes de Villaviciosa arrive à sa onzième édition avec une nouveauté : l'église Santa María de la Oliva intègre pour la première fois l'itinéraire qui, chaque décembre, fait sortir les crèches des salons particuliers.",
+          "L'initiative promène depuis onze ans les crèches de la commune maliayo dans l'espace public, avec des étapes aussi bien dans des maisons privées que dans les rues et les bâtiments de la commune."
+        ],
+        "apunte": "Onze ans plus tard, et l'église principale se lance enfin.",
+        "enVeinte": [
+          "La Ruta de los Belenes de Villaviciosa célèbre sa onzième édition en décembre.",
+          "L'église Santa María de la Oliva rejoint le parcours pour la première fois cette année.",
+          "L'itinéraire associe des crèches chez des particuliers et dans des espaces publics de la commune."
+        ],
+        "cifra": {
+          "numero": "11",
+          "unidad": "éditions",
+          "glosa": "La Ruta de los Belenes sillonne la commune maliayo depuis onze ans. C'est l'une des initiatives de Noël les plus ancrées dans la commune."
+        },
+        "palabra": {
+          "termino": "maliayo",
+          "como": "ma-LIA-yo",
+          "definicion": "Gentilé et adjectif traditionnel désignant Villaviciosa et sa commune. Il vient du latin Maliacum, ancien nom du territoire. Par ici, on l'emploie naturellement pour parler de tout ce qui est de Villaviciosa."
+        },
+        "porQue": "Si vous comptez visiter des crèches pendant les fêtes, le parcours inclut cette année une nouvelle étape en plein centre : l'église Santa María de la Oliva.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "La Ruta de los Belenes de Villaviciosa feiert ihre elfte Ausgabe",
+        "entradilla": "In diesem Jahr kommt die Kirche Santa María de la Oliva neu zum Krippenrundgang durch die maliayo-Gemeinde hinzu.",
+        "cuerpo": [
+          "La Ruta de los Belenes de Villaviciosa erreicht ihre elfte Ausgabe mit einer Neuheit: Die Kirche Santa María de la Oliva stößt erstmals zu dem Rundweg, der jeden Dezember die Krippen über die privaten Wohnzimmer hinaus in die Öffentlichkeit trägt.",
+          "Die Initiative bringt seit elf Jahren die Krippen der maliayo-Gemeinde in den öffentlichen Raum — mit Stationen sowohl in Privathäusern als auch in Straßen und Gebäuden der Gemeinde."
+        ],
+        "apunte": "Elf Jahre dabei — und die Hauptkirche macht endlich mit.",
+        "enVeinte": [
+          "La Ruta de los Belenes de Villaviciosa feiert im Dezember ihre elfte Ausgabe.",
+          "Die Kirche Santa María de la Oliva nimmt in diesem Jahr erstmals am Rundweg teil.",
+          "Der Rundweg verbindet Krippen in Privathäusern und öffentlichen Räumen der Gemeinde."
+        ],
+        "cifra": {
+          "numero": "11",
+          "unidad": "Ausgaben",
+          "glosa": "La Ruta de los Belenes durchquert die maliayo-Gemeinde seit elf Jahren. Sie ist eine der weihnachtlichen Veranstaltungen mit der längsten Tradition in der Gemeinde."
+        },
+        "palabra": {
+          "termino": "maliayo",
+          "como": "ma-LIA-yo",
+          "definicion": "Traditionelles Adjektiv und Einwohnername für Villaviciosa und seine Gemeinde. Es leitet sich vom Lateinischen Maliacum ab, dem alten Namen des Gebiets. Hier wird es ganz selbstverständlich verwendet, um alles zu beschreiben, was aus Villaviciosa stammt."
+        },
+        "porQue": "Wenn Sie in diesem Weihnachtsfest Krippen besichtigen möchten, bietet der Rundweg in diesem Jahr eine neue Station mitten im Zentrum: die Kirche Santa María de la Oliva.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "la iglesia de santa maria de la oliva",
+      "iglesia de santa maria de la oliva se"
+    ]
+  },
+  {
     "id": "villaviciosa-brinda-por-la-navidad",
     "url": "/villaviciosa/villaviciosa-brinda-por-la-navidad/",
     "concejo": "Villaviciosa",
@@ -122,37 +259,37 @@
     "concejo": "Piloña",
     "concejoSlug": "pilona",
     "seccion": "deporte-y-cultura",
-    "titular": "Ribadesella encendió la Navidad con violines y chocolate",
-    "entradilla": "La Plaza de la Reina María Cristina reunió a vecinos y familias el viernes al caer la tarde para el encendido oficial de las luces.",
+    "titular": "Ribadesella enciende la Navidad con violín y chocolate",
+    "entradilla": "Los niños pulsaron el interruptor en la Plaza de la Reina María Cristina mientras el Dúo Amati ponía música al momento.",
     "cuerpo": [
-      "Los niños fueron quienes pulsaron el interruptor que iluminó el casco urbano de Ribadesella poco después de las cinco y media de la tarde del viernes. Antes del encendido, el Dúo Amati —Ana Fernández al violín e Ignacio Alonso al violonchelo— puso la música mientras la gente se congregaba en la plaza. Se repartieron cerca de 300 raciones de chocolate con bizcochos y unos 50 litros de vino especiado con higos.",
-      "El momento tuvo un pequeño tropiezo: los fuegos artificiales y la lluvia de confeti llegaron con ligero retraso respecto al instante del encendido, lo que deslució algo la sincronización.",
-      "La programación navideña arranca ya este sábado 5 de diciembre en la misma plaza con el Árbol de los Deseos, donde los niños podrán colgar peticiones solidarias. También se pone en marcha la campaña comercial «La Magia de la Navidad está en Ribadesella», respaldada por 68 establecimientos locales y con más de 8.000 euros en premios. Durante el puente, el comercio ha instalado stands en la calle hasta el martes."
+      "Este viernes, con el frío justo y la tarde ya cerrada, Ribadesella dio el pistoletazo oficial a la Navidad. La plaza de la Reina María Cristina se llenó de vecinos y familias antes de las cinco y media para ver el encendido de las luces ornamentales.",
+      "El acto lo animó el Dúo Amati —Ana Fernández al violín e Ignacio Alonso al violonchelo— mientras circulaban cerca de 300 raciones de chocolate con bizcochos y unos 50 litros de vino especiado con higos. Los protagonistas del encendido fueron los niños, aunque los fuegos artificiales y el confeti llegaron con un pequeño retraso sobre el momento en que se accionó el interruptor.",
+      "La programación navideña arranca con fuerza este sábado 5 de diciembre en la misma plaza: se instala el Árbol de los Deseos, donde los niños podrán colgar peticiones solidarias, y echa a andar la campaña «La Magia de la Navidad está en Ribadesella», respaldada por 68 establecimientos locales y con más de 8.000 euros en premios. Además, durante todo el puente el comercio local ha sacado stands a la calle, hasta el martes."
     ],
-    "apunte": "Los fuegos llegaron tarde, pero el chocolate llegó a tiempo.",
+    "apunte": "Los fuegos llegaron tarde, pero el chocolate llegó a tiempo: lo que importa.",
     "enVeinte": [
-      "Ribadesella inauguró oficialmente la Navidad el viernes con un encendido de luces en la Plaza de la Reina María Cristina protagonizado por los niños.",
-      "El Dúo Amati amenizó el acto con violín y violonchelo mientras se repartían chocolate y vino especiado entre los asistentes.",
-      "La programación continúa este sábado con el Árbol de los Deseos y una campaña comercial con 68 negocios participantes y más de 8.000 euros en premios."
+      "Ribadesella encendió sus luces navideñas el viernes en la Plaza de la Reina María Cristina con música de cámara, chocolate caliente y vino especiado.",
+      "Los niños fueron los encargados de pulsar el interruptor, aunque los fuegos artificiales se retrasaron ligeramente respecto al encendido.",
+      "Este sábado arranca en la misma plaza el Árbol de los Deseos y la campaña comercial navideña, con 68 negocios participantes y más de 8.000 euros en premios."
     ],
     "cifra": {
       "numero": "8.000",
       "unidad": "euros en premios",
-      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte ese importe entre los participantes a través de 68 establecimientos locales. Es una forma de que el gasto navideño se quede en el concejo."
+      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte ese importe entre los participantes a través de 68 establecimientos locales. Es el incentivo económico que el comercio del concejo pone encima de la mesa para animar las compras durante las fiestas."
     },
     "palabra": null,
-    "porQue": "Si piensas acercarte a Ribadesella estas fiestas, el comercio local lleva stands en la calle hasta el martes y la agenda de actos se prolonga hasta enero.",
+    "porQue": "Si tienes pensado acercarte a Ribadesella estos días, el puente viene cargado de actividad en el centro: stands comerciales en la calle hasta el martes y el Árbol de los Deseos desde este sábado.",
     "etiquetas": [
       "Ribadesella",
       "Navidad",
-      "luces navideñas",
+      "Dúo Amati",
       "comercio local"
     ],
-    "fechaEvento": "2025-12-05",
+    "fechaEvento": "2024-12-05",
     "tipoEvento": "fiesta",
     "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-    "hora": "",
-    "precio": "",
+    "hora": "17:30",
+    "precio": "gratis",
     "imagen": "",
     "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/NAVIDAD-RIBADESELLA-2026-encendido-2.jpg",
     "fecha": "2026-12-04T19:51:00.000Z",
@@ -164,87 +301,82 @@
     "reescrito": true,
     "trad": {
       "en": {
-        "titular": "Ribadesella lit up Christmas with violins and chocolate",
-        "entradilla": "Plaza de la Reina María Cristina brought together residents and families on Friday evening for the official switching-on of the lights.",
+        "titular": "Ribadesella lights up Christmas with violin and chocolate",
+        "entradilla": "Children flipped the switch at the Plaza de la Reina María Cristina while the Dúo Amati provided the music.",
         "cuerpo": [
-          "It was the children who pressed the switch that lit up the town centre of Ribadesella shortly after half past five on Friday afternoon. Before the switch-on, the Dúo Amati — Ana Fernández on violin and Ignacio Alonso on cello — provided the music as people gathered in the square. Around 300 servings of hot chocolate with sponge fingers were handed out, along with some 50 litres of spiced wine with figs.",
-          "The moment had a small hiccup: the fireworks and confetti shower arrived with a slight delay after the lights came on, which took some of the shine off the timing.",
-          "The Christmas programme begins this Saturday, 5 December, in the same square with the Árbol de los Deseos, where children can hang charitable wishes. The commercial campaign «La Magia de la Navidad está en Ribadesella» also gets under way, backed by 68 local businesses and with more than 8,000 euros in prizes. Over the long weekend, shops have set up street stands until Tuesday."
+          "This Friday, in just the right cold and with evening already fallen, Ribadesella officially launched Christmas. The Plaza de la Reina María Cristina filled with residents and families before half past five to watch the ornamental lights being switched on.",
+          "The event was enlivened by the Dúo Amati — Ana Fernández on violin and Ignacio Alonso on cello — while around 300 portions of hot chocolate with sponge fingers and some 50 litres of spiced wine with figs were handed out. The children were the stars of the switch-on, though the fireworks and confetti arrived with a small delay after the moment the switch was actually thrown.",
+          "The Christmas programme gets off to a strong start this Saturday, 5 December, in the same square: the Árbol de los Deseos goes up, where children can hang charitable wishes, and the campaign «La Magia de la Navidad está en Ribadesella» kicks off, backed by 68 local businesses and with more than 8,000 euros in prizes. In addition, throughout the long weekend, local shops have set up street stands — running until Tuesday."
         ],
-        "apunte": "The fireworks were late, but the chocolate was right on time.",
+        "apunte": "The fireworks were late, but the chocolate was on time: that's what counts.",
         "enVeinte": [
-          "Ribadesella officially opened Christmas on Friday with a lights switch-on at Plaza de la Reina María Cristina, with children taking centre stage.",
-          "The Dúo Amati entertained the crowd with violin and cello while hot chocolate and spiced wine were handed out to those present.",
-          "The programme continues this Saturday with the Árbol de los Deseos and a commercial campaign involving 68 businesses and more than 8,000 euros in prizes."
+          "Ribadesella switched on its Christmas lights on Friday at the Plaza de la Reina María Cristina with chamber music, hot chocolate and spiced wine.",
+          "Children were the ones who flipped the switch, though the fireworks were slightly delayed after the actual switch-on.",
+          "This Saturday, the Árbol de los Deseos and the Christmas retail campaign launch in the same square, with 68 participating businesses and more than 8,000 euros in prizes."
         ],
         "cifra": {
           "numero": "8.000",
           "unidad": "euros in prizes",
-          "glosa": "The campaign «La Magia de la Navidad está en Ribadesella» distributes that amount among participants through 68 local businesses. It is a way of keeping Christmas spending within the municipality."
+          "glosa": "The campaign «La Magia de la Navidad está en Ribadesella» distributes that amount among participants through 68 local businesses. It is the financial incentive that the municipality's traders put on the table to encourage shopping during the festive season."
         },
         "palabra": null,
-        "porQue": "If you are thinking of visiting Ribadesella over the holidays, local shops have street stands until Tuesday and the events calendar runs through to January.",
+        "porQue": "If you are thinking of heading to Ribadesella over the next few days, the long weekend comes packed with activity in the town centre: street commercial stands until Tuesday and the Árbol de los Deseos from this Saturday.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-        "precio": ""
+        "precio": "free"
       },
       "fr": {
-        "titular": "Ribadesella a allumé Noël avec des violons et du chocolat",
-        "entradilla": "La Plaza de la Reina María Cristina a réuni habitants et familles vendredi en fin d'après-midi pour l'allumage officiel des illuminations.",
+        "titular": "Ribadesella allume Noël avec violon et chocolat",
+        "entradilla": "Des enfants ont actionné l'interrupteur sur la Plaza de la Reina María Cristina pendant que le Dúo Amati mettait de la musique sur le moment.",
         "cuerpo": [
-          "Ce sont les enfants qui ont appuyé sur l'interrupteur illuminant le centre-ville de Ribadesella peu après dix-sept heures trente le vendredi. Avant l'allumage, le Dúo Amati — Ana Fernández au violon et Ignacio Alonso au violoncelle — a assuré l'animation musicale pendant que la foule se rassemblait sur la place. Près de 300 portions de chocolat chaud avec des biscuits ont été distribuées, ainsi qu'une cinquantaine de litres de vin épicé aux figues.",
-          "Le moment a connu un petit accroc : les feux d'artifice et la pluie de confettis sont arrivés avec un léger retard par rapport à l'instant de l'allumage, ce qui a quelque peu gâché la synchronisation.",
-          "La programmation de Noël commence dès ce samedi 5 décembre sur la même place avec l'Árbol de los Deseos, où les enfants pourront accrocher des vœux solidaires. La campagne commerciale «La Magia de la Navidad está en Ribadesella» est également lancée, soutenue par 68 commerces locaux et dotée de plus de 8 000 euros de prix. Durant le pont, les commerces ont installé des stands dans la rue jusqu'à mardi."
+          "Ce vendredi, avec juste ce qu'il faut de froid et la nuit déjà tombée, Ribadesella a donné le coup d'envoi officiel de Noël. La Plaza de la Reina María Cristina s'est remplie de riverains et de familles avant dix-sept heures trente pour assister à l'illumination des décorations lumineuses.",
+          "L'événement a été animé par le Dúo Amati — Ana Fernández au violon et Ignacio Alonso au violoncelle — pendant que circulaient quelque 300 portions de chocolat chaud avec des biscuits et environ 50 litres de vin épicé aux figues. Les enfants ont été les protagonistes de l'illumination, bien que les feux d'artifice et les confettis soient arrivés avec un léger retard sur le moment où l'interrupteur a été actionné.",
+          "La programmation de Noël démarre en force ce samedi 5 décembre sur la même place : l'Árbol de los Deseos est installé, où les enfants pourront accrocher des vœux solidaires, et la campagne «La Magia de la Navidad está en Ribadesella» est lancée, soutenue par 68 commerces locaux et dotée de plus de 8 000 euros de prix. De plus, tout au long du pont, le commerce local a sorti des stands en rue, jusqu'au mardi."
         ],
-        "apunte": "Les feux d'artifice sont arrivés en retard, mais le chocolat, lui, était à l'heure.",
+        "apunte": "Les feux sont arrivés en retard, mais le chocolat était à l'heure : c'est ce qui compte.",
         "enVeinte": [
-          "Ribadesella a inauguré officiellement Noël vendredi avec un allumage des illuminations sur la Plaza de la Reina María Cristina, dont les enfants ont été les acteurs principaux.",
-          "Le Dúo Amati a animé l'événement au violon et au violoncelle pendant que du chocolat chaud et du vin épicé étaient distribués aux participants.",
-          "La programmation se poursuit ce samedi avec l'Árbol de los Deseos et une campagne commerciale réunissant 68 enseignes et plus de 8 000 euros de prix."
+          "Ribadesella a allumé ses illuminations de Noël vendredi sur la Plaza de la Reina María Cristina avec de la musique de chambre, du chocolat chaud et du vin épicé.",
+          "Ce sont les enfants qui ont actionné l'interrupteur, bien que les feux d'artifice aient été légèrement retardés par rapport à l'allumage.",
+          "Ce samedi, l'Árbol de los Deseos et la campagne commerciale de Noël sont lancés sur la même place, avec 68 commerces participants et plus de 8 000 euros de prix."
         ],
         "cifra": {
           "numero": "8.000",
           "unidad": "euros de prix",
-          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» distribue cette somme entre les participants par l'intermédiaire de 68 commerces locaux. C'est une façon de maintenir les dépenses de Noël au sein de la commune."
+          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» répartit cette somme entre les participants via 68 commerces locaux. C'est l'incitation financière que les commerçants de la commune mettent sur la table pour encourager les achats pendant les fêtes."
         },
         "palabra": null,
-        "porQue": "Si vous envisagez de vous rendre à Ribadesella pendant les fêtes, les commerces locaux ont des stands dans la rue jusqu'à mardi et le programme d'animations se prolonge jusqu'en janvier.",
+        "porQue": "Si vous envisagez de vous rendre à Ribadesella ces jours-ci, le pont s'annonce chargé d'activité dans le centre : des stands commerciaux en rue jusqu'au mardi et l'Árbol de los Deseos à partir de ce samedi.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-        "precio": ""
+        "precio": "gratuit"
       },
       "de": {
-        "titular": "Ribadesella eröffnete die Weihnachtszeit mit Geigen und Schokolade",
-        "entradilla": "Die Plaza de la Reina María Cristina versammelte am Freitagabend Anwohner und Familien zur offiziellen Einschaltung der Weihnachtsbeleuchtung.",
+        "titular": "Ribadesella leuchtet zu Weihnachten mit Geige und Schokolade",
+        "entradilla": "Kinder betätigten den Schalter auf der Plaza de la Reina María Cristina, während das Dúo Amati den Moment musikalisch begleitete.",
         "cuerpo": [
-          "Es waren die Kinder, die kurz nach halb sechs am Freitagnachmittag den Schalter drückten und das Stadtzentrum von Ribadesella erleuchten ließen. Vor der Einschaltung sorgte das Dúo Amati — Ana Fernández an der Geige und Ignacio Alonso am Cello — für die musikalische Begleitung, während sich die Menschen auf dem Platz versammelten. Rund 300 Portionen heißer Schokolade mit Biskuits wurden verteilt, dazu etwa 50 Liter Glühwein mit Feigen.",
-          "Der Moment hatte einen kleinen Schönheitsfehler: Feuerwerk und Konfettiregen setzten mit leichter Verzögerung nach dem Einschalten ein, was der Synchronisation etwas den Glanz nahm.",
-          "Das Weihnachtsprogramm beginnt bereits an diesem Samstag, dem 5. Dezember, auf demselben Platz mit dem Árbol de los Deseos, wo Kinder solidarische Wünsche aufhängen können. Ebenfalls startet die Handelskampagne «La Magia de la Navidad está en Ribadesella», die von 68 lokalen Geschäften getragen wird und Preise im Wert von mehr als 8.000 Euro bietet. Über das lange Wochenende haben die Geschäfte bis Dienstag Stände auf der Straße aufgestellt."
+          "An diesem Freitag, bei genau der richtigen Kälte und bereits eingetretener Dunkelheit, gab Ribadesella offiziell den Startschuss für Weihnachten. Die Plaza de la Reina María Cristina füllte sich vor halb sechs Uhr nachmittags mit Anwohnern und Familien, um das Einschalten der Lichtdekoration zu erleben.",
+          "Für Stimmung sorgte das Dúo Amati — Ana Fernández an der Geige und Ignacio Alonso am Cello —, während rund 300 Portionen heißer Schokolade mit Biskuit und etwa 50 Liter Glühwein mit Feigen ausgegeben wurden. Die Kinder waren die Stars des Einschaltens, auch wenn die Feuerwerksraketen und das Konfetti mit einer kleinen Verzögerung nach dem eigentlichen Betätigen des Schalters eintrafen.",
+          "Das Weihnachtsprogramm startet an diesem Samstag, dem 5. Dezember, auf demselben Platz mit Schwung durch: Der Árbol de los Deseos wird aufgestellt, an dem Kinder solidarische Wünsche aufhängen können, und die Kampagne «La Magia de la Navidad está en Ribadesella» nimmt ihren Anfang, getragen von 68 lokalen Geschäften und mit mehr als 8.000 Euro an Preisen. Außerdem haben lokale Händler während der gesamten Brücke Stände auf der Straße aufgebaut — bis Dienstag."
         ],
-        "apunte": "Das Feuerwerk kam zu spät — die Schokolade dafür pünktlich.",
+        "apunte": "Das Feuerwerk kam spät, aber die Schokolade kam pünktlich: Das ist, was zählt.",
         "enVeinte": [
-          "Ribadesella eröffnete Weihnachten offiziell am Freitag mit einer Lichteinschaltung auf der Plaza de la Reina María Cristina, bei der die Kinder im Mittelpunkt standen.",
-          "Das Dúo Amati unterhielt die Menge mit Geige und Cello, während heiße Schokolade und Glühwein an die Anwesenden verteilt wurden.",
-          "Das Programm geht an diesem Samstag mit dem Árbol de los Deseos weiter, dazu startet eine Handelskampagne mit 68 teilnehmenden Betrieben und Preisen im Wert von mehr als 8.000 Euro."
+          "Ribadesella schaltete am Freitag auf der Plaza de la Reina María Cristina seine Weihnachtsbeleuchtung mit Kammermusik, heißer Schokolade und Glühwein ein.",
+          "Kinder betätigten den Schalter, obwohl das Feuerwerk leicht gegenüber dem eigentlichen Einschalten verzögert war.",
+          "An diesem Samstag starten auf demselben Platz der Árbol de los Deseos und die weihnachtliche Handelskampagne, mit 68 teilnehmenden Betrieben und mehr als 8.000 Euro an Preisen."
         ],
         "cifra": {
           "numero": "8.000",
           "unidad": "Euro an Preisen",
-          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt diesen Betrag über 68 lokale Geschäfte unter den Teilnehmern. So soll sichergestellt werden, dass die Weihnachtsausgaben in der Gemeinde bleiben."
+          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt diesen Betrag über 68 lokale Betriebe an die Teilnehmer. Es ist der finanzielle Anreiz, den der Handel der Gemeinde auf den Tisch legt, um die Einkäufe in der Festsaison zu beleben."
         },
         "palabra": null,
-        "porQue": "Wer Ribadesella in der Weihnachtszeit besuchen möchte: Die lokalen Geschäfte haben bis Dienstag Stände auf der Straße, und das Veranstaltungsprogramm läuft bis in den Januar.",
+        "porQue": "Wenn Sie vorhaben, in diesen Tagen nach Ribadesella zu kommen, steckt die Brücke voller Aktivität im Stadtzentrum: Handelsstände auf der Straße bis Dienstag und der Árbol de los Deseos ab diesem Samstag.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-        "precio": ""
+        "precio": "kostenlos"
       }
     },
     "revisar": [
-      "de las cinco y media de la tarde",
-      "se repartieron cerca de 300 raciones de chocolate",
-      "repartieron cerca de 300 raciones de chocolate con",
+      "la plaza de la reina maria cristina se",
       "cerca de 300 raciones de chocolate con bizcochos",
       "de 300 raciones de chocolate con bizcochos y",
-      "la campana comercial la magia de la navidad",
-      "campana comercial la magia de la navidad esta",
-      "comercial la magia de la navidad esta en",
       "la magia de la navidad esta en ribadesella",
       "magia de la navidad esta en ribadesella respaldada",
       "de la navidad esta en ribadesella respaldada por",
@@ -47961,149 +48093,5 @@
         "precio": ""
       }
     }
-  },
-  {
-    "id": "la-mejor-sidra-del-concejo-de-pilona-la-de-angelina-huerta-vecina-de-c",
-    "url": "/pilona/la-mejor-sidra-del-concejo-de-pilona-la-de-angelina-huerta-vecina-de-c/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "deporte-y-cultura",
-    "titular": "Angelina Huerta, de Coya, gana la sidra de Piloña",
-    "entradilla": "El X Concursu de Sidre Casero de Piloña dejó cuatro mujeres entre los cinco primeros puestos.",
-    "cuerpo": [
-      "Angelina Huerta, vecina de Coya, se llevó el primer premio del X Concursu de Sidre Casero de Piloña, celebrado este domingo en Infiesto con 75 palos a concurso. El segundo puesto fue también para Coya, de la mano de Cristina Álvarez.",
-      "El tercer premio recayó en José Sánchez, de Borines, que no pudo recoger el galardón por ausencia. Además, los jurados le nombraron llagareru mayor de esta edición.",
-      "Los tres subirán al Campeonato Regional en representación del concejo. En las puertas del podio se quedaron Elena Martínez, de Infiesto, en cuarto lugar, y Verónica Carreño, de Bargaeu, en quinto."
-    ],
-    "apunte": "Cuatro mujeres entre las cinco mejores sidras del concejo: el llagar de Piloña está en buenas manos.",
-    "enVeinte": [
-      "Angelina Huerta, de Coya, ganó el X Concursu de Sidre Casero de Piloña celebrado en Infiesto con 75 sidras presentadas.",
-      "Los tres primeros clasificados representarán a Piloña en el Campeonato Regional de sidra casera.",
-      "Cuatro de los cinco mejores puestos fueron para mujeres llagareras del concejo."
-    ],
-    "cifra": {
-      "numero": "75",
-      "unidad": "palos presentados",
-      "glosa": "Setenta y cinco sidras caseras compitieron este domingo en Infiesto. Es la cifra de participación de la décima edición del concurso, lo que da una idea de la arraigada tradición llagarera que hay en el concejo de Piloña."
-    },
-    "palabra": {
-      "termino": "llagareru",
-      "como": "lla-ga-RE-ru",
-      "definicion": "Quien elabora sidra en su propio llagar, es decir, en el lugar donde se prensan las manzanas y fermenta el mosto. En Asturias, el llagareru mayor de un concurso suele ser un reconocimiento honorífico al elaborador más destacado de la edición."
-    },
-    "porQue": "Las tres mejores sidras de Piloña llevarán el nombre del concejo al Campeonato Regional, donde competirán contra los mejores llagareros de Asturias.",
-    "etiquetas": [
-      "sidra casera",
-      "Piloña",
-      "concurso",
-      "Infiesto"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/09/CONCURSO-SIDRA-CASERA-Pilona-2026-1.jpeg",
-    "fecha": "2026-09-06T16:33:26.000Z",
-    "fuente": {
-      "nombre": "Piloña · feed propio",
-      "url": "https://coperibadesella.com/06/09/2026/la-mejor-sidra-del-concejo-de-pilona-la-de-angelina-huerta-vecina-de-coya/",
-      "titularOriginal": "La mejor sidra del concejo de Piloña, la de Angelina Huerta, vecina de Coya"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Angelina Huerta, from Coya, wins Piloña's cider contest",
-        "entradilla": "The X Concursu de Sidre Casero de Piloña left four women in the top five.",
-        "cuerpo": [
-          "Angelina Huerta, a resident of Coya, took first prize at the X Concursu de Sidre Casero de Piloña, held this Sunday in Infiesto with 75 palos (entries) in competition. Second place also went to Coya, thanks to Cristina Álvarez.",
-          "Third prize went to José Sánchez, from Borines, who was unable to collect his award due to absence. The judges also named him llagareru mayor (most distinguished cider-maker) of this edition.",
-          "All three will go on to the Campeonato Regional representing the municipality. Just outside the podium were Elena Martínez, from Infiesto, in fourth place, and Verónica Carreño, from Bargaeu, in fifth."
-        ],
-        "apunte": "Four women among the five best ciders in the municipality: Piloña's llagar (cider-making tradition) is in good hands.",
-        "enVeinte": [
-          "Angelina Huerta, from Coya, won the X Concursu de Sidre Casero de Piloña held in Infiesto with 75 ciders entered.",
-          "The top three will represent Piloña at the Campeonato Regional of home-made cider.",
-          "Four of the five top places went to women llagareras (cider-makers) from the municipality."
-        ],
-        "cifra": {
-          "numero": "75",
-          "unidad": "palos entered",
-          "glosa": "Seventy-five home-made ciders competed this Sunday in Infiesto. This is the participation figure for the tenth edition of the contest, which gives a sense of the deep-rooted cider-making tradition in the municipality of Piloña."
-        },
-        "palabra": {
-          "termino": "llagareru",
-          "como": "lla-ga-RE-ru",
-          "definicion": "Someone who makes cider in their own llagar — that is, the place where apples are pressed and the must ferments. In Asturias, the llagareru mayor of a contest is usually an honorary distinction awarded to the most outstanding cider-maker of that edition."
-        },
-        "porQue": "Piloña's three best ciders will carry the municipality's name to the Campeonato Regional, where they will compete against the finest cider-makers in Asturias.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Angelina Huerta, de Coya, remporte le concours de cidre de Piloña",
-        "entradilla": "Le X Concursu de Sidre Casero de Piloña a placé quatre femmes dans le top cinq.",
-        "cuerpo": [
-          "Angelina Huerta, habitante de Coya, a décroché le premier prix du X Concursu de Sidre Casero de Piloña, organisé ce dimanche à Infiesto avec 75 palos (cidres présentés) en compétition. La deuxième place est également revenue à Coya, grâce à Cristina Álvarez.",
-          "Le troisième prix a été attribué à José Sánchez, de Borines, qui n'a pas pu recevoir sa récompense en raison de son absence. Les juges l'ont par ailleurs nommé llagareru mayor (maître cidrier honoraire) de cette édition.",
-          "Les trois premiers représenteront la commune au Campeonato Regional. Aux portes du podium : Elena Martínez, d'Infiesto, en quatrième position, et Verónica Carreño, de Bargaeu, en cinquième."
-        ],
-        "apunte": "Quatre femmes parmi les cinq meilleurs cidres de la commune : le llagar (art de la fabrication du cidre) de Piloña est entre de bonnes mains.",
-        "enVeinte": [
-          "Angelina Huerta, de Coya, a remporté le X Concursu de Sidre Casero de Piloña organisé à Infiesto avec 75 cidres présentés.",
-          "Les trois premiers représenteront Piloña au Campeonato Regional de cidre artisanal.",
-          "Quatre des cinq premières places ont été remportées par des femmes llagareras (cidrières) de la commune."
-        ],
-        "cifra": {
-          "numero": "75",
-          "unidad": "palos présentés",
-          "glosa": "Soixante-quinze cidres artisanaux étaient en compétition ce dimanche à Infiesto. C'est le chiffre de participation de la dixième édition du concours, qui témoigne de la tradition cidrière profondément enracinée dans la commune de Piloña."
-        },
-        "palabra": {
-          "termino": "llagareru",
-          "como": "lla-ga-RE-ru",
-          "definicion": "Personne qui fabrique du cidre dans son propre llagar, c'est-à-dire l'endroit où les pommes sont pressées et où le moût fermente. En Asturias, le titre de llagareru mayor d'un concours est généralement une distinction honorifique accordée au fabricant de cidre le plus remarquable de l'édition."
-        },
-        "porQue": "Les trois meilleurs cidres de Piloña porteront le nom de la commune au Campeonato Regional, où ils affronteront les meilleurs cidrières et cidriers des Asturies.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Angelina Huerta aus Coya gewinnt den Cidre-Wettbewerb von Piloña",
-        "entradilla": "Beim X Concursu de Sidre Casero de Piloña belegten vier Frauen vier der fünf ersten Plätze.",
-        "cuerpo": [
-          "Angelina Huerta, Bewohnerin von Coya, gewann den ersten Preis beim X Concursu de Sidre Casero de Piloña, der an diesem Sonntag in Infiesto mit 75 palos (eingereichten Cidres) ausgetragen wurde. Den zweiten Platz belegte ebenfalls Coya — durch Cristina Álvarez.",
-          "Der dritte Preis ging an José Sánchez aus Borines, der seine Auszeichnung krankheitsbedingt nicht persönlich entgegennehmen konnte. Die Jury ernannte ihn außerdem zum llagareru mayor (Ehrentitel für den herausragendsten Cidre-Bereiter) dieser Ausgabe.",
-          "Alle drei werden die Gemeinde beim Campeonato Regional vertreten. Knapp außerhalb des Podiums blieben Elena Martínez aus Infiesto auf Platz vier und Verónica Carreño aus Bargaeu auf Platz fünf."
-        ],
-        "apunte": "Vier Frauen unter den fünf besten Cidres der Gemeinde: Der llagar (die Cidre-Tradition) von Piloña ist in guten Händen.",
-        "enVeinte": [
-          "Angelina Huerta aus Coya gewann den X Concursu de Sidre Casero de Piloña in Infiesto mit 75 eingereichten Cidres.",
-          "Die drei Erstplatzierten werden Piloña beim Campeonato Regional für Haus-Cidre vertreten.",
-          "Vier der fünf Spitzenplätze gingen an Frauen — llagareras (Cidre-Bereiterinnen) aus der Gemeinde."
-        ],
-        "cifra": {
-          "numero": "75",
-          "unidad": "eingereichte palos",
-          "glosa": "Fünfundsiebzig selbst hergestellte Cidres traten an diesem Sonntag in Infiesto gegeneinander an. Das ist die Teilnehmerzahl der zehnten Ausgabe des Wettbewerbs und zeigt, wie tief verwurzelt die Cidre-Tradition in der Gemeinde Piloña ist."
-        },
-        "palabra": {
-          "termino": "llagareru",
-          "como": "lla-ga-RE-ru",
-          "definicion": "Jemand, der Cidre im eigenen llagar herstellt — also an dem Ort, wo Äpfel gepresst werden und der Most gärt. In Asturien ist der Titel llagareru mayor eines Wettbewerbs in der Regel eine Ehrenauszeichnung für den herausragendsten Cidre-Bereiter der jeweiligen Ausgabe."
-        },
-        "porQue": "Die drei besten Cidres von Piloña werden den Namen der Gemeinde beim Campeonato Regional vertreten, wo sie gegen die besten Cidre-Bereiter Asturiens antreten.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "el x concursu de sidre casero de pilona",
-      "x concursu de sidre casero de pilona celebrado",
-      "concursu de sidre casero de pilona celebrado este",
-      "de sidre casero de pilona celebrado este domingo",
-      "sidre casero de pilona celebrado este domingo en"
-    ]
   }
 ]
