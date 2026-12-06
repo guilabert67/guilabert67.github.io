@@ -1,5 +1,376 @@
 [
   {
+    "id": "contundente-derrota-de-el-gaitero-rodiles",
+    "url": "/villaviciosa/contundente-derrota-de-el-gaitero-rodiles/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "El Gaitero Rodiles encaja trece goles fuera",
+    "entradilla": "La visita al FSF Castro Cando se convirtió en una tarde para olvidar: derrota por 13-2 y penúltima plaza en la tabla.",
+    "cuerpo": [
+      "Las maliayas del Gaitero Rodiles no levantaron cabeza en ningún momento de su desplazamiento al FSF Castro Cando. El marcador final, 13-2, habla por sí solo.",
+      "El anfitrión mandó desde el primer minuto y llegó al descanso con cinco goles de ventaja. En la segunda parte, sumó ocho más sin que el Gaitero pudiera frenarle.",
+      "El resultado hunde al equipo de Villaviciosa en la penúltima posición de la clasificación."
+    ],
+    "apunte": "Cinco goles al descanso ya eran muchos; ocho más en la segunda parte fueron demasiados.",
+    "enVeinte": [
+      "El Gaitero Rodiles perdió 13-2 en su visita al FSF Castro Cando.",
+      "El rival controló el partido de inicio a fin: 5-0 al descanso y ocho goles más en la segunda mitad.",
+      "La derrota deja al equipo de Villaviciosa en la penúltima posición de la tabla."
+    ],
+    "cifra": {
+      "numero": "13-2",
+      "unidad": "goles",
+      "glosa": "Un marcador de once goles de diferencia es una de las derrotas más abultadas que puede sufrir un equipo. El Castro anotó en ambas partes con la misma facilidad, lo que indica un dominio total del encuentro."
+    },
+    "palabra": {
+      "termino": "maliayas",
+      "como": "ma-LIA-yas",
+      "definicion": "Forma cariñosa con la que se conoce a las jugadoras y vecinas de Villaviciosa, que toma su nombre de la maliaya, el mazo de madera que se usa para golpear la bola en el juego de los bolos asturianos."
+    },
+    "porQue": "El Gaitero Rodiles es el equipo de fútbol sala femenino que representa a Villaviciosa en competición federada; su situación en la penúltima plaza pone en riesgo la categoría.",
+    "etiquetas": [
+      "fútbol sala femenino",
+      "Gaitero Rodiles",
+      "Villaviciosa",
+      "derrota"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.rtpa.es//26/09//20260905154240_RTPA8564747.webp",
+    "fecha": "2026-12-06T17:51:00.000Z",
+    "fuente": {
+      "nombre": "RTPA",
+      "url": "https://www.rtpa.es/noticias-deportes/2026-12-06/Contundente-derrota-de-El-Gaitero-Rodiles_111796579471.html",
+      "titularOriginal": "Contundente derrota de El Gaitero Rodiles"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Gaitero Rodiles concede thirteen goals away",
+        "entradilla": "The visit to FSF Castro Cando became an afternoon to forget: a 13-2 defeat and second-to-last place in the table.",
+        "cuerpo": [
+          "The maliayas of Gaitero Rodiles never found their footing during their trip to FSF Castro Cando. The final score, 13-2, speaks for itself.",
+          "The hosts were in charge from the first minute and went into the break with a five-goal lead. In the second half, they added eight more without Gaitero being able to stop them.",
+          "The result leaves the Villaviciosa side second to last in the standings."
+        ],
+        "apunte": "Five goals at half-time was already a lot; eight more in the second half was too many.",
+        "enVeinte": [
+          "Gaitero Rodiles lost 13-2 away to FSF Castro Cando.",
+          "The opposition controlled the match from start to finish: 5-0 at half-time and eight more goals in the second half.",
+          "The defeat leaves the Villaviciosa side second to last in the table."
+        ],
+        "cifra": {
+          "numero": "13-2",
+          "unidad": "goals",
+          "glosa": "A scoreline with an eleven-goal margin is one of the heaviest defeats a team can suffer. Castro scored in both halves with equal ease, pointing to total dominance of the match."
+        },
+        "palabra": {
+          "termino": "maliayas",
+          "como": "ma-LIA-yas",
+          "definicion": "The affectionate nickname for the players and people of Villaviciosa, taken from the maliaya, the wooden mallet used to strike the ball in the traditional Asturian skittles game."
+        },
+        "porQue": "Gaitero Rodiles is the women's futsal team representing Villaviciosa in federated competition; their position in second-to-last place puts their category status at risk.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Gaitero Rodiles encaisse treize buts à l'extérieur",
+        "entradilla": "La visite au FSF Castro Cando s'est transformée en un après-midi à oublier : défaite 13-2 et avant-dernière place au classement.",
+        "cuerpo": [
+          "Les maliayas du Gaitero Rodiles n'ont jamais réussi à se relever lors de leur déplacement au FSF Castro Cando. Le score final, 13-2, parle de lui-même.",
+          "Les hôtes ont dominé dès la première minute et ont rejoint les vestiaires avec cinq buts d'avance. En seconde période, ils en ont ajouté huit autres sans que Gaitero ne puisse les freiner.",
+          "Ce résultat plonge l'équipe de Villaviciosa à l'avant-dernière place du classement."
+        ],
+        "apunte": "Cinq buts à la mi-temps, c'était déjà beaucoup ; huit de plus en seconde période, c'était trop.",
+        "enVeinte": [
+          "Gaitero Rodiles s'est incliné 13-2 lors de sa visite au FSF Castro Cando.",
+          "L'adversaire a contrôlé la rencontre de bout en bout : 5-0 à la mi-temps et huit buts supplémentaires en seconde période.",
+          "La défaite laisse l'équipe de Villaviciosa à l'avant-dernière place du classement."
+        ],
+        "cifra": {
+          "numero": "13-2",
+          "unidad": "buts",
+          "glosa": "Un score avec onze buts d'écart compte parmi les défaites les plus lourdes qu'une équipe puisse subir. Castro a marqué dans les deux périodes avec la même facilité, ce qui témoigne d'une domination totale du match."
+        },
+        "palabra": {
+          "termino": "maliayas",
+          "como": "ma-LIA-yas",
+          "definicion": "Le surnom affectueux donné aux joueuses et aux habitantes de Villaviciosa, qui tire son origine de la maliaya, le maillet en bois utilisé pour frapper la balle dans le jeu traditionnel asturien de quilles."
+        },
+        "porQue": "Gaitero Rodiles est l'équipe de futsal féminin qui représente Villaviciosa en compétition fédérale ; sa position à l'avant-dernière place met en danger son maintien dans la catégorie.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Gaitero Rodiles kassiert dreizehn Auswärtstore",
+        "entradilla": "Der Besuch beim FSF Castro Cando wurde zu einem Nachmittag zum Vergessen: 13-2-Niederlage und vorletzter Tabellenplatz.",
+        "cuerpo": [
+          "Die maliayas von Gaitero Rodiles fanden beim Auswärtsspiel beim FSF Castro Cando zu keinem Zeitpunkt ins Spiel. Das Endergebnis, 13-2, spricht für sich.",
+          "Der Gastgeber bestimmte das Geschehen von der ersten Minute an und ging mit fünf Toren Vorsprung in die Halbzeitpause. In der zweiten Hälfte kamen acht weitere hinzu, ohne dass Gaitero sie aufhalten konnte.",
+          "Das Ergebnis zieht die Mannschaft aus Villaviciosa auf den vorletzten Tabellenplatz."
+        ],
+        "apunte": "Fünf Tore zur Halbzeit waren schon viel; acht weitere in der zweiten Hälfte waren zu viel.",
+        "enVeinte": [
+          "Gaitero Rodiles verlor das Auswärtsspiel beim FSF Castro Cando mit 13-2.",
+          "Der Gegner kontrollierte die Partie von Anfang bis Ende: 5-0 zur Halbzeit und acht weitere Tore in der zweiten Hälfte.",
+          "Die Niederlage lässt die Mannschaft aus Villaviciosa auf dem vorletzten Tabellenplatz zurück."
+        ],
+        "cifra": {
+          "numero": "13-2",
+          "unidad": "Tore",
+          "glosa": "Ein Ergebnis mit elf Toren Unterschied gehört zu den schwersten Niederlagen, die eine Mannschaft erleiden kann. Castro traf in beiden Hälften mit gleicher Leichtigkeit, was auf eine vollständige Dominanz im Spiel hindeutet."
+        },
+        "palabra": {
+          "termino": "maliayas",
+          "como": "ma-LIA-yas",
+          "definicion": "Der liebevolle Spitzname für die Spielerinnen und Einwohnerinnen von Villaviciosa, der von der maliaya abgeleitet ist, dem hölzernen Schlegel, der beim traditionellen asturischen Kegelspiel verwendet wird, um den Ball zu treffen."
+        },
+        "porQue": "Gaitero Rodiles ist die Frauen-Futsalmannschaft, die Villaviciosa im Verbandsspielbetrieb vertritt; die Position auf dem vorletzten Platz gefährdet den Klassenerhalt.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "les-mazcaraes-d-iviernu-dan-el-salto-para-convertirse-en-bic-inmateria",
+    "url": "/villaviciosa/les-mazcaraes-d-iviernu-dan-el-salto-para-convertirse-en-bic-inmateria/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "Las Mazcaraes d'Iviernu, camino de bien de interés cultural",
+    "entradilla": "El Principado abre el expediente para declarar la tradición de las máscaras de invierno asturianas patrimonio inmaterial.",
+    "cuerpo": [
+      "El Gobierno asturiano ha puesto en marcha los trámites para reconocer Les Mazcaraes d'Iviernu como Bien de Interés Cultural inmaterial, una figura que protege las tradiciones vivas ligadas a comunidades concretas.",
+      "Según el Principado, el objetivo es favorecer que estas celebraciones se conserven y dar respaldo oficial a quienes las mantienen año tras año."
+    ],
+    "apunte": "Las máscaras de invierno llevan siglos saliendo a la calle sin necesitar un sello oficial, pero el sello nunca viene mal.",
+    "enVeinte": [
+      "El Principado ha iniciado los trámites para declarar Les Mazcaraes d'Iviernu Bien de Interés Cultural inmaterial.",
+      "La declaración busca proteger la tradición y apoyar a las comunidades que la sostienen.",
+      "De momento es el arranque del expediente, no una declaración definitiva."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "Mazcaraes d'Iviernu",
+      "como": "mas-ka-RA-es d'i-BIER-nu",
+      "definicion": "En asturiano, 'mazcaraes' son máscaras o mascaradas, e 'iviernu' es el invierno. Las Mazcaraes d'Iviernu son celebraciones tradicionales en las que vecinos disfrazados y enmascarados recorren pueblos asturianos durante los meses más fríos del año, con raíces en rituales muy antiguos."
+    },
+    "porQue": "Si la declaración de BIC inmaterial prospera, las mazcaraes del concejo contarán con reconocimiento oficial y podrán acceder a ayudas para su conservación y difusión.",
+    "etiquetas": [
+      "patrimonio",
+      "mazcaraes",
+      "Villaviciosa",
+      "cultura inmaterial"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/06/rozaes-salto-RJd6iWXr6wcJrMUGYKI3HTJ-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-06T17:25:09.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Oriente",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/mazcaraes-diviernu-dan-salto-convertirse-bic-inmaterial-20261206180148-nt.html",
+      "titularOriginal": "Les Mazcaraes d'Iviernu dan el salto para convertirse en BIC inmaterial"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Les Mazcaraes d'Iviernu on the path to becoming a cultural heritage asset",
+        "entradilla": "The Principality has opened the procedure to declare the Asturian winter mask tradition intangible heritage.",
+        "cuerpo": [
+          "The Asturian Government has launched the process to recognise Les Mazcaraes d'Iviernu as an intangible Asset of Cultural Interest, a designation that protects living traditions tied to specific communities.",
+          "According to the Principality, the aim is to help preserve these celebrations and provide official backing to those who keep them alive year after year."
+        ],
+        "apunte": "The winter masks have taken to the streets for centuries without needing an official stamp — but an official stamp never hurts.",
+        "enVeinte": [
+          "The Principality has begun the process to declare Les Mazcaraes d'Iviernu an intangible Asset of Cultural Interest.",
+          "The designation aims to protect the tradition and support the communities that sustain it.",
+          "For now this is the start of the procedure, not a final declaration."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Mazcaraes d'Iviernu",
+          "como": "mas-ka-RA-es d'i-BIER-nu",
+          "definicion": "In Asturian, 'mazcaraes' means masks or masquerades, and 'iviernu' means winter. Les Mazcaraes d'Iviernu are traditional celebrations in which costumed and masked locals parade through Asturian villages during the coldest months of the year, rooted in very ancient rituals."
+        },
+        "porQue": "If the intangible Asset of Cultural Interest designation goes ahead, the mazcaraes of the municipality will gain official recognition and may access funding for their preservation and promotion.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Les Mazcaraes d'Iviernu sur la voie du patrimoine culturel",
+        "entradilla": "La Principauté ouvre la procédure pour déclarer la tradition des masques d'hiver asturiens patrimoine immatériel.",
+        "cuerpo": [
+          "Le gouvernement asturien a engagé les démarches pour reconnaître Les Mazcaraes d'Iviernu comme Bien d'Intérêt Culturel immatériel, une catégorie qui protège les traditions vivantes liées à des communautés spécifiques.",
+          "Selon la Principauté, l'objectif est de favoriser la conservation de ces célébrations et d'apporter un soutien officiel à ceux qui les perpétuent année après année."
+        ],
+        "apunte": "Les masques d'hiver arpentent les rues depuis des siècles sans avoir besoin d'un label officiel — mais un label officiel ne fait jamais de mal.",
+        "enVeinte": [
+          "La Principauté a lancé la procédure pour déclarer Les Mazcaraes d'Iviernu Bien d'Intérêt Culturel immatériel.",
+          "La déclaration vise à protéger la tradition et à soutenir les communautés qui la font vivre.",
+          "Pour l'heure, il s'agit du début de la procédure, non d'une déclaration définitive."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Mazcaraes d'Iviernu",
+          "como": "mas-ka-RA-es d'i-BIER-nu",
+          "definicion": "En asturien, «mazcaraes» désigne des masques ou des mascarades, et «iviernu» signifie hiver. Les Mazcaraes d'Iviernu sont des célébrations traditionnelles au cours desquelles des habitants costumés et masqués parcourent les villages asturiens pendant les mois les plus froids de l'année, avec des racines dans des rituels très anciens."
+        },
+        "porQue": "Si la déclaration de Bien d'Intérêt Culturel immatériel aboutit, les mazcaraes de la commune bénéficieront d'une reconnaissance officielle et pourront accéder à des aides pour leur conservation et leur diffusion.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Les Mazcaraes d'Iviernu auf dem Weg zum Kulturgut",
+        "entradilla": "Das Fürstentum eröffnet das Verfahren, um die asturische Wintermasken-Tradition zum immateriellen Erbe zu erklären.",
+        "cuerpo": [
+          "Die asturische Regierung hat die Schritte eingeleitet, um Les Mazcaraes d'Iviernu als immaterielles Kulturgut von besonderem Interesse anzuerkennen — eine Kategorie, die lebendige Traditionen schützt, die mit bestimmten Gemeinschaften verbunden sind.",
+          "Laut dem Fürstentum soll damit die Erhaltung dieser Feiern gefördert und denjenigen eine offizielle Unterstützung gegeben werden, die sie Jahr für Jahr aufrechterhalten."
+        ],
+        "apunte": "Die Wintermasken ziehen seit Jahrhunderten durch die Straßen, ohne ein offizielles Siegel zu brauchen — doch ein offizielles Siegel schadet nie.",
+        "enVeinte": [
+          "Das Fürstentum hat das Verfahren eingeleitet, um Les Mazcaraes d'Iviernu zum immateriellen Kulturgut von besonderem Interesse zu erklären.",
+          "Die Erklärung soll die Tradition schützen und die Gemeinschaften unterstützen, die sie tragen.",
+          "Derzeit handelt es sich um den Beginn des Verfahrens, nicht um eine endgültige Erklärung."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Mazcaraes d'Iviernu",
+          "como": "mas-ka-RA-es d'i-BIER-nu",
+          "definicion": "Auf Asturianisch bedeutet «mazcaraes» Masken oder Maskenzüge, und «iviernu» bedeutet Winter. Les Mazcaraes d'Iviernu sind traditionelle Feiern, bei denen verkleidete und maskierte Dorfbewohner in den kältesten Monaten des Jahres durch asturische Ortschaften ziehen — verwurzelt in sehr alten Ritualen."
+        },
+        "porQue": "Sollte die Anerkennung als immaterielles Kulturgut von besonderem Interesse Erfolg haben, erhalten die Mazcaraes der Gemeinde eine offizielle Anerkennung und können Fördermittel für ihre Erhaltung und Verbreitung beantragen.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "un-incendio-reduce-a-escombros-una-casa-de-madera-en-pilona",
+    "url": "/pilona/un-incendio-reduce-a-escombros-una-casa-de-madera-en-pilona/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "actualidad",
+    "titular": "Un incendio destruye una casa en Miyares",
+    "entradilla": "El fuego arrasó una vivienda de madera de dos plantas en torno al mediodía.",
+    "cuerpo": [
+      "Las llamas acabaron con una casa de madera de dos alturas en la localidad piloñesa de Miyares. El incendio se declaró alrededor del mediodía del 6 de diciembre.",
+      "El inmueble quedó reducido a escombros. Por ahora no hay más datos sobre víctimas, origen del fuego ni el alcance total de los daños."
+    ],
+    "apunte": "Una casa de madera en diciembre: la combinación más temida.",
+    "enVeinte": [
+      "Un incendio destruyó por completo una vivienda de madera de dos alturas en Miyares, Piloña.",
+      "El fuego se desató en torno al mediodía del 6 de diciembre.",
+      "No hay datos confirmados sobre víctimas ni sobre el origen de las llamas."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "Miyares",
+      "como": "Miyares, con acento en la primera sílaba: MIyares",
+      "definicion": "Localidad perteneciente al concejo de Piloña, en el oriente asturiano. Como muchos pueblos del concejo, lleva nombre de raíz prelatina que los estudiosos del asturiano siguen debatiendo."
+    },
+    "porQue": "Un fuego que arrasa una casa entera en pleno invierno recuerda a los vecinos de Piloña lo rápido que puede propagarse el fuego en construcciones de madera cuando el tiempo es seco y frío.",
+    "etiquetas": [
+      "incendio",
+      "Miyares",
+      "Piloña",
+      "emergencias"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "Miyares, Piloña",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/06/incendio-pilona-ok-kpXG-U40745225395hnC-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-06T13:53:09.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Oriente",
+      "url": "https://www.elcomercio.es/asturias/oriente/incendio-casa-pilona-escombros-20261206145239-nt.html",
+      "titularOriginal": "Un incendio reduce a escombros una casa de madera en Piloña"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "A fire destroys a house in Miyares",
+        "entradilla": "The blaze gutted a two-storey wooden house around midday.",
+        "cuerpo": [
+          "Flames destroyed a two-storey wooden house in the Piloña locality of Miyares. The fire broke out at around midday on 6 December.",
+          "The building was reduced to rubble. There are no further details as yet on casualties, the cause of the fire or the full extent of the damage."
+        ],
+        "apunte": "A wooden house in December: the most feared combination.",
+        "enVeinte": [
+          "A fire completely destroyed a two-storey wooden house in Miyares, Piloña municipality.",
+          "The blaze broke out at around midday on 6 December.",
+          "There are no confirmed details on casualties or the cause of the fire."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Miyares",
+          "como": "Miyares, with the stress on the first syllable: MIyares",
+          "definicion": "A village belonging to the municipality of Piloña, in eastern Asturias. Like many villages in the municipality, its name has a pre-Latin root that scholars of Asturian continue to debate."
+        },
+        "porQue": "A fire that guts an entire house in the depths of winter reminds Piloña residents how quickly flames can spread through wooden buildings when the weather is dry and cold.",
+        "lugar": "Miyares, Piloña",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Un incendie détruit une maison à Miyares",
+        "entradilla": "Le feu a ravagé une habitation en bois de deux étages aux alentours de midi.",
+        "cuerpo": [
+          "Les flammes ont détruit une maison en bois de deux niveaux dans la localité piloñesa de Miyares. L'incendie s'est déclaré aux alentours de midi le 6 décembre.",
+          "Le bâtiment a été réduit à l'état de décombres. Pour l'heure, on ne dispose d'aucune information sur d'éventuelles victimes, sur l'origine du feu ni sur l'étendue totale des dégâts."
+        ],
+        "apunte": "Une maison en bois en décembre : la combinaison la plus redoutée.",
+        "enVeinte": [
+          "Un incendie a entièrement détruit une habitation en bois de deux niveaux à Miyares, commune de Piloña.",
+          "Le feu s'est déclaré aux alentours de midi le 6 décembre.",
+          "Aucune information confirmée sur d'éventuelles victimes ni sur l'origine des flammes."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Miyares",
+          "como": "Miyares, avec l'accent tonique sur la première syllabe : MIyares",
+          "definicion": "Village appartenant à la commune de Piloña, dans l'est des Asturies. Comme beaucoup de villages de la commune, son nom a une racine pré-latine que les spécialistes de l'asturien continuent de débattre."
+        },
+        "porQue": "Un incendie qui ravage une maison entière en plein hiver rappelle aux habitants de Piloña à quelle vitesse le feu peut se propager dans les constructions en bois lorsque le temps est sec et froid.",
+        "lugar": "Miyares, Piloña",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Brand zerstört Haus in Miyares",
+        "entradilla": "Das Feuer vernichtete gegen Mittag ein zweistöckiges Holzhaus.",
+        "cuerpo": [
+          "Flammen zerstörten ein zweistöckiges Holzhaus in der Piloña-Ortschaft Miyares. Das Feuer brach gegen Mittag des 6. Dezember aus.",
+          "Das Gebäude wurde vollständig in Schutt und Asche gelegt. Über Opfer, die Brandursache oder das genaue Ausmaß des Schadens liegen derzeit keine weiteren Informationen vor."
+        ],
+        "apunte": "Ein Holzhaus im Dezember: die gefürchtetste Kombination.",
+        "enVeinte": [
+          "Ein Brand zerstörte in Miyares, Gemeinde Piloña, ein zweistöckiges Holzhaus vollständig.",
+          "Das Feuer brach gegen Mittag des 6. Dezember aus.",
+          "Es gibt keine bestätigten Angaben zu Opfern oder zur Brandursache."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Miyares",
+          "como": "Miyares, mit der Betonung auf der ersten Silbe: MIyares",
+          "definicion": "Ortschaft in der Gemeinde Piloña im östlichen Asturien. Wie viele Dörfer der Gemeinde trägt sie einen Namen mit vorlateinischer Wurzel, über den Asturisch-Forscher bis heute diskutieren."
+        },
+        "porQue": "Ein Brand, der mitten im Winter ein ganzes Haus vernichtet, erinnert die Bewohner Piloñas daran, wie schnell sich Feuer in Holzbauten ausbreiten kann, wenn das Wetter trocken und kalt ist.",
+        "lugar": "Miyares, Piloña",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "la-fundacion-xana-abre-en-villaviciosa-regalos-con-corazon-en-los-case",
     "url": "/villaviciosa/la-fundacion-xana-abre-en-villaviciosa-regalos-con-corazon-en-los-case/",
     "concejo": "Villaviciosa",
@@ -360,31 +731,31 @@
     "concejo": "Piloña",
     "concejoSlug": "pilona",
     "seccion": "deporte-y-cultura",
-    "titular": "Ribadesella enciende la Navidad con violín",
-    "entradilla": "Un dúo de cuerda amenizó el encendido en la Plaza de la Reina María Cristina ante vecinos, familias y visitantes.",
+    "titular": "Ribadesella encendió su Navidad con violines y chocolate",
+    "entradilla": "Unos trescientos vasos de chocolate y casi cincuenta litros de vino especiado acompañaron el momento en que los niños dieron la luz.",
     "cuerpo": [
-      "Este viernes, en torno a las cinco y media de la tarde, Ribadesella dio el pistoletazo de salida a la Navidad con el encendido del alumbrado ornamental en la Plaza de la Reina María Cristina. Antes de que llegara el gran momento, el Dúo Amati —Ana Fernández al violín e Ignacio Alonso al violonchelo— puso música al ambiente mientras la gente se iba congregando al fresco.",
-      "Chocolate caliente con bizcochos y vino especiado con higos corrieron entre los asistentes: casi 300 raciones del primero y unos 50 litros del segundo. Los protagonistas del encendido fueron los más pequeños, aunque un pequeño desajuste retrasó los fuegos y el confeti respecto al momento en que se pulsó el interruptor.",
-      "La programación navideña arranca sin descanso este sábado 5 de diciembre en el mismo lugar, con la instalación del Árbol de los Deseos —iniciativa solidaria para niños— y el lanzamiento de la campaña comercial «La Magia de la Navidad está en Ribadesella», que cuenta con 68 establecimientos y más de 8.000 euros en premios. Durante todo el puente, el comercio local tiene también stands en la calle."
+      "La Plaza de la Reina María Cristina de Ribadesella acogió el viernes, a partir de las cinco y media de la tarde, el encendido oficial del alumbrado navideño. Los más pequeños fueron los encargados de pulsar el interruptor, aunque los fuegos artificiales y el confeti llegaron con un pequeño retraso sobre ese momento.",
+      "Antes del encendido, el Dúo Amati —Ana Fernández al violín e Ignacio Alonso al violonchelo— puso música en la plaza mientras los vecinos esperaban. Entre la gente circularon cerca de trescientas raciones de chocolate con bizcochos y unos cincuenta litros de vino con higos.",
+      "La agenda sigue este sábado 5 de diciembre en el mismo escenario con la instalación del Árbol de los Deseos, donde los niños podrán colgar peticiones solidarias. Arranca también la campaña «La Magia de la Navidad está en Ribadesella», respaldada por 68 comercios locales y con más de 8.000 euros en premios. Los stands de los negocios permanecen en la calle hasta el martes."
     ],
-    "apunte": "Los fuegos llegaron tarde, pero el chocolate caliente no falló.",
+    "apunte": "Los fuegos llegaron tarde, pero el chocolate llegó a tiempo.",
     "enVeinte": [
-      "Ribadesella encendió sus luces navideñas el viernes en la Plaza de la Reina María Cristina con música en directo, chocolate y vino especiado.",
-      "Los niños pulsaron el interruptor del alumbrado, aunque los fuegos artificiales y el confeti se retrasaron un poco.",
-      "Este sábado arranca el Árbol de los Deseos y la campaña comercial con 68 negocios y más de 8.000 euros en premios."
+      "Ribadesella inauguró el viernes su alumbrado navideño en la Plaza de la Reina María Cristina con música de violín y violonchelo, chocolate caliente y vino especiado.",
+      "Los niños encendieron las luces, aunque los fuegos artificiales y el confeti se retrasaron un poco sobre ese instante.",
+      "La programación continúa este sábado con el Árbol de los Deseos y el arranque de una campaña comercial navideña con 68 establecimientos y más de 8.000 euros en premios."
     ],
     "cifra": {
       "numero": "8.000",
       "unidad": "euros en premios",
-      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte más de 8.000 euros entre los participantes, con el respaldo de 68 establecimientos locales. Es el incentivo económico que el comercio del concejo pone sobre la mesa para atraer compras durante las fiestas."
+      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte ese importe entre los participantes a través de los 68 comercios locales que se han sumado. Es el incentivo económico que el comercio riosellano pone sobre la mesa para animar las compras hasta enero."
     },
     "palabra": null,
-    "porQue": "Quien viva cerca de Ribadesella o piense acercarse estas fiestas tiene un puente con actos en la calle y comercio local con premios: plan hecho desde ya.",
+    "porQue": "Quien tenga familia en Ribadesella o piense acercarse este puente puede aprovechar los stands en la calle y la actividad del Árbol de los Deseos, que se instala este mismo sábado.",
     "etiquetas": [
-      "Ribadesella",
       "Navidad",
-      "encendido de luces",
-      "comercio local"
+      "Ribadesella",
+      "comercio local",
+      "música en directo"
     ],
     "fechaEvento": "2026-12-05",
     "tipoEvento": "fiesta",
@@ -402,84 +773,94 @@
     "reescrito": true,
     "trad": {
       "en": {
-        "titular": "Ribadesella lights up Christmas with strings",
-        "entradilla": "A string duo entertained the crowd at the encendido (Christmas lights switch-on) in Plaza de la Reina María Cristina, drawing residents, families and visitors.",
+        "titular": "Ribadesella lit up its Christmas with violins and chocolate",
+        "entradilla": "Around three hundred cups of hot chocolate and nearly fifty litres of spiced wine accompanied the moment when the children switched on the lights.",
         "cuerpo": [
-          "This Friday, around half past five in the afternoon, Ribadesella kicked off Christmas with the switch-on of the decorative lights in Plaza de la Reina María Cristina. Before the big moment arrived, Dúo Amati — Ana Fernández on violin and Ignacio Alonso on cello — played music as the crowd gathered in the cold.",
-          "Hot chocolate with sponge fingers and spiced wine with figs were handed out to those present: almost 300 servings of the former and around 50 litres of the latter. The stars of the switch-on were the youngest attendees, though a small glitch delayed the fireworks and confetti relative to the moment the switch was flipped.",
-          "The Christmas programme continues without pause this Saturday, 5 December, in the same location, with the installation of the Árbol de los Deseos — a charitable initiative for children — and the launch of the commercial campaign «La Magia de la Navidad está en Ribadesella», which involves 68 businesses and more than 8,000 euros in prizes. Throughout the long weekend, local shops also have stalls out on the street."
+          "Plaza de la Reina María Cristina in Ribadesella hosted the official switching-on of the Christmas lights on Friday, from half past five in the afternoon. The youngest children were the ones to press the switch, although the fireworks and confetti arrived with a slight delay.",
+          "Before the switch-on, the Dúo Amati — Ana Fernández on violin and Ignacio Alonso on cello — played music in the square while residents waited. Around three hundred servings of chocolate with sponge cake and some fifty litres of wine with figs were handed out among the crowd.",
+          "The programme continues this Saturday, 5 December, at the same venue with the installation of the Árbol de los Deseos, where children will be able to hang charitable wishes. The campaign «La Magia de la Navidad está en Ribadesella» also kicks off, backed by 68 local businesses and with more than 8,000 euros in prizes. The business stands remain in the street until Tuesday."
         ],
-        "apunte": "The fireworks were late, but the hot chocolate never let anyone down.",
+        "apunte": "The fireworks were late, but the chocolate was right on time.",
         "enVeinte": [
-          "Ribadesella switched on its Christmas lights on Friday in Plaza de la Reina María Cristina, with live music, hot chocolate and spiced wine.",
-          "Children flipped the lighting switch, though the fireworks and confetti were slightly delayed.",
-          "This Saturday sees the launch of the Árbol de los Deseos and the commercial campaign with 68 businesses and more than 8,000 euros in prizes."
+          "Ribadesella inaugurated its Christmas lights on Friday in Plaza de la Reina María Cristina, with violin and cello music, hot chocolate and spiced wine.",
+          "The children switched on the lights, although the fireworks and confetti were slightly delayed.",
+          "The programme continues this Saturday with the Árbol de los Deseos and the launch of a Christmas shopping campaign involving 68 businesses and more than 8,000 euros in prizes."
         ],
         "cifra": {
           "numero": "8.000",
           "unidad": "euros in prizes",
-          "glosa": "The campaign «La Magia de la Navidad está en Ribadesella» distributes more than 8,000 euros among participants, backed by 68 local businesses. It is the financial incentive that commerce in the municipality puts on the table to attract shoppers during the festive season."
+          "glosa": "The campaign «La Magia de la Navidad está en Ribadesella» distributes that amount among participants through the 68 local businesses that have joined. It is the financial incentive that Ribadesella's traders are putting on the table to encourage shoppers through to January."
         },
         "palabra": null,
-        "porQue": "Anyone living near Ribadesella or thinking of visiting over the holidays has a long weekend of street events and prize-laden local shopping ahead: plans sorted from now.",
+        "porQue": "Anyone with family in Ribadesella or planning to visit this long weekend can make the most of the street stands and the Árbol de los Deseos activity, which is being installed this very Saturday.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
         "precio": ""
       },
       "fr": {
-        "titular": "Ribadesella illumine Noël avec des cordes",
-        "entradilla": "Un duo à cordes a animé l'encendido (illumination de Noël) sur la Plaza de la Reina María Cristina, devant habitants, familles et visiteurs.",
+        "titular": "Ribadesella a illuminé son Noël avec des violons et du chocolat",
+        "entradilla": "Environ trois cents tasses de chocolat chaud et près de cinquante litres de vin épicé ont accompagné le moment où les enfants ont allumé les lumières.",
         "cuerpo": [
-          "Ce vendredi, vers dix-sept heures trente, Ribadesella a donné le coup d'envoi de Noël avec l'allumage des illuminations ornementales sur la Plaza de la Reina María Cristina. Avant que le grand moment n'arrive, le Dúo Amati — Ana Fernández au violon et Ignacio Alonso au violoncelle — a mis de la musique dans l'air tandis que la foule se rassemblait sous le froid.",
-          "Chocolat chaud avec des biscuits et vin épicé aux figues ont circulé parmi les participants : près de 300 portions du premier et environ 50 litres du second. Les héros de l'illumination étaient les plus jeunes, bien qu'un petit dysfonctionnement ait retardé le feu d'artifice et les confettis par rapport au moment où l'interrupteur a été actionné.",
-          "La programmation de Noël repart sans relâche ce samedi 5 décembre au même endroit, avec l'installation de l'Árbol de los Deseos — une initiative solidaire pour les enfants — et le lancement de la campagne commerciale «La Magia de la Navidad está en Ribadesella», qui regroupe 68 enseignes et plus de 8 000 euros de prix. Tout au long du pont, le commerce local dispose également de stands dans la rue."
+          "La Plaza de la Reina María Cristina de Ribadesella a accueilli vendredi, à partir de dix-sept heures trente, l'allumage officiel des illuminations de Noël. Les plus petits ont eu l'honneur d'appuyer sur l'interrupteur, bien que les feux d'artifice et les confettis soient arrivés avec un léger retard.",
+          "Avant l'allumage, le Dúo Amati — Ana Fernández au violon et Ignacio Alonso au violoncelle — a animé la place musicalement pendant que les habitants attendaient. Près de trois cents portions de chocolat avec des biscuits et une cinquantaine de litres de vin aux figues ont circulé dans la foule.",
+          "Le programme se poursuit ce samedi 5 décembre au même endroit avec l'installation de l'Árbol de los Deseos, où les enfants pourront accrocher des vœux solidaires. La campagne «La Magia de la Navidad está en Ribadesella» démarre également, soutenue par 68 commerces locaux et dotée de plus de 8 000 euros de prix. Les stands des enseignes restent dans la rue jusqu'à mardi."
         ],
-        "apunte": "Le feu d'artifice est arrivé en retard, mais le chocolat chaud, lui, n'a pas manqué.",
+        "apunte": "Les feux d'artifice sont arrivés en retard, mais le chocolat, lui, était à l'heure.",
         "enVeinte": [
-          "Ribadesella a allumé ses lumières de Noël vendredi sur la Plaza de la Reina María Cristina, avec de la musique live, du chocolat chaud et du vin épicé.",
-          "Les enfants ont appuyé sur l'interrupteur des illuminations, même si le feu d'artifice et les confettis ont pris un peu de retard.",
-          "Ce samedi, c'est le lancement de l'Árbol de los Deseos et de la campagne commerciale avec 68 enseignes et plus de 8 000 euros de prix."
+          "Ribadesella a inauguré vendredi ses illuminations de Noël sur la Plaza de la Reina María Cristina, au son du violon et du violoncelle, avec du chocolat chaud et du vin épicé.",
+          "Les enfants ont allumé les lumières, bien que les feux d'artifice et les confettis aient pris un peu de retard.",
+          "Le programme se poursuit ce samedi avec l'Árbol de los Deseos et le lancement d'une campagne commerciale de Noël réunissant 68 enseignes et plus de 8 000 euros de prix."
         ],
         "cifra": {
           "numero": "8.000",
           "unidad": "euros de prix",
-          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» distribue plus de 8 000 euros entre les participants, avec le soutien de 68 commerces locaux. C'est l'incitation financière que le commerce de la commune met sur la table pour attirer les achats pendant les fêtes."
+          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» distribue cette somme entre les participants par l'intermédiaire des 68 commerces locaux qui y ont adhéré. C'est l'incitation financière que les commerçants de Ribadesella mettent sur la table pour encourager les achats jusqu'en janvier."
         },
         "palabra": null,
-        "porQue": "Quiconque vit près de Ribadesella ou envisage de s'y rendre pendant les fêtes dispose d'un pont avec des animations dans la rue et des commerces locaux proposant des prix : programme tout trouvé dès maintenant.",
+        "porQue": "Ceux qui ont de la famille à Ribadesella ou qui envisagent de s'y rendre ce week-end prolongé peuvent profiter des stands dans la rue et de l'activité de l'Árbol de los Deseos, qui est installé ce samedi même.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
         "precio": ""
       },
       "de": {
-        "titular": "Ribadesella entzündet Weihnachten mit Streichern",
-        "entradilla": "Ein Streicherduo unterhielt die Menge beim encendido (Weihnachtsbeleuchtungs-Einschaltung) auf der Plaza de la Reina María Cristina vor Anwohnern, Familien und Besuchern.",
+        "titular": "Ribadesella eröffnete seine Weihnachtszeit mit Geigen und Schokolade",
+        "entradilla": "Rund dreihundert Tassen heiße Schokolade und fast fünfzig Liter Glühwein begleiteten den Moment, in dem die Kinder die Lichter einschalteten.",
         "cuerpo": [
-          "An diesem Freitag, gegen halb sechs Uhr nachmittags, läutete Ribadesella Weihnachten mit dem Einschalten der Festbeleuchtung auf der Plaza de la Reina María Cristina ein. Bevor der große Moment kam, sorgte das Dúo Amati — Ana Fernández an der Geige und Ignacio Alonso am Cello — für musikalische Stimmung, während sich die Menschen in der Kälte versammelten.",
-          "Heiße Schokolade mit Biskuits und Gewürzwein mit Feigen wurden an die Anwesenden ausgegeben: fast 300 Portionen vom Ersten und rund 50 Liter vom Zweiten. Die Stars der Einschaltung waren die Jüngsten, obwohl eine kleine Panne das Feuerwerk und die Konfetti gegenüber dem Moment, in dem der Schalter gedrückt wurde, verzögerte.",
-          "Das Weihnachtsprogramm geht ohne Pause an diesem Samstag, dem 5. Dezember, am selben Ort weiter, mit der Aufstellung des Árbol de los Deseos — einer Solidaritätsaktion für Kinder — und dem Start der Handelskampagne «La Magia de la Navidad está en Ribadesella», an der 68 Geschäfte beteiligt sind und die mehr als 8.000 Euro an Preisen bietet. Während des gesamten langen Wochenendes haben lokale Händler auch Stände auf der Straße."
+          "Die Plaza de la Reina María Cristina in Ribadesella war am Freitag ab halb sechs Uhr nachmittags Schauplatz der offiziellen Einschaltung der Weihnachtsbeleuchtung. Die Kleinsten durften den Schalter betätigen, wenngleich Feuerwerk und Konfetti mit einer kleinen Verzögerung folgten.",
+          "Vor dem Einschalten sorgte das Dúo Amati — Ana Fernández an der Violine und Ignacio Alonso am Cello — für Musik auf dem Platz, während die Anwohner warteten. Unter den Besuchern wurden rund dreihundert Portionen Schokolade mit Biskuit und etwa fünfzig Liter Feigenwein verteilt.",
+          "Das Programm geht an diesem Samstag, dem 5. Dezember, am selben Ort weiter, mit der Aufstellung des Árbol de los Deseos, an den Kinder solidarische Wünsche hängen können. Außerdem startet die Kampagne «La Magia de la Navidad está en Ribadesella», die von 68 lokalen Geschäften getragen wird und mehr als 8.000 Euro an Preisen bietet. Die Marktstände der Betriebe bleiben bis Dienstag auf der Straße."
         ],
-        "apunte": "Das Feuerwerk ließ auf sich warten, doch die heiße Schokolade enttäuschte niemanden.",
+        "apunte": "Das Feuerwerk kam zu spät, aber die Schokolade war pünktlich.",
         "enVeinte": [
-          "Ribadesella schaltete am Freitag auf der Plaza de la Reina María Cristina seine Weihnachtsbeleuchtung ein — mit Live-Musik, heißer Schokolade und Gewürzwein.",
-          "Kinder drückten den Beleuchtungsschalter, obwohl das Feuerwerk und die Konfetti etwas auf sich warten ließen.",
-          "Dieser Samstag bringt den Start des Árbol de los Deseos und der Handelskampagne mit 68 Geschäften und mehr als 8.000 Euro an Preisen."
+          "Ribadesella eröffnete am Freitag seine Weihnachtsbeleuchtung auf der Plaza de la Reina María Cristina mit Violin- und Cellomusik, heißer Schokolade und Glühwein.",
+          "Die Kinder schalteten die Lichter ein, obwohl Feuerwerk und Konfetti sich etwas verspäteten.",
+          "Das Programm geht an diesem Samstag mit dem Árbol de los Deseos weiter, und eine Weihnachtskampagne des lokalen Handels mit 68 Betrieben und mehr als 8.000 Euro an Preisen nimmt ihren Anfang."
         ],
         "cifra": {
           "numero": "8.000",
           "unidad": "Euro an Preisen",
-          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt mehr als 8.000 Euro unter den Teilnehmern, getragen von 68 lokalen Geschäften. Das ist der finanzielle Anreiz, den der Handel der Gemeinde auf den Tisch legt, um in der Festzeit zum Einkaufen zu animieren."
+          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt diesen Betrag über die 68 lokalen Geschäfte, die sich beteiligen, an die Teilnehmer. Es ist der finanzielle Anreiz, den der Einzelhandel von Ribadesella setzt, um die Kauflust bis in den Januar hinein zu fördern."
         },
         "palabra": null,
-        "porQue": "Wer in der Nähe von Ribadesella wohnt oder während der Feiertage vorbeikommen möchte, hat ein langes Wochenende mit Straßenveranstaltungen und einem prämienbewehrten lokalen Handel vor sich: der Plan ist gemacht.",
+        "porQue": "Wer Familie in Ribadesella hat oder vorhab, an diesem langen Wochenende dorthin zu fahren, kann die Marktstände auf der Straße und die Aktion am Árbol de los Deseos nutzen, der noch an diesem Samstag aufgestellt wird.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
         "precio": ""
       }
     },
     "revisar": [
+      "de las cinco y media de la tarde",
+      "sabado 5 de diciembre en el mismo escenario",
+      "5 de diciembre en el mismo escenario con",
+      "de diciembre en el mismo escenario con la",
+      "diciembre en el mismo escenario con la instalacion",
+      "en el mismo escenario con la instalacion del",
+      "el mismo escenario con la instalacion del arbol",
+      "mismo escenario con la instalacion del arbol de",
+      "escenario con la instalacion del arbol de los",
       "con la instalacion del arbol de los deseos",
-      "la campana comercial la magia de la navidad",
-      "campana comercial la magia de la navidad esta",
-      "comercial la magia de la navidad esta en",
-      "la magia de la navidad esta en ribadesella"
+      "la magia de la navidad esta en ribadesella",
+      "magia de la navidad esta en ribadesella respaldada",
+      "de la navidad esta en ribadesella respaldada por",
+      "la navidad esta en ribadesella respaldada por 68",
+      "con mas de 8 000 euros en premios"
     ]
   },
   {
@@ -47685,256 +48066,6 @@
           "definicion": "In Asturien ist der culete der letzte Schluck, der im Ciderglas verbleibt, zusammen mit dem Bodensatz. Culetes bei einem Fest auszuschenken ist die schnellste und günstigste Möglichkeit, viele Menschen anstoßen zu lassen: ein culete, eine Münze, eine gute Sache."
         },
         "porQue": "Jedes Mal, wenn bei La Fiesta de la Sidra ein culete bestellt wird, fließt ein Teil des Geldes an Familien in der Gemeinde, die ein krankes Kind haben; diese Ausgabe hat gezeigt, dass die Summe weiter wachsen kann.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "villaviciosa-premia-a-los-mejores-gaiteros-y-se-llena-de-su-musica",
-    "url": "/villaviciosa/villaviciosa-premia-a-los-mejores-gaiteros-y-se-llena-de-su-musica/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "Los gaiteros llenan Villaviciosa en la final del festival",
-    "entradilla": "La última jornada del Festival Internacional convirtió calles y chigres en escenario.",
-    "cuerpo": [
-      "Las bandas de gaita que cerraron el certamen recorrieron el centro de Villaviciosa y animaron los chigres de la villa en la jornada final del Festival Internacional.",
-      "El evento concluyó con la entrega de premios a los mejores gaiteros de la edición."
-    ],
-    "apunte": "Donde hay gaita, hay chigre; donde hay chigre, hay sidrina.",
-    "enVeinte": [
-      "El Festival Internacional de Gaita de Villaviciosa cerró su última jornada con música por las calles y los bares de la villa.",
-      "Varias bandas animaron el ambiente mientras se entregaban los premios a los mejores gaiteros del certamen.",
-      "La competición ya ha concluido."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "chigre",
-      "como": "chígre",
-      "definicion": "Bar típico asturiano donde se sirve sidra, a veces directamente del tonel. Es el corazón social de cualquier fiesta o festejo en Asturias."
-    },
-    "porQue": "Si vives en Villaviciosa, este fin de semana la música de gaita ha sido la banda sonora de la villa; quien se lo perdió tendrá que esperar al año que viene.",
-    "etiquetas": [
-      "gaita",
-      "festival",
-      "Villaviciosa",
-      "música tradicional"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "concierto",
-    "lugar": "Villaviciosa",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/06/villa1-ROUm6tQGVZ62lCnif7nJIsI-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-09-07T16:55:31.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-premia-mejores-gaiteros-llena-musica-20260906201005-nt.html",
-      "titularOriginal": "Villaviciosa premia a los mejores gaiteros y se llena de su música"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Pipers fill Villaviciosa at the festival final",
-        "entradilla": "The last day of the Festival Internacional turned streets and chigres (traditional cider bars) into a stage.",
-        "cuerpo": [
-          "The pipe bands that closed the competition walked through the centre of Villaviciosa and brought the town's chigres to life on the final day of the Festival Internacional.",
-          "The event ended with the prize-giving ceremony for the best pipers of the edition."
-        ],
-        "apunte": "Where there's a gaita, there's a chigre; where there's a chigre, there's sidrina (cider).",
-        "enVeinte": [
-          "The Festival Internacional de Gaita de Villaviciosa closed its final day with music through the streets and bars of the town.",
-          "Several bands kept the atmosphere alive while the prizes were awarded to the best pipers of the competition.",
-          "The competition has now come to an end."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "chigre",
-          "como": "chígre",
-          "definicion": "A traditional Asturian bar where cider is served, sometimes straight from the barrel. It is the social heart of any celebration or festivity in Asturias."
-        },
-        "porQue": "If you live in Villaviciosa, the sound of the gaita has been the town's soundtrack this weekend; anyone who missed it will have to wait until next year.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Les cornemuseurs envahissent Villaviciosa pour la finale du festival",
-        "entradilla": "La dernière journée du Festival Internacional a transformé rues et chigres (bars à cidre traditionnels) en scène.",
-        "cuerpo": [
-          "Les groupes de cornemuse qui ont clôturé le concours ont parcouru le centre de Villaviciosa et animé les chigres de la ville lors de la dernière journée du Festival Internacional.",
-          "L'événement s'est terminé par la remise des prix aux meilleurs sonneurs de l'édition."
-        ],
-        "apunte": "Là où il y a une gaita, il y a un chigre ; là où il y a un chigre, il y a de la sidrina (cidre).",
-        "enVeinte": [
-          "Le Festival Internacional de Gaita de Villaviciosa a clos sa dernière journée avec de la musique dans les rues et les bars de la ville.",
-          "Plusieurs groupes ont animé l'ambiance pendant la remise des prix aux meilleurs sonneurs du concours.",
-          "La compétition est désormais terminée."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "chigre",
-          "como": "chígre",
-          "definicion": "Bar traditionnel asturien où l'on sert du cidre, parfois directement au tonneau. C'est le cœur social de toute fête ou festivité en Asturies."
-        },
-        "porQue": "Si vous habitez à Villaviciosa, la musique de la gaita a été la bande-son de la ville ce week-end ; ceux qui l'ont manquée devront attendre l'année prochaine.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Dudelsackpfeifer füllen Villaviciosa beim Festivalfinale",
-        "entradilla": "Der letzte Tag des Festival Internacional verwandelte Straßen und Chigres (traditionelle Cidre-Bars) in eine Bühne.",
-        "cuerpo": [
-          "Die Dudelsackkapellen, die den Wettbewerb abschlossen, zogen durch das Zentrum von Villaviciosa und belebten die Chigres der Stadt am letzten Tag des Festival Internacional.",
-          "Die Veranstaltung endete mit der Preisverleihung an die besten Dudelsackpfeifer der Ausgabe."
-        ],
-        "apunte": "Wo eine Gaita erklingt, gibt es einen Chigre; wo es einen Chigre gibt, gibt es Sidrina (Cidre).",
-        "enVeinte": [
-          "Das Festival Internacional de Gaita de Villaviciosa schloss seinen letzten Tag mit Musik durch die Straßen und Bars der Stadt ab.",
-          "Mehrere Kapellen sorgten für Stimmung, während die Preise an die besten Dudelsackpfeifer des Wettbewerbs vergeben wurden.",
-          "Der Wettbewerb ist nun beendet."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "chigre",
-          "como": "chígre",
-          "definicion": "Eine traditionelle asturische Bar, in der Cidre ausgeschenkt wird, manchmal direkt vom Fass. Es ist der gesellschaftliche Mittelpunkt jedes Festes oder jeder Feier in Asturien."
-        },
-        "porQue": "Wer in Villaviciosa lebt, hatte an diesem Wochenende die Gaita als Klangkulisse der Stadt; wer sie verpasst hat, muss bis nächstes Jahr warten.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "villaviciosa-logra-7-000-euros-en-la-fiesta-de-sidra",
-    "url": "/villaviciosa/villaviciosa-logra-7-000-euros-en-la-fiesta-de-sidra/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "La Fiesta de Sidra recauda 7.000 euros para Galbán",
-    "entradilla": "El certamen de Villaviciosa cerró con más participantes que nunca, según el alcalde Alejandro Vega.",
-    "cuerpo": [
-      "La Fiesta de Sidra de Villaviciosa dejó este año 7.000 euros que irán destinados a Galbán. El alcalde, Alejandro Vega, aseguró que la participación batió récord.",
-      "No es la primera vez que la recaudación del certamen se destina a una causa local, pero los datos de este año superan ediciones anteriores según el propio Vega."
-    ],
-    "apunte": "Siete mil euros y un récord: no está mal para una fiesta que huele a manzana.",
-    "enVeinte": [
-      "La Fiesta de Sidra de Villaviciosa recaudó 7.000 euros en su última edición.",
-      "El dinero se destina íntegramente a Galbán.",
-      "El alcalde Alejandro Vega destacó que la participación fue la más alta hasta ahora."
-    ],
-    "cifra": {
-      "numero": "7.000",
-      "unidad": "euros",
-      "glosa": "Es lo que recaudó la Fiesta de Sidra de Villaviciosa en esta edición. Todo el dinero va para Galbán, sin que el material de partida especifique en qué se empleará exactamente."
-    },
-    "palabra": {
-      "termino": "sidrina",
-      "como": "si-DRI-na",
-      "definicion": "Forma cariñosa y coloquial de llamar a la sidra en Asturias. No es una variedad distinta: es la misma sidra natural, pero dicha con el afecto de quien la lleva bebiendo toda la vida."
-    },
-    "porQue": "Lo recaudado en una fiesta popular acaba en Galbán, lo que muestra cómo los certámenes locales sirven también de apoyo a causas del concejo.",
-    "etiquetas": [
-      "sidra",
-      "Villaviciosa",
-      "Galbán",
-      "certamen"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "fiesta",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/07/villa2-RNPaBFwZadsqX6liLTLitJN-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-09-07T16:37:37.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-logra-7000-euros-fiesta-sidra-20260907183737-nt.html",
-      "titularOriginal": "Villaviciosa logra 7.000 euros en la Fiesta de Sidra"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "The Fiesta de Sidra raises 7,000 euros for Galbán",
-        "entradilla": "The Villaviciosa contest closed with more participants than ever, according to mayor Alejandro Vega.",
-        "cuerpo": [
-          "The Fiesta de Sidra of Villaviciosa raised 7,000 euros this year, all of which will go to Galbán. Mayor Alejandro Vega confirmed that participation broke records.",
-          "It is not the first time the contest's proceeds have gone to a local cause, but this year's figures surpass previous editions, according to Vega himself."
-        ],
-        "apunte": "Seven thousand euros and a record turnout: not bad for a festival that smells of apples.",
-        "enVeinte": [
-          "The Fiesta de Sidra of Villaviciosa raised 7,000 euros in its latest edition.",
-          "The money goes entirely to Galbán.",
-          "Mayor Alejandro Vega noted that participation was the highest to date."
-        ],
-        "cifra": {
-          "numero": "7,000",
-          "unidad": "euros",
-          "glosa": "This is what the Fiesta de Sidra of Villaviciosa raised in this edition. All the money goes to Galbán; the source material does not specify exactly how it will be spent."
-        },
-        "palabra": {
-          "termino": "sidrina",
-          "como": "si-DRI-na",
-          "definicion": "An affectionate, colloquial name for cider in Asturias. It is not a different variety: it is the same natural cider, simply spoken with the warmth of someone who has been drinking it all their life."
-        },
-        "porQue": "The money raised at a popular festival ends up in Galbán, showing how local contests also serve as support for causes within the municipality.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "La Fiesta de Sidra récolte 7 000 euros pour Galbán",
-        "entradilla": "Le concours de Villaviciosa s'est clôturé avec plus de participants que jamais, selon le maire Alejandro Vega.",
-        "cuerpo": [
-          "La Fiesta de Sidra de Villaviciosa a rapporté cette année 7 000 euros qui seront destinés à Galbán. Le maire, Alejandro Vega, a assuré que la participation a battu un record.",
-          "Ce n'est pas la première fois que les recettes du concours sont destinées à une cause locale, mais les chiffres de cette année dépassent les éditions précédentes, selon Vega lui-même."
-        ],
-        "apunte": "Sept mille euros et un record : pas mal pour une fête qui sent la pomme.",
-        "enVeinte": [
-          "La Fiesta de Sidra de Villaviciosa a récolté 7 000 euros lors de sa dernière édition.",
-          "L'argent est intégralement destiné à Galbán.",
-          "Le maire Alejandro Vega a souligné que la participation était la plus élevée à ce jour."
-        ],
-        "cifra": {
-          "numero": "7 000",
-          "unidad": "euros",
-          "glosa": "C'est ce qu'a rapporté la Fiesta de Sidra de Villaviciosa lors de cette édition. Tout l'argent va à Galbán ; le matériau source ne précise pas à quoi il sera exactement employé."
-        },
-        "palabra": {
-          "termino": "sidrina",
-          "como": "si-DRI-na",
-          "definicion": "Nom affectueux et familier donné au cidre en Asturies. Il ne s'agit pas d'une variété différente : c'est le même cidre naturel, simplement dit avec la tendresse de quelqu'un qui en boit depuis toujours."
-        },
-        "porQue": "L'argent récolté lors d'une fête populaire se retrouve à Galbán, ce qui montre comment les concours locaux servent aussi de soutien à des causes de la commune.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Das Fiesta de Sidra sammelt 7.000 Euro für Galbán",
-        "entradilla": "Der Wettbewerb in Villaviciosa endete mit mehr Teilnehmenden als je zuvor, so Bürgermeister Alejandro Vega.",
-        "cuerpo": [
-          "Das Fiesta de Sidra von Villaviciosa brachte dieses Jahr 7.000 Euro ein, die an Galbán gehen werden. Bürgermeister Alejandro Vega bestätigte, dass die Beteiligung einen Rekord gebrochen habe.",
-          "Es ist nicht das erste Mal, dass die Einnahmen des Wettbewerbs einer lokalen Initiative zugutekommen, doch die Zahlen dieses Jahres übertreffen frühere Ausgaben, so Vega selbst."
-        ],
-        "apunte": "Siebentausend Euro und ein Rekord: nicht schlecht für ein Fest, das nach Äpfeln duftet.",
-        "enVeinte": [
-          "Das Fiesta de Sidra von Villaviciosa hat in seiner letzten Ausgabe 7.000 Euro eingenommen.",
-          "Das Geld geht vollständig an Galbán.",
-          "Bürgermeister Alejandro Vega betonte, dass die Beteiligung so hoch war wie nie zuvor."
-        ],
-        "cifra": {
-          "numero": "7.000",
-          "unidad": "Euro",
-          "glosa": "So viel hat das Fiesta de Sidra von Villaviciosa in dieser Ausgabe eingenommen. Das gesamte Geld geht an Galbán; die Quelle gibt nicht genau an, wofür es verwendet werden soll."
-        },
-        "palabra": {
-          "termino": "sidrina",
-          "como": "si-DRI-na",
-          "definicion": "Eine liebevolle, umgangssprachliche Bezeichnung für Cidre in Asturien. Es handelt sich nicht um eine andere Sorte: Es ist derselbe naturtrübe Cidre, nur ausgesprochen mit der Herzlichkeit von jemandem, der ihn sein ganzes Leben lang getrunken hat."
-        },
-        "porQue": "Das bei einem Volksfest gesammelte Geld landet in Galbán – ein Beispiel dafür, wie lokale Veranstaltungen auch als Unterstützung für Anliegen innerhalb der Gemeinde dienen.",
         "lugar": "",
         "precio": ""
       }
