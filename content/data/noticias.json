@@ -1,5 +1,106 @@
 [
   {
+    "id": "la-fundacion-xana-abre-en-villaviciosa-regalos-con-corazon-en-los-case",
+    "url": "/villaviciosa/la-fundacion-xana-abre-en-villaviciosa-regalos-con-corazon-en-los-case/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "Regalos solidarios de la Fundación Xana en Villaviciosa",
+    "entradilla": "La heladería Los Caserinos cede un rincón para vender los productos benéficos de la fundación impulsada por Luis Enrique.",
+    "cuerpo": [
+      "La Fundación Xana llega a Villaviciosa con una iniciativa solidaria: la empresa familiar Los Caserinos ha habilitado un espacio dentro de su heladería para que los vecinos puedan comprar productos de la entidad creada por el seleccionador nacional.",
+      "Los artículos a la venta tienen un fin benéfico y llevan el sello de la fundación, que Luis Enrique puso en marcha en memoria de su hija Xana."
+    ],
+    "apunte": "Un sitio donde el helado y la solidaridad comparten mostrador.",
+    "enVeinte": [
+      "La heladería Los Caserinos de Villaviciosa abre un espacio para vender productos benéficos de la Fundación Xana.",
+      "La fundación fue creada por Luis Enrique en recuerdo de su hija Xana.",
+      "Es una empresa familiar la que cede el rincón dentro de su propio local."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Los vecinos de Villaviciosa tienen ahora un punto cercano donde comprar un regalo y, a la vez, colaborar con una causa solidaria.",
+    "etiquetas": [
+      "Fundación Xana",
+      "Villaviciosa",
+      "solidaridad",
+      "Luis Enrique"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "Los Caserinos, Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/05/caserinos-fundacion-xana_20261205193614-RH2JeoNFX2UYpzGwRwJbhRI-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-06T08:12:35.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/fundacion-xana-abre-villaviciosa-regalos-corazon-caserinos-20261205091234-nt.html",
+      "titularOriginal": "La Fundación Xana 'abre' en Villaviciosa: regalos con «corazón» en Los Caserinos"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Solidarity gifts from the Fundación Xana in Villaviciosa",
+        "entradilla": "The ice cream shop Los Caserinos has set aside a corner to sell the charitable products of the foundation launched by Luis Enrique.",
+        "cuerpo": [
+          "The Fundación Xana arrives in Villaviciosa with a solidarity initiative: the family business Los Caserinos has set up a space inside its ice cream shop so that locals can buy products from the foundation created by the national team manager.",
+          "The items on sale have a charitable purpose and carry the foundation's stamp, which Luis Enrique set up in memory of his daughter Xana."
+        ],
+        "apunte": "A place where ice cream and solidarity share the same counter.",
+        "enVeinte": [
+          "The ice cream shop Los Caserinos in Villaviciosa opens a space to sell charitable products from the Fundación Xana.",
+          "The foundation was created by Luis Enrique in memory of his daughter Xana.",
+          "It is a family business that gives up the corner inside its own premises."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "The residents of Villaviciosa now have a nearby spot where they can buy a gift and, at the same time, support a charitable cause.",
+        "lugar": "Los Caserinos, Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Cadeaux solidaires de la Fundación Xana à Villaviciosa",
+        "entradilla": "La glacerie Los Caserinos a réservé un coin pour vendre les produits caritatifs de la fondation lancée par Luis Enrique.",
+        "cuerpo": [
+          "La Fundación Xana arrive à Villaviciosa avec une initiative solidaire : l'entreprise familiale Los Caserinos a aménagé un espace dans sa glacerie pour que les habitants puissent acheter les produits de la fondation créée par le sélectionneur national.",
+          "Les articles en vente ont une vocation caritative et portent le sceau de la fondation, que Luis Enrique a créée à la mémoire de sa fille Xana."
+        ],
+        "apunte": "Un endroit où la glace et la solidarité partagent le même comptoir.",
+        "enVeinte": [
+          "La glacerie Los Caserinos de Villaviciosa ouvre un espace pour vendre des produits caritatifs de la Fundación Xana.",
+          "La fondation a été créée par Luis Enrique à la mémoire de sa fille Xana.",
+          "C'est une entreprise familiale qui cède ce coin à l'intérieur de son propre local."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Les habitants de Villaviciosa disposent désormais d'un point proche où acheter un cadeau tout en soutenant une cause solidaire.",
+        "lugar": "Los Caserinos, Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Solidargeschenke der Fundación Xana in Villaviciosa",
+        "entradilla": "Die Eisdiele Los Caserinos hat eine Ecke freigemacht, um die Wohltätigkeitsprodukte der von Luis Enrique ins Leben gerufenen Stiftung zu verkaufen.",
+        "cuerpo": [
+          "Die Fundación Xana kommt mit einer Solidaritätsaktion nach Villaviciosa: Der Familienbetrieb Los Caserinos hat in seiner Eisdiele einen Bereich eingerichtet, in dem die Einwohner Produkte der vom Nationaltrainer gegründeten Stiftung kaufen können.",
+          "Die zum Verkauf stehenden Artikel haben einen wohltätigen Zweck und tragen das Siegel der Stiftung, die Luis Enrique zum Andenken an seine Tochter Xana gegründet hat."
+        ],
+        "apunte": "Ein Ort, an dem Eis und Solidarität denselben Tresen teilen.",
+        "enVeinte": [
+          "Die Eisdiele Los Caserinos in Villaviciosa eröffnet einen Bereich für den Verkauf von Wohltätigkeitsprodukten der Fundación Xana.",
+          "Die Stiftung wurde von Luis Enrique zum Andenken an seine Tochter Xana gegründet.",
+          "Es ist ein Familienbetrieb, der die Ecke in seinen eigenen Räumlichkeiten zur Verfügung stellt."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Die Einwohner von Villaviciosa haben jetzt einen Anlaufpunkt in der Nähe, an dem sie ein Geschenk kaufen und gleichzeitig eine soziale Initiative unterstützen können.",
+        "lugar": "Los Caserinos, Villaviciosa",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "en-villaviciosa-el-belen-esta-en-las-casas-pero-tambien-en-las-calles",
     "url": "/villaviciosa/en-villaviciosa-el-belen-esta-en-las-casas-pero-tambien-en-las-calles/",
     "concejo": "Villaviciosa",
@@ -259,37 +360,37 @@
     "concejo": "Piloña",
     "concejoSlug": "pilona",
     "seccion": "deporte-y-cultura",
-    "titular": "Ribadesella enciende la Navidad con violín y chocolate",
-    "entradilla": "Los niños pulsaron el interruptor en la Plaza de la Reina María Cristina mientras el Dúo Amati ponía música al momento.",
+    "titular": "Ribadesella enciende la Navidad con violín",
+    "entradilla": "Un dúo de cuerda amenizó el encendido en la Plaza de la Reina María Cristina ante vecinos, familias y visitantes.",
     "cuerpo": [
-      "Este viernes, con el frío justo y la tarde ya cerrada, Ribadesella dio el pistoletazo oficial a la Navidad. La plaza de la Reina María Cristina se llenó de vecinos y familias antes de las cinco y media para ver el encendido de las luces ornamentales.",
-      "El acto lo animó el Dúo Amati —Ana Fernández al violín e Ignacio Alonso al violonchelo— mientras circulaban cerca de 300 raciones de chocolate con bizcochos y unos 50 litros de vino especiado con higos. Los protagonistas del encendido fueron los niños, aunque los fuegos artificiales y el confeti llegaron con un pequeño retraso sobre el momento en que se accionó el interruptor.",
-      "La programación navideña arranca con fuerza este sábado 5 de diciembre en la misma plaza: se instala el Árbol de los Deseos, donde los niños podrán colgar peticiones solidarias, y echa a andar la campaña «La Magia de la Navidad está en Ribadesella», respaldada por 68 establecimientos locales y con más de 8.000 euros en premios. Además, durante todo el puente el comercio local ha sacado stands a la calle, hasta el martes."
+      "Este viernes, en torno a las cinco y media de la tarde, Ribadesella dio el pistoletazo de salida a la Navidad con el encendido del alumbrado ornamental en la Plaza de la Reina María Cristina. Antes de que llegara el gran momento, el Dúo Amati —Ana Fernández al violín e Ignacio Alonso al violonchelo— puso música al ambiente mientras la gente se iba congregando al fresco.",
+      "Chocolate caliente con bizcochos y vino especiado con higos corrieron entre los asistentes: casi 300 raciones del primero y unos 50 litros del segundo. Los protagonistas del encendido fueron los más pequeños, aunque un pequeño desajuste retrasó los fuegos y el confeti respecto al momento en que se pulsó el interruptor.",
+      "La programación navideña arranca sin descanso este sábado 5 de diciembre en el mismo lugar, con la instalación del Árbol de los Deseos —iniciativa solidaria para niños— y el lanzamiento de la campaña comercial «La Magia de la Navidad está en Ribadesella», que cuenta con 68 establecimientos y más de 8.000 euros en premios. Durante todo el puente, el comercio local tiene también stands en la calle."
     ],
-    "apunte": "Los fuegos llegaron tarde, pero el chocolate llegó a tiempo: lo que importa.",
+    "apunte": "Los fuegos llegaron tarde, pero el chocolate caliente no falló.",
     "enVeinte": [
-      "Ribadesella encendió sus luces navideñas el viernes en la Plaza de la Reina María Cristina con música de cámara, chocolate caliente y vino especiado.",
-      "Los niños fueron los encargados de pulsar el interruptor, aunque los fuegos artificiales se retrasaron ligeramente respecto al encendido.",
-      "Este sábado arranca en la misma plaza el Árbol de los Deseos y la campaña comercial navideña, con 68 negocios participantes y más de 8.000 euros en premios."
+      "Ribadesella encendió sus luces navideñas el viernes en la Plaza de la Reina María Cristina con música en directo, chocolate y vino especiado.",
+      "Los niños pulsaron el interruptor del alumbrado, aunque los fuegos artificiales y el confeti se retrasaron un poco.",
+      "Este sábado arranca el Árbol de los Deseos y la campaña comercial con 68 negocios y más de 8.000 euros en premios."
     ],
     "cifra": {
       "numero": "8.000",
       "unidad": "euros en premios",
-      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte ese importe entre los participantes a través de 68 establecimientos locales. Es el incentivo económico que el comercio del concejo pone encima de la mesa para animar las compras durante las fiestas."
+      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte más de 8.000 euros entre los participantes, con el respaldo de 68 establecimientos locales. Es el incentivo económico que el comercio del concejo pone sobre la mesa para atraer compras durante las fiestas."
     },
     "palabra": null,
-    "porQue": "Si tienes pensado acercarte a Ribadesella estos días, el puente viene cargado de actividad en el centro: stands comerciales en la calle hasta el martes y el Árbol de los Deseos desde este sábado.",
+    "porQue": "Quien viva cerca de Ribadesella o piense acercarse estas fiestas tiene un puente con actos en la calle y comercio local con premios: plan hecho desde ya.",
     "etiquetas": [
       "Ribadesella",
       "Navidad",
-      "Dúo Amati",
+      "encendido de luces",
       "comercio local"
     ],
-    "fechaEvento": "2024-12-05",
+    "fechaEvento": "2026-12-05",
     "tipoEvento": "fiesta",
     "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-    "hora": "17:30",
-    "precio": "gratis",
+    "hora": "",
+    "precio": "",
     "imagen": "",
     "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/NAVIDAD-RIBADESELLA-2026-encendido-2.jpg",
     "fecha": "2026-12-04T19:51:00.000Z",
@@ -301,90 +402,84 @@
     "reescrito": true,
     "trad": {
       "en": {
-        "titular": "Ribadesella lights up Christmas with violin and chocolate",
-        "entradilla": "Children flipped the switch at the Plaza de la Reina María Cristina while the Dúo Amati provided the music.",
+        "titular": "Ribadesella lights up Christmas with strings",
+        "entradilla": "A string duo entertained the crowd at the encendido (Christmas lights switch-on) in Plaza de la Reina María Cristina, drawing residents, families and visitors.",
         "cuerpo": [
-          "This Friday, in just the right cold and with evening already fallen, Ribadesella officially launched Christmas. The Plaza de la Reina María Cristina filled with residents and families before half past five to watch the ornamental lights being switched on.",
-          "The event was enlivened by the Dúo Amati — Ana Fernández on violin and Ignacio Alonso on cello — while around 300 portions of hot chocolate with sponge fingers and some 50 litres of spiced wine with figs were handed out. The children were the stars of the switch-on, though the fireworks and confetti arrived with a small delay after the moment the switch was actually thrown.",
-          "The Christmas programme gets off to a strong start this Saturday, 5 December, in the same square: the Árbol de los Deseos goes up, where children can hang charitable wishes, and the campaign «La Magia de la Navidad está en Ribadesella» kicks off, backed by 68 local businesses and with more than 8,000 euros in prizes. In addition, throughout the long weekend, local shops have set up street stands — running until Tuesday."
+          "This Friday, around half past five in the afternoon, Ribadesella kicked off Christmas with the switch-on of the decorative lights in Plaza de la Reina María Cristina. Before the big moment arrived, Dúo Amati — Ana Fernández on violin and Ignacio Alonso on cello — played music as the crowd gathered in the cold.",
+          "Hot chocolate with sponge fingers and spiced wine with figs were handed out to those present: almost 300 servings of the former and around 50 litres of the latter. The stars of the switch-on were the youngest attendees, though a small glitch delayed the fireworks and confetti relative to the moment the switch was flipped.",
+          "The Christmas programme continues without pause this Saturday, 5 December, in the same location, with the installation of the Árbol de los Deseos — a charitable initiative for children — and the launch of the commercial campaign «La Magia de la Navidad está en Ribadesella», which involves 68 businesses and more than 8,000 euros in prizes. Throughout the long weekend, local shops also have stalls out on the street."
         ],
-        "apunte": "The fireworks were late, but the chocolate was on time: that's what counts.",
+        "apunte": "The fireworks were late, but the hot chocolate never let anyone down.",
         "enVeinte": [
-          "Ribadesella switched on its Christmas lights on Friday at the Plaza de la Reina María Cristina with chamber music, hot chocolate and spiced wine.",
-          "Children were the ones who flipped the switch, though the fireworks were slightly delayed after the actual switch-on.",
-          "This Saturday, the Árbol de los Deseos and the Christmas retail campaign launch in the same square, with 68 participating businesses and more than 8,000 euros in prizes."
+          "Ribadesella switched on its Christmas lights on Friday in Plaza de la Reina María Cristina, with live music, hot chocolate and spiced wine.",
+          "Children flipped the lighting switch, though the fireworks and confetti were slightly delayed.",
+          "This Saturday sees the launch of the Árbol de los Deseos and the commercial campaign with 68 businesses and more than 8,000 euros in prizes."
         ],
         "cifra": {
           "numero": "8.000",
           "unidad": "euros in prizes",
-          "glosa": "The campaign «La Magia de la Navidad está en Ribadesella» distributes that amount among participants through 68 local businesses. It is the financial incentive that the municipality's traders put on the table to encourage shopping during the festive season."
+          "glosa": "The campaign «La Magia de la Navidad está en Ribadesella» distributes more than 8,000 euros among participants, backed by 68 local businesses. It is the financial incentive that commerce in the municipality puts on the table to attract shoppers during the festive season."
         },
         "palabra": null,
-        "porQue": "If you are thinking of heading to Ribadesella over the next few days, the long weekend comes packed with activity in the town centre: street commercial stands until Tuesday and the Árbol de los Deseos from this Saturday.",
+        "porQue": "Anyone living near Ribadesella or thinking of visiting over the holidays has a long weekend of street events and prize-laden local shopping ahead: plans sorted from now.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-        "precio": "free"
+        "precio": ""
       },
       "fr": {
-        "titular": "Ribadesella allume Noël avec violon et chocolat",
-        "entradilla": "Des enfants ont actionné l'interrupteur sur la Plaza de la Reina María Cristina pendant que le Dúo Amati mettait de la musique sur le moment.",
+        "titular": "Ribadesella illumine Noël avec des cordes",
+        "entradilla": "Un duo à cordes a animé l'encendido (illumination de Noël) sur la Plaza de la Reina María Cristina, devant habitants, familles et visiteurs.",
         "cuerpo": [
-          "Ce vendredi, avec juste ce qu'il faut de froid et la nuit déjà tombée, Ribadesella a donné le coup d'envoi officiel de Noël. La Plaza de la Reina María Cristina s'est remplie de riverains et de familles avant dix-sept heures trente pour assister à l'illumination des décorations lumineuses.",
-          "L'événement a été animé par le Dúo Amati — Ana Fernández au violon et Ignacio Alonso au violoncelle — pendant que circulaient quelque 300 portions de chocolat chaud avec des biscuits et environ 50 litres de vin épicé aux figues. Les enfants ont été les protagonistes de l'illumination, bien que les feux d'artifice et les confettis soient arrivés avec un léger retard sur le moment où l'interrupteur a été actionné.",
-          "La programmation de Noël démarre en force ce samedi 5 décembre sur la même place : l'Árbol de los Deseos est installé, où les enfants pourront accrocher des vœux solidaires, et la campagne «La Magia de la Navidad está en Ribadesella» est lancée, soutenue par 68 commerces locaux et dotée de plus de 8 000 euros de prix. De plus, tout au long du pont, le commerce local a sorti des stands en rue, jusqu'au mardi."
+          "Ce vendredi, vers dix-sept heures trente, Ribadesella a donné le coup d'envoi de Noël avec l'allumage des illuminations ornementales sur la Plaza de la Reina María Cristina. Avant que le grand moment n'arrive, le Dúo Amati — Ana Fernández au violon et Ignacio Alonso au violoncelle — a mis de la musique dans l'air tandis que la foule se rassemblait sous le froid.",
+          "Chocolat chaud avec des biscuits et vin épicé aux figues ont circulé parmi les participants : près de 300 portions du premier et environ 50 litres du second. Les héros de l'illumination étaient les plus jeunes, bien qu'un petit dysfonctionnement ait retardé le feu d'artifice et les confettis par rapport au moment où l'interrupteur a été actionné.",
+          "La programmation de Noël repart sans relâche ce samedi 5 décembre au même endroit, avec l'installation de l'Árbol de los Deseos — une initiative solidaire pour les enfants — et le lancement de la campagne commerciale «La Magia de la Navidad está en Ribadesella», qui regroupe 68 enseignes et plus de 8 000 euros de prix. Tout au long du pont, le commerce local dispose également de stands dans la rue."
         ],
-        "apunte": "Les feux sont arrivés en retard, mais le chocolat était à l'heure : c'est ce qui compte.",
+        "apunte": "Le feu d'artifice est arrivé en retard, mais le chocolat chaud, lui, n'a pas manqué.",
         "enVeinte": [
-          "Ribadesella a allumé ses illuminations de Noël vendredi sur la Plaza de la Reina María Cristina avec de la musique de chambre, du chocolat chaud et du vin épicé.",
-          "Ce sont les enfants qui ont actionné l'interrupteur, bien que les feux d'artifice aient été légèrement retardés par rapport à l'allumage.",
-          "Ce samedi, l'Árbol de los Deseos et la campagne commerciale de Noël sont lancés sur la même place, avec 68 commerces participants et plus de 8 000 euros de prix."
+          "Ribadesella a allumé ses lumières de Noël vendredi sur la Plaza de la Reina María Cristina, avec de la musique live, du chocolat chaud et du vin épicé.",
+          "Les enfants ont appuyé sur l'interrupteur des illuminations, même si le feu d'artifice et les confettis ont pris un peu de retard.",
+          "Ce samedi, c'est le lancement de l'Árbol de los Deseos et de la campagne commerciale avec 68 enseignes et plus de 8 000 euros de prix."
         ],
         "cifra": {
           "numero": "8.000",
           "unidad": "euros de prix",
-          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» répartit cette somme entre les participants via 68 commerces locaux. C'est l'incitation financière que les commerçants de la commune mettent sur la table pour encourager les achats pendant les fêtes."
+          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» distribue plus de 8 000 euros entre les participants, avec le soutien de 68 commerces locaux. C'est l'incitation financière que le commerce de la commune met sur la table pour attirer les achats pendant les fêtes."
         },
         "palabra": null,
-        "porQue": "Si vous envisagez de vous rendre à Ribadesella ces jours-ci, le pont s'annonce chargé d'activité dans le centre : des stands commerciaux en rue jusqu'au mardi et l'Árbol de los Deseos à partir de ce samedi.",
+        "porQue": "Quiconque vit près de Ribadesella ou envisage de s'y rendre pendant les fêtes dispose d'un pont avec des animations dans la rue et des commerces locaux proposant des prix : programme tout trouvé dès maintenant.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-        "precio": "gratuit"
+        "precio": ""
       },
       "de": {
-        "titular": "Ribadesella leuchtet zu Weihnachten mit Geige und Schokolade",
-        "entradilla": "Kinder betätigten den Schalter auf der Plaza de la Reina María Cristina, während das Dúo Amati den Moment musikalisch begleitete.",
+        "titular": "Ribadesella entzündet Weihnachten mit Streichern",
+        "entradilla": "Ein Streicherduo unterhielt die Menge beim encendido (Weihnachtsbeleuchtungs-Einschaltung) auf der Plaza de la Reina María Cristina vor Anwohnern, Familien und Besuchern.",
         "cuerpo": [
-          "An diesem Freitag, bei genau der richtigen Kälte und bereits eingetretener Dunkelheit, gab Ribadesella offiziell den Startschuss für Weihnachten. Die Plaza de la Reina María Cristina füllte sich vor halb sechs Uhr nachmittags mit Anwohnern und Familien, um das Einschalten der Lichtdekoration zu erleben.",
-          "Für Stimmung sorgte das Dúo Amati — Ana Fernández an der Geige und Ignacio Alonso am Cello —, während rund 300 Portionen heißer Schokolade mit Biskuit und etwa 50 Liter Glühwein mit Feigen ausgegeben wurden. Die Kinder waren die Stars des Einschaltens, auch wenn die Feuerwerksraketen und das Konfetti mit einer kleinen Verzögerung nach dem eigentlichen Betätigen des Schalters eintrafen.",
-          "Das Weihnachtsprogramm startet an diesem Samstag, dem 5. Dezember, auf demselben Platz mit Schwung durch: Der Árbol de los Deseos wird aufgestellt, an dem Kinder solidarische Wünsche aufhängen können, und die Kampagne «La Magia de la Navidad está en Ribadesella» nimmt ihren Anfang, getragen von 68 lokalen Geschäften und mit mehr als 8.000 Euro an Preisen. Außerdem haben lokale Händler während der gesamten Brücke Stände auf der Straße aufgebaut — bis Dienstag."
+          "An diesem Freitag, gegen halb sechs Uhr nachmittags, läutete Ribadesella Weihnachten mit dem Einschalten der Festbeleuchtung auf der Plaza de la Reina María Cristina ein. Bevor der große Moment kam, sorgte das Dúo Amati — Ana Fernández an der Geige und Ignacio Alonso am Cello — für musikalische Stimmung, während sich die Menschen in der Kälte versammelten.",
+          "Heiße Schokolade mit Biskuits und Gewürzwein mit Feigen wurden an die Anwesenden ausgegeben: fast 300 Portionen vom Ersten und rund 50 Liter vom Zweiten. Die Stars der Einschaltung waren die Jüngsten, obwohl eine kleine Panne das Feuerwerk und die Konfetti gegenüber dem Moment, in dem der Schalter gedrückt wurde, verzögerte.",
+          "Das Weihnachtsprogramm geht ohne Pause an diesem Samstag, dem 5. Dezember, am selben Ort weiter, mit der Aufstellung des Árbol de los Deseos — einer Solidaritätsaktion für Kinder — und dem Start der Handelskampagne «La Magia de la Navidad está en Ribadesella», an der 68 Geschäfte beteiligt sind und die mehr als 8.000 Euro an Preisen bietet. Während des gesamten langen Wochenendes haben lokale Händler auch Stände auf der Straße."
         ],
-        "apunte": "Das Feuerwerk kam spät, aber die Schokolade kam pünktlich: Das ist, was zählt.",
+        "apunte": "Das Feuerwerk ließ auf sich warten, doch die heiße Schokolade enttäuschte niemanden.",
         "enVeinte": [
-          "Ribadesella schaltete am Freitag auf der Plaza de la Reina María Cristina seine Weihnachtsbeleuchtung mit Kammermusik, heißer Schokolade und Glühwein ein.",
-          "Kinder betätigten den Schalter, obwohl das Feuerwerk leicht gegenüber dem eigentlichen Einschalten verzögert war.",
-          "An diesem Samstag starten auf demselben Platz der Árbol de los Deseos und die weihnachtliche Handelskampagne, mit 68 teilnehmenden Betrieben und mehr als 8.000 Euro an Preisen."
+          "Ribadesella schaltete am Freitag auf der Plaza de la Reina María Cristina seine Weihnachtsbeleuchtung ein — mit Live-Musik, heißer Schokolade und Gewürzwein.",
+          "Kinder drückten den Beleuchtungsschalter, obwohl das Feuerwerk und die Konfetti etwas auf sich warten ließen.",
+          "Dieser Samstag bringt den Start des Árbol de los Deseos und der Handelskampagne mit 68 Geschäften und mehr als 8.000 Euro an Preisen."
         ],
         "cifra": {
           "numero": "8.000",
           "unidad": "Euro an Preisen",
-          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt diesen Betrag über 68 lokale Betriebe an die Teilnehmer. Es ist der finanzielle Anreiz, den der Handel der Gemeinde auf den Tisch legt, um die Einkäufe in der Festsaison zu beleben."
+          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt mehr als 8.000 Euro unter den Teilnehmern, getragen von 68 lokalen Geschäften. Das ist der finanzielle Anreiz, den der Handel der Gemeinde auf den Tisch legt, um in der Festzeit zum Einkaufen zu animieren."
         },
         "palabra": null,
-        "porQue": "Wenn Sie vorhaben, in diesen Tagen nach Ribadesella zu kommen, steckt die Brücke voller Aktivität im Stadtzentrum: Handelsstände auf der Straße bis Dienstag und der Árbol de los Deseos ab diesem Samstag.",
+        "porQue": "Wer in der Nähe von Ribadesella wohnt oder während der Feiertage vorbeikommen möchte, hat ein langes Wochenende mit Straßenveranstaltungen und einem prämienbewehrten lokalen Handel vor sich: der Plan ist gemacht.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-        "precio": "kostenlos"
+        "precio": ""
       }
     },
     "revisar": [
-      "la plaza de la reina maria cristina se",
-      "cerca de 300 raciones de chocolate con bizcochos",
-      "de 300 raciones de chocolate con bizcochos y",
-      "la magia de la navidad esta en ribadesella",
-      "magia de la navidad esta en ribadesella respaldada",
-      "de la navidad esta en ribadesella respaldada por",
-      "la navidad esta en ribadesella respaldada por 68",
-      "navidad esta en ribadesella respaldada por 68 establecimientos",
-      "esta en ribadesella respaldada por 68 establecimientos locales",
-      "en ribadesella respaldada por 68 establecimientos locales y",
-      "con mas de 8 000 euros en premios"
+      "con la instalacion del arbol de los deseos",
+      "la campana comercial la magia de la navidad",
+      "campana comercial la magia de la navidad esta",
+      "comercial la magia de la navidad esta en",
+      "la magia de la navidad esta en ribadesella"
     ]
   },
   {
@@ -47840,255 +47935,6 @@
           "definicion": "Eine liebevolle, umgangssprachliche Bezeichnung für Cidre in Asturien. Es handelt sich nicht um eine andere Sorte: Es ist derselbe naturtrübe Cidre, nur ausgesprochen mit der Herzlichkeit von jemandem, der ihn sein ganzes Leben lang getrunken hat."
         },
         "porQue": "Das bei einem Volksfest gesammelte Geld landet in Galbán – ein Beispiel dafür, wie lokale Veranstaltungen auch als Unterstützung für Anliegen innerhalb der Gemeinde dienen.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "vicenta-pelaez-la-beronda",
-    "url": "/pilona/vicenta-pelaez-la-beronda/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "deporte-y-cultura",
-    "titular": "Infiesto rescata la historia de La Beronda",
-    "entradilla": "Una muestra recupera la figura de Vicenta Peláez, piloñesa del siglo XIX que se movió entre el campo asturiano, el dinero de Cuba y el Madrid de los acomodados.",
-    "cuerpo": [
-      "Hasta el 7 de septiembre, Infiesto ha acogido una pequeña exposición dedicada a Vicenta Peláez, conocida como La Beronda, una mujer de Piloña cuya vida cruzó mundos muy distintos: la Asturias rural, la fortuna llegada de Cuba y la vida burguesa del Madrid decimonónico.",
-      "La periodista Ángela Medrano ha sido quien ha tirado del hilo para sacar a la luz esta historia, retratando a una mujer que, según se desprende del trabajo, fue adelantada a su tiempo."
-    ],
-    "apunte": "Un escaparate pequeño para una historia que llevaba demasiado tiempo sin contarse.",
-    "enVeinte": [
-      "Infiesto ha acogido hasta el 7 de septiembre una exposición sobre Vicenta Peláez, La Beronda, piloñesa del siglo XIX.",
-      "Su vida transcurrió entre la Asturias rural, el dinero de las Américas y el Madrid acomodado de la época.",
-      "La periodista Ángela Medrano ha rescatado su figura y la describe como una mujer adelantada a su tiempo."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "La Beronda",
-      "como": "la-be-RON-da",
-      "definicion": "Apodo con el que se conocía a Vicenta Peláez en Piloña. Los motes de este tipo eran habituales en los concejos asturianos para distinguir a las personas dentro de comunidades pequeñas donde los apellidos se repetían."
-    },
-    "porQue": "Una vecina de Piloña cuya historia había caído en el olvido vuelve a tener nombre y cara; es el tipo de memoria local que, si no se rescata, desaparece del todo.",
-    "etiquetas": [
-      "Piloña",
-      "Infiesto",
-      "patrimonio",
-      "historia local"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "expo",
-    "lugar": "Infiesto",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "",
-    "fecha": "2026-09-07T09:08:08.000Z",
-    "fuente": {
-      "nombre": "Piloña · feed propio",
-      "url": "https://lacronicadepilona.com/vicenta-pelaez-la-beronda/",
-      "titularOriginal": "Vicenta Peláez: La Beronda"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Infiesto rescues the history of La Beronda",
-        "entradilla": "An exhibition revives the figure of Vicenta Peláez, a nineteenth-century woman from Piloña who moved between the Asturian countryside, money from Cuba and the comfortable Madrid of the well-to-do.",
-        "cuerpo": [
-          "Until 7 September, Infiesto hosted a small exhibition dedicated to Vicenta Peláez, known as La Beronda, a woman from Piloña whose life crossed very different worlds: rural Asturias, a fortune arrived from Cuba, and the bourgeois life of nineteenth-century Madrid.",
-          "Journalist Ángela Medrano pulled on the thread to bring this story to light, portraying a woman who, as the work makes clear, was ahead of her time."
-        ],
-        "apunte": "A small showcase for a story that had gone untold for too long.",
-        "enVeinte": [
-          "Infiesto hosted, until 7 September, an exhibition about Vicenta Peláez, La Beronda, a woman from Piloña who lived in the nineteenth century.",
-          "Her life unfolded between rural Asturias, money from the Americas and the comfortable Madrid of the era.",
-          "Journalist Ángela Medrano has rescued her story and describes her as a woman ahead of her time."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "La Beronda",
-          "como": "la-be-RON-da",
-          "definicion": "The nickname by which Vicenta Peláez was known in Piloña. Nicknames of this kind were common across Asturian municipalities to tell people apart within small communities where surnames were repeated."
-        },
-        "porQue": "A woman from Piloña whose story had fallen into oblivion has a name and a face again; it is the kind of local memory that, if not rescued, disappears entirely.",
-        "lugar": "Infiesto",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Infiesto ressuscite l'histoire de La Beronda",
-        "entradilla": "Une exposition remet en lumière la figure de Vicenta Peláez, une femme de Piloña du XIXe siècle qui évolua entre la campagne asturienne, l'argent de Cuba et le Madrid bourgeois des gens aisés.",
-        "cuerpo": [
-          "Jusqu'au 7 septembre, Infiesto a accueilli une petite exposition consacrée à Vicenta Peláez, connue sous le nom de La Beronda, une femme de Piloña dont la vie traversa des mondes très différents : l'Asturies rurale, une fortune venue de Cuba et la vie bourgeoise du Madrid du XIXe siècle.",
-          "La journaliste Ángela Medrano a tiré le fil pour faire surgir cette histoire, dressant le portrait d'une femme qui, selon ce que révèle le travail, était en avance sur son temps."
-        ],
-        "apunte": "Une petite vitrine pour une histoire restée trop longtemps sans voix.",
-        "enVeinte": [
-          "Infiesto a accueilli jusqu'au 7 septembre une exposition sur Vicenta Peláez, La Beronda, une femme de Piloña du XIXe siècle.",
-          "Sa vie s'est déroulée entre l'Asturies rurale, l'argent des Amériques et le Madrid aisé de l'époque.",
-          "La journaliste Ángela Medrano a ressuscité sa figure et la décrit comme une femme en avance sur son temps."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "La Beronda",
-          "como": "la-be-RON-da",
-          "definicion": "Le surnom sous lequel Vicenta Peláez était connue à Piloña. Les sobriquets de ce type étaient courants dans les communes asturiennes pour distinguer les personnes au sein de petites communautés où les noms de famille se répétaient."
-        },
-        "porQue": "Une femme de Piloña dont l'histoire était tombée dans l'oubli retrouve un nom et un visage ; c'est le type de mémoire locale qui, si on ne la sauve pas, disparaît pour toujours.",
-        "lugar": "Infiesto",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Infiesto rettet die Geschichte von La Beronda",
-        "entradilla": "Eine Ausstellung holt die Gestalt von Vicenta Peláez zurück ins Licht: eine Frau aus Piloña des 19. Jahrhunderts, die zwischen dem asturischen Land, dem Geld aus Kuba und dem wohlhabenden Madrid der Besitzenden lebte.",
-        "cuerpo": [
-          "Bis zum 7. September war in Infiesto eine kleine Ausstellung zu sehen, die Vicenta Peláez gewidmet war, bekannt als La Beronda — eine Frau aus Piloña, deren Leben sehr unterschiedliche Welten durchquerte: das ländliche Asturien, ein aus Kuba stammendes Vermögen und das bürgerliche Leben im Madrid des 19. Jahrhunderts.",
-          "Die Journalistin Ángela Medrano hat den Faden aufgenommen, um diese Geschichte ans Licht zu bringen, und zeichnet das Bild einer Frau, die ihrer Zeit, wie die Arbeit zeigt, weit voraus war."
-        ],
-        "apunte": "Ein kleines Schaufenster für eine Geschichte, die viel zu lange unerzählt blieb.",
-        "enVeinte": [
-          "Infiesto beherbergte bis zum 7. September eine Ausstellung über Vicenta Peláez, La Beronda, eine Frau aus Piloña aus dem 19. Jahrhundert.",
-          "Ihr Leben spielte sich zwischen dem ländlichen Asturien, dem Geld aus Amerika und dem wohlhabenden Madrid jener Zeit ab.",
-          "Die Journalistin Ángela Medrano hat ihre Geschichte gerettet und beschreibt sie als eine Frau, die ihrer Zeit voraus war."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "La Beronda",
-          "como": "la-be-RON-da",
-          "definicion": "Der Spitzname, unter dem Vicenta Peláez in Piloña bekannt war. Solche Beinamen waren in den asturischen Gemeinden üblich, um Menschen in kleinen Gemeinschaften zu unterscheiden, in denen sich Familiennamen wiederholten."
-        },
-        "porQue": "Eine Frau aus Piloña, deren Geschichte in Vergessenheit geraten war, hat wieder einen Namen und ein Gesicht; genau diese Art von lokalem Gedächtnis verschwindet für immer, wenn sie nicht gerettet wird.",
-        "lugar": "Infiesto",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "hasta el 7 de septiembre infiesto ha acogido",
-      "el 7 de septiembre infiesto ha acogido una",
-      "7 de septiembre infiesto ha acogido una pequena"
-    ]
-  },
-  {
-    "id": "la-balsa-de-becena-vuelve-a-dar-agua",
-    "url": "/cabrales/la-balsa-de-becena-vuelve-a-dar-agua/",
-    "concejo": "Cabrales",
-    "concejoSlug": "cabrales",
-    "seccion": "actualidad",
-    "titular": "La balsa de Beceña vuelve a dar agua",
-    "entradilla": "Volverá a servir a dos frentes a la vez: los helicópteros de extinción y el ganado de la zona.",
-    "cuerpo": [
-      "La balsa forestal de Beceña vuelve a estar en servicio. Tendrá el doble uso de siempre: punto de carga para los helicópteros de extinción de incendios y abrevadero para el ganado que anda por la zona.",
-      "En un concejo de montaña, tener agua cerca cambia las cosas. Para un helicóptero, cada minuto que no gasta yendo a buscarla es un minuto que pasa sobre el fuego; para el ganadero, es no tener que bajar el ganado a beber.",
-      "Es de esas obras que no salen en ninguna foto bonita y que se echan de menos el día que hacen falta."
-    ],
-    "etiquetas": [
-      "Beceña",
-      "Incendios",
-      "Ganadería"
-    ],
-    "imagen": "",
-    "fecha": "2026-09-07T08:39:42.000Z",
-    "fechaEvento": "",
-    "fuente": {
-      "nombre": "El Fielato",
-      "url": "https://www.elfielato.es/articulo/cabrales/balsa-forestal-becena-volvera/20260907103942102965.html",
-      "titularOriginal": "La balsa forestal de Beceña volverá a dar servicio tanto a ganaderos como a servicios de emergencia"
-    },
-    "reescrito": true,
-    "apunte": "",
-    "enVeinte": [
-      "La balsa forestal de Beceña, en Cabrales, vuelve a estar en servicio después de un tiempo parada.",
-      "Sirve para dos cosas a la vez: que los helicópteros de extinción carguen agua sin bajar al valle, y que el ganado beba donde pasta.",
-      "En un concejo de montaña, la distancia al agua es tiempo, y el tiempo es el fuego avanzando."
-    ],
-    "cifra": {
-      "numero": "3",
-      "unidad": "minutos por viaje",
-      "glosa": "Es lo que suele tardar un helicóptero de extinción en cargar y volver cuando el agua está cerca. Si tiene que bajar al fondo del valle, el viaje se puede multiplicar, y cada viaje perdido es fuego que sigue subiendo."
-    },
-    "palabra": {
-      "termino": "Balsa forestal",
-      "como": "balsa, sin más, por aquí",
-      "definicion": "Un depósito abierto colocado a media altura para que los medios aéreos carguen sin alejarse del incendio. No es un estanque decorativo ni un abrevadero cualquiera: está donde está por una cuenta de minutos."
-    },
-    "porQue": "Cabrales es todo pendiente. Cada punto de agua a media ladera decide si un incendio se apaga en una tarde o en tres días, y si el ganadero tiene que bajar el ganado al río en agosto.",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "trad": {
-      "en": {
-        "titular": "The Beceña reservoir is back in service",
-        "entradilla": "It will serve two purposes at once again: firefighting helicopters and local livestock.",
-        "cuerpo": [
-          "The Beceña forest reservoir is back in service. It will have its usual dual role: a loading point for firefighting helicopters and a watering place for the livestock in the area.",
-          "In a mountain municipality, having water nearby makes a real difference. For a helicopter, every minute not spent flying to fetch it is a minute spent over the fire; for the farmer, it means not having to bring the cattle down to drink.",
-          "It is one of those works that never appear in any good photograph and that are sorely missed the day they are needed."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "The Beceña forest reservoir, in Cabrales, is back in service after a period out of use.",
-          "It serves two purposes at once: letting firefighting helicopters load water without descending to the valley, and letting livestock drink where they graze.",
-          "In a mountain municipality, the distance to water is time, and time is the fire advancing."
-        ],
-        "cifra": {
-          "numero": "3",
-          "unidad": "minutes per trip",
-          "glosa": "That is roughly how long a firefighting helicopter takes to load and return when water is close by. If it has to go down to the valley floor, the journey can multiply, and every lost trip is fire that keeps spreading."
-        },
-        "palabra": {
-          "termino": "Balsa forestal",
-          "como": "balsa, just that, around here",
-          "definicion": "An open tank placed at mid-slope so that aircraft can load without moving far from the fire. It is not a decorative pond or just any watering point: it is where it is because of a calculation in minutes."
-        },
-        "porQue": "Cabrales is all slope. Every water point on a hillside determines whether a fire is put out in an afternoon or in three days, and whether the farmer has to bring the cattle down to the river in August.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "La balsa de Beceña est de nouveau en service",
-        "entradilla": "Elle servira de nouveau à deux fins à la fois : les hélicoptères de lutte contre l'incendie et le bétail de la zone.",
-        "cuerpo": [
-          "La balsa forestal de Beceña est de nouveau en service. Elle retrouve son double rôle habituel : point de chargement pour les hélicoptères de lutte contre les incendies et abreuvoir pour le bétail de la zone.",
-          "Dans une commune de montagne, avoir de l'eau à proximité change tout. Pour un hélicoptère, chaque minute non consacrée à aller la chercher est une minute passée au-dessus du feu ; pour l'éleveur, c'est ne pas avoir à descendre le bétail pour l'abreuver.",
-          "C'est l'une de ces réalisations qui ne font jamais de belle photo et dont on ne mesure l'importance que le jour où elles font défaut."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "La balsa forestal de Beceña, à Cabrales, est de nouveau en service après une période d'arrêt.",
-          "Elle remplit deux fonctions à la fois : permettre aux hélicoptères de lutte contre les incendies de charger de l'eau sans descendre dans la vallée, et abreuver le bétail là où il pâture.",
-          "Dans une commune de montagne, la distance à l'eau, c'est du temps, et le temps, c'est le feu qui avance."
-        ],
-        "cifra": {
-          "numero": "3",
-          "unidad": "minutes par trajet",
-          "glosa": "C'est le temps qu'il faut généralement à un hélicoptère de lutte contre les incendies pour charger et revenir quand l'eau est proche. S'il doit descendre au fond de la vallée, le trajet peut se multiplier, et chaque trajet perdu, c'est du feu qui continue de progresser."
-        },
-        "palabra": null,
-        "porQue": "Cabrales, c'est tout en pente. Chaque point d'eau à mi-versant détermine si un incendie est maîtrisé en une après-midi ou en trois jours, et si l'éleveur doit descendre le bétail à la rivière en août.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Die Balsa de Beceña liefert wieder Wasser",
-        "entradilla": "Sie wird wieder zwei Zwecken gleichzeitig dienen: den Löschhubschraubern und dem Vieh der Gegend.",
-        "cuerpo": [
-          "Die Balsa forestal de Beceña ist wieder in Betrieb. Sie übernimmt wieder ihre gewohnte Doppelaufgabe: Ladepunkt für Löschhubschrauber und Tränke für das Vieh in der Gegend.",
-          "In einer Berggemeinde verändert Wasser in der Nähe alles. Für einen Hubschrauber ist jede Minute, die er nicht damit verbringt, es zu holen, eine Minute über dem Feuer; für den Landwirt bedeutet es, das Vieh nicht zum Trinken ins Tal treiben zu müssen.",
-          "Es ist eine jener Maßnahmen, die auf keinem schönen Foto auftauchen und die erst vermisst werden, wenn man sie wirklich braucht."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Die Balsa forestal de Beceña in Cabrales ist nach einer Zeit außer Betrieb wieder in Dienst.",
-          "Sie erfüllt zwei Aufgaben zugleich: Löschhubschrauber können Wasser laden, ohne ins Tal absteigen zu müssen, und das Vieh kann dort trinken, wo es weidet.",
-          "In einer Berggemein­de ist die Entfernung zum Wasser Zeit — und Zeit ist das Feuer, das voranschreitet."
-        ],
-        "cifra": {
-          "numero": "3",
-          "unidad": "Minuten pro Flug",
-          "glosa": "So lange braucht ein Löschhubschrauber in der Regel, um zu laden und zurückzukehren, wenn das Wasser nah ist. Muss er bis ins Taltiefste absteigen, kann sich die Flugzeit vervielfachen — und jeder verlorene Flug ist Feuer, das weiter brennt."
-        },
-        "palabra": null,
-        "porQue": "Cabrales ist alles Hang. Jeder Wasserpunkt am Berghang entscheidet darüber, ob ein Brand an einem Nachmittag oder in drei Tagen gelöscht wird — und ob der Landwirt sein Vieh im August zum Fluss treiben muss.",
         "lugar": "",
         "precio": ""
       }
