@@ -1,5 +1,131 @@
 [
   {
+    "id": "el-alumnado-de-bimeda-y-la-regla-de-perandones-sera-trasladado-por-obr",
+    "url": "/nava/el-alumnado-de-bimeda-y-la-regla-de-perandones-sera-trasladado-por-obr/",
+    "concejo": "Nava",
+    "concejoSlug": "nava",
+    "seccion": "avisos",
+    "titular": "49 alumnos de Cangas cambian de cole por obras",
+    "entradilla": "La Consejería de Educación los reubicará en otros centros del concejo mientras repara cubiertas y forjados en Bimeda y La Regla de Perandones.",
+    "cuerpo": [
+      "Los 49 estudiantes del colegio de Bimeda y la escuela de La Regla de Perandones tendrán que moverse a otros colegios del concejo de Cangas del Narcea. La Consejería de Educación ha decidido trasladarlos de forma provisional para poder acometer las obras de reparación de cubiertas y forjados en ambos edificios.",
+      "Los proyectos de obra estarán redactados, según prevé la Consejería, a finales de enero. Después se abrirá el proceso de licitación para contratar los trabajos.",
+      "Esta situación tiene su origen en el verano, cuando la primera licitación quedó sin ofertas. Eso obligó a aplazar las obras y, ahora, a buscar acomodo temporal para el alumnado."
+    ],
+    "apunte": "La licitación de verano quedó desierta; al final, los que se mueven son los niños.",
+    "enVeinte": [
+      "49 alumnos de Bimeda y La Regla de Perandones deberán ir a otros colegios de Cangas del Narcea mientras se reparan sus centros.",
+      "La Consejería de Educación espera tener listos los proyectos de obra a finales de enero para licitarlos después.",
+      "El problema arranca del verano, cuando nadie se presentó a la primera licitación y las obras quedaron paradas."
+    ],
+    "cifra": {
+      "numero": "49",
+      "unidad": "alumnos",
+      "glosa": "Son los niños y niñas afectados entre los dos centros: el colegio de Bimeda y la escuela de La Regla de Perandones. Todos tendrán que cambiar temporalmente de edificio hasta que las obras estén hechas."
+    },
+    "palabra": null,
+    "porQue": "Familias de Bimeda y La Regla de Perandones tendrán que reorganizar la logística del día a día escolar mientras duren las obras, con un plazo aún sin confirmar.",
+    "etiquetas": [
+      "educación",
+      "Cangas del Narcea",
+      "obras",
+      "colegios"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.rtpa.es//26/12//20261206143721_RTPA8947391.webp",
+    "fecha": "2026-12-07T08:05:00.000Z",
+    "fuente": {
+      "nombre": "RTPA",
+      "url": "https://www.rtpa.es/noticias-asturias/2026-12-06/El-alumnado-de-Bimeda-y-La-Regla-de-Perandones-sera-trasladado-por-obras-en-los-colegios_111796572338.html",
+      "titularOriginal": "El alumnado de Bimeda y La Regla de Perandones será trasladado por obras en los colegios"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "49 pupils from Cangas move school due to building works",
+        "entradilla": "The Regional Education Department will relocate them to other schools in the municipality while roofs and floor structures are repaired at Bimeda and La Regla de Perandones.",
+        "cuerpo": [
+          "The 49 pupils from the school at Bimeda and the school at La Regla de Perandones will have to move to other schools in the municipality of Cangas del Narcea. The Regional Education Department has decided to relocate them on a temporary basis so that repair works to the roofs and floor structures of both buildings can go ahead.",
+          "The construction projects will be drafted, according to the Department's plans, by the end of January. A tender process will then be opened to contract the work.",
+          "The situation has its roots in the summer, when the first tender received no bids. That forced a postponement of the works and, now, a search for temporary places for the pupils."
+        ],
+        "apunte": "The summer tender came back empty; in the end, it's the children who have to move.",
+        "enVeinte": [
+          "49 pupils from Bimeda and La Regla de Perandones will have to attend other schools in Cangas del Narcea while their buildings are repaired.",
+          "The Regional Education Department expects to have the construction projects ready by the end of January, after which they will be put out to tender.",
+          "The problem began last summer, when nobody submitted a bid in the first tender and the works ground to a halt."
+        ],
+        "cifra": {
+          "numero": "49",
+          "unidad": "pupils",
+          "glosa": "These are the boys and girls affected across the two schools: the school at Bimeda and the school at La Regla de Perandones. All of them will have to move temporarily to a different building until the works are completed."
+        },
+        "palabra": null,
+        "porQue": "Families from Bimeda and La Regla de Perandones will have to reorganise their daily school routines for the duration of the works, with no confirmed end date yet.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "49 élèves de Cangas changent d'école pour cause de travaux",
+        "entradilla": "La Consejería de Educación les relogera dans d'autres établissements de la commune le temps de réparer les toitures et les planchers à Bimeda et à La Regla de Perandones.",
+        "cuerpo": [
+          "Les 49 élèves de l'école de Bimeda et de l'école de La Regla de Perandones devront rejoindre d'autres établissements de la commune de Cangas del Narcea. La Consejería de Educación a décidé de les y transférer provisoirement afin de pouvoir engager les travaux de réparation des toitures et des planchers dans les deux bâtiments.",
+          "Les projets de travaux seront rédigés, selon les prévisions de la Consejería, d'ici fin janvier. Un appel d'offres sera ensuite lancé pour attribuer les marchés.",
+          "Cette situation trouve son origine dans l'été, lorsque le premier appel d'offres n'a reçu aucune candidature. Cela a contraint à reporter les travaux et, désormais, à trouver un hébergement temporaire pour les élèves."
+        ],
+        "apunte": "L'appel d'offres de l'été est resté sans réponse ; au final, ce sont les enfants qui déménagent.",
+        "enVeinte": [
+          "49 élèves de Bimeda et de La Regla de Perandones devront aller dans d'autres écoles de Cangas del Narcea le temps que leurs établissements soient réparés.",
+          "La Consejería de Educación espère avoir les projets de travaux finalisés d'ici fin janvier pour les mettre ensuite en appel d'offres.",
+          "Le problème remonte à l'été, lorsque personne ne s'est présenté au premier appel d'offres et que les travaux ont été bloqués."
+        ],
+        "cifra": {
+          "numero": "49",
+          "unidad": "élèves",
+          "glosa": "Ce sont les filles et les garçons concernés dans les deux établissements : l'école de Bimeda et l'école de La Regla de Perandones. Ils devront tous changer temporairement de bâtiment jusqu'à la fin des travaux."
+        },
+        "palabra": null,
+        "porQue": "Les familles de Bimeda et de La Regla de Perandones devront réorganiser leur logistique scolaire quotidienne pendant toute la durée des travaux, dont l'échéance n'est pas encore confirmée.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "49 Schüler aus Cangas wechseln wegen Bauarbeiten die Schule",
+        "entradilla": "Die Consejería de Educación wird sie vorübergehend in anderen Schulen der Gemeinde unterbringen, während Dächer und Decken in Bimeda und La Regla de Perandones saniert werden.",
+        "cuerpo": [
+          "Die 49 Schülerinnen und Schüler der Schule in Bimeda und der Schule in La Regla de Perandones müssen in andere Schulen der Gemeinde Cangas del Narcea wechseln. Die Consejería de Educación hat entschieden, sie vorübergehend umzuquartieren, damit die Reparaturarbeiten an Dächern und Decken in beiden Gebäuden durchgeführt werden können.",
+          "Die Bauprojekte sollen nach Planung der Consejería bis Ende Januar ausgearbeitet sein. Anschließend wird ein Ausschreibungsverfahren zur Vergabe der Arbeiten eröffnet.",
+          "Der Ursprung dieser Situation liegt im Sommer, als die erste Ausschreibung ohne Angebote blieb. Das zwang dazu, die Arbeiten zu verschieben und nun eine vorübergehende Unterbringung für die Schülerinnen und Schüler zu finden."
+        ],
+        "apunte": "Die Ausschreibung im Sommer blieb ohne Interessenten; am Ende sind es die Kinder, die umziehen müssen.",
+        "enVeinte": [
+          "49 Schülerinnen und Schüler aus Bimeda und La Regla de Perandones müssen andere Schulen in Cangas del Narcea besuchen, bis ihre Gebäude saniert sind.",
+          "Die Consejería de Educación rechnet damit, die Bauprojekte bis Ende Januar fertigzustellen, um sie danach auszuschreiben.",
+          "Das Problem begann im Sommer, als sich niemand auf die erste Ausschreibung bewarb und die Arbeiten zum Stillstand kamen."
+        ],
+        "cifra": {
+          "numero": "49",
+          "unidad": "Schülerinnen und Schüler",
+          "glosa": "Das sind die betroffenen Mädchen und Jungen aus beiden Einrichtungen: der Schule in Bimeda und der Schule in La Regla de Perandones. Sie alle müssen vorübergehend in ein anderes Gebäude wechseln, bis die Bauarbeiten abgeschlossen sind."
+        },
+        "palabra": null,
+        "porQue": "Die Familien aus Bimeda und La Regla de Perandones müssen ihre alltägliche Schullogistik für die Dauer der Arbeiten neu organisieren — ein Ende ist noch nicht bestätigt.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "de bimeda y la escuela de la regla",
+      "bimeda y la escuela de la regla de",
+      "y la escuela de la regla de perandones"
+    ]
+  },
+  {
     "id": "contundente-derrota-de-el-gaitero-rodiles",
     "url": "/villaviciosa/contundente-derrota-de-el-gaitero-rodiles/",
     "concejo": "Villaviciosa",
@@ -731,33 +857,33 @@
     "concejo": "Piloña",
     "concejoSlug": "pilona",
     "seccion": "deporte-y-cultura",
-    "titular": "Ribadesella encendió su Navidad con violines y chocolate",
-    "entradilla": "Unos trescientos vasos de chocolate y casi cincuenta litros de vino especiado acompañaron el momento en que los niños dieron la luz.",
+    "titular": "Ribadesella encendió la Navidad con violín y chocolate",
+    "entradilla": "Casi 300 raciones de chocolate y los niños al mando del interruptor: la villa riosellana estrenó luces el pasado viernes.",
     "cuerpo": [
-      "La Plaza de la Reina María Cristina de Ribadesella acogió el viernes, a partir de las cinco y media de la tarde, el encendido oficial del alumbrado navideño. Los más pequeños fueron los encargados de pulsar el interruptor, aunque los fuegos artificiales y el confeti llegaron con un pequeño retraso sobre ese momento.",
-      "Antes del encendido, el Dúo Amati —Ana Fernández al violín e Ignacio Alonso al violonchelo— puso música en la plaza mientras los vecinos esperaban. Entre la gente circularon cerca de trescientas raciones de chocolate con bizcochos y unos cincuenta litros de vino con higos.",
-      "La agenda sigue este sábado 5 de diciembre en el mismo escenario con la instalación del Árbol de los Deseos, donde los niños podrán colgar peticiones solidarias. Arranca también la campaña «La Magia de la Navidad está en Ribadesella», respaldada por 68 comercios locales y con más de 8.000 euros en premios. Los stands de los negocios permanecen en la calle hasta el martes."
+      "La Plaza de la Reina María Cristina de Ribadesella fue el escenario del encendido navideño del viernes, con familias y visitantes congregados antes de las cinco y media de la tarde para ver transformarse el casco urbano.",
+      "Antes del gran momento, el Dúo Amati —Ana Fernández al violín e Ignacio Alonso al violonchelo— puso música al espacio mientras circulaban cerca de 300 raciones de chocolate con bizcochos y unos 50 litros de vino especiado con higos. Fueron los niños quienes pulsaron el interruptor, aunque los fuegos artificiales y el confeti llegaron con un pequeño retraso.",
+      "La programación sigue este sábado 5 de diciembre en la misma plaza con la instalación del Árbol de los Deseos, una propuesta solidaria para los más pequeños, y arranca también la campaña comercial «La Magia de la Navidad está en Ribadesella», respaldada por 68 negocios locales y con más de 8.000 euros en premios. Los comercios del municipio tienen además stands en la calle hasta el martes."
     ],
     "apunte": "Los fuegos llegaron tarde, pero el chocolate llegó a tiempo.",
     "enVeinte": [
-      "Ribadesella inauguró el viernes su alumbrado navideño en la Plaza de la Reina María Cristina con música de violín y violonchelo, chocolate caliente y vino especiado.",
-      "Los niños encendieron las luces, aunque los fuegos artificiales y el confeti se retrasaron un poco sobre ese instante.",
-      "La programación continúa este sábado con el Árbol de los Deseos y el arranque de una campaña comercial navideña con 68 establecimientos y más de 8.000 euros en premios."
+      "Ribadesella inauguró su Navidad el viernes en la Plaza de la Reina María Cristina con música en directo a cargo del Dúo Amati y chocolate caliente para los asistentes.",
+      "Los niños pulsaron el interruptor del encendido de luces, aunque los fuegos artificiales se retrasaron levemente.",
+      "La programación continúa el sábado 5 con el Árbol de los Deseos y una campaña comercial de 68 negocios con más de 8.000 euros en premios, y los comercios están en la calle hasta el martes."
     ],
     "cifra": {
       "numero": "8.000",
       "unidad": "euros en premios",
-      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte ese importe entre los participantes a través de los 68 comercios locales que se han sumado. Es el incentivo económico que el comercio riosellano pone sobre la mesa para animar las compras hasta enero."
+      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte ese importe entre sus participantes. La respaldan 68 establecimientos locales, lo que da idea del peso que el comercio de la villa le mete a las fiestas."
     },
     "palabra": null,
-    "porQue": "Quien tenga familia en Ribadesella o piense acercarse este puente puede aprovechar los stands en la calle y la actividad del Árbol de los Deseos, que se instala este mismo sábado.",
+    "porQue": "Quien tenga familia o planes en Ribadesella este puente puede unirse a la programación navideña y aprovechar los stands comerciales en la calle hasta el martes.",
     "etiquetas": [
-      "Navidad",
       "Ribadesella",
-      "comercio local",
-      "música en directo"
+      "Navidad",
+      "encendido de luces",
+      "comercio local"
     ],
-    "fechaEvento": "2026-12-05",
+    "fechaEvento": "2024-12-05",
     "tipoEvento": "fiesta",
     "lugar": "Plaza de la Reina María Cristina, Ribadesella",
     "hora": "",
@@ -773,89 +899,88 @@
     "reescrito": true,
     "trad": {
       "en": {
-        "titular": "Ribadesella lit up its Christmas with violins and chocolate",
-        "entradilla": "Around three hundred cups of hot chocolate and nearly fifty litres of spiced wine accompanied the moment when the children switched on the lights.",
+        "titular": "Ribadesella lit up Christmas with violin and chocolate",
+        "entradilla": "Almost 300 servings of hot chocolate and children in charge of the switch: the town switched on its lights last Friday.",
         "cuerpo": [
-          "Plaza de la Reina María Cristina in Ribadesella hosted the official switching-on of the Christmas lights on Friday, from half past five in the afternoon. The youngest children were the ones to press the switch, although the fireworks and confetti arrived with a slight delay.",
-          "Before the switch-on, the Dúo Amati — Ana Fernández on violin and Ignacio Alonso on cello — played music in the square while residents waited. Around three hundred servings of chocolate with sponge cake and some fifty litres of wine with figs were handed out among the crowd.",
-          "The programme continues this Saturday, 5 December, at the same venue with the installation of the Árbol de los Deseos, where children will be able to hang charitable wishes. The campaign «La Magia de la Navidad está en Ribadesella» also kicks off, backed by 68 local businesses and with more than 8,000 euros in prizes. The business stands remain in the street until Tuesday."
+          "Plaza de la Reina María Cristina in Ribadesella was the setting for Friday's Christmas lights switch-on, with families and visitors gathering before half past five in the afternoon to watch the town centre transform.",
+          "Before the big moment, the Dúo Amati — Ana Fernández on violin and Ignacio Alonso on cello — provided live music while nearly 300 servings of hot chocolate with sponge fingers and around 50 litres of spiced wine with figs were handed out. It was the children who pressed the switch, though the fireworks and confetti arrived with a slight delay.",
+          "The programme continues this Saturday, 5 December, in the same square with the installation of the Árbol de los Deseos, a charitable proposal for the youngest visitors, and the commercial campaign «La Magia de la Navidad está en Ribadesella» also kicks off, backed by 68 local businesses and with more than 8,000 euros in prizes. The municipality's shops also have street stands until Tuesday."
         ],
         "apunte": "The fireworks were late, but the chocolate was right on time.",
         "enVeinte": [
-          "Ribadesella inaugurated its Christmas lights on Friday in Plaza de la Reina María Cristina, with violin and cello music, hot chocolate and spiced wine.",
-          "The children switched on the lights, although the fireworks and confetti were slightly delayed.",
-          "The programme continues this Saturday with the Árbol de los Deseos and the launch of a Christmas shopping campaign involving 68 businesses and more than 8,000 euros in prizes."
+          "Ribadesella inaugurated its Christmas on Friday at Plaza de la Reina María Cristina with live music from the Dúo Amati and hot chocolate for those attending.",
+          "Children pressed the lights switch, though the fireworks were slightly delayed.",
+          "The programme continues on Saturday the 5th with the Árbol de los Deseos and a commercial campaign involving 68 businesses with more than 8,000 euros in prizes, and the shops have street stands until Tuesday."
         ],
         "cifra": {
           "numero": "8.000",
           "unidad": "euros in prizes",
-          "glosa": "The campaign «La Magia de la Navidad está en Ribadesella» distributes that amount among participants through the 68 local businesses that have joined. It is the financial incentive that Ribadesella's traders are putting on the table to encourage shoppers through to January."
+          "glosa": "The campaign «La Magia de la Navidad está en Ribadesella» distributes that amount among its participants. It is backed by 68 local establishments, which gives a sense of how much weight the town's traders put behind the festivities."
         },
         "palabra": null,
-        "porQue": "Anyone with family in Ribadesella or planning to visit this long weekend can make the most of the street stands and the Árbol de los Deseos activity, which is being installed this very Saturday.",
+        "porQue": "Anyone with family or plans in Ribadesella over this long weekend can join the Christmas programme and take advantage of the street stands until Tuesday.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
         "precio": ""
       },
       "fr": {
-        "titular": "Ribadesella a illuminé son Noël avec des violons et du chocolat",
-        "entradilla": "Environ trois cents tasses de chocolat chaud et près de cinquante litres de vin épicé ont accompagné le moment où les enfants ont allumé les lumières.",
+        "titular": "Ribadesella a allumé Noël au son du violon et autour d'un chocolat chaud",
+        "entradilla": "Près de 300 tasses de chocolat chaud et les enfants aux commandes de l'interrupteur : la ville a inauguré ses illuminations vendredi dernier.",
         "cuerpo": [
-          "La Plaza de la Reina María Cristina de Ribadesella a accueilli vendredi, à partir de dix-sept heures trente, l'allumage officiel des illuminations de Noël. Les plus petits ont eu l'honneur d'appuyer sur l'interrupteur, bien que les feux d'artifice et les confettis soient arrivés avec un léger retard.",
-          "Avant l'allumage, le Dúo Amati — Ana Fernández au violon et Ignacio Alonso au violoncelle — a animé la place musicalement pendant que les habitants attendaient. Près de trois cents portions de chocolat avec des biscuits et une cinquantaine de litres de vin aux figues ont circulé dans la foule.",
-          "Le programme se poursuit ce samedi 5 décembre au même endroit avec l'installation de l'Árbol de los Deseos, où les enfants pourront accrocher des vœux solidaires. La campagne «La Magia de la Navidad está en Ribadesella» démarre également, soutenue par 68 commerces locaux et dotée de plus de 8 000 euros de prix. Les stands des enseignes restent dans la rue jusqu'à mardi."
+          "La Plaza de la Reina María Cristina de Ribadesella a accueilli l'allumage des illuminations de Noël vendredi, avec des familles et des visiteurs rassemblés avant dix-sept heures trente pour voir le centre-ville se transformer.",
+          "Avant le grand moment, le Dúo Amati — Ana Fernández au violon et Ignacio Alonso au violoncelle — a animé musicalement la place tandis que circulaient près de 300 portions de chocolat chaud avec des biscuits et une cinquantaine de litres de vin épicé aux figues. Ce sont les enfants qui ont appuyé sur l'interrupteur, même si les feux d'artifice et les confettis sont arrivés avec un léger retard.",
+          "La programmation se poursuit ce samedi 5 décembre sur la même place avec l'installation de l'Árbol de los Deseos, une initiative solidaire pour les plus petits, et la campagne commerciale «La Magia de la Navidad está en Ribadesella» démarre également, soutenue par 68 commerces locaux et dotée de plus de 8 000 euros en prix. Les commerces de la commune disposent en outre de stands en plein air jusqu'à mardi."
         ],
         "apunte": "Les feux d'artifice sont arrivés en retard, mais le chocolat, lui, était à l'heure.",
         "enVeinte": [
-          "Ribadesella a inauguré vendredi ses illuminations de Noël sur la Plaza de la Reina María Cristina, au son du violon et du violoncelle, avec du chocolat chaud et du vin épicé.",
-          "Les enfants ont allumé les lumières, bien que les feux d'artifice et les confettis aient pris un peu de retard.",
-          "Le programme se poursuit ce samedi avec l'Árbol de los Deseos et le lancement d'une campagne commerciale de Noël réunissant 68 enseignes et plus de 8 000 euros de prix."
+          "Ribadesella a inauguré son Noël vendredi sur la Plaza de la Reina María Cristina avec de la musique en direct assurée par le Dúo Amati et du chocolat chaud pour les participants.",
+          "Les enfants ont appuyé sur l'interrupteur des illuminations, bien que les feux d'artifice aient été légèrement retardés.",
+          "La programmation continue le samedi 5 avec l'Árbol de los Deseos et une campagne commerciale réunissant 68 commerces avec plus de 8 000 euros en prix, et les stands en plein air restent ouverts jusqu'à mardi."
         ],
         "cifra": {
           "numero": "8.000",
-          "unidad": "euros de prix",
-          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» distribue cette somme entre les participants par l'intermédiaire des 68 commerces locaux qui y ont adhéré. C'est l'incitation financière que les commerçants de Ribadesella mettent sur la table pour encourager les achats jusqu'en janvier."
+          "unidad": "euros en prix",
+          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» distribue ce montant entre ses participants. Elle est soutenue par 68 établissements locaux, ce qui témoigne de l'importance que les commerçants de la ville accordent aux fêtes."
         },
         "palabra": null,
-        "porQue": "Ceux qui ont de la famille à Ribadesella ou qui envisagent de s'y rendre ce week-end prolongé peuvent profiter des stands dans la rue et de l'activité de l'Árbol de los Deseos, qui est installé ce samedi même.",
+        "porQue": "Ceux qui ont de la famille ou des projets à Ribadesella ce pont pourront rejoindre la programmation de Noël et profiter des stands commerciaux en plein air jusqu'à mardi.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
         "precio": ""
       },
       "de": {
-        "titular": "Ribadesella eröffnete seine Weihnachtszeit mit Geigen und Schokolade",
-        "entradilla": "Rund dreihundert Tassen heiße Schokolade und fast fünfzig Liter Glühwein begleiteten den Moment, in dem die Kinder die Lichter einschalteten.",
+        "titular": "Ribadesella eröffnete die Weihnachtszeit mit Geige und Schokolade",
+        "entradilla": "Fast 300 Portionen heißer Schokolade und Kinder am Lichtschalter: Die Stadt hat am vergangenen Freitag ihre Weihnachtsbeleuchtung eingeschaltet.",
         "cuerpo": [
-          "Die Plaza de la Reina María Cristina in Ribadesella war am Freitag ab halb sechs Uhr nachmittags Schauplatz der offiziellen Einschaltung der Weihnachtsbeleuchtung. Die Kleinsten durften den Schalter betätigen, wenngleich Feuerwerk und Konfetti mit einer kleinen Verzögerung folgten.",
-          "Vor dem Einschalten sorgte das Dúo Amati — Ana Fernández an der Violine und Ignacio Alonso am Cello — für Musik auf dem Platz, während die Anwohner warteten. Unter den Besuchern wurden rund dreihundert Portionen Schokolade mit Biskuit und etwa fünfzig Liter Feigenwein verteilt.",
-          "Das Programm geht an diesem Samstag, dem 5. Dezember, am selben Ort weiter, mit der Aufstellung des Árbol de los Deseos, an den Kinder solidarische Wünsche hängen können. Außerdem startet die Kampagne «La Magia de la Navidad está en Ribadesella», die von 68 lokalen Geschäften getragen wird und mehr als 8.000 Euro an Preisen bietet. Die Marktstände der Betriebe bleiben bis Dienstag auf der Straße."
+          "Die Plaza de la Reina María Cristina in Ribadesella war am Freitag der Schauplatz der Weihnachtsbeleuchtung. Familien und Besucher versammelten sich vor halb sechs Uhr nachmittags, um zu erleben, wie sich das Stadtzentrum verwandelte.",
+          "Vor dem großen Moment sorgte das Dúo Amati — Ana Fernández an der Geige und Ignacio Alonso am Cello — für musikalische Begleitung, während knapp 300 Portionen heiße Schokolade mit Biskuits und rund 50 Liter Gewürzwein mit Feigen gereicht wurden. Es waren die Kinder, die den Schalter drückten, auch wenn das Feuerwerk und das Konfetti mit einer kleinen Verzögerung eintrafen.",
+          "Das Programm geht an diesem Samstag, dem 5. Dezember, auf demselben Platz weiter: mit der Aufstellung des Árbol de los Deseos, einem sozialen Angebot für die Kleinsten, und dem Start der Handelskampagne «La Magia de la Navidad está en Ribadesella», die von 68 lokalen Geschäften unterstützt wird und Preise im Wert von mehr als 8.000 Euro bietet. Die Geschäfte der Gemeinde haben zudem bis Dienstag Stände auf der Straße."
         ],
-        "apunte": "Das Feuerwerk kam zu spät, aber die Schokolade war pünktlich.",
+        "apunte": "Das Feuerwerk kam zu spät — die Schokolade dafür pünktlich.",
         "enVeinte": [
-          "Ribadesella eröffnete am Freitag seine Weihnachtsbeleuchtung auf der Plaza de la Reina María Cristina mit Violin- und Cellomusik, heißer Schokolade und Glühwein.",
-          "Die Kinder schalteten die Lichter ein, obwohl Feuerwerk und Konfetti sich etwas verspäteten.",
-          "Das Programm geht an diesem Samstag mit dem Árbol de los Deseos weiter, und eine Weihnachtskampagne des lokalen Handels mit 68 Betrieben und mehr als 8.000 Euro an Preisen nimmt ihren Anfang."
+          "Ribadesella eröffnete seine Weihnachtszeit am Freitag auf der Plaza de la Reina María Cristina mit einem Liveauftritt des Dúo Amati und heißer Schokolade für die Anwesenden.",
+          "Kinder drückten den Schalter für die Weihnachtsbeleuchtung, obwohl das Feuerwerk leicht verspätet war.",
+          "Das Programm geht am Samstag, dem 5., mit dem Árbol de los Deseos und einer Handelskampagne von 68 Geschäften mit mehr als 8.000 Euro in Preisen weiter; die Straßenstände sind bis Dienstag geöffnet."
         ],
         "cifra": {
           "numero": "8.000",
-          "unidad": "Euro an Preisen",
-          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt diesen Betrag über die 68 lokalen Geschäfte, die sich beteiligen, an die Teilnehmer. Es ist der finanzielle Anreiz, den der Einzelhandel von Ribadesella setzt, um die Kauflust bis in den Januar hinein zu fördern."
+          "unidad": "Euro in Preisen",
+          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt diesen Betrag unter ihren Teilnehmern. Sie wird von 68 lokalen Betrieben unterstützt, was zeigt, wie viel Gewicht der Handel der Stadt in das Weihnachtsfest steckt."
         },
         "palabra": null,
-        "porQue": "Wer Familie in Ribadesella hat oder vorhab, an diesem langen Wochenende dorthin zu fahren, kann die Marktstände auf der Straße und die Aktion am Árbol de los Deseos nutzen, der noch an diesem Samstag aufgestellt wird.",
+        "porQue": "Wer Familie oder Pläne in Ribadesella an diesem langen Wochenende hat, kann an der Weihnachtsprogrammierung teilnehmen und die Straßenstände bis Dienstag nutzen.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
         "precio": ""
       }
     },
     "revisar": [
+      "antes de las cinco y media de la",
       "de las cinco y media de la tarde",
-      "sabado 5 de diciembre en el mismo escenario",
-      "5 de diciembre en el mismo escenario con",
-      "de diciembre en el mismo escenario con la",
-      "diciembre en el mismo escenario con la instalacion",
-      "en el mismo escenario con la instalacion del",
-      "el mismo escenario con la instalacion del arbol",
-      "mismo escenario con la instalacion del arbol de",
-      "escenario con la instalacion del arbol de los",
+      "cerca de 300 raciones de chocolate con bizcochos",
+      "de 300 raciones de chocolate con bizcochos y",
       "con la instalacion del arbol de los deseos",
+      "la instalacion del arbol de los deseos una",
+      "la campana comercial la magia de la navidad",
+      "campana comercial la magia de la navidad esta",
+      "comercial la magia de la navidad esta en",
       "la magia de la navidad esta en ribadesella",
       "magia de la navidad esta en ribadesella respaldada",
       "de la navidad esta en ribadesella respaldada por",

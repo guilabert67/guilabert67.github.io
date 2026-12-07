@@ -1,20 +1,15 @@
 {
-  "fecha": "2026-12-06T19:34:17.179Z",
+  "fecha": "2026-12-07T10:31:44.024Z",
   "puntos": [
     {
+      "concejo": "Nava",
+      "frase": "49 niños de Cangas cambian de cole mientras reparan sus escuelas.",
+      "enlace": "/nava/el-alumnado-de-bimeda-y-la-regla-de-perandones-sera-trasladado-por-obr/"
+    },
+    {
       "concejo": "Piloña",
-      "frase": "Un incendio reduce a cenizas una casa de madera en Miyares, Piloña.",
-      "enlace": "/pilona/un-incendio-reduce-a-escombros-una-casa-de-madera-en-pilona/"
-    },
-    {
-      "concejo": "Villaviciosa",
-      "frase": "El Principado abre expediente para proteger las Mazcaraes d'Iviernu como patrimonio inmaterial.",
-      "enlace": "/villaviciosa/les-mazcaraes-d-iviernu-dan-el-salto-para-convertirse-en-bic-inmateria/"
-    },
-    {
-      "concejo": "Villaviciosa",
-      "frase": "El Gaitero Rodiles encaja trece goles en Castro Cando y se hunde en la tabla.",
-      "enlace": "/villaviciosa/contundente-derrota-de-el-gaitero-rodiles/"
+      "frase": "Ribadesella estrenó luces navideñas con violín, chocolate y niños al mando.",
+      "enlace": "/pilona/ribadesella-entra-en-la-navidad-a-ritmo-de-violin-y-violonchelo/"
     }
   ]
 }
