@@ -1,5 +1,461 @@
 [
   {
+    "id": "el-tsja-dictamina-que-las-bajas-medicas-no-pueden-considerarse-absenti",
+    "url": "/pilona/el-tsja-dictamina-que-las-bajas-medicas-no-pueden-considerarse-absenti/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "actualidad",
+    "titular": "Nestlé Piloña no puede penalizar las bajas médicas",
+    "entradilla": "El Tribunal Superior de Justicia de Asturias falla que descontar las bajas por enfermedad de la prima de asistencia vulnera la normativa de igualdad.",
+    "cuerpo": [
+      "El TSJA ha sentenciado que computar las ausencias por enfermedad para calcular el incentivo contra el absentismo es discriminatorio. La sentencia llega tras una denuncia de CCOO contra la práctica aplicada en la factoría de Nestlé en Piloña.",
+      "CCOO advierte de que este sistema no es una rareza: según el sindicato, muchos convenios colectivos lo recogen con normalidad, pese a que choca con la normativa de igualdad de trato."
+    ],
+    "apunte": "Ponerse malo ya no debería salirle caro al trabajador.",
+    "enVeinte": [
+      "El TSJA declara discriminatorio descontar las bajas por enfermedad al calcular la prima de absentismo en Nestlé Piloña.",
+      "La sentencia llega después de que CCOO denunciara esa práctica en la factoría piloñesa.",
+      "El sindicato advierte de que el sistema es habitual en muchos convenios colectivos."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Quien trabaje en Nestlé Piloña —o en cualquier empresa del concejo con una cláusula parecida en convenio— puede ampararse en esta sentencia si le han penalizado la prima por haber estado de baja médica.",
+    "etiquetas": [
+      "Nestlé",
+      "TSJA",
+      "laboral",
+      "CCOO"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.rtpa.es//23/02//20230208191034_RTPA3108043.jpg",
+    "fecha": "2026-12-08T19:31:00.000Z",
+    "fuente": {
+      "nombre": "RTPA",
+      "url": "https://www.rtpa.es/noticias-asturias/2026-12-08/El-TSJA-dictamina-que-las-bajas-medicas-no-pueden-considerarse-absentismo-laboral_111796757186.html",
+      "titularOriginal": "El TSJA dictamina que las bajas médicas no pueden considerarse absentismo laboral"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Nestlé Piloña cannot penalise sick leave",
+        "entradilla": "The High Court of Justice of Asturias rules that deducting sick leave from the attendance bonus breaches equality legislation.",
+        "cuerpo": [
+          "The TSJA has ruled that counting sick-leave absences when calculating the anti-absenteeism incentive is discriminatory. The ruling follows a complaint by CCOO against the practice applied at the Nestlé plant in Piloña.",
+          "CCOO warns that this system is not an exception: according to the union, many collective agreements include it as standard, even though it conflicts with equal-treatment legislation."
+        ],
+        "apunte": "Getting ill should no longer cost workers money.",
+        "enVeinte": [
+          "The TSJA declares it discriminatory to deduct sick leave when calculating the absenteeism bonus at Nestlé Piloña.",
+          "The ruling comes after CCOO reported the practice at the Piloña plant.",
+          "The union warns that the system is common in many collective agreements."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Anyone working at Nestlé Piloña — or at any company in the municipality with a similar clause in their collective agreement — can rely on this ruling if their bonus was docked for taking sick leave.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Nestlé Piloña ne peut pas pénaliser les arrêts maladie",
+        "entradilla": "Le Tribunal supérieur de justice des Asturies juge que déduire les arrêts maladie de la prime de présence enfreint la réglementation sur l'égalité de traitement.",
+        "cuerpo": [
+          "Le TSJA a statué que comptabiliser les absences pour maladie dans le calcul de l'incitation à la lutte contre l'absentéisme est discriminatoire. La décision fait suite à une plainte de CCOO contre la pratique appliquée à l'usine Nestlé de Piloña.",
+          "CCOO prévient que ce système n'est pas une exception : selon le syndicat, de nombreuses conventions collectives l'incluent comme une pratique normale, bien qu'il soit contraire à la réglementation sur l'égalité de traitement."
+        ],
+        "apunte": "Tomber malade ne devrait plus coûter d'argent aux salariés.",
+        "enVeinte": [
+          "Le TSJA déclare discriminatoire le fait de déduire les arrêts maladie lors du calcul de la prime d'absentéisme chez Nestlé Piloña.",
+          "La décision intervient après que CCOO a dénoncé cette pratique à l'usine de Piloña.",
+          "Le syndicat prévient que ce système est courant dans de nombreuses conventions collectives."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Toute personne travaillant chez Nestlé Piloña — ou dans toute entreprise de la commune ayant une clause similaire dans sa convention collective — peut s'appuyer sur cette décision si sa prime a été réduite en raison d'un arrêt maladie.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Nestlé Piloña darf Krankschreibungen nicht bestrafen",
+        "entradilla": "Das Oberste Gericht des Fürstentums Asturien entscheidet, dass der Abzug von Krankentagen bei der Anwesenheitsprämie gegen das Gleichbehandlungsrecht verstößt.",
+        "cuerpo": [
+          "Das TSJA hat geurteilt, dass die Anrechnung krankheitsbedingter Fehlzeiten bei der Berechnung des Anreizes gegen Absentismus diskriminierend ist. Das Urteil folgt auf eine Beschwerde von CCOO gegen die Praxis im Nestlé-Werk in Piloña.",
+          "CCOO warnt, dass dieses System keine Ausnahme darstellt: Laut der Gewerkschaft ist es in vielen Tarifverträgen als gängige Praxis enthalten, obwohl es dem Gleichbehandlungsrecht widerspricht."
+        ],
+        "apunte": "Krank zu werden sollte Arbeitnehmer künftig nichts mehr kosten.",
+        "enVeinte": [
+          "Das TSJA erklärt es für diskriminierend, Krankentage bei der Berechnung der Absentismusprämie bei Nestlé Piloña abzuziehen.",
+          "Das Urteil erging, nachdem CCOO diese Praxis im Werk in Piloña angezeigt hatte.",
+          "Die Gewerkschaft warnt, dass dieses System in vielen Tarifverträgen weit verbreitet ist."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Wer bei Nestlé Piloña arbeitet — oder in einem Unternehmen der Gemeinde mit einer ähnlichen Klausel im Tarifvertrag — kann sich auf dieses Urteil berufen, wenn ihm die Prämie wegen einer Krankschreibung gekürzt wurde.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "las-cuentas-pendientes-con-la-ria-de-villaviciosa-una-decada-a-la-espe",
+    "url": "/villaviciosa/las-cuentas-pendientes-con-la-ria-de-villaviciosa-una-decada-a-la-espe/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "La ría de Villaviciosa lleva una década esperando",
+    "entradilla": "Saneamientos sin ejecutar, defensas contra inundaciones pendientes y la candidatura a Reserva de la Biosfera durmiendo el sueño de los justos.",
+    "cuerpo": [
+      "La ría de Villaviciosa acumula promesas sin cumplir desde hace más de diez años. Las obras de saneamiento y las defensas para frenar las crecidas siguen sin hacerse, y la petición para que el estuario obtenga la distinción de Reserva de la Biosfera continúa sin respuesta.",
+      "Son tres frentes abiertos que afectan directamente a quienes viven junto al estuario: el riesgo de inundación no ha bajado, el saneamiento sigue incompleto y el reconocimiento ambiental que podría proteger el espacio no llega."
+    ],
+    "apunte": "Diez años dan para mucho, pero al parecer no para esto.",
+    "enVeinte": [
+      "La ría de Villaviciosa lleva más de una década esperando que se ejecuten las obras de saneamiento y las defensas contra las avenidas de agua.",
+      "La propuesta de declarar el estuario Reserva de la Biosfera tampoco ha encontrado respuesta favorable hasta ahora.",
+      "Tres compromisos incumplidos que siguen afectando al entorno natural y a los vecinos del concejo."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "estuario",
+      "como": "estuario (castellano, pero muy de aquí cuando se habla de la ría)",
+      "definicion": "Tramo final de la ría donde el agua del río se mezcla con la del mar. En Villaviciosa, el estuario es un espacio natural de alto valor ecológico cuya protección lleva años reclamándose."
+    },
+    "porQue": "Mientras las obras no se hacen, el riesgo de inundación persiste y el estuario sigue sin la protección ambiental que podría blindarlo frente a otras presiones.",
+    "etiquetas": [
+      "ría de Villaviciosa",
+      "medioambiente",
+      "infraestructuras",
+      "estuario"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/02/ria-villaviciosa%20(2)-R4pziuQ76coWY3zeHQVV41O-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-08T19:29:00.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/ria-20261202184032-nt.html",
+      "titularOriginal": "Las cuentas pendientes con la ría de Villaviciosa: una década a la espera de las soluciones prometidas"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The Villaviciosa estuary has been waiting for a decade",
+        "entradilla": "Sewage works unfinished, flood defences still pending, and the Biosphere Reserve bid sleeping the sleep of the just.",
+        "cuerpo": [
+          "The Villaviciosa estuary has been accumulating broken promises for more than ten years. The sewage works and the defences to hold back flooding are still not done, and the application for the estuary to be recognised as a Biosphere Reserve remains unanswered.",
+          "Three open fronts that directly affect those who live beside the estuary: the flood risk has not fallen, the sewage system remains incomplete, and the environmental recognition that could protect the area has not arrived."
+        ],
+        "apunte": "Ten years is a long time — apparently not long enough for this.",
+        "enVeinte": [
+          "The Villaviciosa estuary has been waiting more than a decade for the sewage works and flood defences to be carried out.",
+          "The proposal to declare the estuary a Biosphere Reserve has also found no favourable response so far.",
+          "Three broken commitments that continue to affect the natural environment and the residents of the municipality."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "estuario",
+          "como": "estuario (Spanish, but very much at home here when people talk about the ría; say: es-TOO-ah-ree-oh)",
+          "definicion": "The final stretch of the ría where river water meets the sea. In Villaviciosa, the estuario is a natural space of high ecological value whose protection has been sought for years."
+        },
+        "porQue": "While the works remain undone, the flood risk persists and the estuary still lacks the environmental protection that could shield it from other pressures.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La ría de Villaviciosa attend depuis dix ans",
+        "entradilla": "Des travaux d'assainissement non réalisés, des protections contre les inondations toujours en attente, et la candidature à la Réserve de Biosphère qui dort d'un sommeil de plomb.",
+        "cuerpo": [
+          "La ría de Villaviciosa accumule les promesses non tenues depuis plus de dix ans. Les travaux d'assainissement et les défenses contre les crues n'ont toujours pas été réalisés, et la demande de reconnaissance de l'estuaire en tant que Réserve de Biosphère reste sans réponse.",
+          "Trois dossiers ouverts qui touchent directement ceux qui vivent au bord de l'estuaire : le risque d'inondation n'a pas diminué, l'assainissement reste incomplet et la reconnaissance environnementale qui pourrait protéger le site ne vient pas."
+        ],
+        "apunte": "Dix ans, c'est long — manifestement pas assez pour ça.",
+        "enVeinte": [
+          "La ría de Villaviciosa attend depuis plus d'une décennie que les travaux d'assainissement et les protections contre les crues soient réalisés.",
+          "La proposition de déclarer l'estuaire Réserve de Biosphère n'a pas non plus trouvé de réponse favorable à ce jour.",
+          "Trois engagements non tenus qui continuent d'affecter l'environnement naturel et les habitants de la commune."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "estuario",
+          "como": "estuario (mot espagnol courant ici pour désigner l'embouchure de la ría ; se prononce : es-TOO-a-ryo)",
+          "definicion": "La partie finale de la ría où l'eau douce du fleuve se mêle à l'eau de mer. À Villaviciosa, l'estuario est un espace naturel de haute valeur écologique dont la protection est réclamée depuis des années."
+        },
+        "porQue": "Tant que les travaux ne sont pas réalisés, le risque d'inondation persiste et l'estuaire reste sans la protection environnementale qui pourrait le mettre à l'abri d'autres pressions.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Die Ría de Villaviciosa wartet seit einem Jahrzehnt",
+        "entradilla": "Kanalarbeiten nicht ausgeführt, Hochwasserschutz noch ausstehend und die Bewerbung als Biosphärenreservat schläft den Schlaf der Gerechten.",
+        "cuerpo": [
+          "Die Ría de Villaviciosa häuft seit mehr als zehn Jahren unerfüllte Versprechen an. Die Kanalisierungsarbeiten und die Schutzmaßnahmen gegen Überschwemmungen sind noch immer nicht umgesetzt, und der Antrag auf Anerkennung des Ästuars als Biosphärenreservat bleibt unbeantwortet.",
+          "Drei offene Baustellen, die alle betreffen, die am Ästuar leben: Das Überschwemmungsrisiko ist nicht gesunken, die Kanalisation bleibt unvollständig, und die Umweltanerkennung, die den Bereich schützen könnte, lässt weiter auf sich warten."
+        ],
+        "apunte": "Zehn Jahre sind eine lange Zeit — offenbar nicht lang genug für das hier.",
+        "enVeinte": [
+          "Die Ría de Villaviciosa wartet seit mehr als einem Jahrzehnt darauf, dass die Kanalisierungsarbeiten und der Hochwasserschutz umgesetzt werden.",
+          "Auch der Vorschlag, das Ästuar zum Biosphärenreservat zu erklären, hat bisher keine positive Antwort gefunden.",
+          "Drei gebrochene Zusagen, die weiterhin die natürliche Umgebung und die Bewohner der Gemeinde belasten."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "estuario",
+          "como": "estuario (spanisches Wort, hier fest verankert im Alltag rund um die ría; Aussprache: es-TOO-a-rjo)",
+          "definicion": "Der Mündungsbereich der ría, wo sich das Flusswasser mit dem Meerwasser vermischt. In Villaviciosa ist das estuario ein Naturraum von hohem ökologischen Wert, dessen Schutz seit Jahren gefordert wird."
+        },
+        "porQue": "Solange die Arbeiten nicht ausgeführt werden, bleibt das Überschwemmungsrisiko bestehen, und das Ästuar entbehrt weiterhin des Umweltschutzes, der es vor anderen Belastungen bewahren könnte.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "el-rodiles-futbol-sala-empata-ante-el-alcorcon-en-el-manuel-busto",
+    "url": "/villaviciosa/el-rodiles-futbol-sala-empata-ante-el-alcorcon-en-el-manuel-busto/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "El Rodiles deja escapar el triunfo en el último minuto",
+    "entradilla": "Un gol de Sarita a falta de nada deja el partido en tablas y al equipo maliayés en zona de descenso.",
+    "cuerpo": [
+      "El Gaitero Rodiles y el Alcorcón repartieron puntos este martes en el Manuel Busto: 4-4 tras un partido que no tuvo un momento de respiro. A las de Villaviciosa les costó ponerse por delante, pero lo lograron gracias a los tantos de Angelia y Quixadá, que dieron la vuelta a un marcador que comenzó adverso.",
+      "Al descanso, el Rodiles ganaba 3-2 con un gol de María Barcelona para las visitantes metido por el camino. En la segunda parte, Tania Benito empató para el Alcorcón y Angela volvió a ponerse delante con el 4-3 a minuto y medio del final.",
+      "No alcanzó. Sarita marcó el 4-4 antes del pitido y el Rodiles sumó su primer empate de la temporada. El equipo de Santi Tuero sigue en posiciones de descenso."
+    ],
+    "apunte": "Un gol en el descuento duele más cuando llevas casi todo el partido por delante.",
+    "enVeinte": [
+      "El Gaitero Rodiles empató 4-4 con el Alcorcón este martes en el Manuel Busto de Villaviciosa.",
+      "Las maliayesas llegaron a ganar 4-3 a poco más de un minuto del final, pero Sarita igualó para las madrileñas.",
+      "Es el primer empate del equipo en la temporada, que sigue en zona de descenso bajo las órdenes de Santi Tuero."
+    ],
+    "cifra": {
+      "numero": "4-4",
+      "unidad": "goles",
+      "glosa": "El marcador final refleja un partido de ida y vuelta constante. El Rodiles llegó a tener ventaja en dos momentos distintos de la segunda parte, pero no pudo cerrar el encuentro."
+    },
+    "palabra": null,
+    "porQue": "El Rodiles no gana y sigue en descenso: cada punto que se escapa en casa pesa más cuando la permanencia está en juego.",
+    "etiquetas": [
+      "Rodiles",
+      "fútbol sala",
+      "Villaviciosa",
+      "Segunda División femenina"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "Manuel Busto, Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.rtpa.es//26/06//20260613184946_RTPA8233437.webp",
+    "fecha": "2026-12-08T19:27:00.000Z",
+    "fuente": {
+      "nombre": "RTPA",
+      "url": "https://www.rtpa.es/noticias-deportes/2026-12-08/El-Rodiles-Futbol-Sala-empata-ante-el-Alcorcon-en-el-Manuel-Busto_111796758069.html",
+      "titularOriginal": "El Rodiles Fútbol Sala empata ante el Alcorcón en el Manuel Busto"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Rodiles let victory slip in the final minute",
+        "entradilla": "A goal from Sarita with nothing left on the clock leaves the match level and the Villaviciosa side in the relegation zone.",
+        "cuerpo": [
+          "El Gaitero Rodiles and Alcorcón shared the points on Tuesday at the Manuel Busto: 4-4 after a match that never let up for a second. The Villaviciosa side struggled to take the lead, but managed it thanks to goals from Angelia and Quixadá, who turned around a scoreline that had started against them.",
+          "At half-time, Rodiles led 3-2, with a goal from María Barcelona slipping through for the visitors. In the second half, Tania Benito levelled for Alcorcón, and Angela pushed ahead again to make it 4-3 with a minute and a half to go.",
+          "It was not enough. Sarita scored to make it 4-4 before the final whistle, and Rodiles collected their first draw of the season. Santi Tuero's side remain in the relegation places."
+        ],
+        "apunte": "A goal in stoppage time hurts more when you have been ahead for almost the entire match.",
+        "enVeinte": [
+          "El Gaitero Rodiles drew 4-4 with Alcorcón on Tuesday at the Manuel Busto in Villaviciosa.",
+          "The home side were winning 4-3 just over a minute from the end, but Sarita equalised for the Madrid club.",
+          "It is the team's first draw of the season; they remain in the relegation zone under Santi Tuero."
+        ],
+        "cifra": {
+          "numero": "4-4",
+          "unidad": "goals",
+          "glosa": "The final scoreline reflects a match that swung back and forth throughout. Rodiles held the lead at two separate moments in the second half but could not see the game out."
+        },
+        "palabra": null,
+        "porQue": "Rodiles are not winning and remain in the relegation zone: every point that slips away at home weighs heavier when survival is at stake.",
+        "lugar": "Manuel Busto, Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Rodiles laisse filer la victoire à la dernière minute",
+        "entradilla": "Un but de Sarita dans les arrêts de jeu partage les points et laisse l'équipe de Villaviciosa en zone de relégation.",
+        "cuerpo": [
+          "El Gaitero Rodiles et Alcorcón se sont quittés sur un match nul mardi au Manuel Busto : 4-4 au terme d'une rencontre sans le moindre temps mort. Les joueuses de Villaviciosa ont eu du mal à prendre l'avantage, mais elles y sont parvenues grâce aux buts d'Angelia et de Quixadá, qui ont renversé un score initialement défavorable.",
+          "À la mi-temps, Rodiles menait 3-2, avec un but de María Barcelona inscrit dans l'intervalle pour les visiteuses. En seconde période, Tania Benito a égalisé pour Alcorcón, puis Angela a remis les siennes devant à 4-3 à une minute et demie de la fin.",
+          "Ce n'était pas suffisant. Sarita a inscrit le 4-4 avant le coup de sifflet final, et Rodiles a enregistré son premier match nul de la saison. L'équipe de Santi Tuero reste en zone de relégation."
+        ],
+        "apunte": "Un but dans les arrêts de jeu fait davantage mal quand on a mené pendant presque tout le match.",
+        "enVeinte": [
+          "El Gaitero Rodiles a été tenu en échec 4-4 par Alcorcón mardi au Manuel Busto de Villaviciosa.",
+          "Les joueuses locales menaient 4-3 à un peu plus d'une minute du terme, mais Sarita a égalisé pour le club madrilène.",
+          "C'est le premier match nul de l'équipe cette saison ; elle reste en zone de relégation sous les ordres de Santi Tuero."
+        ],
+        "cifra": {
+          "numero": "4-4",
+          "unidad": "buts",
+          "glosa": "Le score final reflète une rencontre au cours de laquelle le jeu s'est retourné sans cesse. Rodiles a été en tête à deux reprises distinctes en seconde période, sans réussir à conclure."
+        },
+        "palabra": null,
+        "porQue": "Rodiles ne gagne pas et reste en zone de relégation : chaque point laissé en route à domicile pèse davantage quand le maintien est en jeu.",
+        "lugar": "Manuel Busto, Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Rodiles lässt den Sieg in der letzten Minute entwischen",
+        "entradilla": "Ein Tor von Sarita kurz vor Schluss bringt Unentschieden und lässt die Mannschaft aus Villaviciosa in der Abstiegszone.",
+        "cuerpo": [
+          "El Gaitero Rodiles und Alcorcón trennten sich am Dienstag im Manuel Busto mit 4-4 – nach einem Spiel ohne eine einzige ruhige Minute. Die Spielerinnen aus Villaviciosa taten sich schwer, in Führung zu gehen, schafften es aber dank der Tore von Angelia und Quixadá, einen zunächst ungünstigen Spielstand zu drehen.",
+          "Zur Halbzeit führte Rodiles 3-2, nachdem María Barcelona für die Gäste zwischenzeitlich getroffen hatte. In der zweiten Hälfte glich Tania Benito für Alcorcón aus, bevor Angela eineinhalb Minuten vor dem Ende erneut auf 4-3 stellte.",
+          "Es reichte nicht. Sarita traf noch vor dem Abpfiff zum 4-4, und Rodiles verbuchte das erste Unentschieden der Saison. Das Team von Santi Tuero bleibt auf einem Abstiegsplatz."
+        ],
+        "apunte": "Ein Tor in der Nachspielzeit schmerzt mehr, wenn man fast das gesamte Spiel in Führung gelegen hat.",
+        "enVeinte": [
+          "El Gaitero Rodiles trennte sich am Dienstag im Manuel Busto in Villaviciosa 4-4 von Alcorcón.",
+          "Die Gastgeberinnen führten noch gut eine Minute vor dem Ende mit 4-3, doch Sarita glich für den Madrider Klub aus.",
+          "Es ist das erste Unentschieden des Teams in dieser Saison; es bleibt unter der Leitung von Santi Tuero in der Abstiegszone."
+        ],
+        "cifra": {
+          "numero": "4-4",
+          "unidad": "Tore",
+          "glosa": "Das Endergebnis spiegelt ein Spiel wider, das ständig hin und her wogte. Rodiles lag in der zweiten Hälfte gleich zweimal in Führung, konnte die Partie aber nicht zu Ende bringen."
+        },
+        "palabra": null,
+        "porQue": "Rodiles gewinnt nicht und bleibt in der Abstiegszone: Jeder Punkt, der zu Hause verloren geht, wiegt schwerer, wenn der Klassenerhalt auf dem Spiel steht.",
+        "lugar": "Manuel Busto, Villaviciosa",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "el-san-agustin-ensanchara-las-puertas-y-reformara-diez-banos-en-la-pla",
+    "url": "/cabranes/el-san-agustin-ensanchara-las-puertas-y-reformara-diez-banos-en-la-pla/",
+    "concejo": "Cabranes",
+    "concejoSlug": "cabranes",
+    "seccion": "avisos",
+    "titular": "El San Agustín reforma Salud Mental por 70.400 euros",
+    "entradilla": "Las obras arrancan en diciembre y afectan a puertas, baños y camas de la unidad de hospitalización del hospital avilesino.",
+    "cuerpo": [
+      "El Hospital Universitario San Agustín de Avilés va a reformar la planta de Salud Mental: puertas más anchas, diez baños renovados e incorporación de nuevas camas. El presupuesto ronda los 70.400 euros.",
+      "Los trabajos están previstos para comenzar este mismo mes de diciembre."
+    ],
+    "apunte": "",
+    "enVeinte": [
+      "El San Agustín de Avilés destinará unos 70.400 euros a mejorar su unidad de hospitalización de Salud Mental.",
+      "Las obras incluyen ampliar las puertas, reformar diez baños e incorporar nuevas camas.",
+      "Los trabajos arrancan en diciembre."
+    ],
+    "cifra": {
+      "numero": "70.400",
+      "unidad": "euros",
+      "glosa": "Es lo que el hospital San Agustín pone encima de la mesa para mejorar la planta de Salud Mental. La cifra cubre puertas más anchas, diez baños reformados y nuevas camas."
+    },
+    "palabra": null,
+    "porQue": "Quienes de Cabranes o los concejos vecinos acaban ingresados en la unidad de Salud Mental del San Agustín se encontrarán unas instalaciones más modernas y accesibles.",
+    "etiquetas": [
+      "salud mental",
+      "San Agustín",
+      "Avilés",
+      "obras"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-08T11:21:53.000Z",
+    "fuente": {
+      "nombre": "AsturiasMundial",
+      "url": "https://www.asturiasmundial.com/noticia/145409/san-agustin-ensanchara-puertas-reformara-diez-banos-planta-salud-mental/",
+      "titularOriginal": "El San Agustín ensanchará las puertas y reformará diez baños en la planta de Salud Mental"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "San Agustín to renovate its Mental Health unit for 70,400 euros",
+        "entradilla": "Work begins in December and covers doors, bathrooms and beds in the inpatient unit of the Avilés hospital.",
+        "cuerpo": [
+          "Hospital Universitario San Agustín in Avilés is to renovate its Mental Health ward: wider doors, ten refurbished bathrooms and new beds. The budget comes to around 70,400 euros.",
+          "Work is scheduled to start this December."
+        ],
+        "apunte": "",
+        "enVeinte": [
+          "San Agustín in Avilés will invest around 70,400 euros in improving its Mental Health inpatient unit.",
+          "The works include widening the doors, refurbishing ten bathrooms and adding new beds.",
+          "Work begins in December."
+        ],
+        "cifra": {
+          "numero": "70,400",
+          "unidad": "euros",
+          "glosa": "That is what San Agustín hospital is putting on the table to improve its Mental Health ward. The figure covers wider doors, ten refurbished bathrooms and new beds."
+        },
+        "palabra": null,
+        "porQue": "People from Cabranes or the neighbouring municipalities who end up admitted to the Mental Health unit at San Agustín will find more modern and accessible facilities.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Le San Agustín rénove son unité de Santé Mentale pour 70 400 euros",
+        "entradilla": "Les travaux débutent en décembre et concernent les portes, les salles de bains et les lits de l'unité d'hospitalisation de l'hôpital d'Avilés.",
+        "cuerpo": [
+          "L'Hospital Universitario San Agustín d'Avilés va rénover son service de Santé Mentale : des portes plus larges, dix salles de bains rénovées et l'ajout de nouveaux lits. Le budget avoisine les 70 400 euros.",
+          "Les travaux sont prévus pour commencer dès ce mois de décembre."
+        ],
+        "apunte": "",
+        "enVeinte": [
+          "Le San Agustín d'Avilés consacrera environ 70 400 euros à l'amélioration de son unité d'hospitalisation en Santé Mentale.",
+          "Les travaux comprennent l'élargissement des portes, la rénovation de dix salles de bains et l'ajout de nouveaux lits.",
+          "Les travaux débutent en décembre."
+        ],
+        "cifra": {
+          "numero": "70 400",
+          "unidad": "euros",
+          "glosa": "C'est ce que l'hôpital San Agustín met sur la table pour améliorer son service de Santé Mentale. Ce montant couvre des portes plus larges, dix salles de bains rénovées et de nouveaux lits."
+        },
+        "palabra": null,
+        "porQue": "Les habitants de Cabranes ou des communes voisines qui se retrouvent hospitalisés dans l'unité de Santé Mentale du San Agustín trouveront des installations plus modernes et plus accessibles.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "San Agustín renoviert seine Psychiatrische Station für 70.400 Euro",
+        "entradilla": "Die Arbeiten beginnen im Dezember und betreffen Türen, Bäder und Betten der stationären Einheit des Krankenhauses in Avilés.",
+        "cuerpo": [
+          "Das Hospital Universitario San Agustín in Avilés wird seine psychiatrische Abteilung renovieren: breitere Türen, zehn erneuerte Bäder und neue Betten. Der Kostenvoranschlag beläuft sich auf rund 70.400 Euro.",
+          "Die Arbeiten sollen noch in diesem Dezember beginnen."
+        ],
+        "apunte": "",
+        "enVeinte": [
+          "Das San Agustín in Avilés wird rund 70.400 Euro in die Verbesserung seiner stationären Psychiatrischen Station investieren.",
+          "Die Maßnahmen umfassen die Verbreiterung der Türen, die Renovierung von zehn Bädern und die Aufstellung neuer Betten.",
+          "Die Arbeiten beginnen im Dezember."
+        ],
+        "cifra": {
+          "numero": "70.400",
+          "unidad": "Euro",
+          "glosa": "So viel legt das Krankenhaus San Agustín auf den Tisch, um seine psychiatrische Abteilung zu verbessern. Der Betrag deckt breitere Türen, zehn renovierte Bäder und neue Betten."
+        },
+        "palabra": null,
+        "porQue": "Menschen aus Cabranes oder den benachbarten Gemeinden, die in der psychiatrischen Station des San Agustín aufgenommen werden, werden modernere und zugänglichere Einrichtungen vorfinden.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "bingo-musical-artesania-y-palco-del-sporting-artiem-celebra-un-mercadi",
     "url": "/villaviciosa/bingo-musical-artesania-y-palco-del-sporting-artiem-celebra-un-mercadi/",
     "concejo": "Villaviciosa",
@@ -1865,36 +2321,36 @@
     "concejo": "Piloña",
     "concejoSlug": "pilona",
     "seccion": "deporte-y-cultura",
-    "titular": "Ribadesella enciende la Navidad con violín",
-    "entradilla": "Un cuarteto de notas de cuerda y trescientas raciones de chocolate marcaron el pistoletazo de salida de las fiestas en la villa riosellana.",
+    "titular": "Ribadesella enciende la Navidad con violín y chocolate",
+    "entradilla": "Un cuarteto de niños pulsó el interruptor en la Plaza de la Reina María Cristina ante unas trescientas raciones de chocolate repartidas entre el público.",
     "cuerpo": [
-      "La Plaza de la Reina María Cristina de Ribadesella se llenó el viernes a partir de las cinco y media de la tarde para el encendido oficial del alumbrado navideño. El Dúo Amati, con violín y violonchelo, animó la espera mientras se repartían cerca de 300 raciones de chocolate con bizcochos y unos 50 litros de vino especiado con higos.",
-      "Los niños fueron quienes pulsaron el interruptor, aunque los fuegos artificiales y el confeti tardaron un poco en sumarse al momento, lo que aguó ligeramente el efecto.",
-      "La agenda navideña arranca ya este sábado 5 de diciembre en la misma plaza, con la instalación del Árbol de los Deseos —donde los pequeños podrán colgar peticiones solidarias— y el lanzamiento de la campaña comercial «La Magia de la Navidad está en Ribadesella», respaldada por 68 negocios locales con más de 8.000 euros en premios. Durante el puente, el comercio ha montado stands en la calle hasta el martes."
+      "El viernes por la tarde Ribadesella estrenó sus luces navideñas. La Plaza de la Reina María Cristina llenó de familias, vecinos y visitantes que, antes de las cinco y media, ya esperaban el encendido.",
+      "La banda sonora la puso el Dúo Amati, Ana Fernández al violín e Ignacio Alonso al violonchelo, mientras circulaban cerca de trescientas raciones de chocolate con bizcochos y unos cincuenta litros de vino especiado con higos. Los fuegos artificiales y el confeti llegaron con un pequeño retraso sobre el momento en que se apagaron las calles.",
+      "La programación navideña sigue este sábado 5 de diciembre en la misma plaza con el Árbol de los Deseos, donde los niños podrán colgar peticiones solidarias, y arranca también la campaña comercial «La Magia de la Navidad está en Ribadesella», respaldada por 68 negocios y con más de 8.000 euros en premios. Hasta el martes, el comercio local mantiene stands en la calle frente a sus establecimientos."
     ],
     "apunte": "Los fuegos llegaron tarde, pero el chocolate llegó a tiempo.",
     "enVeinte": [
-      "Ribadesella inauguró su Navidad el viernes en la Plaza de la Reina María Cristina con música en directo, chocolate caliente y el encendido de las luces a cargo de los niños.",
-      "El Dúo Amati puso la banda sonora con violín y violonchelo, y se repartieron cerca de 300 raciones de chocolate y 50 litros de vino especiado.",
-      "El sábado 5 de diciembre arranca el Árbol de los Deseos y la campaña comercial con 68 negocios y más de 8.000 euros en premios."
+      "Ribadesella inauguró el viernes sus luces de Navidad con un concierto de violín y violonchelo y chocolate caliente para los asistentes.",
+      "Los niños fueron los encargados de pulsar el interruptor, aunque los fuegos artificiales se retrasaron ligeramente.",
+      "Este sábado continúa la agenda con el Árbol de los Deseos y el arranque de una campaña comercial con 68 negocios y más de 8.000 euros en premios."
     ],
     "cifra": {
       "numero": "8.000",
       "unidad": "euros en premios",
-      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte ese importe entre los participantes a través de 68 establecimientos locales. Es el incentivo económico que el comercio de la villa pone sobre la mesa para animar las compras durante las fiestas."
+      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte ese importe entre los participantes a través de 68 establecimientos locales. Es el incentivo económico pensado para animar las compras en el comercio de proximidad durante las fiestas."
     },
     "palabra": null,
-    "porQue": "Quien viva cerca de Ribadesella o piense acercarse estas fiestas tiene ya encendida la programación navideña: el puente arranca con mercadillo en la calle y un árbol solidario, y los 68 comercios locales sortean más de 8.000 euros.",
+    "porQue": "Si vas a Ribadesella estos días, el comercio local tiene stands en la calle hasta el martes y hay una campaña de premios en la que pueden participar 68 negocios del concejo.",
     "etiquetas": [
-      "Ribadesella",
       "Navidad",
-      "encendido de luces",
-      "comercio local"
+      "Ribadesella",
+      "comercio local",
+      "encendido de luces"
     ],
-    "fechaEvento": "2026-12-05",
+    "fechaEvento": "2024-12-05",
     "tipoEvento": "fiesta",
     "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-    "hora": "17:30",
+    "hora": "",
     "precio": "",
     "imagen": "",
     "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/NAVIDAD-RIBADESELLA-2026-encendido-2.jpg",
@@ -1907,83 +2363,79 @@
     "reescrito": true,
     "trad": {
       "en": {
-        "titular": "Ribadesella lights up Christmas with the violin",
-        "entradilla": "A string quartet and three hundred portions of hot chocolate fired the starting gun for the festive season in the riverside town.",
+        "titular": "Ribadesella lights up Christmas with violin and chocolate",
+        "entradilla": "A quartet of children flipped the switch in the Plaza de la Reina María Cristina as around three hundred portions of hot chocolate were handed out to the crowd.",
         "cuerpo": [
-          "Plaza de la Reina María Cristina in Ribadesella filled up on Friday from half past five in the afternoon for the official switching-on of the Christmas lights. Dúo Amati, performing on violin and cello, kept the crowd entertained while nearly 300 portions of chocolate with sponge fingers were handed out, along with around 50 litres of spiced wine with figs.",
-          "It was the children who flipped the switch, though the fireworks and confetti took a little while to join the moment, which slightly dampened the effect.",
-          "The Christmas programme gets under way this Saturday, 5 December, in the same square, with the installation of the Árbol de los Deseos — where children will be able to hang charity wishes — and the launch of the commercial campaign «La Magia de la Navidad está en Ribadesella», backed by 68 local businesses with more than 8,000 euros in prizes. Over the long weekend, shops have set up street stalls through to Tuesday."
+          "On Friday afternoon Ribadesella switched on its Christmas lights. The Plaza de la Reina María Cristina filled with families, locals and visitors who, before half past five, were already waiting for the moment.",
+          "The music was provided by Dúo Amati, Ana Fernández on violin and Ignacio Alonso on cello, while around three hundred portions of chocolate with sponge cakes and some fifty litres of spiced wine with figs were passed around. The fireworks and confetti arrived slightly late, after the streets had already gone dark.",
+          "The Christmas programme continues this Saturday, 5 December, in the same square with the Árbol de los Deseos, where children will be able to hang solidarity wishes, and the commercial campaign «La Magia de la Navidad está en Ribadesella» also kicks off, backed by 68 businesses and with more than 8,000 euros in prizes. Until Tuesday, local shops are keeping stands on the street outside their premises."
         ],
-        "apunte": "The fireworks arrived late, but the chocolate arrived on time.",
+        "apunte": "The fireworks were late, but the chocolate was right on time.",
         "enVeinte": [
-          "Ribadesella opened its Christmas season on Friday at Plaza de la Reina María Cristina with live music, hot chocolate and the lights switched on by the children.",
-          "Dúo Amati provided the soundtrack on violin and cello, and nearly 300 portions of chocolate and 50 litres of spiced wine were handed out.",
-          "On Saturday, 5 December, the Árbol de los Deseos and the commercial campaign launch, with 68 businesses and more than 8,000 euros in prizes."
+          "Ribadesella inaugurated its Christmas lights on Friday with a violin and cello concert and hot chocolate for those in attendance.",
+          "Children had the honour of flipping the switch, though the fireworks were slightly delayed.",
+          "This Saturday the programme continues with the Árbol de los Deseos and the launch of a commercial campaign involving 68 businesses and more than 8,000 euros in prizes."
         ],
         "cifra": {
-          "numero": "8,000",
+          "numero": "8.000",
           "unidad": "euros in prizes",
-          "glosa": "The campaign «La Magia de la Navidad está en Ribadesella» distributes that amount among participants through 68 local establishments. It is the financial incentive that the town's traders are putting on the table to encourage shopping during the festive season."
+          "glosa": "The campaign «La Magia de la Navidad está en Ribadesella» distributes that amount among participants through 68 local establishments. It is the financial incentive designed to encourage shopping at neighbourhood businesses during the festive season."
         },
         "palabra": null,
-        "porQue": "Anyone living near Ribadesella or thinking of visiting over the holidays now has the Christmas programme up and running: the long weekend kicks off with a street market and a charity tree, and 68 local shops are raffling more than 8,000 euros.",
+        "porQue": "If you are heading to Ribadesella in the coming days, local shops have stands on the street until Tuesday and there is a prize campaign in which 68 businesses in the municipality can take part.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
         "precio": ""
       },
       "fr": {
-        "titular": "Ribadesella allume Noël au son du violon",
-        "entradilla": "Un duo à cordes et trois cents portions de chocolat chaud ont donné le coup d'envoi des fêtes dans la ville au bord du río Sella.",
+        "titular": "Ribadesella allume Noël au son du violon et autour d'un chocolat",
+        "entradilla": "Un quatuor d'enfants a appuyé sur l'interrupteur sur la Plaza de la Reina María Cristina, tandis qu'environ trois cents portions de chocolat chaud étaient distribuées au public.",
         "cuerpo": [
-          "La Plaza de la Reina María Cristina de Ribadesella s'est remplie vendredi dès dix-sept heures trente pour l'allumage officiel des illuminations de Noël. Le Dúo Amati, au violon et au violoncelle, a animé l'attente pendant que l'on distribuait près de 300 portions de chocolat chaud avec des biscuits et environ 50 litres de vin épicé aux figues.",
-          "Ce sont les enfants qui ont appuyé sur l'interrupteur, mais les feux d'artifice et les confettis ont mis un peu de temps à rejoindre la fête, ce qui a légèrement atténué l'effet.",
-          "Le programme de Noël commence dès ce samedi 5 décembre sur la même place, avec l'installation de l'Árbol de los Deseos — où les enfants pourront accrocher des vœux solidaires — et le lancement de la campagne commerciale «La Magia de la Navidad está en Ribadesella», soutenue par 68 commerces locaux avec plus de 8 000 euros de lots. Pendant le pont, les commerçants ont installé des stands dans la rue jusqu'au mardi."
+          "Vendredi après-midi, Ribadesella a inauguré ses illuminations de Noël. La Plaza de la Reina María Cristina s'est remplie de familles, d'habitants et de visiteurs qui, avant dix-sept heures trente, attendaient déjà l'allumage.",
+          "La bande-son a été assurée par le Dúo Amati, Ana Fernández au violon et Ignacio Alonso au violoncelle, tandis que circulaient environ trois cents portions de chocolat avec des biscuits et une cinquantaine de litres de vin épicé aux figues. Les feux d'artifice et les confettis sont arrivés avec un léger retard, après que les rues se furent éteintes.",
+          "La programmation de Noël se poursuit ce samedi 5 décembre sur la même place avec l'Árbol de los Deseos, où les enfants pourront accrocher des vœux solidaires, et la campagne commerciale «La Magia de la Navidad está en Ribadesella» démarre également, soutenue par 68 commerces et dotée de plus de 8 000 euros de prix. Jusqu'à mardi, les commerces locaux maintiennent des stands dans la rue devant leurs établissements."
         ],
-        "apunte": "Les feux d'artifice sont arrivés en retard, mais le chocolat était à l'heure.",
+        "apunte": "Les feux d'artifice sont arrivés en retard, mais le chocolat, lui, était à l'heure.",
         "enVeinte": [
-          "Ribadesella a inauguré son Noël vendredi sur la Plaza de la Reina María Cristina avec de la musique en direct, du chocolat chaud et l'allumage des lumières confié aux enfants.",
-          "Le Dúo Amati a assuré la bande-son au violon et au violoncelle, et près de 300 portions de chocolat et 50 litres de vin épicé ont été distribués.",
-          "Le samedi 5 décembre débute l'Árbol de los Deseos et la campagne commerciale avec 68 commerces et plus de 8 000 euros de lots."
+          "Ribadesella a inauguré vendredi ses illuminations de Noël avec un concert de violon et violoncelle et du chocolat chaud pour les participants.",
+          "Des enfants ont eu l'honneur d'appuyer sur l'interrupteur, même si les feux d'artifice ont accusé un léger retard.",
+          "Ce samedi, le programme se poursuit avec l'Árbol de los Deseos et le lancement d'une campagne commerciale réunissant 68 commerces et plus de 8 000 euros de prix."
         ],
         "cifra": {
-          "numero": "8 000",
-          "unidad": "euros de lots",
-          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» distribue ce montant entre les participants via 68 établissements locaux. C'est l'incitation financière que les commerçants de la ville mettent sur la table pour encourager les achats pendant les fêtes."
+          "numero": "8.000",
+          "unidad": "euros de prix",
+          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» distribue cette somme entre les participants via 68 établissements locaux. Il s'agit de l'incitation financière pensée pour encourager les achats dans le commerce de proximité pendant les fêtes."
         },
         "palabra": null,
-        "porQue": "Ceux qui habitent près de Ribadesella ou envisagent de s'y rendre pendant les fêtes trouvent le programme de Noël déjà lancé : le pont commence avec un marché dans la rue et un arbre solidaire, et 68 commerces locaux font tirer au sort plus de 8 000 euros.",
+        "porQue": "Si vous vous rendez à Ribadesella ces prochains jours, les commerces locaux ont des stands dans la rue jusqu'à mardi et une campagne de prix permet à 68 commerces de la commune d'y participer.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
         "precio": ""
       },
       "de": {
-        "titular": "Ribadesella leuchtet zu Weihnachten mit Geigenklang",
-        "entradilla": "Ein Streicherduo und dreihundert Portionen heißer Schokolade gaben den Startschuss für die Festsaison in der Stadt am Río Sella.",
+        "titular": "Ribadesella erstrahlt in Weihnachtslichtern – mit Geige und Schokolade",
+        "entradilla": "Ein Quartett aus Kindern drückte den Schalter auf der Plaza de la Reina María Cristina, während rund dreihundert Portionen heiße Schokolade unter das Publikum verteilt wurden.",
         "cuerpo": [
-          "Die Plaza de la Reina María Cristina in Ribadesella füllte sich am Freitag ab halb sechs Uhr nachmittags zur offiziellen Einweihung der Weihnachtsbeleuchtung. Das Dúo Amati spielte auf Geige und Cello und hielt die Wartenden bei Laune, während knapp 300 Portionen Schokolade mit Biskuits und rund 50 Liter Gewürzwein mit Feigen verteilt wurden.",
-          "Die Kinder drückten den Schalter, doch Feuerwerk und Konfetti ließen etwas auf sich warten, was den Effekt leicht trübte.",
-          "Das Weihnachtsprogramm beginnt bereits an diesem Samstag, dem 5. Dezember, auf demselben Platz: mit der Aufstellung des Árbol de los Deseos — wo Kinder solidarische Wünsche aufhängen können — und dem Start der Handelskampagne «La Magia de la Navidad está en Ribadesella», die von 68 lokalen Geschäften mit mehr als 8.000 Euro an Preisen unterstützt wird. Über das lange Wochenende haben die Händler bis Dienstag Stände auf der Straße aufgebaut."
+          "Am Freitagnachmittag schaltete Ribadesella seine Weihnachtsbeleuchtung ein. Die Plaza de la Reina María Cristina füllte sich mit Familien, Anwohnern und Besuchern, die schon vor halb sechs auf das Einschalten warteten.",
+          "Die musikalische Begleitung übernahm das Dúo Amati, Ana Fernández an der Geige und Ignacio Alonso am Cello, während rund dreihundert Portionen Schokolade mit Biskuit und etwa fünfzig Liter Gewürzwein mit Feigen gereicht wurden. Das Feuerwerk und das Konfetti kamen mit leichter Verzögerung, nachdem die Straßen bereits im Dunkeln lagen.",
+          "Das Weihnachtsprogramm geht an diesem Samstag, dem 5. Dezember, auf demselben Platz weiter mit dem Árbol de los Deseos, an dem Kinder solidarische Wünsche aufhängen können. Zugleich startet die Handelskampagne «La Magia de la Navidad está en Ribadesella», die von 68 Geschäften getragen wird und mehr als 8.000 Euro an Preisen bietet. Bis Dienstag halten die lokalen Händler Stände auf der Straße vor ihren Läden."
         ],
-        "apunte": "Das Feuerwerk kam zu spät, aber die Schokolade kam pünktlich.",
+        "apunte": "Das Feuerwerk ließ auf sich warten – die Schokolade kam pünktlich.",
         "enVeinte": [
-          "Ribadesella eröffnete seine Weihnachtssaison am Freitag auf der Plaza de la Reina María Cristina mit Live-Musik, heißer Schokolade und der Beleuchtungseinweihung durch die Kinder.",
-          "Das Dúo Amati lieferte den Soundtrack auf Geige und Cello, und es wurden knapp 300 Portionen Schokolade sowie 50 Liter Gewürzwein verteilt.",
-          "Am Samstag, dem 5. Dezember, starten der Árbol de los Deseos und die Handelskampagne mit 68 Geschäften und mehr als 8.000 Euro an Preisen."
+          "Ribadesella hat am Freitag seine Weihnachtsbeleuchtung mit einem Geigen- und Cellokonzert sowie heißer Schokolade für die Anwesenden eingeweiht.",
+          "Kinder durften den Schalter umlegen, auch wenn das Feuerwerk leicht verspätet war.",
+          "Am Samstag geht das Programm mit dem Árbol de los Deseos und dem Start einer Handelskampagne mit 68 Geschäften und mehr als 8.000 Euro an Preisen weiter."
         ],
         "cifra": {
           "numero": "8.000",
           "unidad": "Euro an Preisen",
-          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt diesen Betrag über 68 lokale Geschäfte unter den Teilnehmern. Es ist der finanzielle Anreiz, den der Handel der Stadt auf den Tisch legt, um die Einkäufe während der Festtage anzukurbeln."
+          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt diesen Betrag über 68 lokale Geschäfte unter den Teilnehmern. Es ist der finanzielle Anreiz, der dazu gedacht ist, die Einkäufe im Nahhandel während der Festtage zu beleben."
         },
         "palabra": null,
-        "porQue": "Wer in der Nähe von Ribadesella wohnt oder plant, über die Feiertage herzukommen, findet das Weihnachtsprogramm bereits in vollem Gange: Das lange Wochenende startet mit einem Straßenmarkt und einem Wunschbaum für gute Zwecke, und 68 lokale Geschäfte verlosen mehr als 8.000 Euro.",
+        "porQue": "Wer in diesen Tagen nach Ribadesella kommt: Die lokalen Händler haben bis Dienstag Stände auf der Straße, und an einer Preiskampagne können 68 Betriebe der Gemeinde teilnehmen.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
         "precio": ""
       }
     },
     "revisar": [
-      "de las cinco y media de la tarde",
-      "cerca de 300 raciones de chocolate con bizcochos",
-      "de 300 raciones de chocolate con bizcochos y",
-      "con la instalacion del arbol de los deseos",
       "la campana comercial la magia de la navidad",
       "campana comercial la magia de la navidad esta",
       "comercial la magia de la navidad esta en",
