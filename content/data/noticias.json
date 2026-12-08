@@ -1,5 +1,231 @@
 [
   {
+    "id": "bingo-musical-artesania-y-palco-del-sporting-artiem-celebra-un-mercadi",
+    "url": "/villaviciosa/bingo-musical-artesania-y-palco-del-sporting-artiem-celebra-un-mercadi/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "agenda",
+    "titular": "Artiem celebra un mercadillo solidario este martes",
+    "entradilla": "La tarde mezcla artesanía, bingo musical y la posibilidad de ganar entradas VIP para el palco del Sporting.",
+    "cuerpo": [
+      "Artiem Asturias organiza este martes, de 17:00 a 20:00 horas, un mercadillo solidario en favor de Raitana. En el programa hay puestos de artesanía, bingo musical y un sorteo de entradas VIP para el palco del Real Sporting de Gijón.",
+      "El evento se celebra bajo el nombre de la causa que lo impulsa, aunque el material no detalla quién es Raitana ni el destino concreto de lo recaudado."
+    ],
+    "apunte": "Bingo, artesanía y un palco del Sporting: hay peores planes para un martes por la tarde.",
+    "enVeinte": [
+      "Artiem Asturias acoge este martes de 17:00 a 20:00 un mercadillo solidario llamado Raitana.",
+      "La tarde incluye artesanía, bingo musical y sorteo de entradas VIP para el palco del Real Sporting.",
+      "El material no especifica el precio de entrada ni más detalles sobre la causa beneficiaria."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Si vives en Villaviciosa o cerca, tienes este martes por la tarde una cita solidaria con bingo y artesanía a tiro de piedra.",
+    "etiquetas": [
+      "Villaviciosa",
+      "solidario",
+      "Artiem",
+      "Sporting"
+    ],
+    "fechaEvento": "2026-12-08",
+    "tipoEvento": "mercado",
+    "lugar": "Artiem Asturias",
+    "hora": "17:00",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2025/11/28/2025112812535455809.jpg",
+    "fecha": "2026-12-08T10:27:53.000Z",
+    "fuente": {
+      "nombre": "El Fielato",
+      "url": "https://www.elfielato.es/comarca-de-la-sidra/villaviciosa/bingo-musical-artesania-palco-sporting-villaviciosa-celebra-mercadillo-solidario-raitana/20261208112753106308.html",
+      "titularOriginal": "Bingo musical, artesanía y palco del Sporting: Artiem celebra un mercadillo solidario por Raitana"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Artiem holds a charity market this Tuesday",
+        "entradilla": "The afternoon mixes crafts, a musical bingo and the chance to win VIP tickets to the Real Sporting de Gijón box.",
+        "cuerpo": [
+          "Artiem Asturias is organising a charity market this Tuesday, from 17:00 to 20:00, in aid of Raitana. The programme includes craft stalls, a musical bingo and a prize draw for VIP tickets to the Real Sporting de Gijón box.",
+          "The event takes its name from the cause behind it, although the source material does not say who Raitana is or where the proceeds will go."
+        ],
+        "apunte": "Bingo, crafts and a Sporting box: there are worse ways to spend a Tuesday afternoon.",
+        "enVeinte": [
+          "Artiem Asturias is hosting a charity market called Raitana this Tuesday from 17:00 to 20:00.",
+          "The afternoon includes crafts, a musical bingo and a prize draw for VIP tickets to the Real Sporting box.",
+          "The source material does not specify an entry price or further details about the beneficiary cause."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "If you live in Villaviciosa or nearby, this Tuesday afternoon offers a charity outing with bingo and crafts right on your doorstep.",
+        "lugar": "Artiem Asturias",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Artiem organise un marché solidaire ce mardi",
+        "entradilla": "L'après-midi mêle artisanat, bingo musical et la possibilité de gagner des billets VIP pour la loge du Real Sporting de Gijón.",
+        "cuerpo": [
+          "Artiem Asturias organise ce mardi, de 17 h à 20 h, un marché solidaire au profit de Raitana. Au programme : stands d'artisanat, bingo musical et tirage au sort de billets VIP pour la loge du Real Sporting de Gijón.",
+          "L'événement porte le nom de la cause qui le motive, bien que le document source ne précise pas qui est Raitana ni la destination exacte des fonds récoltés."
+        ],
+        "apunte": "Bingo, artisanat et une loge du Sporting : il y a des mardis après-midi moins bien occupés.",
+        "enVeinte": [
+          "Artiem Asturias accueille ce mardi de 17 h à 20 h un marché solidaire intitulé Raitana.",
+          "L'après-midi comprend de l'artisanat, un bingo musical et un tirage au sort de billets VIP pour la loge du Real Sporting.",
+          "Le document source ne précise ni le prix d'entrée ni davantage de détails sur la cause bénéficiaire."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Si vous habitez à Villaviciosa ou aux alentours, ce mardi après-midi vous offre un rendez-vous solidaire avec bingo et artisanat à deux pas de chez vous.",
+        "lugar": "Artiem Asturias",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Artiem veranstaltet diesen Dienstag einen Solidaritätsmarkt",
+        "entradilla": "Der Nachmittag verbindet Kunsthandwerk, ein musikalisches Bingo und die Chance, VIP-Tickets für die Loge des Real Sporting de Gijón zu gewinnen.",
+        "cuerpo": [
+          "Artiem Asturias veranstaltet diesen Dienstag von 17:00 bis 20:00 Uhr einen Solidaritätsmarkt zugunsten von Raitana. Das Programm umfasst Kunsthandwerksstände, ein musikalisches Bingo und eine Verlosung von VIP-Tickets für die Loge des Real Sporting de Gijón.",
+          "Die Veranstaltung trägt den Namen der Sache, die sie antreibt, obwohl das Quellmaterial weder erläutert, wer Raitana ist, noch wohin die Einnahmen fließen."
+        ],
+        "apunte": "Bingo, Kunsthandwerk und eine Sporting-Loge: Es gibt schlechtere Pläne für einen Dienstagnachmittag.",
+        "enVeinte": [
+          "Artiem Asturias beherbergt diesen Dienstag von 17:00 bis 20:00 Uhr einen Solidaritätsmarkt namens Raitana.",
+          "Der Nachmittag beinhaltet Kunsthandwerk, ein musikalisches Bingo und eine Verlosung von VIP-Tickets für die Loge des Real Sporting.",
+          "Das Quellmaterial nennt weder einen Eintrittspreis noch weitere Einzelheiten zum begünstigten Zweck."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Wer in Villaviciosa oder in der Nähe wohnt, hat diesen Dienstagnachmittag einen solidarischen Termin mit Bingo und Kunsthandwerk direkt vor der Tür.",
+        "lugar": "Artiem Asturias",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "sorteo de entradas vip para el palco del",
+      "de entradas vip para el palco del real",
+      "entradas vip para el palco del real sporting"
+    ]
+  },
+  {
+    "id": "mas-de-veinte-dias-alli-tirado",
+    "url": "/pilona/mas-de-veinte-dias-alli-tirado/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "avisos",
+    "titular": "Vecinos alertan de un peligro en el Santuario",
+    "entradilla": "Llevan más de veinte días esperando que alguien retire un elemento peligroso a la entrada del Santuario de la Cueva, en Infiesto.",
+    "cuerpo": [
+      "Varios vecinos de Infiesto han denunciado que la entrada al Santuario de la Cueva lleva más de tres semanas con algún tipo de riesgo sin corregir.",
+      "Según los propios afectados, el problema persiste sin que se haya dado ninguna respuesta ni solución visible hasta la fecha."
+    ],
+    "apunte": "Más de veinte días es mucho tiempo para mirar para otro lado.",
+    "enVeinte": [
+      "Vecinos de Infiesto denuncian una situación de peligro a la entrada del Santuario de la Cueva.",
+      "El problema lleva más de veinte días sin resolverse.",
+      "Los afectados reclaman que alguien actúe cuanto antes."
+    ],
+    "cifra": {
+      "numero": "+20",
+      "unidad": "días",
+      "glosa": "Es el tiempo que, según los vecinos, lleva sin atenderse el peligro denunciado. Más de tres semanas de espera para un problema en un acceso público."
+    },
+    "palabra": null,
+    "porQue": "El Santuario de la Cueva es un punto de paso habitual para vecinos y visitantes de Infiesto; si hay un riesgo en la entrada, le afecta a cualquiera que se acerque.",
+    "etiquetas": [
+      "Infiesto",
+      "Santuario de la Cueva",
+      "seguridad",
+      "Piloña"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "Santuario de la Cueva, Infiesto",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/12/08/2026120808330160513.jpg",
+    "fecha": "2026-12-08T07:34:11.000Z",
+    "fuente": {
+      "nombre": "Piloña · feed propio",
+      "url": "https://www.elfielato.es/comarca-picos-europa/pilona/mas-veinte-dias-recoger/20261208083411106304.html",
+      "titularOriginal": "Mas de veinte días allí tirado"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Residents warn of a hazard at the Santuario",
+        "entradilla": "They have been waiting for more than twenty days for someone to remove a dangerous element at the entrance to the Santuario de la Cueva, in Infiesto.",
+        "cuerpo": [
+          "Several residents of Infiesto have reported that the entrance to the Santuario de la Cueva has had an uncorrected hazard for more than three weeks.",
+          "According to those affected, the problem persists with no visible response or solution to date."
+        ],
+        "apunte": "More than twenty days is a long time to look the other way.",
+        "enVeinte": [
+          "Residents of Infiesto report a dangerous situation at the entrance to the Santuario de la Cueva.",
+          "The problem has gone unresolved for more than twenty days.",
+          "Those affected are calling on someone to act as soon as possible."
+        ],
+        "cifra": {
+          "numero": "+20",
+          "unidad": "days",
+          "glosa": "That is how long residents say the reported hazard has gone unaddressed. More than three weeks of waiting over a problem at a public access point."
+        },
+        "palabra": null,
+        "porQue": "The Santuario de la Cueva is a regular thoroughfare for residents and visitors to Infiesto; if there is a risk at the entrance, it affects anyone who approaches.",
+        "lugar": "Santuario de la Cueva, Infiesto",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Des habitants signalent un danger au Santuario",
+        "entradilla": "Cela fait plus de vingt jours qu'ils attendent que quelqu'un retire un élément dangereux à l'entrée du Santuario de la Cueva, à Infiesto.",
+        "cuerpo": [
+          "Plusieurs habitants d'Infiesto ont signalé que l'entrée du Santuario de la Cueva présente un danger non corrigé depuis plus de trois semaines.",
+          "Selon les personnes concernées, le problème persiste sans qu'aucune réponse ni solution visible n'ait été apportée à ce jour."
+        ],
+        "apunte": "Plus de vingt jours, c'est long pour regarder ailleurs.",
+        "enVeinte": [
+          "Des habitants d'Infiesto dénoncent une situation dangereuse à l'entrée du Santuario de la Cueva.",
+          "Le problème n'est pas résolu depuis plus de vingt jours.",
+          "Les personnes concernées réclament que quelqu'un agisse au plus vite."
+        ],
+        "cifra": {
+          "numero": "+20",
+          "unidad": "jours",
+          "glosa": "C'est le temps pendant lequel, selon les habitants, le danger signalé n'a pas été pris en charge. Plus de trois semaines d'attente pour un problème sur un accès public."
+        },
+        "palabra": null,
+        "porQue": "Le Santuario de la Cueva est un lieu de passage habituel pour les habitants et les visiteurs d'Infiesto ; s'il y a un risque à l'entrée, toute personne qui s'en approche est concernée.",
+        "lugar": "Santuario de la Cueva, Infiesto",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Anwohner warnen vor einer Gefahr am Santuario",
+        "entradilla": "Seit mehr als zwanzig Tagen warten sie darauf, dass jemand ein gefährliches Element am Eingang des Santuario de la Cueva in Infiesto entfernt.",
+        "cuerpo": [
+          "Mehrere Anwohner von Infiesto haben gemeldet, dass der Eingang zum Santuario de la Cueva seit mehr als drei Wochen eine unbeseitigte Gefahr aufweist.",
+          "Nach Angaben der Betroffenen besteht das Problem fort, ohne dass bis heute eine sichtbare Reaktion oder Lösung erfolgt wäre."
+        ],
+        "apunte": "Mehr als zwanzig Tage ist eine lange Zeit, um wegzuschauen.",
+        "enVeinte": [
+          "Anwohner von Infiesto melden eine gefährliche Situation am Eingang des Santuario de la Cueva.",
+          "Das Problem ist seit mehr als zwanzig Tagen ungelöst.",
+          "Die Betroffenen fordern, dass so schnell wie möglich gehandelt wird."
+        ],
+        "cifra": {
+          "numero": "+20",
+          "unidad": "Tage",
+          "glosa": "So lange soll laut den Anwohnern die gemeldete Gefahr bereits unbeachtet geblieben sein. Mehr als drei Wochen Wartezeit bei einem Problem an einem öffentlichen Zugang."
+        },
+        "palabra": null,
+        "porQue": "Das Santuario de la Cueva ist ein häufig genutzter Durchgangsort für Anwohner und Besucher von Infiesto; wenn es am Eingang ein Risiko gibt, ist jeder davon betroffen, der sich nähert.",
+        "lugar": "Santuario de la Cueva, Infiesto",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "a la entrada del santuario de la cueva"
+    ]
+  },
+  {
     "id": "el-ateneo-obrero-de-villaviciosa-presenta-el-cabezu-su-nueva-publicaci",
     "url": "/villaviciosa/el-ateneo-obrero-de-villaviciosa-presenta-el-cabezu-su-nueva-publicaci/",
     "concejo": "Villaviciosa",
@@ -117,127 +343,6 @@
     }
   },
   {
-    "id": "una-de-las-tradiciones-navidenas-de-villaviciosa",
-    "url": "/villaviciosa/una-de-las-tradiciones-navidenas-de-villaviciosa/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "agenda",
-    "titular": "La ruta de belenes de Villaviciosa cumple once años",
-    "entradilla": "Este año estrena una pieza nueva, obra de Nicolás Rodríguez Martín, y sigue abierta hasta el 5 de enero.",
-    "cuerpo": [
-      "Las siete sedes de la ruta de belenes de Villaviciosa ya reciben visitantes. La iniciativa, que arrancó hace once años, se ha asentado como una de las citas navideñas fijas del concejo.",
-      "La novedad de esta edición es un belén firmado por Nicolás Rodríguez Martín, que se suma a los que ya forman el recorrido. Todo el trayecto puede hacerse a pie.",
-      "La ruta permanece abierta al público hasta el 5 de enero."
-    ],
-    "apunte": "Once años y el belén sigue siendo visita obligada en Villaviciosa.",
-    "enVeinte": [
-      "La ruta de belenes de Villaviciosa recorre siete sedes y puede hacerse a pie.",
-      "Este año se estrena un belén nuevo del autor Nicolás Rodríguez Martín.",
-      "El recorrido está abierto al público hasta el 5 de enero de 2027."
-    ],
-    "cifra": {
-      "numero": "11",
-      "unidad": "años",
-      "glosa": "La ruta lleva once ediciones consecutivas. Lo que empezó como una iniciativa local se ha convertido en una tradición navideña consolidada en Villaviciosa."
-    },
-    "palabra": null,
-    "porQue": "Si tienes pensado acercarte con la familia, tienes hasta el 5 de enero para recorrer las siete sedes a tu ritmo y de paso ver el belén nuevo.",
-    "etiquetas": [
-      "belenes",
-      "Navidad",
-      "Villaviciosa",
-      "ruta cultural"
-    ],
-    "fechaEvento": "2027-01-05",
-    "tipoEvento": "expo",
-    "lugar": "Villaviciosa",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://www.rtpa.es//26/12//20261207192114_RTPA8950869.webp",
-    "fecha": "2026-12-07T20:10:00.000Z",
-    "fuente": {
-      "nombre": "RTPA",
-      "url": "https://www.rtpa.es/noticias-sociedad/2026-12-07/Una-de-las-tradiciones-navideñas-de-Villaviciosa_111796668027.html",
-      "titularOriginal": "Una de las tradiciones navideñas de Villaviciosa"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa's nativity scene route turns eleven",
-        "entradilla": "This year it features a new piece by Nicolás Rodríguez Martín, and it stays open until 5 January.",
-        "cuerpo": [
-          "The seven venues of Villaviciosa's nativity scene route are already welcoming visitors. The initiative, which launched eleven years ago, has established itself as one of the fixed Christmas events in the municipality.",
-          "The highlight of this edition is a nativity scene signed by Nicolás Rodríguez Martín, which joins those already on the trail. The entire route can be done on foot.",
-          "The route remains open to the public until 5 January."
-        ],
-        "apunte": "Eleven years on, the nativity scene trail is still a must-see in Villaviciosa.",
-        "enVeinte": [
-          "Villaviciosa's nativity scene route takes in seven venues and can be done on foot.",
-          "This year sees a new nativity scene by Nicolás Rodríguez Martín.",
-          "The route is open to the public until 5 January 2027."
-        ],
-        "cifra": {
-          "numero": "11",
-          "unidad": "years",
-          "glosa": "The route has run for eleven consecutive editions. What began as a local initiative has become an established Christmas tradition in Villaviciosa."
-        },
-        "palabra": null,
-        "porQue": "If you are planning a family outing, you have until 5 January to explore the seven venues at your own pace and see the new nativity scene while you are at it.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "La route des crèches de Villaviciosa fête ses onze ans",
-        "entradilla": "Cette année, elle accueille une nouvelle pièce signée Nicolás Rodríguez Martín et reste ouverte jusqu'au 5 janvier.",
-        "cuerpo": [
-          "Les sept sites de la route des crèches de Villaviciosa accueillent déjà les visiteurs. L'initiative, lancée il y a onze ans, s'est imposée comme l'un des rendez-vous de Noël incontournables de la commune.",
-          "La nouveauté de cette édition est une crèche signée Nicolás Rodríguez Martín, qui vient s'ajouter à celles qui composent déjà le parcours. L'ensemble du trajet peut se faire à pied.",
-          "La route reste ouverte au public jusqu'au 5 janvier."
-        ],
-        "apunte": "Onze ans et la route des crèches reste un passage obligé à Villaviciosa.",
-        "enVeinte": [
-          "La route des crèches de Villaviciosa traverse sept sites et peut se parcourir à pied.",
-          "Cette année, une nouvelle crèche de Nicolás Rodríguez Martín fait son apparition.",
-          "Le parcours est ouvert au public jusqu'au 5 janvier 2027."
-        ],
-        "cifra": {
-          "numero": "11",
-          "unidad": "ans",
-          "glosa": "La route en est à onze éditions consécutives. Ce qui a commencé comme une initiative locale est devenu une tradition de Noël bien ancrée à Villaviciosa."
-        },
-        "palabra": null,
-        "porQue": "Si vous envisagez une sortie en famille, vous avez jusqu'au 5 janvier pour parcourir les sept sites à votre rythme et découvrir la nouvelle crèche au passage.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Die Krippenroute von Villaviciosa feiert ihr elftes Jahr",
-        "entradilla": "In diesem Jahr kommt ein neues Werk von Nicolás Rodríguez Martín hinzu, und die Route ist bis zum 5. Januar geöffnet.",
-        "cuerpo": [
-          "Die sieben Stationen der Krippenroute von Villaviciosa empfangen bereits Besucher. Die Initiative, die vor elf Jahren ins Leben gerufen wurde, hat sich als eines der festen Weihnachtsereignisse der Gemeinde etabliert.",
-          "Die Neuheit dieser Ausgabe ist eine Krippe von Nicolás Rodríguez Martín, die zu den bereits bestehenden Stationen des Rundwegs hinzukommt. Die gesamte Strecke kann zu Fuß zurückgelegt werden.",
-          "Die Route ist bis zum 5. Januar für die Öffentlichkeit zugänglich."
-        ],
-        "apunte": "Elf Jahre und die Krippenroute bleibt ein Muss in Villaviciosa.",
-        "enVeinte": [
-          "Die Krippenroute von Villaviciosa umfasst sieben Stationen und kann zu Fuß begangen werden.",
-          "In diesem Jahr wird eine neue Krippe von Nicolás Rodríguez Martín vorgestellt.",
-          "Der Rundweg ist bis zum 5. Januar 2027 für die Öffentlichkeit geöffnet."
-        ],
-        "cifra": {
-          "numero": "11",
-          "unidad": "Jahre",
-          "glosa": "Die Route wird zum elften Mal in Folge veranstaltet. Was als lokale Initiative begann, hat sich zu einer fest verankerten Weihnachtstradition in Villaviciosa entwickelt."
-        },
-        "palabra": null,
-        "porQue": "Wer einen Familienausflug plant, hat bis zum 5. Januar Zeit, die sieben Stationen in eigenem Tempo zu erkunden und dabei die neue Krippe zu besichtigen.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      }
-    }
-  },
-  {
     "id": "doble-mision-del-mercadillo-de-raitana-en-villaviciosa-dar-visibilidad",
     "url": "/villaviciosa/doble-mision-del-mercadillo-de-raitana-en-villaviciosa-dar-visibilidad/",
     "concejo": "Villaviciosa",
@@ -337,6 +442,149 @@
         "precio": ""
       }
     }
+  },
+  {
+    "id": "el-comienzo-reune-siete-sidras-de-hielo-del-sisga-en-una-cata-con-ques",
+    "url": "/villaviciosa/el-comienzo-reune-siete-sidras-de-hielo-del-sisga-en-una-cata-con-ques/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "agenda",
+    "titular": "Siete sidras de hielo, una cata en Xixón",
+    "entradilla": "El llagar de Amandi que ganó el SISGA'26 comparte mesa con sidras de Chequia, Suecia, Estonia, Italia, Canadá y Alemania.",
+    "cuerpo": [
+      "La sidrería El Comienzo acoge el lunes 14 de diciembre, a las 19:00, una cata de sidras de hielo con maridaje de quesos. Siete elaboradores de distintos países y ediciones del Salón Internacional de las Sidras de Gala llevan sus botellas a Xixón para que el público pueda compararlas en directo.",
+      "La selección va de Amandi a Nueva Escocia. Isabel Cortina, del llagar de Amandi y Premio Premium del SISGA'26 en la categoría de sidra de hielo, presentará en persona su botella. El resto del recorrido pasa por Chequia, Estonia, Suecia, el Piamonte italiano y Alemania: orígenes distintos, pero todos con la misma obsesión por concentrar el mosto con frío para equilibrar dulzor y acidez.",
+      "La entrada cuesta 15 euros. Las inscripciones se gestionan a través de la Fundación Asturies XXI. Para información o reserva, el contacto es el 652 594 983, por teléfono o WhatsApp. El local está en la avenida de la Costa, 97, Xixón."
+    ],
+    "apunte": "Del llagar de Amandi al Báltico, todo en una mesa y con queso.",
+    "enVeinte": [
+      "El lunes 14 de diciembre, la sidrería El Comienzo de Xixón reúne siete sidras de hielo de distintos países en una cata con maridaje de quesos.",
+      "Isabel Cortina, del llagar de Amandi y ganadora del Premio Premium del SISGA'26, estará presente para presentar su botella.",
+      "La entrada cuesta 15 euros y las inscripciones se hacen a través de la Fundación Asturies XXI; información en el 652 594 983."
+    ],
+    "cifra": {
+      "numero": "7",
+      "unidad": "sidras de hielo",
+      "glosa": "Las siete botellas de la cata proceden de cinco países distintos y varias ediciones del SISGA. Ninguna se elabora igual: unas congelan el mosto antes de fermentar, otras pasan por barrica, y la materia prima va de la manzana asturiana a variedades centroeuropeas de marcada acidez."
+    },
+    "palabra": {
+      "termino": "llagar",
+      "como": "llagar (la elle suena como en castellano; en asturiano también se dice con elle)",
+      "definicion": "El llagar es el lugar donde se elabora la sidra: allí se pisa o prensa la manzana, fermenta el mosto y se guarda en toneles. En Asturias, el término nombra tanto el espacio como la propia empresa sidrera."
+    },
+    "porQue": "Para quien vive en los concejos sideros del oriente asturiano, ver al llagar de Amandi —Premio Premium del SISGA'26— presentar su sidra de hielo junto a elaboradores de medio mundo es un buen motivo para acercarse a Xixón un lunes de diciembre.",
+    "etiquetas": [
+      "sidra de hielo",
+      "SISGA",
+      "Villaviciosa",
+      "cata"
+    ],
+    "fechaEvento": "2026-12-14",
+    "tipoEvento": "gastro",
+    "lugar": "Sidrería El Comienzo, avenida de la Costa, 97, Xixón",
+    "hora": "19:00",
+    "precio": "15 €",
+    "imagen": "",
+    "imagenFuente": "https://www.lasidra.net/wp-content/uploads/2026/12/cartelu-tastia-sidre-xelu-el-comienzo.png",
+    "fecha": "2026-12-07T17:46:39.000Z",
+    "fuente": {
+      "nombre": "La Sidra",
+      "url": "https://www.lasidra.net/es/cata-de-sidra-de-hielo-en-el-comienzo/",
+      "titularOriginal": "El Comienzo reúne siete sidras de hielo del SISGA en una cata con quesos"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Seven ice ciders, one tasting in Xixón",
+        "entradilla": "The llagar (cider mill) from Amandi that won the SISGA'26 shares the table with ciders from the Czech Republic, Sweden, Estonia, Italy, Canada and Germany.",
+        "cuerpo": [
+          "La sidrería El Comienzo hosts a tasting of ice ciders with cheese pairings on Monday 14 December at 19:00. Seven producers from different countries and editions of the Salón Internacional de las Sidras de Gala are bringing their bottles to Xixón so that the public can compare them in person.",
+          "The selection runs from Amandi to Nova Scotia. Isabel Cortina, from the llagar de Amandi and Premium Prize winner at SISGA'26 in the ice cider category, will present her bottle in person. The rest of the journey passes through the Czech Republic, Estonia, Sweden, the Italian Piedmont and Germany: different origins, but all sharing the same obsession with concentrating the must through cold to balance sweetness and acidity.",
+          "Admission costs 15 euros. Bookings are handled through the Fundación Asturies XXI. For information or reservations, the contact is 652 594 983, by phone or WhatsApp. The venue is at Avenida de la Costa, 97, Xixón."
+        ],
+        "apunte": "From the llagar de Amandi to the Baltic, all on one table and with cheese.",
+        "enVeinte": [
+          "On Monday 14 December, la sidrería El Comienzo in Xixón brings together seven ice ciders from different countries for a tasting with cheese pairings.",
+          "Isabel Cortina, from the llagar de Amandi and winner of the Premium Prize at SISGA'26, will be there in person to present her bottle.",
+          "Admission costs 15 euros and bookings are made through the Fundación Asturies XXI; information at 652 594 983."
+        ],
+        "cifra": {
+          "numero": "7",
+          "unidad": "ice ciders",
+          "glosa": "The seven bottles at the tasting come from five different countries and several editions of the SISGA. No two are made the same way: some freeze the must before fermentation, others pass through barrel, and the raw material ranges from Asturian apples to Central European varieties with marked acidity."
+        },
+        "palabra": {
+          "termino": "llagar",
+          "como": "llagar (the ll is pronounced as in Spanish; in Asturian it is also written with ll)",
+          "definicion": "A llagar is the place where cider is made: this is where the apples are pressed, the must ferments and the cider is kept in barrels. In Asturias, the word refers both to the physical space and to the cider-making business itself."
+        },
+        "porQue": "For those living in the cider-making municipalities of eastern Asturias, seeing the llagar de Amandi — Premium Prize winner at SISGA'26 — present its ice cider alongside producers from around the world is a good reason to make the trip to Xixón on a Monday in December.",
+        "lugar": "Sidrería El Comienzo, Avenida de la Costa, 97, Xixón",
+        "precio": "15 €"
+      },
+      "fr": {
+        "titular": "Sept cidres de glace, une dégustation à Xixón",
+        "entradilla": "Le llagar (cidrerie) d'Amandi qui a remporté le SISGA'26 partage la table avec des cidres de Tchéquie, de Suède, d'Estonie, d'Italie, du Canada et d'Allemagne.",
+        "cuerpo": [
+          "La sidrería El Comienzo accueille le lundi 14 décembre, à 19 h 00, une dégustation de cidres de glace avec accord fromages. Sept producteurs de différents pays et éditions du Salón Internacional de las Sidras de Gala apportent leurs bouteilles à Xixón pour que le public puisse les comparer en direct.",
+          "La sélection va d'Amandi à la Nouvelle-Écosse. Isabel Cortina, du llagar d'Amandi et lauréate du Prix Premium du SISGA'26 dans la catégorie cidre de glace, présentera sa bouteille en personne. Le reste du parcours passe par la Tchéquie, l'Estonie, la Suède, le Piémont italien et l'Allemagne : des origines différentes, mais tous animés par la même obsession de concentrer le moût par le froid pour équilibrer douceur et acidité.",
+          "L'entrée coûte 15 euros. Les inscriptions sont gérées par la Fundación Asturies XXI. Pour toute information ou réservation, le contact est le 652 594 983, par téléphone ou WhatsApp. L'établissement se trouve avenida de la Costa, 97, Xixón."
+        ],
+        "apunte": "Du llagar d'Amandi à la Baltique, tout sur une même table et avec du fromage.",
+        "enVeinte": [
+          "Le lundi 14 décembre, la sidrería El Comienzo à Xixón réunit sept cidres de glace de différents pays pour une dégustation avec accord fromages.",
+          "Isabel Cortina, du llagar d'Amandi et lauréate du Prix Premium du SISGA'26, sera présente pour présenter sa bouteille.",
+          "L'entrée coûte 15 euros et les inscriptions se font via la Fundación Asturies XXI ; informations au 652 594 983."
+        ],
+        "cifra": {
+          "numero": "7",
+          "unidad": "cidres de glace",
+          "glosa": "Les sept bouteilles de la dégustation proviennent de cinq pays différents et de plusieurs éditions du SISGA. Aucune n'est élaborée de la même façon : certaines congèlent le moût avant la fermentation, d'autres passent par le fût, et la matière première va de la pomme asturienne à des variétés d'Europe centrale à l'acidité marquée."
+        },
+        "palabra": {
+          "termino": "llagar",
+          "como": "llagar (le ll se prononce comme en espagnol ; en asturien, il s'écrit également avec ll)",
+          "definicion": "Le llagar est l'endroit où le cidre est fabriqué : c'est là que les pommes sont pressées, que le moût fermente et que le cidre est conservé dans des tonneaux. En Asturies, le terme désigne à la fois le lieu physique et la cidrerie en tant qu'entreprise."
+        },
+        "porQue": "Pour ceux qui vivent dans les communes cidricoles de l'est des Asturies, voir le llagar d'Amandi — lauréat du Prix Premium du SISGA'26 — présenter son cidre de glace aux côtés de producteurs du monde entier est une bonne raison de se rendre à Xixón un lundi de décembre.",
+        "lugar": "Sidrería El Comienzo, avenida de la Costa, 97, Xixón",
+        "precio": "15 €"
+      },
+      "de": {
+        "titular": "Sieben Eisapfelweine, eine Verkostung in Xixón",
+        "entradilla": "Das llagar (Apfelweinkelterei) aus Amandi, das den SISGA'26 gewonnen hat, teilt den Tisch mit Apfelweinen aus Tschechien, Schweden, Estland, Italien, Kanada und Deutschland.",
+        "cuerpo": [
+          "Die Sidrería El Comienzo veranstaltet am Montag, dem 14. Dezember, um 19:00 Uhr eine Eisapfelwein-Verkostung mit Käsebegleitung. Sieben Produzenten aus verschiedenen Ländern und Ausgaben des Salón Internacional de las Sidras de Gala bringen ihre Flaschen nach Xixón, damit das Publikum sie direkt vergleichen kann.",
+          "Die Auswahl reicht von Amandi bis Nova Scotia. Isabel Cortina vom llagar de Amandi, Trägerin des Premio Premium des SISGA'26 in der Kategorie Eisapfelwein, wird ihre Flasche persönlich vorstellen. Der Rest des Weges führt durch Tschechien, Estland, Schweden, das italienische Piemont und Deutschland: unterschiedliche Herkunft, aber alle mit der gleichen Besessenheit, den Most durch Kälte zu konzentrieren, um Süße und Säure ins Gleichgewicht zu bringen.",
+          "Der Eintritt kostet 15 Euro. Anmeldungen werden über die Fundación Asturies XXI abgewickelt. Für Informationen oder Reservierungen ist der Kontakt 652 594 983, per Telefon oder WhatsApp. Das Lokal befindet sich in der Avenida de la Costa, 97, Xixón."
+        ],
+        "apunte": "Vom llagar de Amandi bis zur Ostsee, alles an einem Tisch und mit Käse.",
+        "enVeinte": [
+          "Am Montag, dem 14. Dezember, bringt die Sidrería El Comienzo in Xixón sieben Eisapfelweine aus verschiedenen Ländern zu einer Verkostung mit Käsebegleitung zusammen.",
+          "Isabel Cortina vom llagar de Amandi, Gewinnerin des Premio Premium des SISGA'26, wird persönlich anwesend sein, um ihre Flasche vorzustellen.",
+          "Der Eintritt kostet 15 Euro, und die Anmeldungen erfolgen über die Fundación Asturies XXI; Informationen unter 652 594 983."
+        ],
+        "cifra": {
+          "numero": "7",
+          "unidad": "Eisapfelweine",
+          "glosa": "Die sieben Flaschen der Verkostung stammen aus fünf verschiedenen Ländern und mehreren Ausgaben des SISGA. Keine wird auf die gleiche Weise hergestellt: Manche frieren den Most vor der Gärung ein, andere reifen im Fass, und das Ausgangsmaterial reicht vom asturischen Apfel bis zu mitteleuropäischen Sorten mit ausgeprägter Säure."
+        },
+        "palabra": {
+          "termino": "llagar",
+          "como": "llagar (das ll wird wie im Spanischen ausgesprochen; im Asturischen wird es ebenfalls mit ll geschrieben)",
+          "definicion": "Das llagar ist der Ort, an dem Apfelwein hergestellt wird: Hier werden die Äpfel gepresst, der Most vergärt und der Apfelwein in Fässern gelagert. In Asturien bezeichnet der Begriff sowohl den physischen Raum als auch den Apfelweinbetrieb als Unternehmen."
+        },
+        "porQue": "Für alle, die in den Apfelwein-Gemeinden Ostasturiens leben, ist es ein guter Grund, an einem Montag im Dezember nach Xixón zu kommen: Das llagar de Amandi — Träger des Premio Premium des SISGA'26 — stellt seinen Eisapfelwein gemeinsam mit Produzenten aus aller Welt vor.",
+        "lugar": "Sidrería El Comienzo, Avenida de la Costa, 97, Xixón",
+        "precio": "15 €"
+      }
+    },
+    "revisar": [
+      "el lunes 14 de diciembre a las 19",
+      "lunes 14 de diciembre a las 19 00",
+      "ediciones del salon internacional de las sidras de",
+      "del salon internacional de las sidras de gala"
+    ]
   },
   {
     "id": "objetos-de-coleccionismo-para-todos-los-gustos-en-villaviciosa-de-vini",
@@ -1617,36 +1865,36 @@
     "concejo": "Piloña",
     "concejoSlug": "pilona",
     "seccion": "deporte-y-cultura",
-    "titular": "Ribadesella enciende la Navidad con violín y chocolate",
-    "entradilla": "Un dúo de cuerda y unas 300 raciones de chocolate caliente abrieron el viernes la temporada navideña en la Plaza de la Reina María Cristina.",
+    "titular": "Ribadesella enciende la Navidad con violín",
+    "entradilla": "Un cuarteto de notas de cuerda y trescientas raciones de chocolate marcaron el pistoletazo de salida de las fiestas en la villa riosellana.",
     "cuerpo": [
-      "El viernes a las cinco y media de la tarde, vecinos, familias y visitantes se reunieron en la plaza riosellana para el encendido oficial de las luces de Navidad. Los niños fueron los que apretaron el interruptor, aunque los fuegos artificiales y el confeti llegaron con un pequeño retraso que deslució el momento.",
-      "Antes del encendido, el Dúo Amati —Ana Fernández al violín e Ignacio Alonso al violonchelo— puso música al ambiente. Entre el público circularon cerca de 300 raciones de chocolate con bizcochos y unos 50 litros de vino con higos y dulces navideños.",
-      "La programación sigue este sábado 5 de diciembre en el mismo escenario con el Árbol de los Deseos, una iniciativa en la que los niños cuelgan peticiones para ayudar a otros. Arranca también la campaña «La Magia de la Navidad está en Ribadesella», respaldada por 68 comercios locales y con más de 8.000 euros en premios. Durante el puente, los establecimientos han instalado stands en la calle hasta el martes."
+      "La Plaza de la Reina María Cristina de Ribadesella se llenó el viernes a partir de las cinco y media de la tarde para el encendido oficial del alumbrado navideño. El Dúo Amati, con violín y violonchelo, animó la espera mientras se repartían cerca de 300 raciones de chocolate con bizcochos y unos 50 litros de vino especiado con higos.",
+      "Los niños fueron quienes pulsaron el interruptor, aunque los fuegos artificiales y el confeti tardaron un poco en sumarse al momento, lo que aguó ligeramente el efecto.",
+      "La agenda navideña arranca ya este sábado 5 de diciembre en la misma plaza, con la instalación del Árbol de los Deseos —donde los pequeños podrán colgar peticiones solidarias— y el lanzamiento de la campaña comercial «La Magia de la Navidad está en Ribadesella», respaldada por 68 negocios locales con más de 8.000 euros en premios. Durante el puente, el comercio ha montado stands en la calle hasta el martes."
     ],
-    "apunte": "Los niños mandaron, el confeti llegó tarde y el chocolate no esperó a nadie.",
+    "apunte": "Los fuegos llegaron tarde, pero el chocolate llegó a tiempo.",
     "enVeinte": [
-      "Ribadesella inauguró el viernes su Navidad con un concierto de violín y violonchelo, chocolate caliente y el encendido de luces a cargo de los más pequeños.",
-      "Este sábado llega el Árbol de los Deseos y arranca una campaña comercial con 68 establecimientos y más de 8.000 euros en premios.",
-      "Los comercios han salido a la calle con stands desde el viernes hasta el martes durante el puente festivo."
+      "Ribadesella inauguró su Navidad el viernes en la Plaza de la Reina María Cristina con música en directo, chocolate caliente y el encendido de las luces a cargo de los niños.",
+      "El Dúo Amati puso la banda sonora con violín y violonchelo, y se repartieron cerca de 300 raciones de chocolate y 50 litros de vino especiado.",
+      "El sábado 5 de diciembre arranca el Árbol de los Deseos y la campaña comercial con 68 negocios y más de 8.000 euros en premios."
     ],
     "cifra": {
       "numero": "8.000",
       "unidad": "euros en premios",
-      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte ese importe entre los participantes a través de 68 establecimientos locales. Es el incentivo que el comercio del concejo pone encima de la mesa para animar las compras navideñas."
+      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte ese importe entre los participantes a través de 68 establecimientos locales. Es el incentivo económico que el comercio de la villa pone sobre la mesa para animar las compras durante las fiestas."
     },
     "palabra": null,
-    "porQue": "Aunque la noticia es de Ribadesella, la programación navideña y los stands comerciales del puente son un plan de escapada cercano para cualquier vecino de la comarca que quiera estirar las piernas estos días.",
+    "porQue": "Quien viva cerca de Ribadesella o piense acercarse estas fiestas tiene ya encendida la programación navideña: el puente arranca con mercadillo en la calle y un árbol solidario, y los 68 comercios locales sortean más de 8.000 euros.",
     "etiquetas": [
       "Ribadesella",
       "Navidad",
-      "comercio local",
-      "encendido de luces"
+      "encendido de luces",
+      "comercio local"
     ],
     "fechaEvento": "2026-12-05",
     "tipoEvento": "fiesta",
     "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-    "hora": "",
+    "hora": "17:30",
     "precio": "",
     "imagen": "",
     "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/NAVIDAD-RIBADESELLA-2026-encendido-2.jpg",
@@ -1659,85 +1907,86 @@
     "reescrito": true,
     "trad": {
       "en": {
-        "titular": "Ribadesella lights up Christmas with violin and chocolate",
-        "entradilla": "A string duo and around 300 cups of hot chocolate opened the Christmas season on Friday at Plaza de la Reina María Cristina.",
+        "titular": "Ribadesella lights up Christmas with the violin",
+        "entradilla": "A string quartet and three hundred portions of hot chocolate fired the starting gun for the festive season in the riverside town.",
         "cuerpo": [
-          "On Friday at half past five in the afternoon, residents, families and visitors gathered in the square in Ribadesella for the official switching-on of the Christmas lights. Children were the ones who flipped the switch, though the fireworks and confetti arrived with a small delay that took the edge off the moment.",
-          "Before the switch-on, Dúo Amati — Ana Fernández on violin and Ignacio Alonso on cello — provided the musical backdrop. Around 300 servings of hot chocolate with sponge fingers were handed out among the crowd, along with some 50 litres of wine with figs and Christmas sweets.",
-          "The programme continues this Saturday, 5 December, at the same venue with the Árbol de los Deseos, an initiative in which children hang wishes to help others. The campaign «La Magia de la Navidad está en Ribadesella» also kicks off, backed by 68 local shops and with more than 8,000 euros in prizes. During the long weekend, businesses have set up street stands until Tuesday."
+          "Plaza de la Reina María Cristina in Ribadesella filled up on Friday from half past five in the afternoon for the official switching-on of the Christmas lights. Dúo Amati, performing on violin and cello, kept the crowd entertained while nearly 300 portions of chocolate with sponge fingers were handed out, along with around 50 litres of spiced wine with figs.",
+          "It was the children who flipped the switch, though the fireworks and confetti took a little while to join the moment, which slightly dampened the effect.",
+          "The Christmas programme gets under way this Saturday, 5 December, in the same square, with the installation of the Árbol de los Deseos — where children will be able to hang charity wishes — and the launch of the commercial campaign «La Magia de la Navidad está en Ribadesella», backed by 68 local businesses with more than 8,000 euros in prizes. Over the long weekend, shops have set up street stalls through to Tuesday."
         ],
-        "apunte": "The children were in charge, the confetti was late, and the chocolate waited for no one.",
+        "apunte": "The fireworks arrived late, but the chocolate arrived on time.",
         "enVeinte": [
-          "Ribadesella launched its Christmas on Friday with a violin and cello concert, hot chocolate, and a lights switch-on led by the youngest.",
-          "This Saturday brings the Árbol de los Deseos and the start of a commercial campaign involving 68 businesses and more than 8,000 euros in prizes.",
-          "Shops have taken to the street with stands from Friday through Tuesday over the long weekend."
+          "Ribadesella opened its Christmas season on Friday at Plaza de la Reina María Cristina with live music, hot chocolate and the lights switched on by the children.",
+          "Dúo Amati provided the soundtrack on violin and cello, and nearly 300 portions of chocolate and 50 litres of spiced wine were handed out.",
+          "On Saturday, 5 December, the Árbol de los Deseos and the commercial campaign launch, with 68 businesses and more than 8,000 euros in prizes."
         ],
         "cifra": {
-          "numero": "8.000",
+          "numero": "8,000",
           "unidad": "euros in prizes",
-          "glosa": "The «La Magia de la Navidad está en Ribadesella» campaign distributes that amount among participants through 68 local businesses. It is the incentive that the municipality's traders are putting on the table to encourage Christmas shopping."
+          "glosa": "The campaign «La Magia de la Navidad está en Ribadesella» distributes that amount among participants through 68 local establishments. It is the financial incentive that the town's traders are putting on the table to encourage shopping during the festive season."
         },
         "palabra": null,
-        "porQue": "Although the news comes from Ribadesella, the Christmas programme and the long-weekend street stands make a great nearby outing for anyone in the county looking to stretch their legs over the coming days.",
+        "porQue": "Anyone living near Ribadesella or thinking of visiting over the holidays now has the Christmas programme up and running: the long weekend kicks off with a street market and a charity tree, and 68 local shops are raffling more than 8,000 euros.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
         "precio": ""
       },
       "fr": {
-        "titular": "Ribadesella illumine Noël au son du violon et autour d'un chocolat chaud",
-        "entradilla": "Un duo à cordes et quelque 300 portions de chocolat chaud ont ouvert vendredi la saison de Noël sur la Plaza de la Reina María Cristina.",
+        "titular": "Ribadesella allume Noël au son du violon",
+        "entradilla": "Un duo à cordes et trois cents portions de chocolat chaud ont donné le coup d'envoi des fêtes dans la ville au bord du río Sella.",
         "cuerpo": [
-          "Vendredi à dix-sept heures trente, habitants, familles et visiteurs se sont rassemblés sur la place de Ribadesella pour l'allumage officiel des illuminations de Noël. Ce sont les enfants qui ont appuyé sur l'interrupteur, bien que les feux d'artifice et les confettis soient arrivés avec un léger retard qui a quelque peu gâché l'instant.",
-          "Avant l'allumage, le Dúo Amati — Ana Fernández au violon et Ignacio Alonso au violoncelle — a animé l'atmosphère musicalement. Près de 300 portions de chocolat chaud avec des biscuits ont circulé dans le public, ainsi qu'une cinquantaine de litres de vin aux figues et aux douceurs de Noël.",
-          "La programmation se poursuit ce samedi 5 décembre au même endroit avec l'Árbol de los Deseos, une initiative où les enfants accrochent des vœux pour aider les autres. La campagne «La Magia de la Navidad está en Ribadesella» démarre également, soutenue par 68 commerces locaux et dotée de plus de 8 000 euros de prix. Pendant le pont, les établissements ont installé des stands dans la rue jusqu'à mardi."
+          "La Plaza de la Reina María Cristina de Ribadesella s'est remplie vendredi dès dix-sept heures trente pour l'allumage officiel des illuminations de Noël. Le Dúo Amati, au violon et au violoncelle, a animé l'attente pendant que l'on distribuait près de 300 portions de chocolat chaud avec des biscuits et environ 50 litres de vin épicé aux figues.",
+          "Ce sont les enfants qui ont appuyé sur l'interrupteur, mais les feux d'artifice et les confettis ont mis un peu de temps à rejoindre la fête, ce qui a légèrement atténué l'effet.",
+          "Le programme de Noël commence dès ce samedi 5 décembre sur la même place, avec l'installation de l'Árbol de los Deseos — où les enfants pourront accrocher des vœux solidaires — et le lancement de la campagne commerciale «La Magia de la Navidad está en Ribadesella», soutenue par 68 commerces locaux avec plus de 8 000 euros de lots. Pendant le pont, les commerçants ont installé des stands dans la rue jusqu'au mardi."
         ],
-        "apunte": "Les enfants ont commandé, les confettis sont arrivés en retard et le chocolat n'a attendu personne.",
+        "apunte": "Les feux d'artifice sont arrivés en retard, mais le chocolat était à l'heure.",
         "enVeinte": [
-          "Ribadesella a inauguré vendredi sa saison de Noël avec un concert de violon et violoncelle, du chocolat chaud et un allumage des illuminations confié aux plus petits.",
-          "Ce samedi arrive l'Árbol de los Deseos et débute une campagne commerciale réunissant 68 établissements et plus de 8 000 euros de prix.",
-          "Les commerces ont investi la rue avec des stands du vendredi au mardi pendant le pont festif."
+          "Ribadesella a inauguré son Noël vendredi sur la Plaza de la Reina María Cristina avec de la musique en direct, du chocolat chaud et l'allumage des lumières confié aux enfants.",
+          "Le Dúo Amati a assuré la bande-son au violon et au violoncelle, et près de 300 portions de chocolat et 50 litres de vin épicé ont été distribués.",
+          "Le samedi 5 décembre débute l'Árbol de los Deseos et la campagne commerciale avec 68 commerces et plus de 8 000 euros de lots."
         ],
         "cifra": {
-          "numero": "8.000",
-          "unidad": "euros de prix",
-          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» distribue cette somme entre les participants via 68 établissements locaux. C'est l'argument que les commerçants de la commune mettent sur la table pour stimuler les achats de Noël."
+          "numero": "8 000",
+          "unidad": "euros de lots",
+          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» distribue ce montant entre les participants via 68 établissements locaux. C'est l'incitation financière que les commerçants de la ville mettent sur la table pour encourager les achats pendant les fêtes."
         },
         "palabra": null,
-        "porQue": "Bien que l'information vienne de Ribadesella, la programmation de Noël et les stands commerciaux du pont constituent une escapade de proximité idéale pour tout habitant de la zone qui souhaite se dégourdir les jambes ces jours-ci.",
+        "porQue": "Ceux qui habitent près de Ribadesella ou envisagent de s'y rendre pendant les fêtes trouvent le programme de Noël déjà lancé : le pont commence avec un marché dans la rue et un arbre solidaire, et 68 commerces locaux font tirer au sort plus de 8 000 euros.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
         "precio": ""
       },
       "de": {
-        "titular": "Ribadesella eröffnet Weihnachten mit Geige und Schokolade",
-        "entradilla": "Ein Streicherduo und rund 300 Portionen heißer Schokolade eröffneten am Freitag die Weihnachtssaison auf der Plaza de la Reina María Cristina.",
+        "titular": "Ribadesella leuchtet zu Weihnachten mit Geigenklang",
+        "entradilla": "Ein Streicherduo und dreihundert Portionen heißer Schokolade gaben den Startschuss für die Festsaison in der Stadt am Río Sella.",
         "cuerpo": [
-          "Am Freitag um halb sechs Uhr abends versammelten sich Anwohner, Familien und Besucher auf dem Platz in Ribadesella zur offiziellen Einschaltung der Weihnachtsbeleuchtung. Die Kinder drückten auf den Schalter, doch das Feuerwerk und das Konfetti kamen mit einer kleinen Verspätung, die den Moment etwas trübte.",
-          "Vor der Einschaltung sorgte das Dúo Amati — Ana Fernández an der Geige und Ignacio Alonso am Cello — für die musikalische Stimmung. Im Publikum wurden rund 300 Portionen heiße Schokolade mit Biskuits verteilt sowie etwa 50 Liter Wein mit Feigen und weihnachtlichem Gebäck.",
-          "Das Programm geht diesen Samstag, den 5. Dezember, am selben Ort weiter mit dem Árbol de los Deseos, einer Initiative, bei der Kinder Wünsche aufhängen, um anderen zu helfen. Außerdem startet die Kampagne «La Magia de la Navidad está en Ribadesella», die von 68 Geschäften vor Ort unterstützt wird und mehr als 8.000 Euro an Preisen bietet. Über die Brückentage haben Betriebe bis Dienstag Stände auf der Straße aufgestellt."
+          "Die Plaza de la Reina María Cristina in Ribadesella füllte sich am Freitag ab halb sechs Uhr nachmittags zur offiziellen Einweihung der Weihnachtsbeleuchtung. Das Dúo Amati spielte auf Geige und Cello und hielt die Wartenden bei Laune, während knapp 300 Portionen Schokolade mit Biskuits und rund 50 Liter Gewürzwein mit Feigen verteilt wurden.",
+          "Die Kinder drückten den Schalter, doch Feuerwerk und Konfetti ließen etwas auf sich warten, was den Effekt leicht trübte.",
+          "Das Weihnachtsprogramm beginnt bereits an diesem Samstag, dem 5. Dezember, auf demselben Platz: mit der Aufstellung des Árbol de los Deseos — wo Kinder solidarische Wünsche aufhängen können — und dem Start der Handelskampagne «La Magia de la Navidad está en Ribadesella», die von 68 lokalen Geschäften mit mehr als 8.000 Euro an Preisen unterstützt wird. Über das lange Wochenende haben die Händler bis Dienstag Stände auf der Straße aufgebaut."
         ],
-        "apunte": "Die Kinder hatten das Sagen, das Konfetti kam zu spät und die Schokolade wartete auf niemanden.",
+        "apunte": "Das Feuerwerk kam zu spät, aber die Schokolade kam pünktlich.",
         "enVeinte": [
-          "Ribadesella hat am Freitag seine Weihnachtssaison mit einem Geigen- und Cellokonzert, heißer Schokolade und einer Lichteinschaltung durch die Jüngsten eröffnet.",
-          "Diesen Samstag folgt der Árbol de los Deseos, und eine Handelskampagne mit 68 Geschäften und mehr als 8.000 Euro an Preisen nimmt ihren Anfang.",
-          "Die Geschäfte sind von Freitag bis Dienstag über die Brückentage mit Straßenständen präsent."
+          "Ribadesella eröffnete seine Weihnachtssaison am Freitag auf der Plaza de la Reina María Cristina mit Live-Musik, heißer Schokolade und der Beleuchtungseinweihung durch die Kinder.",
+          "Das Dúo Amati lieferte den Soundtrack auf Geige und Cello, und es wurden knapp 300 Portionen Schokolade sowie 50 Liter Gewürzwein verteilt.",
+          "Am Samstag, dem 5. Dezember, starten der Árbol de los Deseos und die Handelskampagne mit 68 Geschäften und mehr als 8.000 Euro an Preisen."
         ],
         "cifra": {
           "numero": "8.000",
           "unidad": "Euro an Preisen",
-          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt diesen Betrag über 68 lokale Geschäfte an die Teilnehmer. Das ist der Anreiz, den der Handel der Gemeinde auf den Tisch legt, um die Weihnachtseinkäufe anzukurbeln."
+          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt diesen Betrag über 68 lokale Geschäfte unter den Teilnehmern. Es ist der finanzielle Anreiz, den der Handel der Stadt auf den Tisch legt, um die Einkäufe während der Festtage anzukurbeln."
         },
         "palabra": null,
-        "porQue": "Obwohl die Meldung aus Ribadesella stammt, sind das Weihnachtsprogramm und die Straßenstände über die Brückentage ein naheliegender Ausflugstipp für alle Bewohner der Gegend, die in diesen Tagen an die frische Luft möchten.",
+        "porQue": "Wer in der Nähe von Ribadesella wohnt oder plant, über die Feiertage herzukommen, findet das Weihnachtsprogramm bereits in vollem Gange: Das lange Wochenende startet mit einem Straßenmarkt und einem Wunschbaum für gute Zwecke, und 68 lokale Geschäfte verlosen mehr als 8.000 Euro.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
         "precio": ""
       }
     },
     "revisar": [
+      "de las cinco y media de la tarde",
       "cerca de 300 raciones de chocolate con bizcochos",
       "de 300 raciones de chocolate con bizcochos y",
-      "50 litros de vino con higos y dulces",
-      "litros de vino con higos y dulces navidenos",
-      "sabado 5 de diciembre en el mismo escenario",
-      "5 de diciembre en el mismo escenario con",
+      "con la instalacion del arbol de los deseos",
+      "la campana comercial la magia de la navidad",
+      "campana comercial la magia de la navidad esta",
+      "comercial la magia de la navidad esta en",
       "la magia de la navidad esta en ribadesella",
       "magia de la navidad esta en ribadesella respaldada",
       "de la navidad esta en ribadesella respaldada por",
@@ -48346,223 +48595,5 @@
       "la ruta de la milla de picos y",
       "a su base en la morgal a las"
     ]
-  },
-  {
-    "id": "arrancan-las-fiestas-de-nuestra-senora-del-portal-en-villaviciosa",
-    "url": "/villaviciosa/arrancan-las-fiestas-de-nuestra-senora-del-portal-en-villaviciosa/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "Villaviciosa celebra el Portal del 11 al 16",
-    "entradilla": "Seis días de fiestas con música, folclore, gastronomía y deporte en la capital del concejo.",
-    "cuerpo": [
-      "Las fiestas de Nuestra Señora del Portal arrancan el jueves 11 de septiembre en Villaviciosa y se prolongan hasta el martes 16.",
-      "El programa combina tradición y folclore con propuestas musicales, gastronómicas y deportivas a lo largo de esa semana."
-    ],
-    "apunte": "Seis días dan para mucho, aunque el programa completo brilla por su ausencia.",
-    "enVeinte": [
-      "Las fiestas de Nuestra Señora del Portal se celebran en Villaviciosa del 11 al 16 de septiembre.",
-      "El programa incluye música, folclore, gastronomía y actividades deportivas.",
-      "No se han publicado aún los detalles del cartel ni los horarios de cada acto."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "Portal",
-      "como": "tal cual, con mayúscula cuando nombra la festividad",
-      "definicion": "Nombre con el que se conoce popularmente la festividad de Nuestra Señora del Portal, patrona de Villaviciosa. Las fiestas del Portal son la cita grande del año en la capital del concejo."
-    },
-    "porQue": "Si vives en Villaviciosa o piensas acercarte esa semana, conviene estar al tanto del programa en cuanto el Ayuntamiento lo publique: habrá cortes de tráfico, actos en la calle y la villa más animada de lo habitual.",
-    "etiquetas": [
-      "Villaviciosa",
-      "fiestas del Portal",
-      "septiembre",
-      "folclore"
-    ],
-    "fechaEvento": "2026-09-11",
-    "tipoEvento": "fiesta",
-    "lugar": "Villaviciosa",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/09/ayuntamiento-villaviciosa%20(6)-kTcH-U301635987451KvE-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-09-09T08:48:37.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/arrancan-fiestas-senora-portal-villaviciosa-20260909104836-nt.html",
-      "titularOriginal": "Arrancan las fiestas de Nuestra Señora del Portal en Villaviciosa"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa celebrates Portal from the 11th to the 16th",
-        "entradilla": "Six days of festivities with music, folklore, gastronomy and sport in the main town of the municipality.",
-        "cuerpo": [
-          "The Nuestra Señora del Portal festivities kick off on Thursday, 11 September in Villaviciosa and run through to Tuesday the 16th.",
-          "The programme blends tradition and folklore with musical, gastronomic and sporting events throughout the week."
-        ],
-        "apunte": "Six days is plenty of time — though the full programme is conspicuous by its absence.",
-        "enVeinte": [
-          "The Nuestra Señora del Portal festivities take place in Villaviciosa from 11 to 16 September.",
-          "The programme includes music, folklore, gastronomy and sporting activities.",
-          "Details of the line-up and timetable for individual events have not yet been published."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Portal",
-          "como": "as is, capitalised when referring to the festival",
-          "definicion": "The popular name for the feast of Nuestra Señora del Portal, patron saint of Villaviciosa. The Portal festivities are the highlight of the year in the main town of the municipality. Pronunciation: por-TAL."
-        },
-        "porQue": "If you live in Villaviciosa or are planning to visit that week, it is worth keeping an eye on the programme as soon as the council publishes it: there will be road closures, street events and a much livelier town than usual.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Villaviciosa célèbre le Portal du 11 au 16",
-        "entradilla": "Six jours de fêtes avec musique, folklore, gastronomie et sport dans le chef-lieu de la commune.",
-        "cuerpo": [
-          "Les fêtes de Nuestra Señora del Portal débutent le jeudi 11 septembre à Villaviciosa et se prolongent jusqu'au mardi 16.",
-          "Le programme mêle tradition et folklore à des propositions musicales, gastronomiques et sportives tout au long de la semaine."
-        ],
-        "apunte": "Six jours, c'est beaucoup — mais le programme complet brille par son absence.",
-        "enVeinte": [
-          "Les fêtes de Nuestra Señora del Portal se déroulent à Villaviciosa du 11 au 16 septembre.",
-          "Le programme comprend musique, folklore, gastronomie et activités sportives.",
-          "Le détail de l'affiche et les horaires des différents événements n'ont pas encore été publiés."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Portal",
-          "como": "tel quel, avec majuscule quand il désigne la fête",
-          "definicion": "Nom populaire de la fête de Nuestra Señora del Portal, patronne de Villaviciosa. Les fêtes du Portal sont le rendez-vous majeur de l'année dans le chef-lieu de la commune. Prononciation : por-TAL."
-        },
-        "porQue": "Si vous habitez à Villaviciosa ou envisagez de vous y rendre cette semaine-là, mieux vaut surveiller le programme dès que la mairie le publiera : il y aura des coupures de circulation, des événements dans la rue et une ville bien plus animée qu'à l'ordinaire.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Villaviciosa feiert das Portal vom 11. bis zum 16.",
-        "entradilla": "Sechs Tage Feste mit Musik, Folklore, Gastronomie und Sport im Hauptort der Gemeinde.",
-        "cuerpo": [
-          "Die Feste von Nuestra Señora del Portal beginnen am Donnerstag, den 11. September in Villaviciosa und dauern bis Dienstag, den 16.",
-          "Das Programm verbindet Tradition und Folklore mit musikalischen, gastronomischen und sportlichen Angeboten über die gesamte Woche."
-        ],
-        "apunte": "Sechs Tage bieten viel Raum — auch wenn das vollständige Programm noch auf sich warten lässt.",
-        "enVeinte": [
-          "Die Feste von Nuestra Señora del Portal finden in Villaviciosa vom 11. bis zum 16. September statt.",
-          "Das Programm umfasst Musik, Folklore, Gastronomie und sportliche Aktivitäten.",
-          "Die genauen Programmpunkte und Veranstaltungszeiten wurden noch nicht veröffentlicht."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Portal",
-          "como": "unverändert, großgeschrieben wenn das Fest gemeint ist",
-          "definicion": "Der volkstümliche Name für das Fest von Nuestra Señora del Portal, der Schutzpatronin von Villaviciosa. Die Portal-Feste sind der wichtigste Termin des Jahres im Hauptort der Gemeinde. Aussprache: por-TAL."
-        },
-        "porQue": "Wer in Villaviciosa wohnt oder in dieser Woche vorbeikommen möchte, sollte das Programm im Blick behalten, sobald das Rathaus es veröffentlicht: Es wird Straßensperrungen, Veranstaltungen im Freien und eine deutlich belebtere Stadt als gewöhnlich geben.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "pilona-alternativa-mirada-independiente-a-contracorriente-y-abierta-a-",
-    "url": "/pilona/pilona-alternativa-mirada-independiente-a-contracorriente-y-abierta-a-/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "deporte-y-cultura",
-    "titular": "Piloña Alternativa quiere un festival de cine en 2027",
-    "entradilla": "El proyecto cultural independiente da la cara y cuenta sus planes en una entrevista con Ángela Medrano.",
-    "cuerpo": [
-      "Piloña Alternativa es una iniciativa cultural recién nacida en el concejo con intención de moverse al margen de los circuitos habituales y llegar a públicos que todavía no tienen mucho donde elegir por aquí. Hernán Fernández, uno de sus impulsores, lo explica en una entrevista publicada en el feed propio del proyecto.",
-      "Entre los objetivos que maneja el colectivo está poner en marcha un festival de cine en 2027. El horizonte es ambicioso para un concejo del tamaño de Piloña, y de momento solo hay intención declarada, sin fechas ni sede confirmadas."
-    ],
-    "apunte": "Un festival de cine en Piloña: el sueño existe, el año 2027 también. Lo demás, por verse.",
-    "enVeinte": [
-      "Piloña Alternativa es un proyecto cultural independiente que acaba de presentarse en el concejo.",
-      "Uno de sus impulsores, Hernán Fernández, habla en entrevista de sus primeras propuestas y de la hoja de ruta.",
-      "El objetivo más llamativo es arrancar un festival de cine en 2027, aunque aún no hay detalles concretos."
-    ],
-    "cifra": null,
-    "palabra": null,
-    "porQue": "Si el proyecto cuaja, Piloña podría tener una oferta cultural propia y estable más allá de las fiestas del calendario, algo que en concejos pequeños cuesta mantener.",
-    "etiquetas": [
-      "Piloña Alternativa",
-      "cultura",
-      "cine",
-      "Infiesto"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "concierto",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "",
-    "fecha": "2026-09-09T07:30:33.000Z",
-    "fuente": {
-      "nombre": "Piloña · feed propio",
-      "url": "https://lacronicadepilona.com/pilona-alternativa-mirada-independiente-a-contracorriente-y-abierta-a-nuevos-publicos/",
-      "titularOriginal": "Piloña Alternativa: mirada independiente, a contracorriente y abierta a nuevos públicos"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Piloña Alternativa wants a film festival in 2027",
-        "entradilla": "The independent cultural project steps forward and shares its plans in an interview with Ángela Medrano.",
-        "cuerpo": [
-          "Piloña Alternativa is a cultural initiative newly established in the municipality, with the aim of operating outside the usual circuits and reaching audiences that still have little to choose from around here. Hernán Fernández, one of its founders, explains this in an interview published on the project's own feed.",
-          "Among the goals the collective is working towards is launching a film festival in 2027. That is an ambitious horizon for a municipality the size of Piloña, and for now there is only a stated intention, with no confirmed dates or venue."
-        ],
-        "apunte": "A film festival in Piloña: the dream exists, and so does the year 2027. The rest remains to be seen.",
-        "enVeinte": [
-          "Piloña Alternativa is an independent cultural project that has just presented itself in the municipality.",
-          "One of its founders, Hernán Fernández, discusses its first proposals and roadmap in an interview.",
-          "The most striking goal is to launch a film festival in 2027, though no concrete details are in place yet."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "If the project takes shape, Piloña could have its own stable cultural offering beyond the calendar festivals — something that is hard to sustain in smaller municipalities.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Piloña Alternativa veut un festival de cinéma en 2027",
-        "entradilla": "Le projet culturel indépendant sort de l'ombre et présente ses plans dans un entretien avec Ángela Medrano.",
-        "cuerpo": [
-          "Piloña Alternativa est une initiative culturelle née récemment dans la commune, avec l'intention d'évoluer en dehors des circuits habituels et de toucher des publics qui n'ont encore pas grand-chose à se mettre sous la dent par ici. Hernán Fernández, l'un de ses initiateurs, l'explique dans un entretien publié sur le fil propre du projet.",
-          "Parmi les objectifs que se fixe le collectif figure le lancement d'un festival de cinéma en 2027. C'est un horizon ambitieux pour une commune de la taille de Piloña, et pour l'instant il n'y a qu'une intention déclarée, sans dates ni lieu confirmés."
-        ],
-        "apunte": "Un festival de cinéma à Piloña : le rêve existe, l'année 2027 aussi. Le reste reste à voir.",
-        "enVeinte": [
-          "Piloña Alternativa est un projet culturel indépendant qui vient de se présenter dans la commune.",
-          "L'un de ses initiateurs, Hernán Fernández, évoque ses premières propositions et sa feuille de route dans un entretien.",
-          "L'objectif le plus marquant est de lancer un festival de cinéma en 2027, même si aucun détail concret n'est encore arrêté."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Si le projet aboutit, Piloña pourrait disposer d'une offre culturelle propre et stable au-delà des fêtes du calendrier — quelque chose de difficile à maintenir dans les petites communes.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Piloña Alternativa plant ein Filmfestival für 2027",
-        "entradilla": "Das unabhängige Kulturprojekt tritt an die Öffentlichkeit und stellt seine Pläne in einem Interview mit Ángela Medrano vor.",
-        "cuerpo": [
-          "Piloña Alternativa ist eine kürzlich in der Gemeinde gegründete Kulturinitiative, die abseits der üblichen Strukturen agieren und Publikum erreichen will, das hier bislang kaum Auswahl hat. Hernán Fernández, einer der Initiatoren, erläutert dies in einem Interview, das im eigenen Feed des Projekts veröffentlicht wurde.",
-          "Zu den Zielen des Kollektivs gehört die Einrichtung eines Filmfestivals im Jahr 2027. Das ist ein ehrgeiziger Horizont für eine Gemeinde von der Größe Piloñas, und derzeit gibt es nur eine erklärte Absicht — weder Termine noch ein Veranstaltungsort sind bestätigt."
-        ],
-        "apunte": "Ein Filmfestival in Piloña: Der Traum existiert, das Jahr 2027 auch. Der Rest bleibt abzuwarten.",
-        "enVeinte": [
-          "Piloña Alternativa ist ein unabhängiges Kulturprojekt, das sich gerade in der Gemeinde vorgestellt hat.",
-          "Einer der Initiatoren, Hernán Fernández, spricht in einem Interview über die ersten Vorhaben und die Roadmap.",
-          "Das auffälligste Ziel ist die Einrichtung eines Filmfestivals im Jahr 2027, auch wenn es noch keine konkreten Details gibt."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Wenn das Projekt Gestalt annimmt, könnte Piloña ein eigenes, stabiles Kulturangebot jenseits der Kalenderfeste haben — etwas, das in kleinen Gemeinden schwer aufrechtzuerhalten ist.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
   }
 ]

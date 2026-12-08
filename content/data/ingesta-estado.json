@@ -1066,6 +1066,11 @@
       "motivo": "duplicado de /pilona/un-incendio-reduce-a-escombros-una-casa-de-madera-en-pilona/",
       "fecha": "2026-12-08T00:01:06.306Z",
       "titulo": "Controlado un incendio en una vivienda de dos alturas en Miyares, Piloña"
+    },
+    "rtpa.es/noticias-sociedad/2026-12-07/una-de-las-tradiciones-navide%c3%b1as-de-villaviciosa_111796668027.html": {
+      "motivo": "mismo hecho que /villaviciosa/en-villaviciosa-el-belen-esta-en-las-casas-pero-tambien-en-las-calles/",
+      "fecha": "2026-12-08T10:51:11.513Z",
+      "titulo": "La ruta de belenes de Villaviciosa cumple once años"
     }
   },
   "juicios": {
@@ -1272,6 +1277,10 @@
     "elcomercio.es/area-metropolitana-asturias/villaviciosa/alumno-primer-premio-concurso-postales-villaciciosa-20261201113726-nt.html|un-dibujo-de-la-plaza-del-ayuntamiento-ilustrara-la-postal-navidena-de": {
       "r": "mismo",
       "fecha": "2026-12-03T11:46:57.100Z"
+    },
+    "rtpa.es/noticias-sociedad/2026-12-07/una-de-las-tradiciones-navide%c3%b1as-de-villaviciosa_111796668027.html|en-villaviciosa-el-belen-esta-en-las-casas-pero-tambien-en-las-calles": {
+      "r": "mismo",
+      "fecha": "2026-12-08T10:51:11.513Z"
     }
   }
 }
