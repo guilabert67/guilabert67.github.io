@@ -23,18 +23,6 @@
     "pie": "Playa de Misiego, en la ría de Villaviciosa",
     "consulta": "ria villaviciosa asturias Villaviciosa"
   },
-  "8-000-culetes-de-sidra-se-convierten-en-7-000-euros-para-luchar-contra": {
-    "archivo": "8-000-culetes-de-sidra-se-convierten-en-7-000-euros-para-luchar-contra.jpg",
-    "autor": "Zarateman",
-    "licencia": "CC BY-SA 3.0",
-    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "atribucion": true,
-    "redimensionada": true,
-    "origen": "https://commons.wikimedia.org/wiki/File:Villaviciosa_-_Monumento_a_Jos%C3%A9_Card%C3%ADn.jpg",
-    "fuente": "Wikimedia Commons",
-    "pie": "Villaviciosa - Monumento a José Cardín",
-    "consulta": "parque asturias Villaviciosa"
-  },
   "corte-total-en-la-as-264-en-cabrales-por-obras-en-la-central-hidraulic": {
     "archivo": "corte-total-en-la-as-264-en-cabrales-por-obras-en-la-central-hidraulic.jpg",
     "autor": "No machine-readable author provided",
@@ -286,18 +274,6 @@
     "fuente": "Wikimedia Commons",
     "pie": "Museo de la Sidra",
     "consulta": "sidra llagar asturias Nava"
-  },
-  "5-2-millones-para-sacar-a-cielo-abierto-cuatro-arroyos-y-evitar-inunda": {
-    "archivo": "5-2-millones-para-sacar-a-cielo-abierto-cuatro-arroyos-y-evitar-inunda.jpg",
-    "autor": "Ciudadanorosebud",
-    "licencia": "CC BY-SA 4.0",
-    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "atribucion": true,
-    "redimensionada": true,
-    "origen": "https://commons.wikimedia.org/wiki/File:R%C3%ADa_de_Villaviciosa_desde_la_monta%C3%B1a.JPG",
-    "fuente": "Wikimedia Commons",
-    "pie": "Ría de Villaviciosa desde la montaña",
-    "consulta": "ria villaviciosa asturias Villaviciosa"
   },
   "picos-de-europa-restringe-el-paso-en-la-ruta-del-cares-en-dos-tramos-p": {
     "archivo": "picos-de-europa-restringe-el-paso-en-la-ruta-del-cares-en-dos-tramos-p.jpg",
@@ -837,6 +813,18 @@
     "origen": "https://commons.wikimedia.org/wiki/File:R%C3%ADa_de_Villaviciosa.jpg",
     "fuente": "Wikimedia Commons",
     "pie": "Ría de Villaviciosa",
+    "consulta": "ria villaviciosa asturias Villaviciosa"
+  },
+  "el-rodiles-recibe-al-alcorcon": {
+    "archivo": "el-rodiles-recibe-al-alcorcon.jpg",
+    "autor": "Ciudadanorosebud",
+    "licencia": "CC BY-SA 4.0",
+    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "atribucion": true,
+    "redimensionada": true,
+    "origen": "https://commons.wikimedia.org/wiki/File:R%C3%ADa_de_Villaviciosa_desde_la_monta%C3%B1a.JPG",
+    "fuente": "Wikimedia Commons",
+    "pie": "Ría de Villaviciosa desde la montaña",
     "consulta": "ria villaviciosa asturias Villaviciosa"
   }
 }

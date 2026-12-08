@@ -1,15 +1,20 @@
 {
-  "fecha": "2026-12-07T10:31:44.024Z",
+  "fecha": "2026-12-08T00:05:53.174Z",
   "puntos": [
     {
-      "concejo": "Nava",
-      "frase": "49 niños de Cangas cambian de cole mientras reparan sus escuelas.",
-      "enlace": "/nava/el-alumnado-de-bimeda-y-la-regla-de-perandones-sera-trasladado-por-obr/"
+      "concejo": "Cabranes",
+      "frase": "Un libro recupera a las mujeres que trabajaron en los llagares asturianos.",
+      "enlace": "/cabranes/las-mujeres-del-llagar-a-la-vista-en-el-archivo-de-inaciu-hevia/"
     },
     {
-      "concejo": "Piloña",
-      "frase": "Ribadesella estrenó luces navideñas con violín, chocolate y niños al mando.",
-      "enlace": "/pilona/ribadesella-entra-en-la-navidad-a-ritmo-de-violin-y-violonchelo/"
+      "concejo": "Villaviciosa",
+      "frase": "El Ateneo Obrero de Villaviciosa lanza su propia revista el 10 de diciembre.",
+      "enlace": "/villaviciosa/el-ateneo-obrero-de-villaviciosa-presenta-el-cabezu-su-nueva-publicaci/"
+    },
+    {
+      "concejo": "Villaviciosa",
+      "frase": "El Rodiles recibe este martes al Alcorcón con cinco jornadas sin ganar.",
+      "enlace": "/villaviciosa/el-rodiles-recibe-al-alcorcon/"
     }
   ]
 }

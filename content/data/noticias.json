@@ -1,5 +1,765 @@
 [
   {
+    "id": "el-ateneo-obrero-de-villaviciosa-presenta-el-cabezu-su-nueva-publicaci",
+    "url": "/villaviciosa/el-ateneo-obrero-de-villaviciosa-presenta-el-cabezu-su-nueva-publicaci/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "agenda",
+    "titular": "El Ateneo Obrero de Villaviciosa estrena revista propia",
+    "entradilla": "El número 0 de 'El Cabezu' saldrá el 10 de diciembre con historia local, entrevistas y documentos del Ateneo.",
+    "cuerpo": [
+      "El Ateneo Obrero de Villaviciosa lanza su propia publicación. Se llama 'El Cabezu' y el primer número, el cero, ve la luz el martes 10 de diciembre.",
+      "La revista reunirá noticias, actividades, entrevistas y documentos ligados tanto al Ateneo como a la historia del propio concejo de Villaviciosa."
+    ],
+    "apunte": "El número 0 es, por definición, el que nadie esperaba pero todos van a querer tener.",
+    "enVeinte": [
+      "El Ateneo Obrero de Villaviciosa presenta 'El Cabezu', su publicación propia, el 10 de diciembre.",
+      "El número inaugural recogerá historia, actividades, entrevistas y documentos del Ateneo y de Villaviciosa.",
+      "Es el primer paso de un proyecto editorial propio para una de las entidades culturales más antiguas del concejo."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "Cabezu",
+      "como": "ca-be-zu (con z sonora, como en asturiano)",
+      "definicion": "En asturiano, 'cabezu' es una elevación del terreno redondeada, algo así como un otero o un altozano. Es un topónimo frecuentísimo en Asturias y, aquí, también el nombre elegido para la nueva revista del Ateneo."
+    },
+    "porQue": "Villaviciosa tendrá una publicación dedicada a recuperar y difundir su propia memoria: una fuente directa sobre lo que hace y lo que fue el Ateneo Obrero.",
+    "etiquetas": [
+      "Villaviciosa",
+      "Ateneo Obrero",
+      "El Cabezu",
+      "cultura local"
+    ],
+    "fechaEvento": "2026-12-10",
+    "tipoEvento": "letras",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/el-ateneo-obrero-de-villaviciosa-presenta-el-cabez-38e90a9f.jpg",
+    "fecha": "2026-12-07T20:59:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-villaviciosa/el-ateneo-obrero-de-villaviciosa-presenta-el-cabezu-su-nueva-publicacion-11277485.html",
+      "titularOriginal": "El Ateneo Obrero de Villaviciosa presenta «El Cabezu», su nueva publicación"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "El Ateneo Obrero de Villaviciosa launches its own magazine",
+        "entradilla": "Issue 0 of 'El Cabezu' will be out on 10 December, featuring local history, interviews and documents from the Ateneo.",
+        "cuerpo": [
+          "El Ateneo Obrero de Villaviciosa is launching its own publication. It is called 'El Cabezu' and the first issue — issue zero — comes out on Tuesday, 10 December.",
+          "The magazine will bring together news, activities, interviews and documents connected to both the Ateneo and the history of the municipality of Villaviciosa itself."
+        ],
+        "apunte": "Issue 0 is, by definition, the one nobody expected but everyone will want to have.",
+        "enVeinte": [
+          "El Ateneo Obrero de Villaviciosa is presenting 'El Cabezu', its own publication, on 10 December.",
+          "The inaugural issue will include history, activities, interviews and documents from the Ateneo and from Villaviciosa.",
+          "It is the first step of an independent publishing project for one of the oldest cultural organisations in the municipality."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Cabezu",
+          "como": "ca-be-zu (with a voiced z, as in Asturian)",
+          "definicion": "In Asturian, 'cabezu' is a rounded hill or hillock — something like a knoll or a rise. It is a very common place name across Asturias and, here, also the name chosen for the Ateneo's new magazine."
+        },
+        "porQue": "Villaviciosa will have a publication dedicated to recovering and sharing its own memory: a direct source on what El Ateneo Obrero does and what it has been.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "El Ateneo Obrero de Villaviciosa lance sa propre revue",
+        "entradilla": "Le numéro 0 de «El Cabezu» paraîtra le 10 décembre, avec de l'histoire locale, des entretiens et des documents de l'Ateneo.",
+        "cuerpo": [
+          "El Ateneo Obrero de Villaviciosa lance sa propre publication. Elle s'appelle «El Cabezu» et le premier numéro — le zéro — sort le mardi 10 décembre.",
+          "La revue rassemblera des actualités, des activités, des entretiens et des documents liés à la fois à l'Ateneo et à l'histoire de la commune de Villaviciosa."
+        ],
+        "apunte": "Le numéro 0 est, par définition, celui que personne n'attendait mais que tout le monde voudra avoir.",
+        "enVeinte": [
+          "El Ateneo Obrero de Villaviciosa présente «El Cabezu», sa publication propre, le 10 décembre.",
+          "Le numéro inaugural contiendra de l'histoire, des activités, des entretiens et des documents de l'Ateneo et de Villaviciosa.",
+          "C'est le premier pas d'un projet éditorial indépendant pour l'une des entités culturelles les plus anciennes de la commune."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Cabezu",
+          "como": "ca-be-zu (avec un z sonore, comme en asturien)",
+          "definicion": "En asturien, «cabezu» désigne une élévation de terrain arrondie, quelque chose comme une butte ou un tertre. C'est un toponyme très fréquent en Asturies et, ici, aussi le nom choisi pour la nouvelle revue de l'Ateneo."
+        },
+        "porQue": "Villaviciosa disposera d'une publication dédiée à retrouver et à diffuser sa propre mémoire : une source directe sur ce que fait et ce qu'a été El Ateneo Obrero.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "El Ateneo Obrero de Villaviciosa bringt seine eigene Zeitschrift heraus",
+        "entradilla": "Die Ausgabe 0 von «El Cabezu» erscheint am 10. Dezember mit Lokalgeschichte, Interviews und Dokumenten des Ateneo.",
+        "cuerpo": [
+          "El Ateneo Obrero de Villaviciosa bringt eine eigene Publikation heraus. Sie heißt «El Cabezu», und die erste Ausgabe — die Nullnummer — erscheint am Dienstag, dem 10. Dezember.",
+          "Die Zeitschrift wird Nachrichten, Veranstaltungen, Interviews und Dokumente vereinen, die sowohl mit dem Ateneo als auch mit der Geschichte der Gemeinde Villaviciosa selbst verbunden sind."
+        ],
+        "apunte": "Die Ausgabe 0 ist per Definition jene, die niemand erwartet hatte, die aber alle haben wollen werden.",
+        "enVeinte": [
+          "El Ateneo Obrero de Villaviciosa stellt am 10. Dezember «El Cabezu», seine eigene Publikation, vor.",
+          "Die Ausgabe zum Auftakt wird Geschichte, Veranstaltungen, Interviews und Dokumente des Ateneo und aus Villaviciosa enthalten.",
+          "Es ist der erste Schritt eines eigenständigen Verlagsprojekts für eine der ältesten Kultureinrichtungen der Gemeinde."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Cabezu",
+          "como": "ca-be-zu (mit stimmhaftem z, wie im Asturischen)",
+          "definicion": "Im Asturischen bezeichnet «cabezu» eine rundliche Bodenerhebung — so etwas wie eine Kuppe oder ein Hügel. Es ist ein in Asturien sehr häufiger Flurname und hier zugleich der gewählte Name für die neue Zeitschrift des Ateneo."
+        },
+        "porQue": "Villaviciosa wird eine Publikation haben, die der Wiederentdeckung und Verbreitung seiner eigenen Geschichte gewidmet ist: eine direkte Quelle darüber, was El Ateneo Obrero tut und was es war.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "una-de-las-tradiciones-navidenas-de-villaviciosa",
+    "url": "/villaviciosa/una-de-las-tradiciones-navidenas-de-villaviciosa/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "agenda",
+    "titular": "La ruta de belenes de Villaviciosa cumple once años",
+    "entradilla": "Este año estrena una pieza nueva, obra de Nicolás Rodríguez Martín, y sigue abierta hasta el 5 de enero.",
+    "cuerpo": [
+      "Las siete sedes de la ruta de belenes de Villaviciosa ya reciben visitantes. La iniciativa, que arrancó hace once años, se ha asentado como una de las citas navideñas fijas del concejo.",
+      "La novedad de esta edición es un belén firmado por Nicolás Rodríguez Martín, que se suma a los que ya forman el recorrido. Todo el trayecto puede hacerse a pie.",
+      "La ruta permanece abierta al público hasta el 5 de enero."
+    ],
+    "apunte": "Once años y el belén sigue siendo visita obligada en Villaviciosa.",
+    "enVeinte": [
+      "La ruta de belenes de Villaviciosa recorre siete sedes y puede hacerse a pie.",
+      "Este año se estrena un belén nuevo del autor Nicolás Rodríguez Martín.",
+      "El recorrido está abierto al público hasta el 5 de enero de 2027."
+    ],
+    "cifra": {
+      "numero": "11",
+      "unidad": "años",
+      "glosa": "La ruta lleva once ediciones consecutivas. Lo que empezó como una iniciativa local se ha convertido en una tradición navideña consolidada en Villaviciosa."
+    },
+    "palabra": null,
+    "porQue": "Si tienes pensado acercarte con la familia, tienes hasta el 5 de enero para recorrer las siete sedes a tu ritmo y de paso ver el belén nuevo.",
+    "etiquetas": [
+      "belenes",
+      "Navidad",
+      "Villaviciosa",
+      "ruta cultural"
+    ],
+    "fechaEvento": "2027-01-05",
+    "tipoEvento": "expo",
+    "lugar": "Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.rtpa.es//26/12//20261207192114_RTPA8950869.webp",
+    "fecha": "2026-12-07T20:10:00.000Z",
+    "fuente": {
+      "nombre": "RTPA",
+      "url": "https://www.rtpa.es/noticias-sociedad/2026-12-07/Una-de-las-tradiciones-navideñas-de-Villaviciosa_111796668027.html",
+      "titularOriginal": "Una de las tradiciones navideñas de Villaviciosa"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa's nativity scene route turns eleven",
+        "entradilla": "This year it features a new piece by Nicolás Rodríguez Martín, and it stays open until 5 January.",
+        "cuerpo": [
+          "The seven venues of Villaviciosa's nativity scene route are already welcoming visitors. The initiative, which launched eleven years ago, has established itself as one of the fixed Christmas events in the municipality.",
+          "The highlight of this edition is a nativity scene signed by Nicolás Rodríguez Martín, which joins those already on the trail. The entire route can be done on foot.",
+          "The route remains open to the public until 5 January."
+        ],
+        "apunte": "Eleven years on, the nativity scene trail is still a must-see in Villaviciosa.",
+        "enVeinte": [
+          "Villaviciosa's nativity scene route takes in seven venues and can be done on foot.",
+          "This year sees a new nativity scene by Nicolás Rodríguez Martín.",
+          "The route is open to the public until 5 January 2027."
+        ],
+        "cifra": {
+          "numero": "11",
+          "unidad": "years",
+          "glosa": "The route has run for eleven consecutive editions. What began as a local initiative has become an established Christmas tradition in Villaviciosa."
+        },
+        "palabra": null,
+        "porQue": "If you are planning a family outing, you have until 5 January to explore the seven venues at your own pace and see the new nativity scene while you are at it.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La route des crèches de Villaviciosa fête ses onze ans",
+        "entradilla": "Cette année, elle accueille une nouvelle pièce signée Nicolás Rodríguez Martín et reste ouverte jusqu'au 5 janvier.",
+        "cuerpo": [
+          "Les sept sites de la route des crèches de Villaviciosa accueillent déjà les visiteurs. L'initiative, lancée il y a onze ans, s'est imposée comme l'un des rendez-vous de Noël incontournables de la commune.",
+          "La nouveauté de cette édition est une crèche signée Nicolás Rodríguez Martín, qui vient s'ajouter à celles qui composent déjà le parcours. L'ensemble du trajet peut se faire à pied.",
+          "La route reste ouverte au public jusqu'au 5 janvier."
+        ],
+        "apunte": "Onze ans et la route des crèches reste un passage obligé à Villaviciosa.",
+        "enVeinte": [
+          "La route des crèches de Villaviciosa traverse sept sites et peut se parcourir à pied.",
+          "Cette année, une nouvelle crèche de Nicolás Rodríguez Martín fait son apparition.",
+          "Le parcours est ouvert au public jusqu'au 5 janvier 2027."
+        ],
+        "cifra": {
+          "numero": "11",
+          "unidad": "ans",
+          "glosa": "La route en est à onze éditions consécutives. Ce qui a commencé comme une initiative locale est devenu une tradition de Noël bien ancrée à Villaviciosa."
+        },
+        "palabra": null,
+        "porQue": "Si vous envisagez une sortie en famille, vous avez jusqu'au 5 janvier pour parcourir les sept sites à votre rythme et découvrir la nouvelle crèche au passage.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Die Krippenroute von Villaviciosa feiert ihr elftes Jahr",
+        "entradilla": "In diesem Jahr kommt ein neues Werk von Nicolás Rodríguez Martín hinzu, und die Route ist bis zum 5. Januar geöffnet.",
+        "cuerpo": [
+          "Die sieben Stationen der Krippenroute von Villaviciosa empfangen bereits Besucher. Die Initiative, die vor elf Jahren ins Leben gerufen wurde, hat sich als eines der festen Weihnachtsereignisse der Gemeinde etabliert.",
+          "Die Neuheit dieser Ausgabe ist eine Krippe von Nicolás Rodríguez Martín, die zu den bereits bestehenden Stationen des Rundwegs hinzukommt. Die gesamte Strecke kann zu Fuß zurückgelegt werden.",
+          "Die Route ist bis zum 5. Januar für die Öffentlichkeit zugänglich."
+        ],
+        "apunte": "Elf Jahre und die Krippenroute bleibt ein Muss in Villaviciosa.",
+        "enVeinte": [
+          "Die Krippenroute von Villaviciosa umfasst sieben Stationen und kann zu Fuß begangen werden.",
+          "In diesem Jahr wird eine neue Krippe von Nicolás Rodríguez Martín vorgestellt.",
+          "Der Rundweg ist bis zum 5. Januar 2027 für die Öffentlichkeit geöffnet."
+        ],
+        "cifra": {
+          "numero": "11",
+          "unidad": "Jahre",
+          "glosa": "Die Route wird zum elften Mal in Folge veranstaltet. Was als lokale Initiative begann, hat sich zu einer fest verankerten Weihnachtstradition in Villaviciosa entwickelt."
+        },
+        "palabra": null,
+        "porQue": "Wer einen Familienausflug plant, hat bis zum 5. Januar Zeit, die sieben Stationen in eigenem Tempo zu erkunden und dabei die neue Krippe zu besichtigen.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "doble-mision-del-mercadillo-de-raitana-en-villaviciosa-dar-visibilidad",
+    "url": "/villaviciosa/doble-mision-del-mercadillo-de-raitana-en-villaviciosa-dar-visibilidad/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "Raitana vende en Villaviciosa para visibilizarse",
+    "entradilla": "El mercadillo reunió productos elaborados por personas con discapacidad y sirvió para recaudar fondos para la asociación.",
+    "cuerpo": [
+      "La asociación Raitana, que trabaja con personas con discapacidad en Villaviciosa, montó un mercadillo donde se pusieron a la venta artículos fabricados por sus propios usuarios.",
+      "La iniciativa tenía doble objetivo: dar a conocer la labor diaria de la entidad y sumar dinero para seguir adelante con sus proyectos."
+    ],
+    "apunte": "Lo hicieron ellos con sus manos, y eso ya lo dice todo.",
+    "enVeinte": [
+      "La asociación Raitana celebró un mercadillo en Villaviciosa para darse a conocer y recaudar fondos.",
+      "Muchos de los productos en venta los habían fabricado las propias personas usuarias de la entidad.",
+      "La iniciativa combina visibilidad social con apoyo económico para una asociación que trabaja con personas con discapacidad."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Conocer y apoyar a Raitana es apostar por que las personas con discapacidad de Villaviciosa tengan recursos y presencia en la vida del concejo.",
+    "etiquetas": [
+      "Raitana",
+      "discapacidad",
+      "Villaviciosa",
+      "mercadillo"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "mercado",
+    "lugar": "Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/07/raitana-mercadillo%20(5)-Ro0Na24PDC2kqaeIManPnRP-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-07T18:12:53.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/doble-mision-mercadillo-raitana-villaviciosa-dar-visibilidad-20261207191252-nt.html",
+      "titularOriginal": "Doble misión del mercadillo de Raitana en Villaviciosa: dar visibilidad a su labor y sumar fondos"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Raitana sells in Villaviciosa to raise its profile",
+        "entradilla": "The market brought together products made by people with disabilities and helped raise funds for the association.",
+        "cuerpo": [
+          "The association Raitana, which works with people with disabilities in Villaviciosa, set up a market where items made by its own users were put up for sale.",
+          "The initiative had a dual purpose: to raise awareness of the entity's day-to-day work and to gather money to keep its projects going."
+        ],
+        "apunte": "They made it with their own hands, and that says it all.",
+        "enVeinte": [
+          "The association Raitana held a market in Villaviciosa to raise its profile and collect funds.",
+          "Many of the products on sale had been made by the association's own users.",
+          "The initiative combines social visibility with financial support for an association that works with people with disabilities."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Knowing and supporting Raitana means backing the idea that people with disabilities in Villaviciosa have resources and a presence in the life of the municipality.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Raitana vend à Villaviciosa pour se faire connaître",
+        "entradilla": "Le marché a réuni des produits fabriqués par des personnes en situation de handicap et a permis de collecter des fonds pour l'association.",
+        "cuerpo": [
+          "L'association Raitana, qui travaille avec des personnes en situation de handicap à Villaviciosa, a organisé un marché où des articles fabriqués par ses propres usagers ont été mis en vente.",
+          "L'initiative avait un double objectif : faire connaître le travail quotidien de l'entité et réunir des fonds pour poursuivre ses projets."
+        ],
+        "apunte": "Ils l'ont fait de leurs propres mains, et cela dit tout.",
+        "enVeinte": [
+          "L'association Raitana a organisé un marché à Villaviciosa pour se faire connaître et collecter des fonds.",
+          "Beaucoup des produits en vente avaient été fabriqués par les propres usagers de l'association.",
+          "L'initiative associe visibilité sociale et soutien financier pour une association qui travaille avec des personnes en situation de handicap."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Connaître et soutenir Raitana, c'est parier pour que les personnes en situation de handicap de Villaviciosa disposent de ressources et d'une présence dans la vie de la commune.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Raitana verkauft in Villaviciosa, um sich sichtbar zu machen",
+        "entradilla": "Der Markt brachte Produkte zusammen, die von Menschen mit Behinderungen hergestellt wurden, und half dabei, Spenden für den Verein zu sammeln.",
+        "cuerpo": [
+          "Der Verein Raitana, der in Villaviciosa mit Menschen mit Behinderungen arbeitet, veranstaltete einen Markt, auf dem Artikel zum Verkauf angeboten wurden, die von seinen eigenen Nutzerinnen und Nutzern hergestellt worden waren.",
+          "Die Initiative verfolgte ein doppeltes Ziel: die tägliche Arbeit der Organisation bekannt zu machen und Geld zu sammeln, um die eigenen Projekte fortführen zu können."
+        ],
+        "apunte": "Sie haben es mit ihren eigenen Händen gemacht, und das sagt alles.",
+        "enVeinte": [
+          "Der Verein Raitana veranstaltete in Villaviciosa einen Markt, um sich bekannt zu machen und Spenden zu sammeln.",
+          "Viele der zum Verkauf angebotenen Produkte waren von den eigenen Nutzerinnen und Nutzern des Vereins hergestellt worden.",
+          "Die Initiative verbindet gesellschaftliche Sichtbarkeit mit finanzieller Unterstützung für einen Verein, der mit Menschen mit Behinderungen arbeitet."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Raitana zu kennen und zu unterstützen bedeutet, dafür einzutreten, dass Menschen mit Behinderungen in Villaviciosa Ressourcen haben und im Leben der Gemeinde präsent sind.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "objetos-de-coleccionismo-para-todos-los-gustos-en-villaviciosa-de-vini",
+    "url": "/villaviciosa/objetos-de-coleccionismo-para-todos-los-gustos-en-villaviciosa-de-vini/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "Coleccionismo y antigüedades, hoy en Villaviciosa",
+    "entradilla": "La Plaza de Abastos cierra hoy su mercado de coleccionismo y antigüedades, última oportunidad para echar un vistazo.",
+    "cuerpo": [
+      "La Plaza de Abastos de Villaviciosa acoge este domingo la jornada de cierre del mercado de coleccionismo y antigüedades, con piezas para todos los gustos: desde vinilos hasta sellos.",
+      "Quien no haya pasado todavía tiene hoy su última oportunidad antes de que se recoja el tinglado."
+    ],
+    "apunte": "Si tienes vinilos acumulando polvo en casa, hoy es buen día para salir de dudas sobre su precio.",
+    "enVeinte": [
+      "El mercado de coleccionismo y antigüedades de Villaviciosa celebra hoy su última jornada.",
+      "El recinto es la Plaza de Abastos de la capital del concejo.",
+      "La oferta incluye vinilos, sellos y otros objetos de coleccionismo."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Para quien colecciona o simplemente curiosea, hoy es el último momento de acercarse antes de que el mercado cierre hasta la próxima edición.",
+    "etiquetas": [
+      "coleccionismo",
+      "antigüedades",
+      "Villaviciosa",
+      "mercado"
+    ],
+    "fechaEvento": "2026-12-07",
+    "tipoEvento": "mercado",
+    "lugar": "Plaza de Abastos, Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/07/coleccionismo-villaviciosa-RcjsnbagxeSRpjX889epSmN-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-07T17:38:48.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/objetos-coleccionismo-gustos-villaviciosa-vinilos-sellos-20261207183848-nt.html",
+      "titularOriginal": "Objetos de coleccionismo para todos los gustos en Villaviciosa: de vinilos a sellos"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Collectibles and antiques market closes today in Villaviciosa",
+        "entradilla": "The Plaza de Abastos wraps up its collectibles and antiques market today — last chance to have a look.",
+        "cuerpo": [
+          "The Plaza de Abastos in Villaviciosa hosts the closing day of its collectibles and antiques market this Sunday, with something for every taste: from vinyl records to stamps.",
+          "If you haven't been yet, today is your last chance before the stalls are packed away."
+        ],
+        "apunte": "If you have vinyl records gathering dust at home, today is a good day to find out what they're worth.",
+        "enVeinte": [
+          "The Villaviciosa collectibles and antiques market holds its final day today.",
+          "The venue is the Plaza de Abastos in the municipality's main town.",
+          "The offering includes vinyl records, stamps and other collectible items."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Whether you collect seriously or simply enjoy browsing, today is the last chance to drop by before the market closes until its next edition.",
+        "lugar": "Plaza de Abastos, Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Brocante et antiquités : dernière journée aujourd'hui à Villaviciosa",
+        "entradilla": "La Plaza de Abastos ferme aujourd'hui son marché de brocante et d'antiquités — c'est la dernière occasion d'y jeter un œil.",
+        "cuerpo": [
+          "La Plaza de Abastos de Villaviciosa accueille ce dimanche la journée de clôture de son marché de brocante et d'antiquités, avec des pièces pour tous les goûts : des vinyles aux timbres.",
+          "Ceux qui n'y sont pas encore passés ont aujourd'hui leur dernière chance avant que les stands soient démontés."
+        ],
+        "apunte": "Si vous avez des vinyles qui prennent la poussière chez vous, c'est une bonne journée pour en savoir plus sur leur valeur.",
+        "enVeinte": [
+          "Le marché de brocante et d'antiquités de Villaviciosa tient aujourd'hui sa dernière journée.",
+          "Le lieu est la Plaza de Abastos, dans le bourg principal de la commune.",
+          "L'offre comprend des vinyles, des timbres et d'autres objets de collection."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Que vous collectionniez sérieusement ou que vous aimiez simplement flâner, c'est le dernier moment de passer avant que le marché ferme jusqu'à sa prochaine édition.",
+        "lugar": "Plaza de Abastos, Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Sammler- und Antiquitätenmarkt endet heute in Villaviciosa",
+        "entradilla": "Die Plaza de Abastos schließt heute ihren Sammler- und Antiquitätenmarkt — letzte Gelegenheit, vorbeizuschauen.",
+        "cuerpo": [
+          "Die Plaza de Abastos in Villaviciosa ist an diesem Sonntag Schauplatz des letzten Markttages für Sammlerstücke und Antiquitäten, mit Stücken für jeden Geschmack: von Schallplatten bis hin zu Briefmarken.",
+          "Wer noch nicht da war, hat heute seine letzte Chance, bevor die Stände abgebaut werden."
+        ],
+        "apunte": "Wer zu Hause Schallplatten hat, die nur Staub sammeln, findet heute vielleicht heraus, was sie wert sind.",
+        "enVeinte": [
+          "Der Sammler- und Antiquitätenmarkt von Villaviciosa hält heute seinen letzten Tag ab.",
+          "Der Veranstaltungsort ist die Plaza de Abastos im Hauptort der Gemeinde.",
+          "Das Angebot umfasst Schallplatten, Briefmarken und andere Sammlerobjekte."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Ob Sie ernsthaft sammeln oder einfach stöbern möchten — heute ist die letzte Möglichkeit, vorbeizukommen, bevor der Markt bis zur nächsten Ausgabe schließt.",
+        "lugar": "Plaza de Abastos, Villaviciosa",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "el-rodiles-recibe-al-alcorcon",
+    "url": "/villaviciosa/el-rodiles-recibe-al-alcorcon/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "agenda",
+    "titular": "El Rodiles busca salir del bache en casa",
+    "entradilla": "Cinco jornadas sin ganar pesan cuando recibes este martes al Alcorcón en el Manuel Busto.",
+    "cuerpo": [
+      "El Gaitero Rodiles, penúltimo en la primera división del fútbol sala femenino, recibe este martes al Alcorcón en el pabellón Manuel Busto de Villaviciosa. El partido arranca a las 11:00 y vale mucho: el equipo de Santi Tuero lleva cinco encuentros seguidos sin sumar los tres puntos.",
+      "Enfrente llega un rival madrileño que ocupa el noveno puesto y acumula cuatro victorias en lo que va de liga, el doble que las chicas del Rodiles hasta ahora.",
+      "Ganar hoy no saca al equipo maliayo de la zona de apuros de golpe, pero dejar de perder es el primer paso. El Manuel Busto abre desde las 11:00."
+    ],
+    "apunte": "Cinco partidos sin ganar y rivales por encima en la tabla: el Rodiles lleva una racha que ya cansa.",
+    "enVeinte": [
+      "El Gaitero Rodiles juega en casa este martes a las 11:00 en el Manuel Busto de Villaviciosa.",
+      "El equipo es penúltimo en la primera división de fútbol sala femenino y lleva cinco partidos seguidos sin ganar.",
+      "El rival, el Alcorcón, viene noveno y con cuatro victorias, el doble que el Rodiles en lo que va de temporada."
+    ],
+    "cifra": {
+      "numero": "5",
+      "unidad": "partidos sin ganar",
+      "glosa": "El Gaitero Rodiles encadena cinco jornadas consecutivas sin conocer la victoria en esta liga. Para un equipo que ya ocupa la penúltima plaza, cada partido que pasa sin puntuar hace más difícil la remontada."
+    },
+    "palabra": {
+      "termino": "maliayo",
+      "como": "ma-LIA-yo",
+      "definicion": "Gentilicio informal de Villaviciosa, el concejo cuya capital lleva el mismo nombre. Se usa con naturalidad en la comarca y en la prensa deportiva asturiana para referirse a los equipos y vecinos de allí."
+    },
+    "porQue": "Un partido en casa del equipo local del concejo, en un pabellón accesible y a hora de mañana, es una salida fácil para cualquiera que quiera arrimar el hombro desde la grada.",
+    "etiquetas": [
+      "fútbol sala",
+      "Rodiles",
+      "Villaviciosa",
+      "primera división femenina"
+    ],
+    "fechaEvento": "2026-12-08",
+    "tipoEvento": "",
+    "lugar": "Manuel Busto, Villaviciosa",
+    "hora": "11:00",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.rtpa.es//26/09//20260905154240_RTPA8564747.webp",
+    "fecha": "2026-12-07T15:42:00.000Z",
+    "fuente": {
+      "nombre": "RTPA",
+      "url": "https://www.rtpa.es/noticias-deportes/2026-12-07/El-Rodiles-recibe-al-Alcorcon_111796658167.html",
+      "titularOriginal": "El Rodiles recibe al Alcorcón"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Rodiles looks to end their losing run at home",
+        "entradilla": "Five games without a win weigh heavy when you host Alcorcón this Tuesday at the Manuel Busto.",
+        "cuerpo": [
+          "El Gaitero Rodiles, second-bottom in the first division of women's futsal, host Alcorcón this Tuesday at the Manuel Busto arena in Villaviciosa. Kick-off is at 11:00 and the stakes are high: Santi Tuero's side have gone five games in a row without picking up three points.",
+          "The opposition arrive from Madrid sitting ninth and with four wins so far this season — twice as many as the Rodiles girls to date.",
+          "Winning today won't lift the maliayo (Villaviciosa-based) side out of trouble in one go, but stopping the losing run is the first step. The Manuel Busto opens from 11:00."
+        ],
+        "apunte": "Five games without a win and rivals above them in the table: Rodiles are on a run that is starting to wear thin.",
+        "enVeinte": [
+          "El Gaitero Rodiles play at home this Tuesday at 11:00 at the Manuel Busto in Villaviciosa.",
+          "The team are second-bottom in the first division of women's futsal and have gone five games in a row without a win.",
+          "Their opponents, Alcorcón, come in ninth with four wins — twice as many as Rodiles so far this season."
+        ],
+        "cifra": {
+          "numero": "5",
+          "unidad": "games without a win",
+          "glosa": "El Gaitero Rodiles have strung together five consecutive rounds without a victory in this league. For a side already sitting in second-to-last place, every game that passes without a point makes the climb back harder."
+        },
+        "palabra": {
+          "termino": "maliayo",
+          "como": "ma-LIA-yo",
+          "definicion": "The informal demonym for Villaviciosa, the municipality whose main town shares its name. It is used naturally across the county and in the Asturian sports press to refer to the teams and residents from there."
+        },
+        "porQue": "A home game for the local team of the municipality, in an accessible arena and at a morning hour, is an easy outing for anyone who wants to show their support from the stands.",
+        "lugar": "Manuel Busto, Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Le Rodiles cherche à sortir du mauvais pas à domicile",
+        "entradilla": "Cinq journées sans victoire, cela pèse quand on reçoit Alcorcón ce mardi au Manuel Busto.",
+        "cuerpo": [
+          "El Gaitero Rodiles, avant-dernier en première division de futsal féminin, reçoit Alcorcón ce mardi au palais des sports Manuel Busto de Villaviciosa. Le match débute à 11 h 00 et l'enjeu est de taille : l'équipe de Santi Tuero enchaîne cinq rencontres consécutives sans décrocher les trois points.",
+          "En face arrive un adversaire madrilène qui occupe la neuvième place et cumule quatre victoires depuis le début du championnat, soit le double de ce qu'ont obtenu les filles du Rodiles jusqu'ici.",
+          "Gagner aujourd'hui ne sortira pas l'équipe maliayo (de Villaviciosa) de la zone dangereuse d'un seul coup, mais arrêter de perdre est le premier pas. Le Manuel Busto ouvre dès 11 h 00."
+        ],
+        "apunte": "Cinq matchs sans victoire et des adversaires qui les devancent au classement : le Rodiles traverse une série qui commence à peser.",
+        "enVeinte": [
+          "El Gaitero Rodiles joue à domicile ce mardi à 11 h 00 au Manuel Busto de Villaviciosa.",
+          "L'équipe est avant-dernière en première division de futsal féminin et enchaîne cinq matchs consécutifs sans victoire.",
+          "L'adversaire, Alcorcón, arrive neuvième avec quatre victoires, soit le double du Rodiles depuis le début de la saison."
+        ],
+        "cifra": {
+          "numero": "5",
+          "unidad": "matchs sans victoire",
+          "glosa": "El Gaitero Rodiles enchaîne cinq journées consécutives sans connaître la victoire dans ce championnat. Pour une équipe qui occupe déjà l'avant-dernière place, chaque match qui passe sans point rend la remontée un peu plus difficile."
+        },
+        "palabra": {
+          "termino": "maliayo",
+          "como": "ma-LIA-yo",
+          "definicion": "Gentilé informel de Villaviciosa, la commune dont le chef-lieu porte le même nom. Il est utilisé naturellement dans la zone et dans la presse sportive asturienne pour désigner les équipes et les habitants de là-bas."
+        },
+        "porQue": "Un match à domicile de l'équipe locale de la commune, dans une salle accessible et à une heure matinale, est une sortie facile pour quiconque veut apporter son soutien depuis les tribunes.",
+        "lugar": "Manuel Busto, Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Rodiles will den Negativlauf zu Hause stoppen",
+        "entradilla": "Fünf Spiele ohne Sieg drücken, wenn man am Dienstag Alcorcón im Manuel Busto empfängt.",
+        "cuerpo": [
+          "El Gaitero Rodiles, Vorletzter in der ersten Division des Damen-Futsals, empfängt am Dienstag Alcorcón in der Sporthalle Manuel Busto in Villaviciosa. Das Spiel beginnt um 11:00 Uhr und ist richtungweisend: Santi Tueros Mannschaft ist seit fünf Spielen in Folge ohne die drei Punkte geblieben.",
+          "Der Gegner aus Madrid belegt den neunten Tabellenplatz und hat in dieser Saison bisher vier Siege geholt — doppelt so viele wie die Mädchen des Rodiles bis jetzt.",
+          "Ein heutiger Sieg holt die maliayo (Villaviciosaner) Mannschaft nicht auf einen Schlag aus der Gefahrenzone, aber die Niederlagenserie zu beenden ist der erste Schritt. Der Manuel Busto öffnet ab 11:00 Uhr."
+        ],
+        "apunte": "Fünf Spiele ohne Sieg und Gegner, die sie in der Tabelle hinter sich lassen: Rodiles steckt in einer Flaute, die langsam zermürbt.",
+        "enVeinte": [
+          "El Gaitero Rodiles spielt am Dienstag um 11:00 Uhr zu Hause im Manuel Busto in Villaviciosa.",
+          "Das Team steht in der ersten Division des Damen-Futsals auf dem vorletzten Platz und ist seit fünf Spielen in Folge ohne Sieg.",
+          "Der Gegner, Alcorcón, kommt als Neunter mit vier Siegen — doppelt so viele wie Rodiles in der bisherigen Saison."
+        ],
+        "cifra": {
+          "numero": "5",
+          "unidad": "Spiele ohne Sieg",
+          "glosa": "El Gaitero Rodiles reiht in dieser Liga fünf aufeinanderfolgende Spieltage ohne Sieg aneinander. Für eine Mannschaft, die bereits auf dem vorletzten Tabellenplatz steht, macht jedes punktlose Spiel den Weg zurück schwieriger."
+        },
+        "palabra": {
+          "termino": "maliayo",
+          "como": "ma-LIA-yo",
+          "definicion": "Informelles Gentilizium für Villaviciosa, die Gemeinde, deren Hauptort denselben Namen trägt. Der Begriff wird in der Gegend und in der asturischen Sportpresse ganz selbstverständlich verwendet, um die Mannschaften und Einwohner von dort zu bezeichnen."
+        },
+        "porQue": "Ein Heimspiel der lokalen Mannschaft der Gemeinde, in einer gut erreichbaren Halle und zu einer Vormittagsstunde, ist ein unkomplizierter Ausflug für alle, die von den Rängen aus ihre Unterstützung zeigen möchten.",
+        "lugar": "Manuel Busto, Villaviciosa",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "en la primera division del futbol sala femenino"
+    ]
+  },
+  {
+    "id": "educacion-reformara-el-colegio-de-bimeda-y-la-escuela-de-la-regla-en-c",
+    "url": "/nava/educacion-reformara-el-colegio-de-bimeda-y-la-escuela-de-la-regla-en-c/",
+    "concejo": "Nava",
+    "concejoSlug": "nava",
+    "seccion": "avisos",
+    "titular": "Obras en dos colegios de Cangas del Narcea",
+    "entradilla": "Cuarenta y nueve alumnos tendrán que cambiar de aula mientras se reparan los tejados y se refuerzan las estructuras.",
+    "cuerpo": [
+      "El Gobierno de Asturias va a intervenir en dos centros educativos de Cangas del Narcea: el Colegio de Bimeda y la escuela de La Regla. Los trabajos incluyen la renovación de las cubiertas y el refuerzo estructural de los edificios.",
+      "Los 49 escolares afectados serán trasladados a otros espacios mientras duren las obras, aunque el material disponible no detalla ni el destino provisional ni los plazos previstos."
+    ],
+    "apunte": "",
+    "enVeinte": [
+      "El Principado reformará los tejados y reforzará la estructura del Colegio de Bimeda y la escuela de La Regla, en Cangas del Narcea.",
+      "Durante las obras, los 49 alumnos de ambos centros serán reubicados provisionalmente en otros espacios.",
+      "Por ahora no se conocen los plazos ni los destinos concretos del traslado."
+    ],
+    "cifra": {
+      "numero": "49",
+      "unidad": "escolares",
+      "glosa": "Son los alumnos que tendrán que cambiar de aula mientras duren las obras en los dos centros. El material no precisa cuántos corresponden a cada colegio."
+    },
+    "palabra": null,
+    "porQue": "Aunque la noticia afecta a Cangas del Narcea, avisa de que el Principado está actuando sobre edificios escolares con problemas estructurales; algo que también preocupa a las familias de los concejos vecinos.",
+    "etiquetas": [
+      "educación",
+      "obras",
+      "Cangas del Narcea",
+      "colegios"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "Cangas del Narcea",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/educacion-reformara-el-colegio-de-bimeda-y-la-escuela-59758.jpg",
+    "fecha": "2026-12-07T12:17:06.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-asturias/educacion-reformara-el-colegio-de-bimeda-y-la-escuela-de-la-regla-en-cangas-del-narcea-11277466.html",
+      "titularOriginal": "Educación reformará el Colegio de Bimeda y la escuela de La Regla en Cangas del Narcea"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Works at two schools in Cangas del Narcea",
+        "entradilla": "Forty-nine pupils will have to move to other classrooms while the roofs are repaired and the structures reinforced.",
+        "cuerpo": [
+          "The Government of Asturias is to carry out works at two schools in Cangas del Narcea: the Colegio de Bimeda and the escuela de La Regla. The works include roof replacement and structural reinforcement of both buildings.",
+          "The 49 pupils affected will be moved to other spaces for the duration of the works, although the available material gives no details about either the temporary locations or the expected timescale."
+        ],
+        "apunte": "",
+        "enVeinte": [
+          "The Principado will renovate the roofs and reinforce the structure of the Colegio de Bimeda and the escuela de La Regla, in Cangas del Narcea.",
+          "During the works, the 49 pupils from both schools will be temporarily relocated to other spaces.",
+          "The timescale and the specific destinations for the move are not yet known."
+        ],
+        "cifra": {
+          "numero": "49",
+          "unidad": "pupils",
+          "glosa": "These are the pupils who will have to move to other classrooms for the duration of the works at the two schools. The available material does not specify how many belong to each school."
+        },
+        "palabra": null,
+        "porQue": "Although the news concerns Cangas del Narcea, it signals that the Principado is taking action on school buildings with structural problems — something that also worries families in neighbouring municipalities.",
+        "lugar": "Cangas del Narcea",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Travaux dans deux écoles de Cangas del Narcea",
+        "entradilla": "Quarante-neuf élèves devront changer de salle de classe pendant la réfection des toitures et le renforcement des structures.",
+        "cuerpo": [
+          "Le Gouvernement des Asturies va intervenir dans deux établissements scolaires de Cangas del Narcea : le Colegio de Bimeda et l'escuela de La Regla. Les travaux comprennent la rénovation des toitures et le renforcement structurel des bâtiments.",
+          "Les 49 élèves concernés seront transférés dans d'autres espaces pendant la durée des travaux, bien que le matériel disponible ne précise ni la destination provisoire ni les délais prévus."
+        ],
+        "apunte": "",
+        "enVeinte": [
+          "Le Principado rénovera les toitures et renforcera la structure du Colegio de Bimeda et de l'escuela de La Regla, à Cangas del Narcea.",
+          "Pendant les travaux, les 49 élèves des deux établissements seront provisoirement relogés dans d'autres espaces.",
+          "Les délais et les destinations concrètes du transfert ne sont pas encore connus."
+        ],
+        "cifra": {
+          "numero": "49",
+          "unidad": "élèves",
+          "glosa": "Ce sont les élèves qui devront changer de salle de classe pendant la durée des travaux dans les deux établissements. Le matériel disponible ne précise pas combien appartiennent à chaque école."
+        },
+        "palabra": null,
+        "porQue": "Bien que la nouvelle concerne Cangas del Narcea, elle signale que le Principado intervient sur des bâtiments scolaires présentant des problèmes structurels — une préoccupation partagée par les familles des communes voisines.",
+        "lugar": "Cangas del Narcea",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Bauarbeiten an zwei Schulen in Cangas del Narcea",
+        "entradilla": "Neunundvierzig Schülerinnen und Schüler müssen die Klassenräume wechseln, während die Dächer repariert und die Strukturen verstärkt werden.",
+        "cuerpo": [
+          "Die Regionalregierung Asturiens wird in zwei Schulgebäuden in Cangas del Narcea eingreifen: dem Colegio de Bimeda und der escuela de La Regla. Die Arbeiten umfassen die Erneuerung der Dächer und die strukturelle Verstärkung der Gebäude.",
+          "Die 49 betroffenen Schülerinnen und Schüler werden für die Dauer der Bauarbeiten in andere Räume verlegt, obwohl das vorliegende Material weder den vorläufigen Aufenthaltsort noch die geplanten Fristen nennt."
+        ],
+        "apunte": "",
+        "enVeinte": [
+          "Das Principado wird die Dächer renovieren und die Struktur des Colegio de Bimeda und der escuela de La Regla in Cangas del Narcea verstärken.",
+          "Während der Bauarbeiten werden die 49 Schülerinnen und Schüler beider Einrichtungen vorübergehend in andere Räume umziehen.",
+          "Die Fristen und konkreten Zielorte des Umzugs sind derzeit noch nicht bekannt."
+        ],
+        "cifra": {
+          "numero": "49",
+          "unidad": "Schülerinnen und Schüler",
+          "glosa": "Das sind die Schülerinnen und Schüler, die während der Bauarbeiten an den beiden Schulen die Klassenräume wechseln müssen. Das vorliegende Material gibt nicht an, wie viele auf die jeweilige Schule entfallen."
+        },
+        "palabra": null,
+        "porQue": "Obwohl die Meldung Cangas del Narcea betrifft, zeigt sie, dass das Principado bei Schulgebäuden mit strukturellen Problemen tätig wird — ein Thema, das auch Familien in den benachbarten Gemeinden beschäftigt.",
+        "lugar": "Cangas del Narcea",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "el colegio de bimeda y la escuela de",
+      "colegio de bimeda y la escuela de la",
+      "de bimeda y la escuela de la regla"
+    ]
+  },
+  {
+    "id": "las-mujeres-del-llagar-a-la-vista-en-el-archivo-de-inaciu-hevia",
+    "url": "/cabranes/las-mujeres-del-llagar-a-la-vista-en-el-archivo-de-inaciu-hevia/",
+    "concejo": "Cabranes",
+    "concejoSlug": "cabranes",
+    "seccion": "deporte-y-cultura",
+    "titular": "Mujeres en el llagar: un archivo que las devuelve",
+    "entradilla": "Inaciu Hevia presentó en Torazu un libro de fotografía histórica que sitúa a las asturianas en el centro de la cultura sidrera, no al margen de ella.",
+    "cuerpo": [
+      "Las imágenes no dejan lugar a dudas: las mujeres cargaban con las faenas más duras del llagar, escanciaban y bebían el culín igual que cualquiera. El archivo fotográfico de Inaciu Hevia lo documenta, y el libro Memoria Fotográfica de la sidre n'Asturies lo pone al alcance de todos.",
+      "La presentación fue el 31 de octubre en la casa de La Llanxa, en Torazu, dentro del concejo de Cabranes. La obra recoge una selección de esa colección y permite recorrer, de fotografía en fotografía, la historia de los objetos que la gente usaba a diario: botellas, prensas de madera, toneles, vigas de castaño.",
+      "Hevia señaló el riesgo de que todo ese patrimonio material desaparezca sin dejar rastro. Conservar la foto de un tonel es fácil; encontrar a alguien que sepa construirlo, ya no tanto. El libro se publica en asturiano, castellano e inglés."
+    ],
+    "apunte": "Aparecen en las fotos, sí, pero haciendo el trabajo de verdad.",
+    "enVeinte": [
+      "El fotógrafo y archivero Inaciu Hevia presentó en Torazu un libro que reúne imágenes históricas de la sidra en Asturias.",
+      "Las fotografías muestran a mujeres trabajando en el llagar y escanciando, desmontando la idea de que ese mundo era solo de hombres.",
+      "Hevia advirtió además del riesgo de perder el patrimonio material del llagar y el oficio de quienes lo construían."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "llagar",
+      "como": "llagar (la 'll' asturiana, como en castellano antiguo)",
+      "definicion": "El llagar es el lugar donde se elabora la sidra: allí se pisa o prensa la manzana y se deja fermentar el mosto en toneles. Es el corazón de cualquier lagar sidrero asturiano y, como muestra el libro de Hevia, un espacio en el que las mujeres siempre tuvieron un papel central."
+    },
+    "porQue": "Para quien vive en Cabranes o los concejos vecinos, este libro pone nombre y cara a un trabajo que durante décadas se dio por invisible: el de las mujeres que sostuvieron la cultura sidrera de aquí.",
+    "etiquetas": [
+      "sidra",
+      "patrimonio",
+      "Cabranes",
+      "fotografía"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-07T11:00:01.000Z",
+    "fuente": {
+      "nombre": "La Sidra",
+      "url": "https://www.lasidra.net/es/la-memoria-fotografica-de-la-sidra-que-reune-inaciu-hevia/",
+      "titularOriginal": "Las mujeres del llagar, a la vista en el archivo de Inaciu Hevia"
+    },
+    "reescrito": true,
+    "trad": {},
+    "revisar": [
+      "el libro memoria fotografica de la sidre n",
+      "libro memoria fotografica de la sidre n asturies",
+      "el 31 de octubre en la casa de",
+      "31 de octubre en la casa de la",
+      "de octubre en la casa de la llanxa",
+      "octubre en la casa de la llanxa en",
+      "en la casa de la llanxa en torazu",
+      "la historia de los objetos que la gente"
+    ]
+  },
+  {
     "id": "el-alumnado-de-bimeda-y-la-regla-de-perandones-sera-trasladado-por-obr",
     "url": "/nava/el-alumnado-de-bimeda-y-la-regla-de-perandones-sera-trasladado-por-obr/",
     "concejo": "Nava",
@@ -857,33 +1617,33 @@
     "concejo": "Piloña",
     "concejoSlug": "pilona",
     "seccion": "deporte-y-cultura",
-    "titular": "Ribadesella encendió la Navidad con violín y chocolate",
-    "entradilla": "Casi 300 raciones de chocolate y los niños al mando del interruptor: la villa riosellana estrenó luces el pasado viernes.",
+    "titular": "Ribadesella enciende la Navidad con violín y chocolate",
+    "entradilla": "Un dúo de cuerda y unas 300 raciones de chocolate caliente abrieron el viernes la temporada navideña en la Plaza de la Reina María Cristina.",
     "cuerpo": [
-      "La Plaza de la Reina María Cristina de Ribadesella fue el escenario del encendido navideño del viernes, con familias y visitantes congregados antes de las cinco y media de la tarde para ver transformarse el casco urbano.",
-      "Antes del gran momento, el Dúo Amati —Ana Fernández al violín e Ignacio Alonso al violonchelo— puso música al espacio mientras circulaban cerca de 300 raciones de chocolate con bizcochos y unos 50 litros de vino especiado con higos. Fueron los niños quienes pulsaron el interruptor, aunque los fuegos artificiales y el confeti llegaron con un pequeño retraso.",
-      "La programación sigue este sábado 5 de diciembre en la misma plaza con la instalación del Árbol de los Deseos, una propuesta solidaria para los más pequeños, y arranca también la campaña comercial «La Magia de la Navidad está en Ribadesella», respaldada por 68 negocios locales y con más de 8.000 euros en premios. Los comercios del municipio tienen además stands en la calle hasta el martes."
+      "El viernes a las cinco y media de la tarde, vecinos, familias y visitantes se reunieron en la plaza riosellana para el encendido oficial de las luces de Navidad. Los niños fueron los que apretaron el interruptor, aunque los fuegos artificiales y el confeti llegaron con un pequeño retraso que deslució el momento.",
+      "Antes del encendido, el Dúo Amati —Ana Fernández al violín e Ignacio Alonso al violonchelo— puso música al ambiente. Entre el público circularon cerca de 300 raciones de chocolate con bizcochos y unos 50 litros de vino con higos y dulces navideños.",
+      "La programación sigue este sábado 5 de diciembre en el mismo escenario con el Árbol de los Deseos, una iniciativa en la que los niños cuelgan peticiones para ayudar a otros. Arranca también la campaña «La Magia de la Navidad está en Ribadesella», respaldada por 68 comercios locales y con más de 8.000 euros en premios. Durante el puente, los establecimientos han instalado stands en la calle hasta el martes."
     ],
-    "apunte": "Los fuegos llegaron tarde, pero el chocolate llegó a tiempo.",
+    "apunte": "Los niños mandaron, el confeti llegó tarde y el chocolate no esperó a nadie.",
     "enVeinte": [
-      "Ribadesella inauguró su Navidad el viernes en la Plaza de la Reina María Cristina con música en directo a cargo del Dúo Amati y chocolate caliente para los asistentes.",
-      "Los niños pulsaron el interruptor del encendido de luces, aunque los fuegos artificiales se retrasaron levemente.",
-      "La programación continúa el sábado 5 con el Árbol de los Deseos y una campaña comercial de 68 negocios con más de 8.000 euros en premios, y los comercios están en la calle hasta el martes."
+      "Ribadesella inauguró el viernes su Navidad con un concierto de violín y violonchelo, chocolate caliente y el encendido de luces a cargo de los más pequeños.",
+      "Este sábado llega el Árbol de los Deseos y arranca una campaña comercial con 68 establecimientos y más de 8.000 euros en premios.",
+      "Los comercios han salido a la calle con stands desde el viernes hasta el martes durante el puente festivo."
     ],
     "cifra": {
       "numero": "8.000",
       "unidad": "euros en premios",
-      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte ese importe entre sus participantes. La respaldan 68 establecimientos locales, lo que da idea del peso que el comercio de la villa le mete a las fiestas."
+      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte ese importe entre los participantes a través de 68 establecimientos locales. Es el incentivo que el comercio del concejo pone encima de la mesa para animar las compras navideñas."
     },
     "palabra": null,
-    "porQue": "Quien tenga familia o planes en Ribadesella este puente puede unirse a la programación navideña y aprovechar los stands comerciales en la calle hasta el martes.",
+    "porQue": "Aunque la noticia es de Ribadesella, la programación navideña y los stands comerciales del puente son un plan de escapada cercano para cualquier vecino de la comarca que quiera estirar las piernas estos días.",
     "etiquetas": [
       "Ribadesella",
       "Navidad",
-      "encendido de luces",
-      "comercio local"
+      "comercio local",
+      "encendido de luces"
     ],
-    "fechaEvento": "2024-12-05",
+    "fechaEvento": "2026-12-05",
     "tipoEvento": "fiesta",
     "lugar": "Plaza de la Reina María Cristina, Ribadesella",
     "hora": "",
@@ -899,88 +1659,85 @@
     "reescrito": true,
     "trad": {
       "en": {
-        "titular": "Ribadesella lit up Christmas with violin and chocolate",
-        "entradilla": "Almost 300 servings of hot chocolate and children in charge of the switch: the town switched on its lights last Friday.",
+        "titular": "Ribadesella lights up Christmas with violin and chocolate",
+        "entradilla": "A string duo and around 300 cups of hot chocolate opened the Christmas season on Friday at Plaza de la Reina María Cristina.",
         "cuerpo": [
-          "Plaza de la Reina María Cristina in Ribadesella was the setting for Friday's Christmas lights switch-on, with families and visitors gathering before half past five in the afternoon to watch the town centre transform.",
-          "Before the big moment, the Dúo Amati — Ana Fernández on violin and Ignacio Alonso on cello — provided live music while nearly 300 servings of hot chocolate with sponge fingers and around 50 litres of spiced wine with figs were handed out. It was the children who pressed the switch, though the fireworks and confetti arrived with a slight delay.",
-          "The programme continues this Saturday, 5 December, in the same square with the installation of the Árbol de los Deseos, a charitable proposal for the youngest visitors, and the commercial campaign «La Magia de la Navidad está en Ribadesella» also kicks off, backed by 68 local businesses and with more than 8,000 euros in prizes. The municipality's shops also have street stands until Tuesday."
+          "On Friday at half past five in the afternoon, residents, families and visitors gathered in the square in Ribadesella for the official switching-on of the Christmas lights. Children were the ones who flipped the switch, though the fireworks and confetti arrived with a small delay that took the edge off the moment.",
+          "Before the switch-on, Dúo Amati — Ana Fernández on violin and Ignacio Alonso on cello — provided the musical backdrop. Around 300 servings of hot chocolate with sponge fingers were handed out among the crowd, along with some 50 litres of wine with figs and Christmas sweets.",
+          "The programme continues this Saturday, 5 December, at the same venue with the Árbol de los Deseos, an initiative in which children hang wishes to help others. The campaign «La Magia de la Navidad está en Ribadesella» also kicks off, backed by 68 local shops and with more than 8,000 euros in prizes. During the long weekend, businesses have set up street stands until Tuesday."
         ],
-        "apunte": "The fireworks were late, but the chocolate was right on time.",
+        "apunte": "The children were in charge, the confetti was late, and the chocolate waited for no one.",
         "enVeinte": [
-          "Ribadesella inaugurated its Christmas on Friday at Plaza de la Reina María Cristina with live music from the Dúo Amati and hot chocolate for those attending.",
-          "Children pressed the lights switch, though the fireworks were slightly delayed.",
-          "The programme continues on Saturday the 5th with the Árbol de los Deseos and a commercial campaign involving 68 businesses with more than 8,000 euros in prizes, and the shops have street stands until Tuesday."
+          "Ribadesella launched its Christmas on Friday with a violin and cello concert, hot chocolate, and a lights switch-on led by the youngest.",
+          "This Saturday brings the Árbol de los Deseos and the start of a commercial campaign involving 68 businesses and more than 8,000 euros in prizes.",
+          "Shops have taken to the street with stands from Friday through Tuesday over the long weekend."
         ],
         "cifra": {
           "numero": "8.000",
           "unidad": "euros in prizes",
-          "glosa": "The campaign «La Magia de la Navidad está en Ribadesella» distributes that amount among its participants. It is backed by 68 local establishments, which gives a sense of how much weight the town's traders put behind the festivities."
+          "glosa": "The «La Magia de la Navidad está en Ribadesella» campaign distributes that amount among participants through 68 local businesses. It is the incentive that the municipality's traders are putting on the table to encourage Christmas shopping."
         },
         "palabra": null,
-        "porQue": "Anyone with family or plans in Ribadesella over this long weekend can join the Christmas programme and take advantage of the street stands until Tuesday.",
+        "porQue": "Although the news comes from Ribadesella, the Christmas programme and the long-weekend street stands make a great nearby outing for anyone in the county looking to stretch their legs over the coming days.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
         "precio": ""
       },
       "fr": {
-        "titular": "Ribadesella a allumé Noël au son du violon et autour d'un chocolat chaud",
-        "entradilla": "Près de 300 tasses de chocolat chaud et les enfants aux commandes de l'interrupteur : la ville a inauguré ses illuminations vendredi dernier.",
+        "titular": "Ribadesella illumine Noël au son du violon et autour d'un chocolat chaud",
+        "entradilla": "Un duo à cordes et quelque 300 portions de chocolat chaud ont ouvert vendredi la saison de Noël sur la Plaza de la Reina María Cristina.",
         "cuerpo": [
-          "La Plaza de la Reina María Cristina de Ribadesella a accueilli l'allumage des illuminations de Noël vendredi, avec des familles et des visiteurs rassemblés avant dix-sept heures trente pour voir le centre-ville se transformer.",
-          "Avant le grand moment, le Dúo Amati — Ana Fernández au violon et Ignacio Alonso au violoncelle — a animé musicalement la place tandis que circulaient près de 300 portions de chocolat chaud avec des biscuits et une cinquantaine de litres de vin épicé aux figues. Ce sont les enfants qui ont appuyé sur l'interrupteur, même si les feux d'artifice et les confettis sont arrivés avec un léger retard.",
-          "La programmation se poursuit ce samedi 5 décembre sur la même place avec l'installation de l'Árbol de los Deseos, une initiative solidaire pour les plus petits, et la campagne commerciale «La Magia de la Navidad está en Ribadesella» démarre également, soutenue par 68 commerces locaux et dotée de plus de 8 000 euros en prix. Les commerces de la commune disposent en outre de stands en plein air jusqu'à mardi."
+          "Vendredi à dix-sept heures trente, habitants, familles et visiteurs se sont rassemblés sur la place de Ribadesella pour l'allumage officiel des illuminations de Noël. Ce sont les enfants qui ont appuyé sur l'interrupteur, bien que les feux d'artifice et les confettis soient arrivés avec un léger retard qui a quelque peu gâché l'instant.",
+          "Avant l'allumage, le Dúo Amati — Ana Fernández au violon et Ignacio Alonso au violoncelle — a animé l'atmosphère musicalement. Près de 300 portions de chocolat chaud avec des biscuits ont circulé dans le public, ainsi qu'une cinquantaine de litres de vin aux figues et aux douceurs de Noël.",
+          "La programmation se poursuit ce samedi 5 décembre au même endroit avec l'Árbol de los Deseos, une initiative où les enfants accrochent des vœux pour aider les autres. La campagne «La Magia de la Navidad está en Ribadesella» démarre également, soutenue par 68 commerces locaux et dotée de plus de 8 000 euros de prix. Pendant le pont, les établissements ont installé des stands dans la rue jusqu'à mardi."
         ],
-        "apunte": "Les feux d'artifice sont arrivés en retard, mais le chocolat, lui, était à l'heure.",
+        "apunte": "Les enfants ont commandé, les confettis sont arrivés en retard et le chocolat n'a attendu personne.",
         "enVeinte": [
-          "Ribadesella a inauguré son Noël vendredi sur la Plaza de la Reina María Cristina avec de la musique en direct assurée par le Dúo Amati et du chocolat chaud pour les participants.",
-          "Les enfants ont appuyé sur l'interrupteur des illuminations, bien que les feux d'artifice aient été légèrement retardés.",
-          "La programmation continue le samedi 5 avec l'Árbol de los Deseos et une campagne commerciale réunissant 68 commerces avec plus de 8 000 euros en prix, et les stands en plein air restent ouverts jusqu'à mardi."
+          "Ribadesella a inauguré vendredi sa saison de Noël avec un concert de violon et violoncelle, du chocolat chaud et un allumage des illuminations confié aux plus petits.",
+          "Ce samedi arrive l'Árbol de los Deseos et débute une campagne commerciale réunissant 68 établissements et plus de 8 000 euros de prix.",
+          "Les commerces ont investi la rue avec des stands du vendredi au mardi pendant le pont festif."
         ],
         "cifra": {
           "numero": "8.000",
-          "unidad": "euros en prix",
-          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» distribue ce montant entre ses participants. Elle est soutenue par 68 établissements locaux, ce qui témoigne de l'importance que les commerçants de la ville accordent aux fêtes."
+          "unidad": "euros de prix",
+          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» distribue cette somme entre les participants via 68 établissements locaux. C'est l'argument que les commerçants de la commune mettent sur la table pour stimuler les achats de Noël."
         },
         "palabra": null,
-        "porQue": "Ceux qui ont de la famille ou des projets à Ribadesella ce pont pourront rejoindre la programmation de Noël et profiter des stands commerciaux en plein air jusqu'à mardi.",
+        "porQue": "Bien que l'information vienne de Ribadesella, la programmation de Noël et les stands commerciaux du pont constituent une escapade de proximité idéale pour tout habitant de la zone qui souhaite se dégourdir les jambes ces jours-ci.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
         "precio": ""
       },
       "de": {
-        "titular": "Ribadesella eröffnete die Weihnachtszeit mit Geige und Schokolade",
-        "entradilla": "Fast 300 Portionen heißer Schokolade und Kinder am Lichtschalter: Die Stadt hat am vergangenen Freitag ihre Weihnachtsbeleuchtung eingeschaltet.",
+        "titular": "Ribadesella eröffnet Weihnachten mit Geige und Schokolade",
+        "entradilla": "Ein Streicherduo und rund 300 Portionen heißer Schokolade eröffneten am Freitag die Weihnachtssaison auf der Plaza de la Reina María Cristina.",
         "cuerpo": [
-          "Die Plaza de la Reina María Cristina in Ribadesella war am Freitag der Schauplatz der Weihnachtsbeleuchtung. Familien und Besucher versammelten sich vor halb sechs Uhr nachmittags, um zu erleben, wie sich das Stadtzentrum verwandelte.",
-          "Vor dem großen Moment sorgte das Dúo Amati — Ana Fernández an der Geige und Ignacio Alonso am Cello — für musikalische Begleitung, während knapp 300 Portionen heiße Schokolade mit Biskuits und rund 50 Liter Gewürzwein mit Feigen gereicht wurden. Es waren die Kinder, die den Schalter drückten, auch wenn das Feuerwerk und das Konfetti mit einer kleinen Verzögerung eintrafen.",
-          "Das Programm geht an diesem Samstag, dem 5. Dezember, auf demselben Platz weiter: mit der Aufstellung des Árbol de los Deseos, einem sozialen Angebot für die Kleinsten, und dem Start der Handelskampagne «La Magia de la Navidad está en Ribadesella», die von 68 lokalen Geschäften unterstützt wird und Preise im Wert von mehr als 8.000 Euro bietet. Die Geschäfte der Gemeinde haben zudem bis Dienstag Stände auf der Straße."
+          "Am Freitag um halb sechs Uhr abends versammelten sich Anwohner, Familien und Besucher auf dem Platz in Ribadesella zur offiziellen Einschaltung der Weihnachtsbeleuchtung. Die Kinder drückten auf den Schalter, doch das Feuerwerk und das Konfetti kamen mit einer kleinen Verspätung, die den Moment etwas trübte.",
+          "Vor der Einschaltung sorgte das Dúo Amati — Ana Fernández an der Geige und Ignacio Alonso am Cello — für die musikalische Stimmung. Im Publikum wurden rund 300 Portionen heiße Schokolade mit Biskuits verteilt sowie etwa 50 Liter Wein mit Feigen und weihnachtlichem Gebäck.",
+          "Das Programm geht diesen Samstag, den 5. Dezember, am selben Ort weiter mit dem Árbol de los Deseos, einer Initiative, bei der Kinder Wünsche aufhängen, um anderen zu helfen. Außerdem startet die Kampagne «La Magia de la Navidad está en Ribadesella», die von 68 Geschäften vor Ort unterstützt wird und mehr als 8.000 Euro an Preisen bietet. Über die Brückentage haben Betriebe bis Dienstag Stände auf der Straße aufgestellt."
         ],
-        "apunte": "Das Feuerwerk kam zu spät — die Schokolade dafür pünktlich.",
+        "apunte": "Die Kinder hatten das Sagen, das Konfetti kam zu spät und die Schokolade wartete auf niemanden.",
         "enVeinte": [
-          "Ribadesella eröffnete seine Weihnachtszeit am Freitag auf der Plaza de la Reina María Cristina mit einem Liveauftritt des Dúo Amati und heißer Schokolade für die Anwesenden.",
-          "Kinder drückten den Schalter für die Weihnachtsbeleuchtung, obwohl das Feuerwerk leicht verspätet war.",
-          "Das Programm geht am Samstag, dem 5., mit dem Árbol de los Deseos und einer Handelskampagne von 68 Geschäften mit mehr als 8.000 Euro in Preisen weiter; die Straßenstände sind bis Dienstag geöffnet."
+          "Ribadesella hat am Freitag seine Weihnachtssaison mit einem Geigen- und Cellokonzert, heißer Schokolade und einer Lichteinschaltung durch die Jüngsten eröffnet.",
+          "Diesen Samstag folgt der Árbol de los Deseos, und eine Handelskampagne mit 68 Geschäften und mehr als 8.000 Euro an Preisen nimmt ihren Anfang.",
+          "Die Geschäfte sind von Freitag bis Dienstag über die Brückentage mit Straßenständen präsent."
         ],
         "cifra": {
           "numero": "8.000",
-          "unidad": "Euro in Preisen",
-          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt diesen Betrag unter ihren Teilnehmern. Sie wird von 68 lokalen Betrieben unterstützt, was zeigt, wie viel Gewicht der Handel der Stadt in das Weihnachtsfest steckt."
+          "unidad": "Euro an Preisen",
+          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt diesen Betrag über 68 lokale Geschäfte an die Teilnehmer. Das ist der Anreiz, den der Handel der Gemeinde auf den Tisch legt, um die Weihnachtseinkäufe anzukurbeln."
         },
         "palabra": null,
-        "porQue": "Wer Familie oder Pläne in Ribadesella an diesem langen Wochenende hat, kann an der Weihnachtsprogrammierung teilnehmen und die Straßenstände bis Dienstag nutzen.",
+        "porQue": "Obwohl die Meldung aus Ribadesella stammt, sind das Weihnachtsprogramm und die Straßenstände über die Brückentage ein naheliegender Ausflugstipp für alle Bewohner der Gegend, die in diesen Tagen an die frische Luft möchten.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
         "precio": ""
       }
     },
     "revisar": [
-      "antes de las cinco y media de la",
-      "de las cinco y media de la tarde",
       "cerca de 300 raciones de chocolate con bizcochos",
       "de 300 raciones de chocolate con bizcochos y",
-      "con la instalacion del arbol de los deseos",
-      "la instalacion del arbol de los deseos una",
-      "la campana comercial la magia de la navidad",
-      "campana comercial la magia de la navidad esta",
-      "comercial la magia de la navidad esta en",
+      "50 litros de vino con higos y dulces",
+      "litros de vino con higos y dulces navidenos",
+      "sabado 5 de diciembre en el mismo escenario",
+      "5 de diciembre en el mismo escenario con",
       "la magia de la navidad esta en ribadesella",
       "magia de la navidad esta en ribadesella respaldada",
       "de la navidad esta en ribadesella respaldada por",
@@ -5560,124 +6317,6 @@
       "retablos barrocos de la obra pia de l",
       "barrocos de la obra pia de l infiestu"
     ]
-  },
-  {
-    "id": "procedimiento-selectivo-de-arquitecto-a-jefe-a",
-    "url": "/villaviciosa/procedimiento-selectivo-de-arquitecto-a-jefe-a/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "trabajo",
-    "titular": "Villaviciosa resuelve quién será arquitecto/a jefe",
-    "entradilla": "El concurso de méritos convocado este año ya tiene resolución final.",
-    "cuerpo": [
-      "El Ayuntamiento de Villaviciosa ha cerrado el proceso selectivo para cubrir el puesto de arquitecto o arquitecta jefe, una plaza incluida en la Oferta de Empleo Público de 2026.",
-      "La selección se hizo por concurso específico de méritos: sin oposición, valorando el historial profesional de quienes se presentaron. El procedimiento ya ha pasado por todas sus fases, desde la lista de admitidos hasta las dos rondas de valoración, y ha concluido con una resolución definitiva."
-    ],
-    "apunte": "La arquitectura municipal tiene nuevo mando, aunque el Ayuntamiento no ha dicho todavía quién es.",
-    "enVeinte": [
-      "El Ayuntamiento de Villaviciosa ha resuelto el concurso para cubrir el puesto de arquitecto o arquitecta jefe.",
-      "La plaza salió de la Oferta de Empleo Público de 2026 y se cubrió valorando méritos, sin examen.",
-      "El proceso ya está cerrado: hay lista definitiva de admitidos, dos fases de valoración y resolución final."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "concurso de méritos",
-      "como": "concurso de méritos (se dice igual)",
-      "definicion": "Sistema de selección en el que no hay examen: se puntúa lo que el candidato ya ha hecho, su experiencia, su formación, sus años trabajados. Quien más acumula en el baremo, gana la plaza."
-    },
-    "porQue": "La jefatura de arquitectura municipal toca directamente a quien pide una licencia de obra, tramita una reforma o espera un informe técnico del Ayuntamiento: saber que el puesto está cubierto es una buena noticia para los trámites del día a día.",
-    "etiquetas": [
-      "Villaviciosa",
-      "empleo público",
-      "Ayuntamiento",
-      "arquitectura"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "",
-    "fecha": "2026-11-27T12:49:51.000Z",
-    "fuente": {
-      "nombre": "Ayuntamiento de Villaviciosa",
-      "url": "https://www.villaviciosa.es:443/detalle-rss?p_p_id=56_INSTANCE_Vnc0RwLBXJby&p_p_lifecycle=0&refererPlid=1456886&_56_INSTANCE_Vnc0RwLBXJby_groupId=262722&_56_INSTANCE_Vnc0RwLBXJby_articleId=19850230",
-      "titularOriginal": "Procedimiento selectivo de Arquitecto/a jefe/a",
-      "oficial": true
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa resolves who will be chief architect",
-        "entradilla": "The merit-based competition announced this year has reached a final decision.",
-        "cuerpo": [
-          "The council of Villaviciosa has closed the selection process to fill the post of chief architect, a position included in the 2026 Public Employment Offer.",
-          "The selection was made through a specific merit-based competition: no examination, just an assessment of the professional track record of the candidates. The procedure has gone through all its stages, from the list of admitted candidates to two rounds of assessment, and has concluded with a final decision."
-        ],
-        "apunte": "Municipal architecture has a new head, though the council has not yet announced who it is.",
-        "enVeinte": [
-          "The council of Villaviciosa has resolved the competition to fill the post of chief architect.",
-          "The position came from the 2026 Public Employment Offer and was filled by assessing merits, with no examination.",
-          "The process is now closed: there is a final list of admitted candidates, two assessment stages, and a final decision."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "concurso de méritos",
-          "como": "concurso de méritos (pronounced: con-COOR-so de MEH-ree-tos)",
-          "definicion": "A selection system with no examination: candidates are scored on what they have already done — their experience, their qualifications, their years in work. Whoever scores highest on the assessment criteria wins the post."
-        },
-        "porQue": "The head of municipal architecture directly affects anyone applying for a building permit, processing a renovation, or waiting for a technical report from the council: knowing the post is filled is good news for everyday dealings with the administration.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Villaviciosa désigne son ou sa futur(e) architecte en chef",
-        "entradilla": "Le concours sur titres et travaux lancé cette année a abouti à une décision définitive.",
-        "cuerpo": [
-          "La mairie de Villaviciosa a clos la procédure de sélection pour pourvoir le poste d'architecte en chef, une place inscrite à l'Offre d'emploi public 2026.",
-          "La sélection s'est faite par concours spécifique sur titres et travaux : sans examen, en évaluant le parcours professionnel des candidats. La procédure a franchi toutes ses étapes, de la liste des candidats admis aux deux tours d'évaluation, et s'est conclue par une décision définitive."
-        ],
-        "apunte": "L'architecture municipale a un nouveau responsable, même si la mairie n'a pas encore annoncé de qui il s'agit.",
-        "enVeinte": [
-          "La mairie de Villaviciosa a résolu le concours pour pourvoir le poste d'architecte en chef.",
-          "La place est issue de l'Offre d'emploi public 2026 et a été attribuée sur la base des mérites, sans examen.",
-          "La procédure est désormais close : liste définitive des candidats admis, deux phases d'évaluation et décision finale."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "concurso de méritos",
-          "como": "concurso de méritos (se prononce : con-COOR-so de MEH-ree-tos)",
-          "definicion": "Un mode de sélection sans examen : les candidats sont notés sur ce qu'ils ont déjà accompli — leur expérience, leur formation, leurs années de travail. Celui ou celle qui obtient le score le plus élevé selon le barème remporte le poste."
-        },
-        "porQue": "La direction de l'architecture municipale concerne directement quiconque dépose une demande de permis de construire, instruit une rénovation ou attend un rapport technique de la mairie : savoir que le poste est pourvu est une bonne nouvelle pour les démarches du quotidien.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Villaviciosa bestimmt, wer Chefarchitekt oder Chefarchitektin wird",
-        "entradilla": "Das in diesem Jahr ausgeschriebene Auswahlverfahren nach Leistungsmerkmalen hat eine endgültige Entscheidung ergeben.",
-        "cuerpo": [
-          "Das Rathaus von Villaviciosa hat das Auswahlverfahren zur Besetzung der Stelle des Chefarchitekten oder der Chefarchitektin abgeschlossen, einer Stelle aus dem Öffentlichen Stellenangebot 2026.",
-          "Die Auswahl erfolgte durch ein spezielles Leistungsverfahren: ohne Prüfung, durch Bewertung des beruflichen Werdegangs der Bewerberinnen und Bewerber. Das Verfahren hat alle seine Phasen durchlaufen, von der Liste der zugelassenen Kandidaten bis zu zwei Bewertungsrunden, und mit einer endgültigen Entscheidung geendet."
-        ],
-        "apunte": "Die kommunale Architektur hat eine neue Leitung, obwohl das Rathaus noch nicht bekannt gegeben hat, wer es ist.",
-        "enVeinte": [
-          "Das Rathaus von Villaviciosa hat das Auswahlverfahren zur Besetzung der Stelle des Chefarchitekten oder der Chefarchitektin abgeschlossen.",
-          "Die Stelle stammt aus dem Öffentlichen Stellenangebot 2026 und wurde durch Leistungsbewertung ohne Prüfung besetzt.",
-          "Das Verfahren ist nun abgeschlossen: endgültige Liste der zugelassenen Kandidaten, zwei Bewertungsphasen und eine abschließende Entscheidung."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "concurso de méritos",
-          "como": "concurso de méritos (Aussprache: con-COOR-so de MEH-ree-tos)",
-          "definicion": "Ein Auswahlverfahren ohne Prüfung: Die Bewerberinnen und Bewerber werden nach dem bewertet, was sie bereits geleistet haben — ihre Berufserfahrung, ihre Ausbildung, ihre Dienstjahre. Wer nach dem Bewertungsschema die höchste Punktzahl erreicht, erhält die Stelle."
-        },
-        "porQue": "Die Leitung der kommunalen Architektur betrifft unmittelbar alle, die eine Baugenehmigung beantragen, einen Umbau bearbeiten oder einen technischen Bericht des Rathauses erwarten: Zu wissen, dass die Stelle besetzt ist, ist eine gute Nachricht für die alltäglichen Behördengänge.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
   },
   {
     "id": "torazo-enciende-la-navidad-con-un-mercadillo-de-artesania-local",
@@ -47921,276 +48560,6 @@
         "cifra": null,
         "palabra": null,
         "porQue": "Wenn das Projekt Gestalt annimmt, könnte Piloña ein eigenes, stabiles Kulturangebot jenseits der Kalenderfeste haben — etwas, das in kleinen Gemeinden schwer aufrechtzuerhalten ist.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "5-2-millones-para-sacar-a-cielo-abierto-cuatro-arroyos-y-evitar-inunda",
-    "url": "/villaviciosa/5-2-millones-para-sacar-a-cielo-abierto-cuatro-arroyos-y-evitar-inunda/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "avisos",
-    "titular": "Villaviciosa destapa cuatro arroyos para frenar inundaciones",
-    "entradilla": "La inversión supera los cinco millones de euros y el plan pasa por reconducir los regatos hacia la ría Maliaya.",
-    "cuerpo": [
-      "El concejo de Villaviciosa va a destapar cuatro arroyos que ahora discurren soterrados o mal encauzados y que, cuando llueve fuerte, desbordan y anegan la villa. La actuación cuesta 5,2 millones de euros.",
-      "El proyecto prevé construir un cauce receptor con aspecto naturalizado que recoja el agua de esos regatos y la lleve ordenadamente hasta la ría Maliaya, evitando que se extienda por las calles.",
-      "Por el momento la fuente no da fechas de inicio ni plazo de obras, así que habrá que esperar a que el Ayuntamiento concrete el calendario de los trabajos."
-    ],
-    "apunte": "Que el agua vaya por donde debe ir: suena sencillo, pero cuesta 5,2 millones.",
-    "enVeinte": [
-      "Villaviciosa invertirá 5,2 millones en sacar a cielo abierto cuatro arroyos para evitar que la villa se inunde.",
-      "Se construirá un cauce naturalizado que recoja el agua de los regatos y la conduzca hasta la ría Maliaya.",
-      "De momento no hay fecha de inicio: el Ayuntamiento tiene que concretar el calendario."
-    ],
-    "cifra": {
-      "numero": "5,2 millones",
-      "unidad": "euros",
-      "glosa": "Es el presupuesto previsto para la actuación completa. Una inversión de ese tamaño en infraestructura hidráulica municipal es poco habitual y apunta a que el problema de inundaciones en la villa se considera grave y urgente."
-    },
-    "palabra": {
-      "termino": "regato",
-      "como": "regatu en asturiano, regato en castellano de aquí",
-      "definicion": "Arroyo pequeño, normalmente de cauce estrecho y caudal variable según las lluvias. En los concejos asturianos abundan, y cuando se soterran bajo el casco urbano pueden convertirse en un problema serio en épocas de temporal."
-    },
-    "porQue": "Si las obras salen adelante, los vecinos de Villaviciosa dejarían de ver sus calles anegadas cada vez que llega una buena carga de agua del norte.",
-    "etiquetas": [
-      "Villaviciosa",
-      "inundaciones",
-      "obras",
-      "ría Maliaya"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/08/Imagen%20fuente%20pedregal%20villaviciosa-RCiWCXjbNV6VYoG88lEmgAN-1200x840@El%20Comercio.png",
-    "fecha": "2026-09-08T16:25:47.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/millones-sacar-cielo-abierto-cuatro-arroyos-evitar-20260908182547-nt.html",
-      "titularOriginal": "5,2 millones para sacar a cielo abierto cuatro arroyos y evitar inundaciones en Villaviciosa"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa uncovers four streams to stop flooding",
-        "entradilla": "The investment exceeds five million euros and the plan involves redirecting the streams towards the Maliaya estuary.",
-        "cuerpo": [
-          "The municipality of Villaviciosa is going to uncover four streams that currently run underground or poorly channelled and that, when it rains heavily, overflow and flood the town. The work will cost 5.2 million euros.",
-          "The project plans to build a naturalised receiving channel to collect the water from those regatos (small streams) and carry it in an orderly way to the Maliaya estuary, preventing it from spreading through the streets.",
-          "For now the source gives no start date or works schedule, so it will be necessary to wait for the council to set out the timetable."
-        ],
-        "apunte": "Getting water to go where it should: it sounds simple, but it costs 5.2 million.",
-        "enVeinte": [
-          "Villaviciosa will invest 5.2 million euros in opening up four streams to prevent the town from flooding.",
-          "A naturalised channel will be built to collect the water from the streams and carry it to the Maliaya estuary.",
-          "There is no start date yet: the council still has to set the timetable."
-        ],
-        "cifra": {
-          "numero": "5.2 million",
-          "unidad": "euros",
-          "glosa": "This is the planned budget for the entire project. An investment of this size in municipal water infrastructure is unusual and suggests that the flooding problem in the town is considered serious and urgent."
-        },
-        "palabra": {
-          "termino": "regato",
-          "como": "regatu in Asturian, regato in the local Castilian Spanish",
-          "definicion": "A small stream, usually with a narrow channel and a flow that varies with rainfall. They are common throughout the Asturian municipalities, and when they are buried beneath an urban area they can become a serious problem during periods of heavy weather."
-        },
-        "porQue": "If the works go ahead, residents of Villaviciosa would no longer see their streets flooded every time a heavy load of water arrives from the north.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Villaviciosa découvre quatre ruisseaux pour endiguer les inondations",
-        "entradilla": "L'investissement dépasse les cinq millions d'euros et le plan prévoit de rediriger les ruisseaux vers la ria Maliaya.",
-        "cuerpo": [
-          "La commune de Villaviciosa va découvrir quatre ruisseaux qui coulent actuellement sous terre ou mal canalisés et qui, par fortes pluies, débordent et inondent la ville. Les travaux coûteront 5,2 millions d'euros.",
-          "Le projet prévoit la construction d'un canal collecteur à aspect naturalisé qui recueillera l'eau de ces regatos (petits ruisseaux) et la conduira de façon ordonnée jusqu'à la ria Maliaya, en évitant qu'elle ne se répande dans les rues.",
-          "Pour l'heure, la source ne donne ni date de début ni délai de travaux, il faudra donc attendre que la mairie précise le calendrier des opérations."
-        ],
-        "apunte": "Que l'eau aille où elle doit aller : ça paraît simple, mais ça coûte 5,2 millions.",
-        "enVeinte": [
-          "Villaviciosa investira 5,2 millions d'euros pour ouvrir à l'air libre quatre ruisseaux afin d'éviter que la ville ne soit inondée.",
-          "Un canal naturalisé sera construit pour recueillir l'eau des ruisseaux et la conduire jusqu'à la ria Maliaya.",
-          "Pour l'instant, il n'y a pas de date de début : la mairie doit encore préciser le calendrier."
-        ],
-        "cifra": {
-          "numero": "5,2 millions",
-          "unidad": "euros",
-          "glosa": "C'est le budget prévu pour l'ensemble de l'opération. Un investissement de cette ampleur dans les infrastructures hydrauliques municipales est peu courant et laisse penser que le problème des inondations dans la ville est jugé grave et urgent."
-        },
-        "palabra": {
-          "termino": "regato",
-          "como": "regatu en asturien, regato en castillan local",
-          "definicion": "Petit ruisseau au lit généralement étroit et au débit variable selon les pluies. Ils sont nombreux dans les communes asturiennes et, lorsqu'ils sont enterrés sous le tissu urbain, ils peuvent devenir un problème sérieux en période de mauvais temps."
-        },
-        "porQue": "Si les travaux aboutissent, les habitants de Villaviciosa ne verraient plus leurs rues inondées à chaque fois qu'une bonne charge d'eau arrive du nord.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Villaviciosa legt vier Bäche frei, um Überschwemmungen zu verhindern",
-        "entradilla": "Die Investition übersteigt fünf Millionen Euro; der Plan sieht vor, die Bäche zur Ría Maliaya umzuleiten.",
-        "cuerpo": [
-          "Die Gemeinde Villaviciosa wird vier Bäche freilegen, die derzeit unterirdisch oder schlecht kanalisiert verlaufen und bei starkem Regen über die Ufer treten und den Ort überfluten. Die Maßnahme kostet 5,2 Millionen Euro.",
-          "Das Projekt sieht den Bau eines naturnahen Sammelgerinnes vor, das das Wasser dieser Regatos (kleine Bäche) aufnimmt und geordnet zur Ría Maliaya leitet, damit es sich nicht in den Straßen ausbreitet.",
-          "Zum jetzigen Zeitpunkt nennt die Quelle weder einen Starttermin noch eine Baudauer; es bleibt abzuwarten, bis das Rathaus den Zeitplan der Arbeiten konkretisiert."
-        ],
-        "apunte": "Dass das Wasser dorthin fließt, wo es soll: klingt einfach, kostet aber 5,2 Millionen.",
-        "enVeinte": [
-          "Villaviciosa investiert 5,2 Millionen Euro, um vier Bäche freizulegen und Überschwemmungen im Ort zu verhindern.",
-          "Ein naturnahes Gerinne wird gebaut, das das Wasser der Bäche sammelt und zur Ría Maliaya leitet.",
-          "Es gibt noch keinen Starttermin: Das Rathaus muss den Zeitplan erst festlegen."
-        ],
-        "cifra": {
-          "numero": "5,2 Millionen",
-          "unidad": "Euro",
-          "glosa": "Dies ist das geplante Budget für die Gesamtmaßnahme. Eine Investition dieser Größenordnung in kommunale Wasserinfrastruktur ist ungewöhnlich und deutet darauf hin, dass das Überschwemmungsproblem im Ort als ernst und dringend eingestuft wird."
-        },
-        "palabra": {
-          "termino": "regato",
-          "como": "regatu auf Asturisch, regato im hiesigen Kastilischen",
-          "definicion": "Ein kleiner Bach mit meist schmalem Bett und je nach Niederschlag stark schwankendem Wasserstand. In den asturischen Gemeinden sind sie weit verbreitet; wenn sie unter bebautem Gebiet verlegt werden, können sie bei Unwettern zu einem ernsthaften Problem werden."
-        },
-        "porQue": "Wenn die Arbeiten umgesetzt werden, müssten die Bewohner von Villaviciosa nicht mehr zusehen, wie ihre Straßen überflutet werden, sobald von Norden her starker Regen einsetzt.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "8-000-culetes-de-sidra-se-convierten-en-7-000-euros-para-luchar-contra",
-    "url": "/villaviciosa/8-000-culetes-de-sidra-se-convierten-en-7-000-euros-para-luchar-contra/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "La sidra de Villaviciosa recauda 7.000 euros contra el cáncer infantil",
-    "entradilla": "La Fiesta de la Sidra alcanza su mejor marca solidaria y entrega todo lo recaudado a la Asociación Galbán.",
-    "cuerpo": [
-      "Ocho mil culetes de sidra sirvieron este año para algo más que brindar: la Fiesta de la Sidra de Villaviciosa cerró su edición con 7.000 euros recaudados, la cifra más alta que ha logrado nunca en su vertiente solidaria.",
-      "El dinero va íntegro a la Asociación Galbán, que trabaja para apoyar a familias y niños que se enfrentan al cáncer infantil."
-    ],
-    "apunte": "8.000 culetes, una causa y cero euros de propina para los organizadores.",
-    "enVeinte": [
-      "La Fiesta de la Sidra de Villaviciosa recaudó 7.000 euros en su edición de este año, su récord solidario.",
-      "Los fondos proceden de la venta de 8.000 culetes de sidra y se destinan en su totalidad a la Asociación Galbán.",
-      "Galbán apoya a familias y niños que luchan contra el cáncer infantil."
-    ],
-    "cifra": {
-      "numero": "7.000",
-      "unidad": "euros",
-      "glosa": "Es la mayor recaudación solidaria que ha logrado la Fiesta de la Sidra de Villaviciosa hasta la fecha. Se obtuvo sirviendo 8.000 culetes y se entrega íntegra a la Asociación Galbán, sin descontar gastos."
-    },
-    "palabra": {
-      "termino": "culete",
-      "como": "culete (igual que en castellano, sin cambio)",
-      "definicion": "En Asturias, el culete es el último trago que queda en el vaso de sidra, con el poso. Servir culetes en una fiesta es la forma más rápida y barata de que mucha gente brinde: un culete, una moneda, una causa."
-    },
-    "porQue": "Cada vez que se pide un culete en la Fiesta de la Sidra, parte del dinero acaba ayudando a familias de la región que tienen un hijo enfermo; esta edición demostró que la cifra puede seguir creciendo.",
-    "etiquetas": [
-      "Fiesta de la Sidra",
-      "Asociación Galbán",
-      "solidaridad",
-      "Villaviciosa"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/09/08/2026090812181310764.jpg",
-    "fecha": "2026-09-08T16:00:00.000Z",
-    "fuente": {
-      "nombre": "Villaviciosa · feed propio",
-      "url": "https://www.elfielato.es/articulo/villaviciosa/fiesta-sidra-villaviciosa-7000-euros-cancer-infantil/20260908140000102994.html",
-      "titularOriginal": "8.000 culetes de sidra se convierten en 7.000 euros para luchar contra el cáncer infantil en Villaviciosa"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa cider raises 7,000 euros against childhood cancer",
-        "entradilla": "La Fiesta de la Sidra reaches its best fundraising record and hands every euro to the Asociación Galbán.",
-        "cuerpo": [
-          "Eight thousand culetes (small cider pours) served this year for more than just toasting: La Fiesta de la Sidra de Villaviciosa closed its edition having raised 7,000 euros, the highest figure it has ever achieved in its charitable dimension.",
-          "The money goes in full to the Asociación Galbán, which works to support families and children facing childhood cancer."
-        ],
-        "apunte": "8,000 culetes, one cause, and zero euros in tips for the organisers.",
-        "enVeinte": [
-          "La Fiesta de la Sidra de Villaviciosa raised 7,000 euros in this year's edition, its fundraising record.",
-          "The funds come from the sale of 8,000 culetes and go in their entirety to the Asociación Galbán.",
-          "Galbán supports families and children fighting childhood cancer."
-        ],
-        "cifra": {
-          "numero": "7,000",
-          "unidad": "euros",
-          "glosa": "This is the largest charitable sum La Fiesta de la Sidra de Villaviciosa has ever raised. It was obtained by serving 8,000 culetes and is handed over in full to the Asociación Galbán, with no costs deducted."
-        },
-        "palabra": {
-          "termino": "culete",
-          "como": "culete (same as in Spanish, no change)",
-          "definicion": "In Asturias, the culete is the last sip left in a glass of cider, along with the sediment. Serving culetes at a festival is the quickest and cheapest way to get a crowd toasting together: one culete, one coin, one cause."
-        },
-        "porQue": "Every time someone orders a culete at La Fiesta de la Sidra, part of the money ends up helping families in the area who have a sick child; this edition showed that the figure can keep growing.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Le cidre de Villaviciosa récolte 7 000 euros contre le cancer infantile",
-        "entradilla": "La Fiesta de la Sidra atteint son meilleur record caritatif et remet l'intégralité des fonds à l'Asociación Galbán.",
-        "cuerpo": [
-          "Huit mille culetes (petites portions de cidre avec le dépôt) ont servi cette année à bien plus qu'un simple toast : la Fiesta de la Sidra de Villaviciosa a clôturé son édition avec 7 000 euros récoltés, la somme la plus élevée qu'elle ait jamais atteinte dans sa dimension solidaire.",
-          "L'argent est versé en totalité à l'Asociación Galbán, qui œuvre pour soutenir les familles et les enfants confrontés au cancer infantile."
-        ],
-        "apunte": "8 000 culetes, une cause et zéro euro de pourboire pour les organisateurs.",
-        "enVeinte": [
-          "La Fiesta de la Sidra de Villaviciosa a récolté 7 000 euros lors de cette édition, son record caritatif.",
-          "Les fonds proviennent de la vente de 8 000 culetes et sont reversés en totalité à l'Asociación Galbán.",
-          "Galbán soutient les familles et les enfants qui luttent contre le cancer infantile."
-        ],
-        "cifra": {
-          "numero": "7 000",
-          "unidad": "euros",
-          "glosa": "Il s'agit de la plus grande collecte caritative jamais réalisée par la Fiesta de la Sidra de Villaviciosa à ce jour. Elle a été obtenue en servant 8 000 culetes et est remise intégralement à l'Asociación Galbán, sans déduction de frais."
-        },
-        "palabra": {
-          "termino": "culete",
-          "como": "culete (identique à l'espagnol, sans modification)",
-          "definicion": "En Asturies, le culete est la dernière gorgée qui reste dans le verre de cidre, avec le dépôt. Servir des culetes lors d'une fête est la façon la plus rapide et la moins chère de faire trinquer un grand nombre de personnes : un culete, une pièce, une cause."
-        },
-        "porQue": "Chaque fois que l'on commande un culete à la Fiesta de la Sidra, une partie de l'argent finit par aider des familles de la commune qui ont un enfant malade ; cette édition a montré que la somme peut continuer à croître.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Villaviciosas Cidre sammelt 7.000 Euro gegen Kinderkrebs",
-        "entradilla": "La Fiesta de la Sidra erzielt ihren besten Spendenrekord und übergibt den gesamten Erlös an die Asociación Galbán.",
-        "cuerpo": [
-          "Achttausend Culetes (kleine Ciderrationen mit Bodensatz) dienten in diesem Jahr mehr als nur dem Anstoßen: La Fiesta de la Sidra de Villaviciosa schloss ihre Ausgabe mit 7.000 Euro ab — der höchsten Summe, die sie jemals in ihrer karitativen Dimension erreicht hat.",
-          "Das Geld geht vollständig an die Asociación Galbán, die Familien und Kinder unterstützt, die mit Kinderkrebs konfrontiert sind."
-        ],
-        "apunte": "8.000 Culetes, eine gute Sache und null Euro Trinkgeld für die Organisatoren.",
-        "enVeinte": [
-          "La Fiesta de la Sidra de Villaviciosa hat in dieser Ausgabe 7.000 Euro gesammelt — ihr Spendenrekord.",
-          "Die Mittel stammen aus dem Verkauf von 8.000 Culetes und gehen vollständig an die Asociación Galbán.",
-          "Galbán unterstützt Familien und Kinder, die gegen Kinderkrebs kämpfen."
-        ],
-        "cifra": {
-          "numero": "7.000",
-          "unidad": "Euro",
-          "glosa": "Dies ist die größte karitative Summe, die La Fiesta de la Sidra de Villaviciosa bisher gesammelt hat. Sie wurde durch den Ausschank von 8.000 Culetes erzielt und vollständig an die Asociación Galbán übergeben — ohne Abzug von Kosten."
-        },
-        "palabra": {
-          "termino": "culete",
-          "como": "culete (wie im Spanischen, ohne Änderung)",
-          "definicion": "In Asturien ist der culete der letzte Schluck, der im Ciderglas verbleibt, zusammen mit dem Bodensatz. Culetes bei einem Fest auszuschenken ist die schnellste und günstigste Möglichkeit, viele Menschen anstoßen zu lassen: ein culete, eine Münze, eine gute Sache."
-        },
-        "porQue": "Jedes Mal, wenn bei La Fiesta de la Sidra ein culete bestellt wird, fließt ein Teil des Geldes an Familien in der Gemeinde, die ein krankes Kind haben; diese Ausgabe hat gezeigt, dass die Summe weiter wachsen kann.",
         "lugar": "",
         "precio": ""
       }
