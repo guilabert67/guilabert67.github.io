@@ -1,5 +1,106 @@
 [
   {
+    "id": "un-conductor-resulta-herido-tras-salirse-de-la-via-y-chocar-contra-un-",
+    "url": "/pilona/un-conductor-resulta-herido-tras-salirse-de-la-via-y-chocar-contra-un-/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "actualidad",
+    "titular": "Un herido al salirse de la vía en Peleón",
+    "entradilla": "El conductor tuvo que ser evacuado al Hospital del Oriente tras el impacto contra un muro.",
+    "cuerpo": [
+      "El accidente ocurrió el martes en Peleón, una localidad del concejo de Piloña. El vehículo se fue de la calzada y acabó contra un muro, con el conductor dentro.",
+      "Una ambulancia de soporte vital avanzado trasladó al herido al Hospital del Oriente de Asturias. El material disponible no detalla el estado en que quedó ni las causas del siniestro."
+    ],
+    "apunte": "",
+    "enVeinte": [
+      "Un conductor sufrió un accidente el martes en Peleón, en el concejo de Piloña, al salirse de la vía y chocar contra un muro.",
+      "El herido fue trasladado en ambulancia de soporte vital avanzado al Hospital del Oriente de Asturias.",
+      "No hay más datos sobre su estado ni sobre las causas del siniestro."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Un accidente en una vía local del concejo es un aviso para quienes circulan por esos tramos, especialmente en días de condiciones adversas.",
+    "etiquetas": [
+      "accidente",
+      "Peleón",
+      "Piloña",
+      "Hospital del Oriente"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "Peleón, Piloña",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/un-conductor-resulta-herido-tras-salirse-de-la-via-5cd8ec56.jpg",
+    "fecha": "2026-12-09T03:36:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/sucesos/un-conductor-resulta-herido-tras-salirse-de-la-via-y-chocar-contra-un-muro-en-pilona-11277503.html",
+      "titularOriginal": "Un conductor resulta herido tras salirse de la vía y chocar contra un muro en Piloña"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "One person injured after leaving the road in Peleón",
+        "entradilla": "The driver had to be taken to the Hospital del Oriente following the impact against a wall.",
+        "cuerpo": [
+          "The accident happened on Tuesday in Peleón, a village in the municipality of Piloña. The vehicle left the road and ended up against a wall, with the driver still inside.",
+          "An advanced life support ambulance transferred the injured person to the Hospital del Oriente de Asturias. The available information does not detail the driver's condition or the causes of the crash."
+        ],
+        "apunte": "",
+        "enVeinte": [
+          "A driver was injured on Tuesday in Peleón, in the municipality of Piloña, after leaving the road and hitting a wall.",
+          "The injured person was taken by advanced life support ambulance to the Hospital del Oriente de Asturias.",
+          "There are no further details about their condition or the causes of the crash."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "An accident on a local road in the municipality is a warning for those who drive along these stretches, especially on days with adverse conditions.",
+        "lugar": "Peleón, Piloña",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Un blessé après une sortie de route à Peleón",
+        "entradilla": "Le conducteur a dû être évacué vers le Hospital del Oriente après le choc contre un mur.",
+        "cuerpo": [
+          "L'accident s'est produit mardi à Peleón, un village de la commune de Piloña. Le véhicule a quitté la chaussée et a terminé sa course contre un mur, le conducteur étant resté à l'intérieur.",
+          "Une ambulance de réanimation a transporté le blessé au Hospital del Oriente de Asturias. Les informations disponibles ne précisent ni son état ni les causes de l'accident."
+        ],
+        "apunte": "",
+        "enVeinte": [
+          "Un conducteur a été blessé mardi à Peleón, dans la commune de Piloña, après avoir quitté la route et percuté un mur.",
+          "Le blessé a été transporté en ambulance de réanimation au Hospital del Oriente de Asturias.",
+          "On ne dispose d'aucune autre information sur son état ni sur les causes de l'accident."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Un accident sur une route locale de la commune est un avertissement pour ceux qui empruntent ces tronçons, notamment par mauvaises conditions météorologiques.",
+        "lugar": "Peleón, Piloña",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Eine verletzte Person nach Abkommen von der Fahrbahn in Peleón",
+        "entradilla": "Der Fahrer musste nach dem Aufprall gegen eine Mauer ins Hospital del Oriente eingeliefert werden.",
+        "cuerpo": [
+          "Der Unfall ereignete sich am Dienstag in Peleón, einem Ort in der Gemeinde Piloña. Das Fahrzeug kam von der Fahrbahn ab und prallte gegen eine Mauer, der Fahrer saß noch im Inneren.",
+          "Ein Rettungswagen mit erweiterter Lebenserhaltung brachte den Verletzten ins Hospital del Oriente de Asturias. Den vorliegenden Informationen zufolge ist weder der Zustand des Fahrers noch die Unfallursache bekannt."
+        ],
+        "apunte": "",
+        "enVeinte": [
+          "Ein Fahrer wurde am Dienstag in Peleón, in der Gemeinde Piloña, verletzt, nachdem er von der Fahrbahn abgekommen und gegen eine Mauer geprallt war.",
+          "Der Verletzte wurde mit einem Rettungswagen mit erweiterter Lebenserhaltung ins Hospital del Oriente de Asturias gebracht.",
+          "Über seinen Zustand und die Unfallursache liegen keine weiteren Angaben vor."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Ein Unfall auf einer Ortsstraße der Gemeinde ist eine Warnung für alle, die diese Streckenabschnitte befahren, besonders bei ungünstigen Witterungsbedingungen.",
+        "lugar": "Peleón, Piloña",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "el-tsja-dictamina-que-las-bajas-medicas-no-pueden-considerarse-absenti",
     "url": "/pilona/el-tsja-dictamina-que-las-bajas-medicas-no-pueden-considerarse-absenti/",
     "concejo": "Piloña",
@@ -2322,35 +2423,35 @@
     "concejoSlug": "pilona",
     "seccion": "deporte-y-cultura",
     "titular": "Ribadesella enciende la Navidad con violín y chocolate",
-    "entradilla": "Un cuarteto de niños pulsó el interruptor en la Plaza de la Reina María Cristina ante unas trescientas raciones de chocolate repartidas entre el público.",
+    "entradilla": "Un dúo de cuerda y casi 300 raciones de chocolate animaron el encendido de luces de este viernes en la Plaza de la Reina María Cristina.",
     "cuerpo": [
-      "El viernes por la tarde Ribadesella estrenó sus luces navideñas. La Plaza de la Reina María Cristina llenó de familias, vecinos y visitantes que, antes de las cinco y media, ya esperaban el encendido.",
-      "La banda sonora la puso el Dúo Amati, Ana Fernández al violín e Ignacio Alonso al violonchelo, mientras circulaban cerca de trescientas raciones de chocolate con bizcochos y unos cincuenta litros de vino especiado con higos. Los fuegos artificiales y el confeti llegaron con un pequeño retraso sobre el momento en que se apagaron las calles.",
-      "La programación navideña sigue este sábado 5 de diciembre en la misma plaza con el Árbol de los Deseos, donde los niños podrán colgar peticiones solidarias, y arranca también la campaña comercial «La Magia de la Navidad está en Ribadesella», respaldada por 68 negocios y con más de 8.000 euros en premios. Hasta el martes, el comercio local mantiene stands en la calle frente a sus establecimientos."
+      "El Dúo Amati, con violín y violonchelo, puso la música mientras vecinos, familias y visitantes se concentraban en la plaza riosellana poco antes de las cinco y media de la tarde para ver arrancar la Navidad. Los niños fueron quienes pulsaron el interruptor, aunque los fuegos artificiales y el confeti llegaron con un pequeño retraso sobre el encendido.",
+      "Mientras tanto, circulaban entre la multitud unas 300 raciones de chocolate con bizcochos y unos 50 litros de vino con higos y dulces navideños.",
+      "La programación continúa este sábado, 5 de diciembre, en el mismo escenario con la instalación del Árbol de los Deseos, una iniciativa en la que los niños cuelgan peticiones solidarias. También arranca ese día la campaña comercial «La Magia de la Navidad está en Ribadesella», respaldada por 68 establecimientos con más de 8.000 euros en premios. Los stands de comercio local permanecerán en la calle hasta el martes."
     ],
-    "apunte": "Los fuegos llegaron tarde, pero el chocolate llegó a tiempo.",
+    "apunte": "Pequeño desajuste entre el interruptor y los fuegos, pero el chocolate no falló.",
     "enVeinte": [
-      "Ribadesella inauguró el viernes sus luces de Navidad con un concierto de violín y violonchelo y chocolate caliente para los asistentes.",
-      "Los niños fueron los encargados de pulsar el interruptor, aunque los fuegos artificiales se retrasaron ligeramente.",
-      "Este sábado continúa la agenda con el Árbol de los Deseos y el arranque de una campaña comercial con 68 negocios y más de 8.000 euros en premios."
+      "Ribadesella inauguró su Navidad este viernes con un concierto del Dúo Amati y el encendido de luces en la Plaza de la Reina María Cristina.",
+      "Se repartieron cerca de 300 raciones de chocolate con bizcochos y unos 50 litros de vino especiado entre los asistentes.",
+      "La programación sigue este sábado con el Árbol de los Deseos y una campaña comercial de 68 negocios con más de 8.000 euros en premios."
     ],
     "cifra": {
       "numero": "8.000",
       "unidad": "euros en premios",
-      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte ese importe entre los participantes a través de 68 establecimientos locales. Es el incentivo económico pensado para animar las compras en el comercio de proximidad durante las fiestas."
+      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte ese importe entre los participantes a través de 68 establecimientos locales. Es el incentivo económico que el comercio de la villa pone sobre la mesa para animar las compras navideñas."
     },
     "palabra": null,
-    "porQue": "Si vas a Ribadesella estos días, el comercio local tiene stands en la calle hasta el martes y hay una campaña de premios en la que pueden participar 68 negocios del concejo.",
+    "porQue": "Si tienes pensado acercarte a Ribadesella estos días de puente, los stands de comercio local y los actos navideños están en la calle hasta el martes.",
     "etiquetas": [
       "Navidad",
       "Ribadesella",
-      "comercio local",
-      "encendido de luces"
+      "Dúo Amati",
+      "comercio local"
     ],
-    "fechaEvento": "2024-12-05",
+    "fechaEvento": "2026-12-05",
     "tipoEvento": "fiesta",
     "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-    "hora": "",
+    "hora": "17:30",
     "precio": "",
     "imagen": "",
     "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/NAVIDAD-RIBADESELLA-2026-encendido-2.jpg",
@@ -2364,78 +2465,93 @@
     "trad": {
       "en": {
         "titular": "Ribadesella lights up Christmas with violin and chocolate",
-        "entradilla": "A quartet of children flipped the switch in the Plaza de la Reina María Cristina as around three hundred portions of hot chocolate were handed out to the crowd.",
+        "entradilla": "A string duo and nearly 300 portions of hot chocolate brought the Friday light switch-on to life at Plaza de la Reina María Cristina.",
         "cuerpo": [
-          "On Friday afternoon Ribadesella switched on its Christmas lights. The Plaza de la Reina María Cristina filled with families, locals and visitors who, before half past five, were already waiting for the moment.",
-          "The music was provided by Dúo Amati, Ana Fernández on violin and Ignacio Alonso on cello, while around three hundred portions of chocolate with sponge cakes and some fifty litres of spiced wine with figs were passed around. The fireworks and confetti arrived slightly late, after the streets had already gone dark.",
-          "The Christmas programme continues this Saturday, 5 December, in the same square with the Árbol de los Deseos, where children will be able to hang solidarity wishes, and the commercial campaign «La Magia de la Navidad está en Ribadesella» also kicks off, backed by 68 businesses and with more than 8,000 euros in prizes. Until Tuesday, local shops are keeping stands on the street outside their premises."
+          "Dúo Amati, performing on violin and cello, provided the music as residents, families and visitors gathered in the Ribadesella square shortly before half past five in the afternoon to see Christmas begin. It was the children who flipped the switch, though the fireworks and confetti arrived with a slight delay after the lights came on.",
+          "In the meantime, some 300 portions of hot chocolate with sponge biscuits and around 50 litres of mulled wine with figs and Christmas sweets were circulated through the crowd.",
+          "The programme continues this Saturday, 5 December, at the same venue with the installation of the Árbol de los Deseos, an initiative in which children hang charitable wishes. That day also sees the launch of the commercial campaign «La Magia de la Navidad está en Ribadesella», backed by 68 businesses with more than 8,000 euros in prizes. The local trade stands will remain on the street until Tuesday."
         ],
-        "apunte": "The fireworks were late, but the chocolate was right on time.",
+        "apunte": "A slight mismatch between the switch and the fireworks — but the chocolate came through without a hitch.",
         "enVeinte": [
-          "Ribadesella inaugurated its Christmas lights on Friday with a violin and cello concert and hot chocolate for those in attendance.",
-          "Children had the honour of flipping the switch, though the fireworks were slightly delayed.",
-          "This Saturday the programme continues with the Árbol de los Deseos and the launch of a commercial campaign involving 68 businesses and more than 8,000 euros in prizes."
+          "Ribadesella opened its Christmas this Friday with a concert by Dúo Amati and the light switch-on at Plaza de la Reina María Cristina.",
+          "Around 300 portions of hot chocolate with sponge biscuits and some 50 litres of mulled wine were handed out to those present.",
+          "The programme continues this Saturday with the Árbol de los Deseos and a commercial campaign involving 68 businesses with more than 8,000 euros in prizes."
         ],
         "cifra": {
-          "numero": "8.000",
+          "numero": "8,000",
           "unidad": "euros in prizes",
-          "glosa": "The campaign «La Magia de la Navidad está en Ribadesella» distributes that amount among participants through 68 local establishments. It is the financial incentive designed to encourage shopping at neighbourhood businesses during the festive season."
+          "glosa": "The campaign «La Magia de la Navidad está en Ribadesella» distributes that amount among participants through 68 local businesses. It is the financial incentive that the town's traders are putting on the table to encourage Christmas shopping."
         },
         "palabra": null,
-        "porQue": "If you are heading to Ribadesella in the coming days, local shops have stands on the street until Tuesday and there is a prize campaign in which 68 businesses in the municipality can take part.",
+        "porQue": "If you are planning a visit to Ribadesella over the long weekend, the local trade stands and Christmas events are on the street until Tuesday.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
         "precio": ""
       },
       "fr": {
-        "titular": "Ribadesella allume Noël au son du violon et autour d'un chocolat",
-        "entradilla": "Un quatuor d'enfants a appuyé sur l'interrupteur sur la Plaza de la Reina María Cristina, tandis qu'environ trois cents portions de chocolat chaud étaient distribuées au public.",
+        "titular": "Ribadesella allume Noël avec violon et chocolat",
+        "entradilla": "Un duo à cordes et près de 300 tasses de chocolat chaud ont animé l'illumination de vendredi sur la Plaza de la Reina María Cristina.",
         "cuerpo": [
-          "Vendredi après-midi, Ribadesella a inauguré ses illuminations de Noël. La Plaza de la Reina María Cristina s'est remplie de familles, d'habitants et de visiteurs qui, avant dix-sept heures trente, attendaient déjà l'allumage.",
-          "La bande-son a été assurée par le Dúo Amati, Ana Fernández au violon et Ignacio Alonso au violoncelle, tandis que circulaient environ trois cents portions de chocolat avec des biscuits et une cinquantaine de litres de vin épicé aux figues. Les feux d'artifice et les confettis sont arrivés avec un léger retard, après que les rues se furent éteintes.",
-          "La programmation de Noël se poursuit ce samedi 5 décembre sur la même place avec l'Árbol de los Deseos, où les enfants pourront accrocher des vœux solidaires, et la campagne commerciale «La Magia de la Navidad está en Ribadesella» démarre également, soutenue par 68 commerces et dotée de plus de 8 000 euros de prix. Jusqu'à mardi, les commerces locaux maintiennent des stands dans la rue devant leurs établissements."
+          "Le Dúo Amati, au violon et au violoncelle, a assuré la musique tandis que riverains, familles et visiteurs se rassemblaient sur la place de Ribadesella peu avant dix-sept heures trente pour voir débuter les fêtes de Noël. Ce sont les enfants qui ont appuyé sur l'interrupteur, même si les feux d'artifice et les confettis ont pris un léger retard sur l'allumage.",
+          "Pendant ce temps, quelque 300 portions de chocolat chaud avec des biscuits et environ 50 litres de vin chaud aux figues et aux douceurs de Noël circulaient dans la foule.",
+          "La programmation se poursuit ce samedi 5 décembre, au même endroit, avec l'installation de l'Árbol de los Deseos, une initiative dans laquelle les enfants accrochent des vœux solidaires. Ce jour-là démarre également la campagne commerciale «La Magia de la Navidad está en Ribadesella», soutenue par 68 commerces avec plus de 8 000 euros de prix. Les stands de commerce local resteront dans la rue jusqu'à mardi."
         ],
-        "apunte": "Les feux d'artifice sont arrivés en retard, mais le chocolat, lui, était à l'heure.",
+        "apunte": "Léger décalage entre l'interrupteur et les feux d'artifice, mais le chocolat, lui, n'a pas manqué à l'appel.",
         "enVeinte": [
-          "Ribadesella a inauguré vendredi ses illuminations de Noël avec un concert de violon et violoncelle et du chocolat chaud pour les participants.",
-          "Des enfants ont eu l'honneur d'appuyer sur l'interrupteur, même si les feux d'artifice ont accusé un léger retard.",
-          "Ce samedi, le programme se poursuit avec l'Árbol de los Deseos et le lancement d'une campagne commerciale réunissant 68 commerces et plus de 8 000 euros de prix."
+          "Ribadesella a inauguré son Noël ce vendredi avec un concert du Dúo Amati et l'allumage des lumières sur la Plaza de la Reina María Cristina.",
+          "Près de 300 portions de chocolat chaud avec des biscuits et environ 50 litres de vin chaud ont été distribués aux participants.",
+          "La programmation continue ce samedi avec l'Árbol de los Deseos et une campagne commerciale réunissant 68 enseignes avec plus de 8 000 euros de prix."
         ],
         "cifra": {
-          "numero": "8.000",
+          "numero": "8 000",
           "unidad": "euros de prix",
-          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» distribue cette somme entre les participants via 68 établissements locaux. Il s'agit de l'incitation financière pensée pour encourager les achats dans le commerce de proximité pendant les fêtes."
+          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» distribue cette somme entre les participants via 68 commerces locaux. C'est l'incitation financière que les commerçants de la ville mettent sur la table pour encourager les achats de Noël."
         },
         "palabra": null,
-        "porQue": "Si vous vous rendez à Ribadesella ces prochains jours, les commerces locaux ont des stands dans la rue jusqu'à mardi et une campagne de prix permet à 68 commerces de la commune d'y participer.",
+        "porQue": "Si vous envisagez de vous rendre à Ribadesella durant ce pont, les stands de commerce local et les animations de Noël sont dans la rue jusqu'à mardi.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
         "precio": ""
       },
       "de": {
-        "titular": "Ribadesella erstrahlt in Weihnachtslichtern – mit Geige und Schokolade",
-        "entradilla": "Ein Quartett aus Kindern drückte den Schalter auf der Plaza de la Reina María Cristina, während rund dreihundert Portionen heiße Schokolade unter das Publikum verteilt wurden.",
+        "titular": "Ribadesella leuchtet zu Weihnachten mit Geige und Schokolade",
+        "entradilla": "Ein Streicherduo und knapp 300 Portionen heißer Schokolade belebten die Lichterzündung an diesem Freitag auf der Plaza de la Reina María Cristina.",
         "cuerpo": [
-          "Am Freitagnachmittag schaltete Ribadesella seine Weihnachtsbeleuchtung ein. Die Plaza de la Reina María Cristina füllte sich mit Familien, Anwohnern und Besuchern, die schon vor halb sechs auf das Einschalten warteten.",
-          "Die musikalische Begleitung übernahm das Dúo Amati, Ana Fernández an der Geige und Ignacio Alonso am Cello, während rund dreihundert Portionen Schokolade mit Biskuit und etwa fünfzig Liter Gewürzwein mit Feigen gereicht wurden. Das Feuerwerk und das Konfetti kamen mit leichter Verzögerung, nachdem die Straßen bereits im Dunkeln lagen.",
-          "Das Weihnachtsprogramm geht an diesem Samstag, dem 5. Dezember, auf demselben Platz weiter mit dem Árbol de los Deseos, an dem Kinder solidarische Wünsche aufhängen können. Zugleich startet die Handelskampagne «La Magia de la Navidad está en Ribadesella», die von 68 Geschäften getragen wird und mehr als 8.000 Euro an Preisen bietet. Bis Dienstag halten die lokalen Händler Stände auf der Straße vor ihren Läden."
+          "Das Dúo Amati, mit Geige und Cello, spielte die Musik, während sich Anwohner, Familien und Besucher kurz vor halb sechs Uhr nachmittags auf dem Platz von Ribadesella versammelten, um den Start in die Weihnachtszeit zu erleben. Die Kinder drückten auf den Schalter, doch Feuerwerk und Konfetti kamen mit einer kleinen Verzögerung nach der Beleuchtungszündung.",
+          "Unterdessen wurden rund 300 Portionen Trinkschokolade mit Biskuitgebäck und etwa 50 Liter Glühwein mit Feigen und weihnachtlichen Süßigkeiten unter die Menge verteilt.",
+          "Das Programm geht an diesem Samstag, dem 5. Dezember, am selben Ort weiter mit der Aufstellung des Árbol de los Deseos, einer Initiative, bei der Kinder solidarische Wünsche aufhängen. Ebenfalls an diesem Tag startet die Handelskampagne «La Magia de la Navidad está en Ribadesella», die von 68 Geschäften mit mehr als 8.000 Euro an Preisen unterstützt wird. Die Stände des lokalen Handels bleiben bis Dienstag auf der Straße."
         ],
-        "apunte": "Das Feuerwerk ließ auf sich warten – die Schokolade kam pünktlich.",
+        "apunte": "Ein kleiner Versatz zwischen Schalter und Feuerwerk — doch die Schokolade ließ niemanden im Stich.",
         "enVeinte": [
-          "Ribadesella hat am Freitag seine Weihnachtsbeleuchtung mit einem Geigen- und Cellokonzert sowie heißer Schokolade für die Anwesenden eingeweiht.",
-          "Kinder durften den Schalter umlegen, auch wenn das Feuerwerk leicht verspätet war.",
-          "Am Samstag geht das Programm mit dem Árbol de los Deseos und dem Start einer Handelskampagne mit 68 Geschäften und mehr als 8.000 Euro an Preisen weiter."
+          "Ribadesella eröffnete seine Weihnachtszeit an diesem Freitag mit einem Konzert des Dúo Amati und der Lichterzündung auf der Plaza de la Reina María Cristina.",
+          "Rund 300 Portionen Trinkschokolade mit Biskuitgebäck und etwa 50 Liter Glühwein wurden an die Anwesenden verteilt.",
+          "Das Programm geht an diesem Samstag mit dem Árbol de los Deseos weiter sowie einer Handelskampagne mit 68 Geschäften und mehr als 8.000 Euro an Preisen."
         ],
         "cifra": {
           "numero": "8.000",
           "unidad": "Euro an Preisen",
-          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt diesen Betrag über 68 lokale Geschäfte unter den Teilnehmern. Es ist der finanzielle Anreiz, der dazu gedacht ist, die Einkäufe im Nahhandel während der Festtage zu beleben."
+          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt diesen Betrag über 68 lokale Geschäfte unter den Teilnehmern. Es ist der finanzielle Anreiz, den der Handel des Ortes auf den Tisch legt, um die Weihnachtseinkäufe anzukurbeln."
         },
         "palabra": null,
-        "porQue": "Wer in diesen Tagen nach Ribadesella kommt: Die lokalen Händler haben bis Dienstag Stände auf der Straße, und an einer Preiskampagne können 68 Betriebe der Gemeinde teilnehmen.",
+        "porQue": "Wer in diesen Brückentagen einen Ausflug nach Ribadesella plant: Die Stände des lokalen Handels und die Weihnachtsveranstaltungen sind bis Dienstag auf der Straße.",
         "lugar": "Plaza de la Reina María Cristina, Ribadesella",
         "precio": ""
       }
     },
     "revisar": [
+      "antes de las cinco y media de la",
+      "de las cinco y media de la tarde",
+      "50 litros de vino con higos y dulces",
+      "litros de vino con higos y dulces navidenos",
+      "sabado 5 de diciembre en el mismo escenario",
+      "5 de diciembre en el mismo escenario con",
+      "de diciembre en el mismo escenario con la",
+      "diciembre en el mismo escenario con la instalacion",
+      "en el mismo escenario con la instalacion del",
+      "el mismo escenario con la instalacion del arbol",
+      "mismo escenario con la instalacion del arbol de",
+      "escenario con la instalacion del arbol de los",
+      "con la instalacion del arbol de los deseos",
+      "la instalacion del arbol de los deseos una",
+      "instalacion del arbol de los deseos una iniciativa",
       "la campana comercial la magia de la navidad",
       "campana comercial la magia de la navidad esta",
       "comercial la magia de la navidad esta en",
@@ -2443,6 +2559,7 @@
       "magia de la navidad esta en ribadesella respaldada",
       "de la navidad esta en ribadesella respaldada por",
       "la navidad esta en ribadesella respaldada por 68",
+      "navidad esta en ribadesella respaldada por 68 establecimientos",
       "con mas de 8 000 euros en premios"
     ]
   },
