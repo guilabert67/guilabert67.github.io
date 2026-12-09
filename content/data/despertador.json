@@ -1,15 +1,20 @@
 {
-  "fecha": "2026-12-09T06:51:50.386Z",
+  "fecha": "2026-12-09T22:00:53.932Z",
   "puntos": [
     {
-      "concejo": "Piloña",
-      "frase": "Un conductor acabó en el hospital tras salirse de la vía en Peleón.",
-      "enlace": "/pilona/un-conductor-resulta-herido-tras-salirse-de-la-via-y-chocar-contra-un-/"
+      "concejo": "Cabrales",
+      "frase": "El queso Cabrales gana uno de los primeros Premios del Patrimonio Cultural de Asturias.",
+      "enlace": "/cabrales/premios-del-patrimonio-cultural-de-asturias/"
     },
     {
-      "concejo": "Piloña",
-      "frase": "Ribadesella encendió las luces navideñas con violín y casi 300 tazas de chocolate.",
-      "enlace": "/pilona/ribadesella-entra-en-la-navidad-a-ritmo-de-violin-y-violonchelo/"
+      "concejo": "Cabrales",
+      "frase": "La subasta del Cabrales batió récord y dejó 5.625 euros para familias de niños con cáncer.",
+      "enlace": "/cabrales/de-la-subasta-del-cabrales-a-galban-5-625-euros-para-las-familias/"
+    },
+    {
+      "concejo": "Villaviciosa",
+      "frase": "Este domingo el VillaCabra Trail arranca en Villaviciosa y abre la Semana de Montaña.",
+      "enlace": "/villaviciosa/vuelve-el-villacabra-trail-villaviciosa-se-llena-el-domingo-con-cerca-/"
     }
   ]
 }

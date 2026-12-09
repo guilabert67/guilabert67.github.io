@@ -1,5 +1,633 @@
 [
   {
+    "id": "premios-del-patrimonio-cultural-de-asturias",
+    "url": "/cabrales/premios-del-patrimonio-cultural-de-asturias/",
+    "concejo": "Cabrales",
+    "concejoSlug": "cabrales",
+    "seccion": "deporte-y-cultura",
+    "titular": "Cabrales y el queso, premiados en cultura",
+    "entradilla": "La DOP Queso Cabrales figura entre los galardonados en los primeros Premios del Patrimonio Cultural de Asturias, junto a músicos, archivos orales y cofradías gastronómicas.",
+    "cuerpo": [
+      "Asturias estrenó sus Premios del Patrimonio Cultural con diez categorías y una lista de premiados que va desde musicólogos hasta ganaderos. El reconocimiento, que busca visibilizar a quienes conservan y transmiten la memoria colectiva, llegó a personas como el musicólogo Héctor Braga y los gaiteros Alfonso Fernández y Pelayo Fernández.",
+      "Entre los colectivos premiados están el Archivu de Tradición Oral d'Ambás, el grupo folclórico Corri-Corri, la Asociación del Hórreo y el Montepío de la Minería Asturiana. En el apartado gastronómico, la Cofradía del Desarme de Oviedo y la DOP Queso Cabrales recogieron su galardón.",
+      "Los premiados coincidieron en subrayar que el trabajo diario de ganaderos y queseros merece reconocimiento y que la educación es la mejor herramienta para que estas tradiciones no se queden solo en los libros."
+    ],
+    "apunte": "Al queso de Cabrales le sobran reconocimientos internacionales, pero un premio en casa siempre sabe diferente.",
+    "enVeinte": [
+      "Asturias celebró por primera vez sus Premios del Patrimonio Cultural, con diez categorías que reconocen a personas e instituciones que cuidan la memoria colectiva de la región.",
+      "Entre los galardonados está la DOP Queso Cabrales, junto a gaiteros, musicólogos, grupos folclóricos y asociaciones como el Archivu de Tradición Oral d'Ambás.",
+      "Los premiados pidieron más apuesta por la educación y la transmisión cultural para evitar que las tradiciones se pierdan."
+    ],
+    "cifra": {
+      "numero": "10",
+      "unidad": "categorías premiadas",
+      "glosa": "Los primeros Premios del Patrimonio Cultural de Asturias repartieron reconocimientos en diez categorías distintas, desde música tradicional hasta patrimonio gastronómico. Eso da idea de la amplitud de lo que se quiere proteger: no solo instrumentos y canciones, también quesos, archivos orales y memorias mineras."
+    },
+    "palabra": {
+      "termino": "Archivu de Tradición Oral",
+      "como": "archivu, con v, como se escribe en asturiano",
+      "definicion": "Un archivu de tradición oral es un repositorio donde se recogen y conservan testimonios, cantos, cuentos y relatos transmitidos de boca en boca a lo largo de generaciones. El de d'Ambás, parroquia del concejo de Gijón, ha sido uno de los premiados por su labor de rescate de esa memoria viva que no deja rastro en papel."
+    },
+    "porQue": "La DOP Queso Cabrales no es solo una marca: es el sustento de decenas de familias ganaderas y queseras del concejo. Que figure en los primeros premios de patrimonio cultural de la región pone en valor un oficio que se aprende en la majada, no en ningún aula.",
+    "etiquetas": [
+      "patrimonio",
+      "Queso Cabrales",
+      "cultura asturiana",
+      "premios"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.rtpa.es//26/12//20261209215636_RTPA8958044.webp",
+    "fecha": "2026-12-09T21:25:00.000Z",
+    "fuente": {
+      "nombre": "RTPA",
+      "url": "https://www.rtpa.es/noticias-sociedad/2026-12-09/Premios-del-Patrimonio-Cultural-de-Asturias_111796850614.html",
+      "titularOriginal": "Premios del Patrimonio Cultural de Asturias"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Cabrales and its cheese honoured for culture",
+        "entradilla": "DOP Queso Cabrales is among the winners of the first Asturias Cultural Heritage Awards, alongside musicians, oral archives and gastronomic brotherhoods.",
+        "cuerpo": [
+          "Asturias launched its Cultural Heritage Awards with ten categories and a list of winners ranging from musicologists to livestock farmers. The prize, which aims to give visibility to those who preserve and pass on collective memory, went to individuals such as musicologist Héctor Braga and bagpipers Alfonso Fernández and Pelayo Fernández.",
+          "Among the collective winners are the Archivu de Tradición Oral d'Ambás, the folk group Corri-Corri, the Asociación del Hórreo and the Montepío de la Minería Asturiana. In the gastronomy category, the Cofradía del Desarme de Oviedo and DOP Queso Cabrales collected their award.",
+          "The winners agreed in stressing that the daily work of livestock farmers and cheesemakers deserves recognition, and that education is the best tool to ensure these traditions do not remain confined to books."
+        ],
+        "apunte": "Cabrales cheese has no shortage of international recognition, but a prize at home always tastes different.",
+        "enVeinte": [
+          "Asturias held its Cultural Heritage Awards for the first time, with ten categories recognising individuals and institutions that care for the region's collective memory.",
+          "Among the winners is DOP Queso Cabrales, alongside bagpipers, musicologists, folk groups and associations such as the Archivu de Tradición Oral d'Ambás.",
+          "The winners called for greater commitment to education and cultural transmission to prevent traditions from being lost."
+        ],
+        "cifra": {
+          "numero": "10",
+          "unidad": "award categories",
+          "glosa": "The first Asturias Cultural Heritage Awards distributed recognition across ten different categories, from traditional music to gastronomic heritage. That gives an idea of the breadth of what is to be protected: not only instruments and songs, but also cheeses, oral archives and miners' memories."
+        },
+        "palabra": {
+          "termino": "Archivu de Tradición Oral",
+          "como": "archivu, with a v, as it is spelled in Asturian",
+          "definicion": "An Archivu de Tradición Oral is a repository where testimonies, songs, tales and stories passed down by word of mouth across generations are collected and preserved. The one in d'Ambás, a parish in the municipality of Gijón, was among the winners for its work rescuing that living memory which leaves no trace on paper."
+        },
+        "porQue": "DOP Queso Cabrales is not just a brand: it is the livelihood of dozens of farming and cheesemaking families in the municipality. Its inclusion in the region's first cultural heritage awards recognises a craft learned on the mountain pasture, not in any classroom.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Cabrales et son fromage récompensés pour la culture",
+        "entradilla": "La DOP Queso Cabrales figure parmi les lauréats des premiers Prix du Patrimoine Culturel des Asturies, aux côtés de musiciens, d'archives orales et de confréries gastronomiques.",
+        "cuerpo": [
+          "Les Asturies ont inauguré leurs Prix du Patrimoine Culturel avec dix catégories et une liste de lauréats allant des musicologues aux éleveurs. Cette distinction, qui vise à mettre en lumière ceux qui conservent et transmettent la mémoire collective, a été attribuée à des personnalités comme le musicologue Héctor Braga et les joueurs de cornemuse Alfonso Fernández et Pelayo Fernández.",
+          "Parmi les collectifs récompensés figurent l'Archivu de Tradición Oral d'Ambás, le groupe folklorique Corri-Corri, l'Asociación del Hórreo et le Montepío de la Minería Asturiana. Dans la catégorie gastronomique, la Cofradía del Desarme de Oviedo et la DOP Queso Cabrales ont reçu leur prix.",
+          "Les lauréats ont tous souligné que le travail quotidien des éleveurs et des fromagers mérite d'être reconnu, et que l'éducation est le meilleur outil pour que ces traditions ne restent pas cantonnées aux livres."
+        ],
+        "apunte": "Le fromage de Cabrales ne manque pas de reconnaissances internationales, mais un prix à la maison a toujours un goût différent.",
+        "enVeinte": [
+          "Les Asturies ont célébré pour la première fois leurs Prix du Patrimoine Culturel, avec dix catégories récompensant des personnes et des institutions qui veillent sur la mémoire collective de la région.",
+          "Parmi les lauréats figure la DOP Queso Cabrales, aux côtés de joueurs de cornemuse, de musicologues, de groupes folkloriques et d'associations comme l'Archivu de Tradición Oral d'Ambás.",
+          "Les lauréats ont appelé à un plus grand engagement en faveur de l'éducation et de la transmission culturelle pour éviter que les traditions ne se perdent."
+        ],
+        "cifra": {
+          "numero": "10",
+          "unidad": "catégories récompensées",
+          "glosa": "Les premiers Prix du Patrimoine Culturel des Asturies ont distribué des récompenses dans dix catégories différentes, de la musique traditionnelle au patrimoine gastronomique. Cela donne une idée de l'ampleur de ce que l'on souhaite protéger : non seulement des instruments et des chansons, mais aussi des fromages, des archives orales et des mémoires minières."
+        },
+        "palabra": {
+          "termino": "Archivu de Tradición Oral",
+          "como": "archivu, avec un v, comme on l'écrit en asturien",
+          "definicion": "Un Archivu de Tradición Oral est un dépôt où sont recueillis et conservés des témoignages, des chants, des contes et des récits transmis de bouche à oreille au fil des générations. Celui de d'Ambás, paroisse de la commune de Gijón, a été récompensé pour son travail de sauvegarde de cette mémoire vivante qui ne laisse aucune trace sur le papier."
+        },
+        "porQue": "La DOP Queso Cabrales n'est pas seulement une marque : c'est le gagne-pain de dizaines de familles d'éleveurs et de fromagers de la commune. Son inclusion dans les premiers prix du patrimoine culturel de la région met en valeur un métier qui s'apprend en estive, et non dans une salle de classe.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Cabrales und sein Käse kulturell ausgezeichnet",
+        "entradilla": "Die DOP Queso Cabrales gehört zu den Preisträgern der ersten Kulturerbe-Preise Asturiens, gemeinsam mit Musikern, Oralarchiven und gastronomischen Bruderschaften.",
+        "cuerpo": [
+          "Asturien hat seine Kulturerbe-Preise mit zehn Kategorien und einer Liste von Preisträgern eingeführt, die von Musikologen bis zu Viehzüchtern reicht. Die Auszeichnung, die jene sichtbar machen soll, die das kollektive Gedächtnis bewahren und weitergeben, ging an Persönlichkeiten wie den Musikologen Héctor Braga und die Dudelsackspieler Alfonso Fernández und Pelayo Fernández.",
+          "Zu den ausgezeichneten Kollektiven zählen das Archivu de Tradición Oral d'Ambás, die Folkloregruppe Corri-Corri, die Asociación del Hórreo und das Montepío de la Minería Asturiana. Im gastronomischen Bereich nahmen die Cofradía del Desarme de Oviedo und die DOP Queso Cabrales ihre Auszeichnung entgegen.",
+          "Die Preisträger betonten übereinstimmend, dass die tägliche Arbeit von Viehzüchtern und Käsemachern Anerkennung verdient und dass Bildung das beste Mittel ist, damit diese Traditionen nicht nur in Büchern stehen bleiben."
+        ],
+        "apunte": "Dem Käse aus Cabrales mangelt es nicht an internationalen Auszeichnungen, aber ein Preis daheim schmeckt immer anders.",
+        "enVeinte": [
+          "Asturien feierte zum ersten Mal seine Kulturerbe-Preise, mit zehn Kategorien, die Personen und Institutionen würdigen, die das kollektive Gedächtnis der Region pflegen.",
+          "Zu den Preisträgern gehört die DOP Queso Cabrales, gemeinsam mit Dudelsackspielern, Musikologen, Folkloregruppen und Vereinigungen wie dem Archivu de Tradición Oral d'Ambás.",
+          "Die Preisträger forderten ein stärkeres Engagement für Bildung und kulturelle Weitergabe, damit die Traditionen nicht verloren gehen."
+        ],
+        "cifra": {
+          "numero": "10",
+          "unidad": "ausgezeichnete Kategorien",
+          "glosa": "Die ersten Kulturerbe-Preise Asturiens vergaben Anerkennungen in zehn verschiedenen Kategorien, von traditioneller Musik bis zum gastronomischen Erbe. Das gibt eine Vorstellung davon, wie weit gefasst der Schutzgedanke ist: nicht nur Instrumente und Lieder, sondern auch Käse, Oralarchive und Bergbaugedächtnisse."
+        },
+        "palabra": {
+          "termino": "Archivu de Tradición Oral",
+          "como": "archivu, mit v, so wie es auf Asturisch geschrieben wird",
+          "definicion": "Ein Archivu de Tradición Oral ist ein Archiv, in dem Zeugnisse, Lieder, Geschichten und Erzählungen gesammelt und bewahrt werden, die über Generationen mündlich weitergegeben wurden. Das Archiv von d'Ambás, einer Pfarrgemeinde in der Gemeinde Gijón, wurde für seine Arbeit zur Rettung dieses lebendigen Gedächtnisses ausgezeichnet, das auf dem Papier keine Spuren hinterlässt."
+        },
+        "porQue": "Die DOP Queso Cabrales ist nicht nur eine Marke: Sie ist der Lebensunterhalt von Dutzenden von Viehzüchter- und Käsemacherfamilien in der Gemeinde. Dass sie in den ersten Kulturerbe-Preisen der Region vertreten ist, würdigt ein Handwerk, das auf der Almweide erlernt wird, nicht in einem Klassenzimmer.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "en los primeros premios del patrimonio cultural de",
+      "los primeros premios del patrimonio cultural de asturias",
+      "el archivu de tradicion oral d ambas el",
+      "archivu de tradicion oral d ambas el grupo",
+      "de tradicion oral d ambas el grupo folclorico",
+      "tradicion oral d ambas el grupo folclorico corri",
+      "oral d ambas el grupo folclorico corri corri",
+      "d ambas el grupo folclorico corri corri la",
+      "ambas el grupo folclorico corri corri la asociacion",
+      "el grupo folclorico corri corri la asociacion del",
+      "grupo folclorico corri corri la asociacion del horreo",
+      "la cofradia del desarme de oviedo y la",
+      "cofradia del desarme de oviedo y la dop",
+      "del desarme de oviedo y la dop queso",
+      "desarme de oviedo y la dop queso cabrales"
+    ]
+  },
+  {
+    "id": "vuelve-el-villacabra-trail-villaviciosa-se-llena-el-domingo-con-cerca-",
+    "url": "/villaviciosa/vuelve-el-villacabra-trail-villaviciosa-se-llena-el-domingo-con-cerca-/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "agenda",
+    "titular": "El VillaCabra Trail vuelve este domingo a Villaviciosa",
+    "entradilla": "La carrera arranca también la Semana de Montaña que organiza el club Llama Ello.",
+    "cuerpo": [
+      "El VillaCabra Trail regresa este domingo a Villaviciosa con cerca de mil personas entre corredores y público, según el medio de origen.",
+      "La prueba actúa además como pistoletazo de salida de la Semana de Montaña, el ciclo que el club Llama Ello organiza en torno a la cita."
+    ],
+    "apunte": "Mil personas un domingo en diciembre: la montaña no entiende de frío.",
+    "enVeinte": [
+      "El VillaCabra Trail celebra una nueva edición este domingo en Villaviciosa con alrededor de mil asistentes previstos.",
+      "La carrera abre la Semana de Montaña que organiza el club local Llama Ello.",
+      "No se han publicado detalles de horario ni precio en el material disponible."
+    ],
+    "cifra": {
+      "numero": "~1.000",
+      "unidad": "personas",
+      "glosa": "Es la asistencia esperada entre participantes y público. Para un concejo como Villaviciosa, reunir esa cifra en torno a una carrera de montaña en diciembre es un dato notable."
+    },
+    "palabra": {
+      "termino": "Llama Ello",
+      "como": "Llama Ello (tal cual, nombre propio del club)",
+      "definicion": "Nombre del club deportivo de Villaviciosa que organiza el VillaCabra Trail y la Semana de Montaña. Los clubs de montaña asturianos suelen llevar nombres en bable o con referencia al territorio; 'ello' es un pronombre asturiano de uso habitual."
+    },
+    "porQue": "Si tienes pensado acercarte a Villaviciosa este domingo, conviene saber que el centro y los accesos habituales al monte estarán más animados de lo normal.",
+    "etiquetas": [
+      "VillaCabra Trail",
+      "Villaviciosa",
+      "Llama Ello",
+      "montaña"
+    ],
+    "fechaEvento": "2026-12-14",
+    "tipoEvento": "fiesta",
+    "lugar": "Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/09/villacabra-trail-RCqGjDoRLgQTl1SD6N56C1J-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-09T17:20:06.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/vuelve-villacabra-trail-villaviciosa-carrera-20261209105708-nt.html",
+      "titularOriginal": "Vuelve el VillaCabra Trail: Villaviciosa se llena el domingo con cerca de mil asistentes entre corredores y público"
+    },
+    "reescrito": true,
+    "trad": {},
+    "revisar": [
+      "la semana de montana que organiza el club",
+      "semana de montana que organiza el club llama",
+      "de montana que organiza el club llama ello"
+    ]
+  },
+  {
+    "id": "concluye-la-mejora-del-acceso-al-barrio-de-les-paraes-en-viegu-ponga",
+    "url": "/nava/concluye-la-mejora-del-acceso-al-barrio-de-les-paraes-en-viegu-ponga/",
+    "concejo": "Nava",
+    "concejoSlug": "nava",
+    "seccion": "avisos",
+    "titular": "Ponga estrena vial renovado en Les Paraes",
+    "entradilla": "El Principado invirtió 130.680 euros en consolidar la carretera de acceso al barrio de Viegu, que ya es responsabilidad del ayuntamiento.",
+    "cuerpo": [
+      "El camino que lleva al barrio de Les Paraes, en Viegu, tiene ahora la calzada reforzada y más segura. El Gobierno de Asturias dio las obras por terminadas el 27 de noviembre y las entregó formalmente al Ayuntamiento de Ponga.",
+      "Los trabajos costaron 130.680 euros y abarcaron muros de contención de hormigón armado apoyados sobre carriles hincados, renovación del drenaje, pavimento nuevo y barrera de seguridad actualizada.",
+      "A partir de la entrega, el mantenimiento y la conservación de la vía corren a cargo del municipio. La actuación se financió a través del programa de obras cooperables de la Consejería de Movilidad, Medio Ambiente y Gestión de Emergencias."
+    ],
+    "apunte": "130.680 euros para que Les Paraes deje de ser un quebradero de cabeza cada vez que llueve.",
+    "enVeinte": [
+      "El acceso al barrio de Les Paraes de Viegu, en Ponga, ya tiene la calzada consolidada tras unas obras financiadas por el Principado.",
+      "La actuación, de 130.680 euros, reforzó los bordes de la vía con muros de hormigón y renovó el pavimento, el drenaje y la barrera de seguridad.",
+      "Las obras se entregaron al Ayuntamiento de Ponga el 27 de noviembre; desde entonces, el mantenimiento es municipal."
+    ],
+    "cifra": {
+      "numero": "130.680",
+      "unidad": "euros",
+      "glosa": "Es lo que costó poner en orden el acceso a Les Paraes. El dinero salió del programa de obras cooperables del Principado, que financia mejoras en vías municipales que los ayuntamientos pequeños no podrían afrontar solos."
+    },
+    "palabra": {
+      "termino": "obras cooperables",
+      "como": "tal cual, en español administrativo asturiano",
+      "definicion": "Programa del Gobierno de Asturias por el que la Consejería financia y ejecuta mejoras en infraestructuras que son propiedad de los ayuntamientos. El municipio cede la gestión de la obra y, cuando acaba, se hace cargo del mantenimiento."
+    },
+    "porQue": "Quienes viven en Les Paraes o tienen familia allí ganan seguridad en un acceso que, hasta ahora, presentaba riesgos en los bordes de la calzada, especialmente en época de lluvias.",
+    "etiquetas": [
+      "Ponga",
+      "obras",
+      "carreteras",
+      "Principado"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/VIEGU-Barrio-Les-Paraes-2.jpg",
+    "fecha": "2026-12-09T15:16:48.000Z",
+    "fuente": {
+      "nombre": "COPE Ribadesella",
+      "url": "https://coperibadesella.com/09/12/2026/concluye-la-mejora-del-acceso-al-barrio-de-les-paraes-en-viegu-ponga/",
+      "titularOriginal": "Concluye la mejora del acceso al barrio de Les Paraes en Viegu (Ponga)"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Ponga opens a renovated road in Les Paraes",
+        "entradilla": "The Principality of Asturias invested 130,680 euros to consolidate the access road to the Viegu neighbourhood, which is now the council's responsibility.",
+        "cuerpo": [
+          "The road leading to the Les Paraes neighbourhood in Viegu now has a reinforced, safer carriageway. The Government of Asturias declared the works complete on 27 November and formally handed them over to the Ayuntamiento de Ponga.",
+          "The works cost 130,680 euros and covered reinforced-concrete retaining walls supported on driven rails, drainage renewal, new surfacing and an updated safety barrier.",
+          "From the handover date, maintenance and upkeep of the road fall to the municipality. The work was funded through the obras cooperables programme of the Consejería de Movilidad, Medio Ambiente y Gestión de Emergencias."
+        ],
+        "apunte": "130,680 euros so that Les Paraes stops being a headache every time it rains.",
+        "enVeinte": [
+          "The access road to the Les Paraes neighbourhood in Viegu, in the Ponga municipality, now has a consolidated carriageway following works funded by the Principality of Asturias.",
+          "The 130,680-euro project reinforced the road edges with concrete walls and renewed the surfacing, drainage and safety barrier.",
+          "The works were handed over to the Ayuntamiento de Ponga on 27 November; since then, maintenance is a municipal responsibility."
+        ],
+        "cifra": {
+          "numero": "130,680",
+          "unidad": "euros",
+          "glosa": "That is what it cost to put the access road to Les Paraes in order. The money came from the Principality's obras cooperables programme, which funds improvements to municipal roads that small councils could not afford on their own."
+        },
+        "palabra": {
+          "termino": "obras cooperables",
+          "como": "as is, in Asturian administrative Spanish",
+          "definicion": "A programme of the Government of Asturias under which the relevant department funds and carries out improvements to infrastructure owned by local councils. The municipality hands over management of the works and, once they are finished, takes charge of maintenance."
+        },
+        "porQue": "People who live in Les Paraes or have family there gain safer access on a road that, until now, presented risks at the carriageway edges, especially during the rainy season.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Ponga inaugure une voirie rénovée à Les Paraes",
+        "entradilla": "La Principauté des Asturies a investi 130 680 euros pour consolider la route d'accès au quartier de Viegu, qui relève désormais de la mairie.",
+        "cuerpo": [
+          "Le chemin qui mène au quartier de Les Paraes, à Viegu, dispose désormais d'une chaussée renforcée et plus sûre. Le Gouvernement des Asturies a prononcé la réception des travaux le 27 novembre et les a remis officiellement à l'Ayuntamiento de Ponga.",
+          "Les travaux ont coûté 130 680 euros et ont porté sur des murs de soutènement en béton armé reposant sur des rails battus, le renouvellement du drainage, un nouveau revêtement et une glissière de sécurité mise à jour.",
+          "À partir de la remise, l'entretien et la conservation de la voie incombent à la commune. L'opération a été financée dans le cadre du programme obras cooperables de la Consejería de Movilidad, Medio Ambiente y Gestión de Emergencias."
+        ],
+        "apunte": "130 680 euros pour que Les Paraes cesse d'être un casse-tête à chaque épisode de pluie.",
+        "enVeinte": [
+          "L'accès au quartier de Les Paraes de Viegu, dans la commune de Ponga, dispose désormais d'une chaussée consolidée après des travaux financés par la Principauté des Asturies.",
+          "L'opération, d'un montant de 130 680 euros, a renforcé les bords de la voie par des murs en béton et renouvelé le revêtement, le drainage et la glissière de sécurité.",
+          "Les travaux ont été remis à l'Ayuntamiento de Ponga le 27 novembre ; depuis lors, l'entretien est assuré par la commune."
+        ],
+        "cifra": {
+          "numero": "130 680",
+          "unidad": "euros",
+          "glosa": "C'est ce qu'il a coûté de remettre en état l'accès à Les Paraes. Les fonds proviennent du programme obras cooperables de la Principauté, qui finance des améliorations sur les voies communales que les petites mairies ne pourraient pas assumer seules."
+        },
+        "palabra": {
+          "termino": "obras cooperables",
+          "como": "tel quel, en espagnol administratif asturien",
+          "definicion": "Programme du Gouvernement des Asturies par lequel le département concerné finance et réalise des améliorations sur des infrastructures appartenant aux communes. La commune cède la gestion du chantier et, une fois celui-ci achevé, prend en charge l'entretien."
+        },
+        "porQue": "Les habitants de Les Paraes ou ceux qui y ont de la famille bénéficient d'un accès plus sûr sur une route qui, jusqu'à présent, présentait des risques en bord de chaussée, notamment en période de pluies.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Ponga eröffnet erneuerte Straße in Les Paraes",
+        "entradilla": "Das Fürstentum Asturien investierte 130.680 Euro in die Konsolidierung der Zufahrtsstraße zum Viertel Viegu, das nun in der Zuständigkeit des Rathauses liegt.",
+        "cuerpo": [
+          "Der Weg, der zum Viertel Les Paraes in Viegu führt, verfügt nun über eine verstärkte und sicherere Fahrbahn. Die Regierung von Asturien erklärte die Arbeiten am 27. November für abgeschlossen und übergab sie formell dem Ayuntamiento de Ponga.",
+          "Die Arbeiten kosteten 130.680 Euro und umfassten Stützmauern aus Stahlbeton auf Rammpfählen, die Erneuerung der Entwässerung, einen neuen Fahrbahnbelag sowie eine aktualisierte Leitplanke.",
+          "Ab dem Übergabezeitpunkt trägt die Gemeinde die Verantwortung für Unterhalt und Pflege der Straße. Die Maßnahme wurde über das Programm obras cooperables der Consejería de Movilidad, Medio Ambiente y Gestión de Emergencias finanziert."
+        ],
+        "apunte": "130.680 Euro, damit Les Paraes bei jedem Regenfall aufhört, ein Ärgernis zu sein.",
+        "enVeinte": [
+          "Die Zufahrt zum Viertel Les Paraes in Viegu, in der Gemeinde Ponga, verfügt nach vom Fürstentum Asturien finanzierten Bauarbeiten nun über eine konsolidierte Fahrbahn.",
+          "Die Maßnahme im Umfang von 130.680 Euro stärkte die Fahrbahnränder mit Betonmauern und erneuerte den Belag, die Entwässerung und die Leitplanke.",
+          "Die Arbeiten wurden dem Ayuntamiento de Ponga am 27. November übergeben; seitdem liegt die Unterhaltspflicht bei der Gemeinde."
+        ],
+        "cifra": {
+          "numero": "130.680",
+          "unidad": "Euro",
+          "glosa": "So viel kostete es, die Zufahrt zu Les Paraes in Ordnung zu bringen. Das Geld stammte aus dem Programm obras cooperables des Fürstentums, das Verbesserungen an Gemeindestraßen finanziert, die kleine Gemeinden nicht allein stemmen könnten."
+        },
+        "palabra": {
+          "termino": "obras cooperables",
+          "como": "unverändert, im asturischen Verwaltungsespagnol",
+          "definicion": "Programm der Regierung von Asturien, durch das die zuständige Abteilung Verbesserungen an Infrastrukturen finanziert und durchführt, die im Eigentum der Gemeinden stehen. Die Gemeinde übergibt die Bauleitung und übernimmt nach Abschluss der Arbeiten den Unterhalt."
+        },
+        "porQue": "Die Bewohner von Les Paraes und ihre Angehörigen profitieren von einer sichereren Zufahrt auf einer Straße, die bisher — vor allem bei Regen — an den Fahrbahnrändern Gefahren aufwies.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "la consejeria de movilidad medio ambiente y gestion",
+      "consejeria de movilidad medio ambiente y gestion de",
+      "de movilidad medio ambiente y gestion de emergencias"
+    ]
+  },
+  {
+    "id": "de-la-subasta-del-cabrales-a-galban-5-625-euros-para-las-familias",
+    "url": "/cabrales/de-la-subasta-del-cabrales-a-galban-5-625-euros-para-las-familias/",
+    "concejo": "Cabrales",
+    "concejoSlug": "cabrales",
+    "seccion": "deporte-y-cultura",
+    "titular": "La subasta del Cabrales lleva 5.625 euros a Galbán",
+    "entradilla": "La puja de Arenas batió récord el 30 de agosto y el 15% del remate fue directo a la asociación asturiana de familias de niños con cáncer.",
+    "cuerpo": [
+      "El mejor queso de Cabrales se remató en 37.500 euros en Arenas. La quesería Ángel Díaz Herrero presentó una pieza curada nueve meses en la cueva Los Mazos, y la puja duró doce minutos y cinco segundos. Del precio final, el 15% —5.625 euros— fue para Galbán.",
+      "La Montera Picona, sidrería de Xixón, se llevó la pieza en compra compartida con Carlos Tartiere/Couzapín, La Cuenca y Lo de Viole, de Madrid. Ocho establecimientos pujaron en total.",
+      "La porción asturiana llegó a la barra de La Montera Picona el 29 de octubre. Encarnación Bada, la quesera de Tielve, acompañó la degustación junto a sidra Menéndez DOP."
+    ],
+    "apunte": "Doce minutos de puja, nueve meses de cueva y una causa que lo vale.",
+    "enVeinte": [
+      "La subasta del mejor queso de Cabrales alcanzó los 37.500 euros en Arenas el 30 de agosto.",
+      "El 15% del remate, 5.625 euros, fue para Galbán, la asociación asturiana de familias de niños con cáncer.",
+      "La Montera Picona de Xixón ganó la puja junto a otros tres establecimientos y degustó el queso el 29 de octubre."
+    ],
+    "cifra": {
+      "numero": "5.625",
+      "unidad": "euros",
+      "glosa": "Es el 15% del precio de remate, el porcentaje que la subasta del Cabrales destina cada año a Galbán. Ese trozo de queso curado en la cueva Los Mazos valió, para las familias de niños con cáncer, 625 euros más que el precio de salida de la pieza entera."
+    },
+    "palabra": {
+      "termino": "cueva",
+      "como": "cueva, igual que en castellano, pero aquí es cosa seria",
+      "definicion": "En Cabrales, las cuevas naturales de la montaña son la cámara de maduración del queso: la humedad y la temperatura constantes crean el moho azul que lo distingue. Sin cueva, no hay Cabrales con denominación de origen."
+    },
+    "porQue": "Cada año la subasta convierte el mejor queso del concejo en dinero para Galbán; que el remate suba es buena noticia tanto para los queseros de Cabrales como para las familias asturianas que acompaña esa asociación.",
+    "etiquetas": [
+      "Cabrales",
+      "Galbán",
+      "queso",
+      "subasta"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "feria",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-09T14:00:11.000Z",
+    "fuente": {
+      "nombre": "La Sidra",
+      "url": "https://www.lasidra.net/es/la-subasta-del-cabrales-reserva-un-15-para-galban/",
+      "titularOriginal": "De la subasta del Cabrales a Galbán, 5.625 euros para las familias"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The Cabrales auction brings 5,625 euros to Galbán",
+        "entradilla": "The Arenas bid broke the record on 30 August and 15% of the final price went directly to the Asturian association for families of children with cancer.",
+        "cuerpo": [
+          "The best Cabrales cheese sold for 37,500 euros in Arenas. The Ángel Díaz Herrero dairy presented a piece aged nine months in the Los Mazos cave, and the bidding lasted twelve minutes and five seconds. Of the final price, 15%—5,625 euros—went to Galbán.",
+          "La Montera Picona, a cider house in Xixón, took the piece in a shared purchase with Carlos Tartiere/Couzapín, La Cuenca and Lo de Viole, from Madrid. Eight establishments bid in total.",
+          "The Asturian portion reached the bar at La Montera Picona on 29 October. Encarnación Bada, the cheesemaker from Tielve, accompanied the tasting alongside Menéndez DOP cider."
+        ],
+        "apunte": "Twelve minutes of bidding, nine months of cave and a cause worth every second.",
+        "enVeinte": [
+          "The auction of the best Cabrales cheese reached 37,500 euros in Arenas on 30 August.",
+          "15% of the final price, 5,625 euros, went to Galbán, the Asturian association for families of children with cancer.",
+          "La Montera Picona of Xixón won the bid together with three other establishments and tasted the cheese on 29 October."
+        ],
+        "cifra": {
+          "numero": "5,625",
+          "unidad": "euros",
+          "glosa": "This is 15% of the final sale price, the share that the Cabrales auction allocates each year to Galbán. That piece of cheese aged in the Los Mazos cave was worth, for the families of children with cancer, 625 euros more than the starting price of the whole piece."
+        },
+        "palabra": {
+          "termino": "cueva",
+          "como": "cueva, the same as in Spanish, but here it is a serious matter",
+          "definicion": "In Cabrales, the natural mountain caves are the cheese's ageing chamber: the constant humidity and temperature create the blue mould that sets it apart. Without a cave, there is no Cabrales with a denomination of origin."
+        },
+        "porQue": "Every year the auction turns the best cheese from the municipality into money for Galbán; a rising final price is good news both for the Cabrales cheesemakers and for the Asturian families that association supports.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La vente aux enchères du Cabrales rapporte 5 625 euros à Galbán",
+        "entradilla": "La mise à Arenas a battu un record le 30 août et 15 % du prix de vente sont allés directement à l'association asturienne des familles d'enfants atteints de cancer.",
+        "cuerpo": [
+          "Le meilleur fromage de Cabrales a été adjugé à 37 500 euros à Arenas. La fromagerie Ángel Díaz Herrero a présenté une pièce affinée neuf mois dans la grotte Los Mazos, et les enchères ont duré douze minutes et cinq secondes. Sur le prix final, 15 % — soit 5 625 euros — sont revenus à Galbán.",
+          "La Montera Picona, cidrerie de Xixón, a remporté la pièce dans un achat partagé avec Carlos Tartiere/Couzapín, La Cuenca et Lo de Viole, de Madrid. Huit établissements ont participé aux enchères au total.",
+          "La portion asturienne est arrivée au comptoir de La Montera Picona le 29 octobre. Encarnación Bada, la fromagère de Tielve, a accompagné la dégustation avec un cidre Menéndez DOP."
+        ],
+        "apunte": "Douze minutes d'enchères, neuf mois de grotte et une cause qui en vaut la peine.",
+        "enVeinte": [
+          "La vente aux enchères du meilleur fromage de Cabrales a atteint 37 500 euros à Arenas le 30 août.",
+          "15 % du prix de vente, soit 5 625 euros, sont allés à Galbán, l'association asturienne des familles d'enfants atteints de cancer.",
+          "La Montera Picona de Xixón a remporté la mise avec trois autres établissements et a dégusté le fromage le 29 octobre."
+        ],
+        "cifra": {
+          "numero": "5 625",
+          "unidad": "euros",
+          "glosa": "C'est 15 % du prix de vente final, le pourcentage que la vente aux enchères du Cabrales consacre chaque année à Galbán. Ce morceau de fromage affiné dans la grotte Los Mazos a valu, pour les familles d'enfants atteints de cancer, 625 euros de plus que le prix de départ de la pièce entière."
+        },
+        "palabra": {
+          "termino": "cueva",
+          "como": "cueva, identique à l'espagnol, mais ici c'est une affaire sérieuse",
+          "definicion": "Dans les Cabrales, les grottes naturelles de la montagne constituent la cave d'affinage du fromage : l'humidité et la température constantes y créent la moisissure bleue qui le distingue. Sans grotte, pas de Cabrales avec appellation d'origine."
+        },
+        "porQue": "Chaque année, la vente aux enchères convertit le meilleur fromage de la commune en argent pour Galbán ; que le prix de vente monte est une bonne nouvelle tant pour les fromagers de Cabrales que pour les familles asturiennes qu'accompagne cette association.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Die Cabrales-Auktion bringt Galbán 5.625 Euro",
+        "entradilla": "Das Gebot in Arenas brach am 30. August einen Rekord, und 15 % des Zuschlagspreises gingen direkt an den asturischen Verein für Familien krebskranker Kinder.",
+        "cuerpo": [
+          "Der beste Cabrales-Käse wurde in Arenas für 37.500 Euro versteigert. Die Käserei Ángel Díaz Herrero präsentierte ein Stück, das neun Monate in der Höhle Los Mazos gereift war, und die Versteigerung dauerte zwölf Minuten und fünf Sekunden. Vom Endpreis gingen 15 % — 5.625 Euro — an Galbán.",
+          "La Montera Picona, eine Apfelweinwirtschaft aus Xixón, ersteigerte das Stück gemeinsam mit Carlos Tartiere/Couzapín, La Cuenca und Lo de Viole aus Madrid. Insgesamt boten acht Betriebe mit.",
+          "Das asturische Stück erreichte am 29. Oktober die Theke von La Montera Picona. Encarnación Bada, die Käsemacherin aus Tielve, begleitete die Verkostung gemeinsam mit Menéndez-DOP-Apfelwein."
+        ],
+        "apunte": "Zwölf Minuten Auktion, neun Monate Höhle und ein Zweck, der es wert ist.",
+        "enVeinte": [
+          "Die Versteigerung des besten Cabrales-Käses erzielte am 30. August in Arenas 37.500 Euro.",
+          "15 % des Zuschlagspreises, 5.625 Euro, gingen an Galbán, den asturischen Verein für Familien krebskranker Kinder.",
+          "La Montera Picona aus Xixón gewann das Gebot zusammen mit drei weiteren Betrieben und verkostete den Käse am 29. Oktober."
+        ],
+        "cifra": {
+          "numero": "5.625",
+          "unidad": "Euro",
+          "glosa": "Das sind 15 % des endgültigen Zuschlagspreises — der Anteil, den die Cabrales-Auktion jedes Jahr an Galbán abführt. Dieses in der Höhle Los Mazos gereifte Käsestück war für die Familien krebskranker Kinder 625 Euro mehr wert als der Startpreis des gesamten Stücks."
+        },
+        "palabra": {
+          "termino": "cueva",
+          "como": "cueva, wie im Spanischen, aber hier ist es eine ernste Sache",
+          "definicion": "In Cabrales sind die natürlichen Berghöhlen die Reifekammer des Käses: Die gleichbleibende Luftfeuchtigkeit und Temperatur erzeugen den Blauschimmel, der ihn auszeichnet. Ohne Höhle gibt es keinen Cabrales mit Ursprungsbezeichnung."
+        },
+        "porQue": "Jedes Jahr verwandelt die Auktion den besten Käse der Gemeinde in Geld für Galbán; ein steigender Zuschlagspreis ist sowohl für die Cabrales-Käser als auch für die asturischen Familien, die dieser Verein begleitet, eine gute Nachricht.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "a la asociacion asturiana de familias de ninos",
+      "la asociacion asturiana de familias de ninos con",
+      "asociacion asturiana de familias de ninos con cancer",
+      "con carlos tartiere couzapin la cuenca y lo",
+      "carlos tartiere couzapin la cuenca y lo de",
+      "tartiere couzapin la cuenca y lo de viole",
+      "couzapin la cuenca y lo de viole de",
+      "la cuenca y lo de viole de madrid",
+      "llego a la barra de la montera picona",
+      "a la barra de la montera picona el",
+      "la barra de la montera picona el 29",
+      "barra de la montera picona el 29 de",
+      "de la montera picona el 29 de octubre",
+      "la montera picona el 29 de octubre encarnacion",
+      "montera picona el 29 de octubre encarnacion bada",
+      "picona el 29 de octubre encarnacion bada la",
+      "el 29 de octubre encarnacion bada la quesera",
+      "29 de octubre encarnacion bada la quesera de",
+      "de octubre encarnacion bada la quesera de tielve",
+      "octubre encarnacion bada la quesera de tielve acompano"
+    ]
+  },
+  {
+    "id": "ireastur-busca-talento-pilones-para-afrontar-su-crecimiento-en-el-sect",
+    "url": "/pilona/ireastur-busca-talento-pilones-para-afrontar-su-crecimiento-en-el-sect/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "actualidad",
+    "titular": "Ireastur busca profesionales en Piloña para 2027",
+    "entradilla": "La empresa de los hermanos Molina llega al nuevo año con la agenda llena y necesita ampliar equipo.",
+    "cuerpo": [
+      "Ireastur, fundada por Luis y Pablo Molina, dos hermanos de Villamayor, busca incorporar trabajadores de cara a 2027. La empresa, especializada en montajes eléctricos y automatización industrial, ha acumulado una cartera de proyectos que supera su plantilla actual.",
+      "Nació en Piloña y sigue apostando por el concejo: la intención es encontrar ese talento cerca de casa antes de buscarlo fuera."
+    ],
+    "apunte": "Cuando la empresa del pueblo crece, mejor que tire del pueblo.",
+    "enVeinte": [
+      "Ireastur, empresa piloñesa de montajes eléctricos y automatización industrial, busca nuevos profesionales para hacer frente a su crecimiento.",
+      "La firma la fundaron los hermanos Luis y Pablo Molina, de Villamayor, y afronta 2027 con una cartera de proyectos importante.",
+      "La intención es incorporar talento local antes de buscarlo fuera del concejo."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "Villamayor",
+      "como": "Villamayor (tal cual, sin cambios)",
+      "definicion": "Parroquia del concejo de Piloña, en el centro de Asturias. Es una de las más conocidas del municipio, situada en el valle del Piloña, a pocos kilómetros de Infiesto."
+    },
+    "porQue": "Si Ireastur sigue creciendo desde Piloña, puede ser una salida laboral real para gente del concejo sin tener que irse a trabajar fuera.",
+    "etiquetas": [
+      "Ireastur",
+      "empleo",
+      "industria",
+      "Villamayor"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/12/08/2026120812182438846.jpg",
+    "fecha": "2026-12-09T11:00:00.000Z",
+    "fuente": {
+      "nombre": "Piloña · feed propio",
+      "url": "https://www.elfielato.es/comarca-picos-europa/pilona/ireastur-talento-pilones-crecimiento/20261209111647106318.html",
+      "titularOriginal": "Ireastur busca talento piloñés para afrontar su crecimiento en el sector industrial"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Ireastur seeks professionals in Piloña for 2027",
+        "entradilla": "The Molina brothers' company enters the new year with a full diary and needs to expand its team.",
+        "cuerpo": [
+          "Ireastur, founded by Luis and Pablo Molina, two brothers from Villamayor, is looking to take on workers ahead of 2027. The company, specialised in electrical installations and industrial automation, has built up a project portfolio that exceeds its current workforce.",
+          "It was born in Piloña and continues to back the municipality: the intention is to find that talent close to home before looking elsewhere."
+        ],
+        "apunte": "When the local company grows, better it pulls from the local community.",
+        "enVeinte": [
+          "Ireastur, a Piloña-based company specialising in electrical installations and industrial automation, is looking for new professionals to meet its growth.",
+          "The firm was founded by brothers Luis and Pablo Molina, from Villamayor, and faces 2027 with a significant project portfolio.",
+          "The intention is to bring in local talent before looking for it outside the municipality."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Villamayor",
+          "como": "Villamayor (as written, unchanged)",
+          "definicion": "A parish in the municipality of Piloña, in central Asturias. It is one of the best-known parishes in the area, located in the Piloña valley, a few kilometres from Infiesto."
+        },
+        "porQue": "If Ireastur keeps growing from Piloña, it could become a real job opportunity for people in the municipality without having to leave to find work elsewhere.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Ireastur recherche des professionnels à Piloña pour 2027",
+        "entradilla": "L'entreprise des frères Molina aborde la nouvelle année avec un agenda chargé et doit étoffer son équipe.",
+        "cuerpo": [
+          "Ireastur, fondée par Luis et Pablo Molina, deux frères originaires de Villamayor, cherche à recruter des travailleurs en vue de 2027. L'entreprise, spécialisée dans les installations électriques et l'automatisation industrielle, a constitué un portefeuille de projets qui dépasse ses effectifs actuels.",
+          "Née à Piloña, elle continue de miser sur la commune : l'intention est de trouver ces talents près de chez elle avant d'aller les chercher ailleurs."
+        ],
+        "apunte": "Quand l'entreprise du coin grandit, autant qu'elle profite au coin.",
+        "enVeinte": [
+          "Ireastur, entreprise de Piloña spécialisée dans les installations électriques et l'automatisation industrielle, recherche de nouveaux professionnels pour faire face à sa croissance.",
+          "La société a été fondée par les frères Luis et Pablo Molina, de Villamayor, et aborde 2027 avec un portefeuille de projets conséquent.",
+          "L'intention est d'intégrer des talents locaux avant d'en chercher en dehors de la commune."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Villamayor",
+          "como": "Villamayor (tel quel, sans modification)",
+          "definicion": "Paroisse de la commune de Piloña, au centre des Asturies. C'est l'une des plus connues de la commune, située dans la vallée du Piloña, à quelques kilomètres d'Infiesto."
+        },
+        "porQue": "Si Ireastur continue de se développer depuis Piloña, cela pourrait représenter un véritable débouché professionnel pour les habitants de la commune, sans qu'ils aient à partir travailler ailleurs.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Ireastur sucht Fachkräfte in Piloña für 2027",
+        "entradilla": "Das Unternehmen der Brüder Molina startet mit einem vollen Terminkalender ins neue Jahr und muss sein Team verstärken.",
+        "cuerpo": [
+          "Ireastur, gegründet von Luis und Pablo Molina, zwei Brüdern aus Villamayor, sucht für das Jahr 2027 neue Mitarbeitende. Das auf Elektromontagen und industrielle Automatisierung spezialisierte Unternehmen hat ein Projektportfolio aufgebaut, das die aktuelle Belegschaft übersteigt.",
+          "Es entstand in Piloña und setzt weiterhin auf die Gemeinde: Die Absicht ist, dieses Talent zunächst in der Nähe zu finden, bevor man anderswo sucht."
+        ],
+        "apunte": "Wenn das Unternehmen aus dem Ort wächst, soll es am besten auch dem Ort zugutekommen.",
+        "enVeinte": [
+          "Ireastur, ein in Piloña ansässiges Unternehmen für Elektromontagen und industrielle Automatisierung, sucht neue Fachkräfte, um seinem Wachstum gerecht zu werden.",
+          "Das Unternehmen wurde von den Brüdern Luis und Pablo Molina aus Villamayor gegründet und geht mit einem bedeutenden Projektportfolio in das Jahr 2027.",
+          "Die Absicht ist, lokale Talente zu gewinnen, bevor man außerhalb der Gemeinde sucht."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Villamayor",
+          "como": "Villamayor (unverändert, wie geschrieben)",
+          "definicion": "Eine Pfarrgemeinde in der Gemeinde Piloña, im Zentrum Asturiens. Sie ist eine der bekanntesten der Gemeinde und liegt im Tal des Piloña, wenige Kilometer von Infiesto entfernt."
+        },
+        "porQue": "Wenn Ireastur weiter von Piloña aus wächst, könnte das für die Menschen in der Gemeinde eine echte Beschäftigungsmöglichkeit werden, ohne dass sie zum Arbeiten wegziehen müssen.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "un-conductor-resulta-herido-tras-salirse-de-la-via-y-chocar-contra-un-",
     "url": "/pilona/un-conductor-resulta-herido-tras-salirse-de-la-via-y-chocar-contra-un-/",
     "concejo": "Piloña",
@@ -2422,36 +3050,36 @@
     "concejo": "Piloña",
     "concejoSlug": "pilona",
     "seccion": "deporte-y-cultura",
-    "titular": "Ribadesella enciende la Navidad con violín y chocolate",
-    "entradilla": "Un dúo de cuerda y casi 300 raciones de chocolate animaron el encendido de luces de este viernes en la Plaza de la Reina María Cristina.",
+    "titular": "Ribadesella enciende la Navidad con violín",
+    "entradilla": "Un dúo de cuerda y trescientas raciones de chocolate caliente abrieron el viernes la temporada navideña en la plaza riosellana.",
     "cuerpo": [
-      "El Dúo Amati, con violín y violonchelo, puso la música mientras vecinos, familias y visitantes se concentraban en la plaza riosellana poco antes de las cinco y media de la tarde para ver arrancar la Navidad. Los niños fueron quienes pulsaron el interruptor, aunque los fuegos artificiales y el confeti llegaron con un pequeño retraso sobre el encendido.",
-      "Mientras tanto, circulaban entre la multitud unas 300 raciones de chocolate con bizcochos y unos 50 litros de vino con higos y dulces navideños.",
-      "La programación continúa este sábado, 5 de diciembre, en el mismo escenario con la instalación del Árbol de los Deseos, una iniciativa en la que los niños cuelgan peticiones solidarias. También arranca ese día la campaña comercial «La Magia de la Navidad está en Ribadesella», respaldada por 68 establecimientos con más de 8.000 euros en premios. Los stands de comercio local permanecerán en la calle hasta el martes."
+      "La Plaza de la Reina María Cristina de Ribadesella fue el escenario del encendido oficial de las luces de Navidad el viernes por la tarde. Los niños pulsaron el interruptor, aunque los fuegos artificiales y el confeti llegaron con un pequeño retraso que deslució el momento.",
+      "Antes del encendido, el Dúo Amati —Ana Fernández al violín e Ignacio Alonso al violonchelo— puso música al ambiente. Entre el público circularon cerca de 300 raciones de chocolate con bizcochos y unos 50 litros de vino especiado con higos.",
+      "La programación continúa este sábado 5 de diciembre en la misma plaza con el Árbol de los Deseos, donde los niños podrán colgar peticiones solidarias. Arranca también la campaña «La Magia de la Navidad está en Ribadesella», respaldada por 68 comercios locales y con más de 8.000 euros en premios. Durante el puente, los establecimientos han instalado stands en la calle hasta el martes."
     ],
-    "apunte": "Pequeño desajuste entre el interruptor y los fuegos, pero el chocolate no falló.",
+    "apunte": "Trescientas raciones de chocolate y los fuegos artificiales llegaron casi a la vez. Casi.",
     "enVeinte": [
-      "Ribadesella inauguró su Navidad este viernes con un concierto del Dúo Amati y el encendido de luces en la Plaza de la Reina María Cristina.",
-      "Se repartieron cerca de 300 raciones de chocolate con bizcochos y unos 50 litros de vino especiado entre los asistentes.",
-      "La programación sigue este sábado con el Árbol de los Deseos y una campaña comercial de 68 negocios con más de 8.000 euros en premios."
+      "Ribadesella inauguró su Navidad el viernes con un concierto de violín y violonchelo y el encendido de las luces en la Plaza de la Reina María Cristina.",
+      "Los niños protagonizaron el encendido, aunque los fuegos y el confeti se retrasaron un poco respecto al momento exacto.",
+      "La programación sigue este sábado con el Árbol de los Deseos y la campaña comercial navideña, que reparte más de 8.000 euros en premios entre 68 establecimientos."
     ],
     "cifra": {
       "numero": "8.000",
       "unidad": "euros en premios",
-      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte ese importe entre los participantes a través de 68 establecimientos locales. Es el incentivo económico que el comercio de la villa pone sobre la mesa para animar las compras navideñas."
+      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» cuenta con más de 8.000 euros en premios repartidos entre los participantes. La respaldan 68 comercios locales, lo que da una idea del peso colectivo que tiene la iniciativa para el tejido económico del concejo."
     },
     "palabra": null,
-    "porQue": "Si tienes pensado acercarte a Ribadesella estos días de puente, los stands de comercio local y los actos navideños están en la calle hasta el martes.",
+    "porQue": "Si tienes pensado acercarte a Ribadesella este puente, el sábado hay árbol solidario, comercio en la calle y campaña de premios: vale la visita.",
     "etiquetas": [
-      "Navidad",
       "Ribadesella",
-      "Dúo Amati",
-      "comercio local"
+      "Navidad",
+      "comercio local",
+      "música en directo"
     ],
-    "fechaEvento": "2026-12-05",
+    "fechaEvento": "2025-12-05",
     "tipoEvento": "fiesta",
     "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-    "hora": "17:30",
+    "hora": "",
     "precio": "",
     "imagen": "",
     "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/NAVIDAD-RIBADESELLA-2026-encendido-2.jpg",
@@ -2462,104 +3090,14 @@
       "titularOriginal": "Ribadesella entra en la Navidad a ritmo de violín y violonchelo"
     },
     "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Ribadesella lights up Christmas with violin and chocolate",
-        "entradilla": "A string duo and nearly 300 portions of hot chocolate brought the Friday light switch-on to life at Plaza de la Reina María Cristina.",
-        "cuerpo": [
-          "Dúo Amati, performing on violin and cello, provided the music as residents, families and visitors gathered in the Ribadesella square shortly before half past five in the afternoon to see Christmas begin. It was the children who flipped the switch, though the fireworks and confetti arrived with a slight delay after the lights came on.",
-          "In the meantime, some 300 portions of hot chocolate with sponge biscuits and around 50 litres of mulled wine with figs and Christmas sweets were circulated through the crowd.",
-          "The programme continues this Saturday, 5 December, at the same venue with the installation of the Árbol de los Deseos, an initiative in which children hang charitable wishes. That day also sees the launch of the commercial campaign «La Magia de la Navidad está en Ribadesella», backed by 68 businesses with more than 8,000 euros in prizes. The local trade stands will remain on the street until Tuesday."
-        ],
-        "apunte": "A slight mismatch between the switch and the fireworks — but the chocolate came through without a hitch.",
-        "enVeinte": [
-          "Ribadesella opened its Christmas this Friday with a concert by Dúo Amati and the light switch-on at Plaza de la Reina María Cristina.",
-          "Around 300 portions of hot chocolate with sponge biscuits and some 50 litres of mulled wine were handed out to those present.",
-          "The programme continues this Saturday with the Árbol de los Deseos and a commercial campaign involving 68 businesses with more than 8,000 euros in prizes."
-        ],
-        "cifra": {
-          "numero": "8,000",
-          "unidad": "euros in prizes",
-          "glosa": "The campaign «La Magia de la Navidad está en Ribadesella» distributes that amount among participants through 68 local businesses. It is the financial incentive that the town's traders are putting on the table to encourage Christmas shopping."
-        },
-        "palabra": null,
-        "porQue": "If you are planning a visit to Ribadesella over the long weekend, the local trade stands and Christmas events are on the street until Tuesday.",
-        "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Ribadesella allume Noël avec violon et chocolat",
-        "entradilla": "Un duo à cordes et près de 300 tasses de chocolat chaud ont animé l'illumination de vendredi sur la Plaza de la Reina María Cristina.",
-        "cuerpo": [
-          "Le Dúo Amati, au violon et au violoncelle, a assuré la musique tandis que riverains, familles et visiteurs se rassemblaient sur la place de Ribadesella peu avant dix-sept heures trente pour voir débuter les fêtes de Noël. Ce sont les enfants qui ont appuyé sur l'interrupteur, même si les feux d'artifice et les confettis ont pris un léger retard sur l'allumage.",
-          "Pendant ce temps, quelque 300 portions de chocolat chaud avec des biscuits et environ 50 litres de vin chaud aux figues et aux douceurs de Noël circulaient dans la foule.",
-          "La programmation se poursuit ce samedi 5 décembre, au même endroit, avec l'installation de l'Árbol de los Deseos, une initiative dans laquelle les enfants accrochent des vœux solidaires. Ce jour-là démarre également la campagne commerciale «La Magia de la Navidad está en Ribadesella», soutenue par 68 commerces avec plus de 8 000 euros de prix. Les stands de commerce local resteront dans la rue jusqu'à mardi."
-        ],
-        "apunte": "Léger décalage entre l'interrupteur et les feux d'artifice, mais le chocolat, lui, n'a pas manqué à l'appel.",
-        "enVeinte": [
-          "Ribadesella a inauguré son Noël ce vendredi avec un concert du Dúo Amati et l'allumage des lumières sur la Plaza de la Reina María Cristina.",
-          "Près de 300 portions de chocolat chaud avec des biscuits et environ 50 litres de vin chaud ont été distribués aux participants.",
-          "La programmation continue ce samedi avec l'Árbol de los Deseos et une campagne commerciale réunissant 68 enseignes avec plus de 8 000 euros de prix."
-        ],
-        "cifra": {
-          "numero": "8 000",
-          "unidad": "euros de prix",
-          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» distribue cette somme entre les participants via 68 commerces locaux. C'est l'incitation financière que les commerçants de la ville mettent sur la table pour encourager les achats de Noël."
-        },
-        "palabra": null,
-        "porQue": "Si vous envisagez de vous rendre à Ribadesella durant ce pont, les stands de commerce local et les animations de Noël sont dans la rue jusqu'à mardi.",
-        "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Ribadesella leuchtet zu Weihnachten mit Geige und Schokolade",
-        "entradilla": "Ein Streicherduo und knapp 300 Portionen heißer Schokolade belebten die Lichterzündung an diesem Freitag auf der Plaza de la Reina María Cristina.",
-        "cuerpo": [
-          "Das Dúo Amati, mit Geige und Cello, spielte die Musik, während sich Anwohner, Familien und Besucher kurz vor halb sechs Uhr nachmittags auf dem Platz von Ribadesella versammelten, um den Start in die Weihnachtszeit zu erleben. Die Kinder drückten auf den Schalter, doch Feuerwerk und Konfetti kamen mit einer kleinen Verzögerung nach der Beleuchtungszündung.",
-          "Unterdessen wurden rund 300 Portionen Trinkschokolade mit Biskuitgebäck und etwa 50 Liter Glühwein mit Feigen und weihnachtlichen Süßigkeiten unter die Menge verteilt.",
-          "Das Programm geht an diesem Samstag, dem 5. Dezember, am selben Ort weiter mit der Aufstellung des Árbol de los Deseos, einer Initiative, bei der Kinder solidarische Wünsche aufhängen. Ebenfalls an diesem Tag startet die Handelskampagne «La Magia de la Navidad está en Ribadesella», die von 68 Geschäften mit mehr als 8.000 Euro an Preisen unterstützt wird. Die Stände des lokalen Handels bleiben bis Dienstag auf der Straße."
-        ],
-        "apunte": "Ein kleiner Versatz zwischen Schalter und Feuerwerk — doch die Schokolade ließ niemanden im Stich.",
-        "enVeinte": [
-          "Ribadesella eröffnete seine Weihnachtszeit an diesem Freitag mit einem Konzert des Dúo Amati und der Lichterzündung auf der Plaza de la Reina María Cristina.",
-          "Rund 300 Portionen Trinkschokolade mit Biskuitgebäck und etwa 50 Liter Glühwein wurden an die Anwesenden verteilt.",
-          "Das Programm geht an diesem Samstag mit dem Árbol de los Deseos weiter sowie einer Handelskampagne mit 68 Geschäften und mehr als 8.000 Euro an Preisen."
-        ],
-        "cifra": {
-          "numero": "8.000",
-          "unidad": "Euro an Preisen",
-          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt diesen Betrag über 68 lokale Geschäfte unter den Teilnehmern. Es ist der finanzielle Anreiz, den der Handel des Ortes auf den Tisch legt, um die Weihnachtseinkäufe anzukurbeln."
-        },
-        "palabra": null,
-        "porQue": "Wer in diesen Brückentagen einen Ausflug nach Ribadesella plant: Die Stände des lokalen Handels und die Weihnachtsveranstaltungen sind bis Dienstag auf der Straße.",
-        "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-        "precio": ""
-      }
-    },
+    "trad": {},
     "revisar": [
-      "antes de las cinco y media de la",
-      "de las cinco y media de la tarde",
-      "50 litros de vino con higos y dulces",
-      "litros de vino con higos y dulces navidenos",
-      "sabado 5 de diciembre en el mismo escenario",
-      "5 de diciembre en el mismo escenario con",
-      "de diciembre en el mismo escenario con la",
-      "diciembre en el mismo escenario con la instalacion",
-      "en el mismo escenario con la instalacion del",
-      "el mismo escenario con la instalacion del arbol",
-      "mismo escenario con la instalacion del arbol de",
-      "escenario con la instalacion del arbol de los",
-      "con la instalacion del arbol de los deseos",
-      "la instalacion del arbol de los deseos una",
-      "instalacion del arbol de los deseos una iniciativa",
-      "la campana comercial la magia de la navidad",
-      "campana comercial la magia de la navidad esta",
-      "comercial la magia de la navidad esta en",
+      "cerca de 300 raciones de chocolate con bizcochos",
+      "de 300 raciones de chocolate con bizcochos y",
       "la magia de la navidad esta en ribadesella",
       "magia de la navidad esta en ribadesella respaldada",
       "de la navidad esta en ribadesella respaldada por",
       "la navidad esta en ribadesella respaldada por 68",
-      "navidad esta en ribadesella respaldada por 68 establecimientos",
       "con mas de 8 000 euros en premios"
     ]
   },
@@ -48776,393 +49314,6 @@
     "revisar": [
       "el salon internacional de las sidras de gala",
       "entre el 24 y el 27 de septiembre"
-    ]
-  },
-  {
-    "id": "72-anos-bailando-por-la-portalina-en-villaviciosa",
-    "url": "/villaviciosa/72-anos-bailando-por-la-portalina-en-villaviciosa/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "Lumi, 72 años bailando la Danza del Portal",
-    "entradilla": "Entró a la Danza del Portal con 13 años y todavía no ha salido.",
-    "cuerpo": [
-      "Lumi Fernández es la hermana mayor de la Danza del Portal de Villaviciosa y lleva 72 años sin faltar a la cita de la Portalina, desde que se estrenó siendo una cría.",
-      "Siete décadas largas de una misma ceremonia, en el mismo lugar, convierten a Lumi en memoria viva de una de las tradiciones más arraigadas del concejo."
-    ],
-    "apunte": "72 años de fidelidad a un baile: hay matrimonios que duran menos.",
-    "enVeinte": [
-      "Lumi Fernández lleva 72 años participando en la Danza del Portal de Villaviciosa, desde que empezó con 13 años.",
-      "Es la hermana mayor de esta danza, una de las ceremonias más enraizadas de la capital del concejo.",
-      "Su trayectoria la convierte en referente vivo de la tradición de la Portalina."
-    ],
-    "cifra": {
-      "numero": "72",
-      "unidad": "años",
-      "glosa": "Los que lleva Lumi Fernández vinculada a la Danza del Portal. Entró con 13 años y hoy sigue siendo la hermana mayor de la danza, lo que la sitúa como la persona con más continuidad en esta tradición villaviciosina."
-    },
-    "palabra": {
-      "termino": "Portalina",
-      "como": "Por-ta-lí-na, igual que suena",
-      "definicion": "Nombre popular con el que se conoce la zona del Portal en Villaviciosa, que da nombre tanto a la danza como al espacio donde se celebra esta ceremonia tradicional."
-    },
-    "porQue": "La Danza del Portal es una de las señas de identidad de Villaviciosa, y la historia de Lumi recuerda que esa tradición no se sostiene sola: la mantienen personas concretas, año tras año.",
-    "etiquetas": [
-      "Villaviciosa",
-      "Danza del Portal",
-      "tradición",
-      "Portalina"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "escena",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/10/v-RS4GJdB5Iiw1IBouLa2xeqK-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-09-10T16:35:12.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/portalina-villaviciosa-lumi-fernandez-danza-portal-20260910183356-nt.html",
-      "titularOriginal": "72 años bailando por la Portalina en Villaviciosa"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Lumi, 72 years dancing the Danza del Portal",
-        "entradilla": "She joined the Danza del Portal at 13 and has never left.",
-        "cuerpo": [
-          "Lumi Fernández is the senior sister of the Danza del Portal de Villaviciosa and has not missed a single Portalina gathering in 72 years, since she first took part as a young girl.",
-          "Seven long decades of the same ceremony, in the same place, make Lumi a living memory of one of the most deep-rooted traditions in the municipality."
-        ],
-        "apunte": "72 years of loyalty to a dance — plenty of marriages have lasted less.",
-        "enVeinte": [
-          "Lumi Fernández has taken part in the Danza del Portal de Villaviciosa for 72 years, since she began at the age of 13.",
-          "She is the senior sister of this dance, one of the most deeply rooted ceremonies in the municipal capital.",
-          "Her record makes her the living benchmark of the Portalina tradition."
-        ],
-        "cifra": {
-          "numero": "72",
-          "unidad": "years",
-          "glosa": "The number of years Lumi Fernández has been part of the Danza del Portal. She joined at 13 and remains the senior sister of the dance today, making her the person with the longest unbroken connection to this tradition from Villaviciosa."
-        },
-        "palabra": {
-          "termino": "Portalina",
-          "como": "Por-ta-lée-na, pronounced as it looks",
-          "definicion": "The popular name for the Portal area in Villaviciosa, which gives its name both to the dance and to the space where this traditional ceremony takes place."
-        },
-        "porQue": "The Danza del Portal is one of the defining marks of Villaviciosa, and Lumi's story is a reminder that tradition does not sustain itself: it is kept alive by specific people, year after year.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Lumi, 72 ans à danser la Danza del Portal",
-        "entradilla": "Elle a rejoint la Danza del Portal à 13 ans et n'en est jamais repartie.",
-        "cuerpo": [
-          "Lumi Fernández est la sœur aînée de la Danza del Portal de Villaviciosa et elle n'a manqué aucun rendez-vous de la Portalina depuis 72 ans, depuis ses débuts quand elle n'était encore qu'une enfant.",
-          "Sept longues décennies de la même cérémonie, au même endroit, font de Lumi la mémoire vivante de l'une des traditions les plus enracinées de la commune."
-        ],
-        "apunte": "72 ans de fidélité à une danse : bien des mariages durent moins longtemps.",
-        "enVeinte": [
-          "Lumi Fernández participe à la Danza del Portal de Villaviciosa depuis 72 ans, depuis ses débuts à l'âge de 13 ans.",
-          "Elle est la sœur aînée de cette danse, l'une des cérémonies les plus ancrées dans la capitale de la commune.",
-          "Son parcours fait d'elle la référence vivante de la tradition de la Portalina."
-        ],
-        "cifra": {
-          "numero": "72",
-          "unidad": "ans",
-          "glosa": "Le nombre d'années que Lumi Fernández est liée à la Danza del Portal. Elle a commencé à 13 ans et elle en est encore aujourd'hui la sœur aînée, ce qui fait d'elle la personne qui entretient le lien le plus long et le plus continu avec cette tradition de Villaviciosa."
-        },
-        "palabra": {
-          "termino": "Portalina",
-          "como": "Por-ta-lí-na, se prononce comme ça s'écrit",
-          "definicion": "Nom populaire désignant le quartier du Portal à Villaviciosa, qui donne son nom à la fois à la danse et à l'espace où se déroule cette cérémonie traditionnelle."
-        },
-        "porQue": "La Danza del Portal est l'un des symboles identitaires de Villaviciosa, et l'histoire de Lumi rappelle que la tradition ne se perpétue pas seule : ce sont des personnes bien réelles qui la font vivre, année après année.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Lumi, 72 Jahre lang bei der Danza del Portal",
-        "entradilla": "Mit 13 Jahren trat sie der Danza del Portal bei — und ist seitdem nie wieder gegangen.",
-        "cuerpo": [
-          "Lumi Fernández ist die älteste Schwester der Danza del Portal de Villaviciosa und hat seit 72 Jahren keinen einzigen Termin der Portalina verpasst, seit sie als junges Mädchen zum ersten Mal dabei war.",
-          "Sieben lange Jahrzehnte ein und dieselbe Zeremonie, an ein und demselben Ort — das macht Lumi zum lebendigen Gedächtnis einer der verwurzeltsten Traditionen der Gemeinde."
-        ],
-        "apunte": "72 Jahre Treue zu einem Tanz — manche Ehe hält kürzer.",
-        "enVeinte": [
-          "Lumi Fernández nimmt seit 72 Jahren an der Danza del Portal de Villaviciosa teil, seit ihren Anfängen mit 13 Jahren.",
-          "Sie ist die älteste Schwester dieses Tanzes, einer der tief verwurzelten Zeremonien der Gemeindehauptstadt.",
-          "Ihre Laufbahn macht sie zur lebenden Verkörperung der Portalina-Tradition."
-        ],
-        "cifra": {
-          "numero": "72",
-          "unidad": "Jahre",
-          "glosa": "So viele Jahre ist Lumi Fernández mit der Danza del Portal verbunden. Sie begann mit 13 Jahren und ist bis heute die älteste Schwester des Tanzes — damit ist sie die Person mit der längsten ununterbrochenen Zugehörigkeit zu dieser Tradition aus Villaviciosa."
-        },
-        "palabra": {
-          "termino": "Portalina",
-          "como": "Por-ta-lí-na, wird so ausgesprochen, wie es geschrieben steht",
-          "definicion": "Der volkstümliche Name für das Portal-Viertel in Villaviciosa, der sowohl dem Tanz als auch dem Ort seinen Namen gibt, an dem diese traditionelle Zeremonie stattfindet."
-        },
-        "porQue": "Die Danza del Portal ist eines der Wahrzeichen von Villaviciosa, und Lumis Geschichte erinnert daran, dass Tradition sich nicht von selbst erhält: Es sind konkrete Menschen, die sie Jahr für Jahr am Leben halten.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "la hermana mayor de la danza del portal"
-    ]
-  },
-  {
-    "id": "motocross-el-domingo-en-villaviciosa",
-    "url": "/villaviciosa/motocross-el-domingo-en-villaviciosa/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "Motocross este domingo en Villaviciosa",
-    "entradilla": "La prueba forma parte de la programación festiva del Portal, una de las citas más esperadas del calendario de Villaviciosa.",
-    "cuerpo": [
-      "El motocross vuelve este domingo a Villaviciosa como parte de los festejos del Portal, la gran fiesta del concejo.",
-      "La prueba tiene solera dentro del programa de las fiestas y atrae cada año a pilotos y aficionados al motor de la comarca."
-    ],
-    "apunte": "Ruido de motores y olor a fiesta: el Portal tiene su domingo asegurado.",
-    "enVeinte": [
-      "Este domingo hay motocross en Villaviciosa dentro del programa de las fiestas del Portal.",
-      "La prueba es una de las más tradicionales de la programación festiva del concejo.",
-      "No se han publicado hora ni lugar exacto, así que conviene estar pendiente del programa oficial."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "Portal",
-      "como": "El Portal, así, con mayúscula y sin más",
-      "definicion": "Así llama la gente de Villaviciosa a sus fiestas patronales, las más importantes del concejo. El nombre viene de Nuestra Señora del Portal, la patrona a quien se dedican."
-    },
-    "porQue": "Si te gusta el motor o simplemente quieres aprovechar las fiestas, el motocross es una de las actividades clásicas del Portal; conviene confirmar hora y lugar antes de salir de casa.",
-    "etiquetas": [
-      "motocross",
-      "fiestas del Portal",
-      "Villaviciosa",
-      "motor"
-    ],
-    "fechaEvento": "2026-09-13",
-    "tipoEvento": "fiesta",
-    "lugar": "Villaviciosa",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/09/10/2026091013502569186.jpg",
-    "fecha": "2026-09-10T11:51:34.000Z",
-    "fuente": {
-      "nombre": "El Fielato · Deportes",
-      "url": "https://www.elfielato.es/articulo/deportes/motocross-domingo-villaviciosa/20260910135134103175.html",
-      "titularOriginal": "Motocross el domingo en Villaviciosa"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Motocross this Sunday in Villaviciosa",
-        "entradilla": "The race is part of the festive programme of the Portal, one of the most anticipated events in the Villaviciosa calendar.",
-        "cuerpo": [
-          "Motocross returns this Sunday to Villaviciosa as part of the Portal festivities, the great celebration of the municipality.",
-          "The race has a long tradition within the festival programme and draws riders and motorsport fans from across the county every year."
-        ],
-        "apunte": "The roar of engines and the smell of celebration: the Portal has its Sunday sorted.",
-        "enVeinte": [
-          "This Sunday there is motocross in Villaviciosa as part of the Portal festival programme.",
-          "The race is one of the most traditional events in the municipality's festive calendar.",
-          "No exact time or location has been announced yet, so it is worth keeping an eye on the official programme."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Portal",
-          "como": "El Portal, capitalised, just like that, nothing added.",
-          "definicion": "This is what the people of Villaviciosa call their patron saint festivities, the most important in the municipality. The name comes from Nuestra Señora del Portal, the patron saint to whom the celebrations are dedicated."
-        },
-        "porQue": "Whether you love motorsport or simply want to make the most of the festivities, motocross is one of the classic events of the Portal. It is worth confirming the time and location before you head out.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Motocross ce dimanche à Villaviciosa",
-        "entradilla": "L'épreuve fait partie de la programmation festive du Portal, l'un des rendez-vous les plus attendus du calendrier de Villaviciosa.",
-        "cuerpo": [
-          "Le motocross revient ce dimanche à Villaviciosa dans le cadre des festivités du Portal, la grande fête de la commune.",
-          "L'épreuve est bien ancrée dans le programme des fêtes et attire chaque année pilotes et passionnés de sport moto de toute la région."
-        ],
-        "apunte": "Bruit de moteurs et parfum de fête : le Portal a son dimanche assuré.",
-        "enVeinte": [
-          "Ce dimanche, il y a du motocross à Villaviciosa dans le cadre du programme des fêtes du Portal.",
-          "L'épreuve est l'une des plus traditionnelles du programme festif de la commune.",
-          "L'heure et le lieu exacts n'ont pas encore été publiés, il vaut donc mieux surveiller le programme officiel."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Portal",
-          "como": "El Portal, avec majuscule, tel quel, sans rien ajouter.",
-          "definicion": "C'est ainsi que les habitants de Villaviciosa appellent leurs fêtes patronales, les plus importantes de la commune. Le nom vient de Nuestra Señora del Portal, la patronne à qui elles sont dédiées."
-        },
-        "porQue": "Que vous soyez passionné de sport moto ou que vous souhaitiez simplement profiter des fêtes, le motocross est l'une des activités classiques du Portal. Mieux vaut confirmer l'heure et le lieu avant de partir.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Motocross diesen Sonntag in Villaviciosa",
-        "entradilla": "Das Rennen ist Teil des Festprogramms des Portal, einer der meisterwarteten Veranstaltungen im Kalender von Villaviciosa.",
-        "cuerpo": [
-          "Der Motocross kehrt diesen Sonntag nach Villaviciosa zurück, als Teil der Feierlichkeiten des Portal, des großen Festes der Gemeinde.",
-          "Das Rennen hat eine lange Tradition im Festprogramm und zieht jedes Jahr Fahrer und Motorsportfans aus der ganzen Gegend an."
-        ],
-        "apunte": "Motorenlärm und Festtagsstimmung: der Portal hat seinen Sonntag sicher.",
-        "enVeinte": [
-          "Diesen Sonntag findet in Villaviciosa im Rahmen des Festprogramms des Portal Motocross statt.",
-          "Das Rennen gehört zu den traditionsreichsten Veranstaltungen des Festprogramms der Gemeinde.",
-          "Genaue Uhrzeit und Ort wurden noch nicht veröffentlicht, es lohnt sich also, das offizielle Programm im Auge zu behalten."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Portal",
-          "como": "El Portal, großgeschrieben, genau so, ohne Zusatz.",
-          "definicion": "So nennen die Bewohner von Villaviciosa ihre Patronatsfeste, die wichtigsten der Gemeinde. Der Name geht auf Nuestra Señora del Portal zurück, die Schutzpatronin, der die Feste gewidmet sind."
-        },
-        "porQue": "Ob Sie den Motorsport lieben oder einfach das Fest genießen möchten – der Motocross gehört zu den klassischen Veranstaltungen des Portal. Es empfiehlt sich, Uhrzeit und Ort vor der Abfahrt zu bestätigen.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "rescatados-ilesos-tres-montaneros-desorientados-en-las-inmediaciones-d",
-    "url": "/cabrales/rescatados-ilesos-tres-montaneros-desorientados-en-las-inmediaciones-d/",
-    "concejo": "Cabrales",
-    "concejoSlug": "cabrales",
-    "seccion": "actualidad",
-    "titular": "Tres montañeros rescatados ilesos cerca del Urriellu",
-    "entradilla": "La niebla los dejó enriscados en El Frailón y el helicóptero no pudo llegar: dos bomberos bajaron a pie hasta ellos.",
-    "cuerpo": [
-      "El miércoles a la una y cuarenta de la tarde el 112 recibió una llamada de tres montañeros, dos hombres y una mujer, que hacían la ruta de La Milla de Picos y se habían desorientado por la niebla en la zona del Urriellu, en Cabrales. Estaban enriscados en El Frailón.",
-      "El helicóptero medicalizado del SEPA logró dejar a dos bomberos-rescatadores en altura, pero la mala meteorología —mar de nubes a 1.600 metros y bancos de niebla por el norte— obligó a la aeronave a volver a su base en La Morgal. A las cuatro y media de la tarde los rescatadores ya estaban con los tres montañeros y los guiaban hacia el refugio de Urriellu.",
-      "El cansancio pudo con ellos: a las siete y media de la tarde decidieron quedarse a dormir en el refugio. Los dos bomberos bajaron caminando hasta Pandébano, donde los recogió un vehículo del SEPA. Llegaron a La Morgal a medianoche. Los tres montañeros salieron ilesos."
-    ],
-    "apunte": "Diez horas de operativo para que tres personas durmieran en el refugio: la montaña cobra su peaje a su ritmo.",
-    "enVeinte": [
-      "Tres montañeros se desorientaron el miércoles por la niebla mientras hacían La Milla de Picos, cerca del refugio de Urriellu en Cabrales.",
-      "El helicóptero no pudo operar por la mala meteorología y dos bomberos-rescatadores bajaron a pie hasta ellos y los acompañaron al refugio.",
-      "Los tres salieron ilesos; pernoctaron en el refugio por el cansancio y los rescatadores regresaron a su base en La Morgal a medianoche."
-    ],
-    "cifra": {
-      "numero": "1.600",
-      "unidad": "metros",
-      "glosa": "A esa altura estaba el mar de nubes que bloqueó al helicóptero. El Urriellu supera los 2.500 metros, así que los montañeros quedaron bien por encima de la capa de niebla, sin visibilidad ni posibilidad de vuelo."
-    },
-    "palabra": {
-      "termino": "enriscados",
-      "como": "en-ris-CA-os (se dice así por aquí, sin la d)",
-      "definicion": "Metidos en un risco, atrapados entre peñas sin ver claro cómo salir. En la montaña asturiana se usa para describir a quien ha perdido el camino y se encuentra en terreno difícil y peligroso."
-    },
-    "porQue": "Quien suba a los Picos este otoño debe saber que la niebla puede cortar el rescate aéreo en minutos: llevar el 112 guardado y avisar antes de enriscarse no es precaución, es obligación.",
-    "etiquetas": [
-      "rescate",
-      "Cabrales",
-      "Picos de Europa",
-      "montaña"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/09/PICU-URRIELLU.jpg",
-    "fecha": "2026-09-10T07:51:43.000Z",
-    "fuente": {
-      "nombre": "Cabrales · feed propio",
-      "url": "https://coperibadesella.com/10/09/2026/rescatados-ilesos-tres-montaneros-desorientados-en-las-inmediaciones-del-refugio-del-urriellu/",
-      "titularOriginal": "Rescatados ilesos tres montañeros desorientados en las inmediaciones del refugio del Urriellu"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Three climbers rescued unharmed near the Urriellu",
-        "entradilla": "Fog left them stranded on El Frailón and the helicopter could not reach them: two firefighters walked down to them on foot.",
-        "cuerpo": [
-          "On Wednesday at one forty in the afternoon, the 112 emergency line received a call from three climbers — two men and a woman — who were doing the La Milla de Picos route and had become disoriented by fog in the Urriellu area, in the Cabrales municipality. They were stranded on El Frailón.",
-          "The SEPA medical helicopter managed to drop two firefighter-rescuers at altitude, but the bad weather — a sea of cloud at 1,600 metres and fog banks to the north — forced the aircraft back to its base at La Morgal. By four thirty in the afternoon the rescuers were already with the three climbers and were guiding them towards the Urriellu refuge.",
-          "Exhaustion got the better of them: at seven thirty in the evening they decided to stay the night at the refuge. The two firefighters walked down to Pandébano, where a SEPA vehicle picked them up. They reached La Morgal at midnight. The three climbers came out unharmed."
-        ],
-        "apunte": "Ten hours of operation so that three people could sleep in the refuge: the mountain collects its toll at its own pace.",
-        "enVeinte": [
-          "Three climbers became disoriented on Wednesday in the fog while doing La Milla de Picos, near the Urriellu refuge in the Cabrales municipality.",
-          "The helicopter could not operate due to bad weather and two firefighter-rescuers walked down to them on foot and accompanied them to the refuge.",
-          "All three came out unharmed; they spent the night at the refuge due to exhaustion and the rescuers returned to their base at La Morgal at midnight."
-        ],
-        "cifra": {
-          "numero": "1,600",
-          "unidad": "metres",
-          "glosa": "That was the altitude of the sea of cloud that blocked the helicopter. The Urriellu rises above 2,500 metres, so the climbers were well above the cloud layer, with no visibility and no possibility of flight."
-        },
-        "palabra": {
-          "termino": "enriscados",
-          "como": "en-ris-CA-os (spoken that way around here, without the d)",
-          "definicion": "Wedged among rocky crags, trapped between rocks with no clear way out. In the Asturian mountains it is used to describe someone who has lost the path and finds themselves on difficult and dangerous ground."
-        },
-        "porQue": "Anyone heading up to the Picos this autumn should know that fog can cut off an aerial rescue in minutes: keeping 112 saved in your phone and calling before you get stranded is not a precaution — it is an obligation.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Trois alpinistes secourus sains et saufs près de l'Urriellu",
-        "entradilla": "Le brouillard les a bloqués sur El Frailón et l'hélicoptère n'a pas pu les atteindre : deux pompiers sont descendus à pied jusqu'à eux.",
-        "cuerpo": [
-          "Le mercredi à une heure quarante de l'après-midi, le 112 a reçu un appel de trois alpinistes — deux hommes et une femme — qui effectuaient l'itinéraire La Milla de Picos et s'étaient perdus dans le brouillard dans la zone de l'Urriellu, dans la commune de Cabrales. Ils étaient bloqués sur El Frailón.",
-          "L'hélicoptère médicalisé du SEPA a réussi à déposer deux pompiers-sauveteurs en altitude, mais les mauvaises conditions météorologiques — une mer de nuages à 1 600 mètres et des bancs de brouillard par le nord — ont contraint l'appareil à rejoindre sa base à La Morgal. À seize heures trente, les sauveteurs étaient déjà auprès des trois alpinistes et les guidaient vers le refuge de Urriellu.",
-          "La fatigue a eu raison d'eux : à dix-neuf heures trente, ils ont décidé de passer la nuit au refuge. Les deux pompiers sont descendus à pied jusqu'à Pandébano, où un véhicule du SEPA les a récupérés. Ils sont arrivés à La Morgal à minuit. Les trois alpinistes s'en sont sortis indemnes."
-        ],
-        "apunte": "Dix heures d'opération pour que trois personnes dorment au refuge : la montagne perçoit son tribut à son propre rythme.",
-        "enVeinte": [
-          "Trois alpinistes se sont perdus mercredi dans le brouillard alors qu'ils effectuaient La Milla de Picos, près du refuge de Urriellu dans la commune de Cabrales.",
-          "L'hélicoptère n'a pas pu intervenir en raison des mauvaises conditions météorologiques et deux pompiers-sauveteurs sont descendus à pied jusqu'à eux pour les accompagner jusqu'au refuge.",
-          "Les trois alpinistes s'en sont sortis indemnes ; ils ont passé la nuit au refuge en raison de la fatigue et les sauveteurs sont rentrés à leur base à La Morgal à minuit."
-        ],
-        "cifra": {
-          "numero": "1 600",
-          "unidad": "mètres",
-          "glosa": "C'est à cette altitude que se trouvait la mer de nuages qui a bloqué l'hélicoptère. L'Urriellu dépasse les 2 500 mètres, si bien que les alpinistes se trouvaient bien au-dessus de la couche nuageuse, sans visibilité et sans possibilité de vol."
-        },
-        "palabra": null,
-        "porQue": "Quiconque monte aux Picos cet automne doit savoir que le brouillard peut interrompre un sauvetage aérien en quelques minutes : avoir le 112 en mémoire et appeler avant de se retrouver bloqué n'est pas une précaution — c'est une obligation.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Drei Bergsteiger unverletzt in der Nähe des Urriellu gerettet",
-        "entradilla": "Nebel setzte sie auf El Frailón fest, und der Hubschrauber konnte sie nicht erreichen: Zwei Feuerwehrleute stiegen zu Fuß zu ihnen ab.",
-        "cuerpo": [
-          "Am Mittwoch um ein Uhr vierzig nachmittags ging beim 112 ein Anruf von drei Bergsteigern ein — zwei Männer und eine Frau —, die die Route La Milla de Picos begingen und sich im Nebel im Gebiet des Urriellu in der Gemeinde Cabrales verirrt hatten. Sie saßen auf El Frailón fest.",
-          "Der medizinische Hubschrauber des SEPA konnte zwei Feuerwehr-Retter in der Höhe absetzen, doch das schlechte Wetter — ein Wolkenmeer auf 1.600 Metern und Nebelfelder aus dem Norden — zwang das Luftfahrzeug zur Rückkehr zu seiner Basis in La Morgal. Um halb fünf nachmittags waren die Retter bereits bei den drei Bergsteigern und führten sie in Richtung Urriellu-Schutzhütte.",
-          "Die Erschöpfung überwältigte sie: Um halb acht abends entschieden sie sich, in der Schutzhütte zu übernachten. Die beiden Feuerwehrleute stiegen zu Fuß nach Pandébano ab, wo ein SEPA-Fahrzeug sie aufnahm. Um Mitternacht erreichten sie La Morgal. Die drei Bergsteiger kamen unverletzt davon."
-        ],
-        "apunte": "Zehn Stunden Einsatz, damit drei Menschen in der Schutzhütte schlafen konnten: Der Berg erhebt seinen Tribut in seinem eigenen Tempo.",
-        "enVeinte": [
-          "Drei Bergsteiger verirrten sich am Mittwoch im Nebel auf der Route La Milla de Picos nahe der Urriellu-Schutzhütte in der Gemeinde Cabrales.",
-          "Der Hubschrauber konnte wegen des schlechten Wetters nicht eingesetzt werden; zwei Feuerwehr-Retter stiegen zu Fuß zu ihnen ab und begleiteten sie zur Schutzhütte.",
-          "Alle drei kamen unverletzt davon; sie übernachteten erschöpft in der Schutzhütte, und die Retter kehrten um Mitternacht zu ihrer Basis in La Morgal zurück."
-        ],
-        "cifra": {
-          "numero": "1.600",
-          "unidad": "Meter",
-          "glosa": "Auf dieser Höhe befand sich das Wolkenmeer, das den Hubschrauber blockierte. Der Urriellu überragt 2.500 Meter, sodass die Bergsteiger weit oberhalb der Nebelschicht lagen — ohne Sicht und ohne Möglichkeit eines Fluges."
-        },
-        "palabra": null,
-        "porQue": "Wer in diesem Herbst in die Picos steigt, sollte wissen, dass Nebel eine Luftrettung binnen Minuten unmöglich machen kann: Die 112 gespeichert zu haben und anzurufen, bevor man festsitzt, ist keine Vorsichtsmaßnahme — es ist eine Pflicht.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "tres montaneros dos hombres y una mujer que",
-      "la ruta de la milla de picos y",
-      "a su base en la morgal a las"
     ]
   }
 ]
