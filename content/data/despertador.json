@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-11T03:45:05.084Z",
+  "fecha": "2026-12-11T20:16:04.553Z",
   "puntos": [
     {
-      "concejo": "Cabrales",
-      "frase": "Decenas de vacas sueltas llevan semanas ocupando las calles de Sotres sin control.",
-      "enlace": "/cabrales/el-pueblo-de-sotres-sufre-una-invasion-de-vacas-para-la-que-reclaman-u/"
+      "concejo": "Villaviciosa",
+      "frase": "Villaviciosa enciende la Navidad: belenes, cabalgatas y casi todo gratis.",
+      "enlace": "/villaviciosa/villaviciosa-enciende-su-navidad-belenes-magia-musica-y-cabalgatas/"
     },
     {
-      "concejo": "Cabrales",
-      "frase": "Cabrales se lleva tres premios del Principado al Patrimoniu Cultural en la misma convocatoria.",
-      "enlace": "/cabrales/del-queso-a-la-musica-y-la-danza-cabrales-se-lleva-tres-de-los-diez-pr/"
+      "concejo": "Piloña",
+      "frase": "Este sábado hay visita guiada al castro de Antrialgo, en Piloña.",
+      "enlace": "/pilona/el-castro-de-antrialgo-abre-ventana-al-pasado-de-pilona-con-una-visita/"
     },
     {
       "concejo": "Nava",
-      "frase": "El viernes, el Museo de la Sidra de Nava da voz a las mujeres del lagar.",
-      "enlace": "/nava/sidraforum-da-voz-a-las-mujeres-de-la-sidra-en-nava/"
+      "frase": "La exposición de CIDEREU llega a Xixón el martes, con sidras de Madeira.",
+      "enlace": "/nava/xixon-inaugura-la-exposicion-cidereu-con-una-cata-de-sidras-de-madeira/"
     }
   ]
 }

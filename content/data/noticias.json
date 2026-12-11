@@ -1,5 +1,527 @@
 [
   {
+    "id": "xixon-inaugura-la-exposicion-cidereu-con-una-cata-de-sidras-de-madeira",
+    "url": "/nava/xixon-inaugura-la-exposicion-cidereu-con-una-cata-de-sidras-de-madeira/",
+    "concejo": "Nava",
+    "concejoSlug": "nava",
+    "seccion": "agenda",
+    "titular": "CIDEREU llega a Xixón con sidras de Madeira",
+    "entradilla": "La exposición fotográfica sobre sidra y manzana que ya pasó por el Museo de Nava se inaugura el martes en Xixón, con una cata de elaboraciones de la isla portuguesa recién incorporada a la red Cider Cities.",
+    "cuerpo": [
+      "La Fundación Asturies XXI abre el martes 15 de diciembre, a las 18:00, la muestra fotográfica del Concurso Internacional CIDEREU en el CIFP de Hostelería y Turismo de Xixón. La exposición ya había estado en Nava, en el Museo de la Sidra de Asturias, antes de continuar su gira por los territorios del proyecto europeo.",
+      "Las fotografías reúnen imágenes de manzanales, recogida de fruta y trabajo en los lagares llegadas de distintos puntos de Europa para la primera edición del certamen. La muestra presta atención especial al papel de las mujeres en el cultivo, la elaboración y la transmisión del saber sidrero.",
+      "La inauguración incluirá una cata de sidras de Madeira que participaron en el SISGA'26. La isla acaba de sumarse a Cider Cities, la Red Europea de Ciudades de la Sidra y la Manzana, y en septiembre llevó al Salón sidras de copa, espumosas y otras elaboraciones representadas por diez lagares y entidades. La cita es en el Paseo de Begoña, 30."
+    ],
+    "apunte": "La sidra de una isla atlántica recién llegada a Europa: si no llegaste al SISGA, el martes tienes otra oportunidad.",
+    "enVeinte": [
+      "La exposición fotográfica CIDEREU, que ya estuvo en el Museo de la Sidra de Nava, se inaugura el 15 de diciembre en Xixón.",
+      "La muestra recoge imágenes de lagares y manzanales de toda Europa y pone el foco en el trabajo de las mujeres en la sidra.",
+      "La apertura incluye una cata de sidras de Madeira, isla recién incorporada a la red europea Cider Cities."
+    ],
+    "cifra": {
+      "numero": "350",
+      "unidad": "fotografías",
+      "glosa": "Cerca de 350 imágenes llegaron de distintos puntos de Europa para la primera edición del Concurso Internacional CIDEREU. La exposición muestra una selección de todas ellas."
+    },
+    "palabra": {
+      "termino": "llagar",
+      "como": "llagar (la ll asturiana, bien marcada)",
+      "definicion": "Lugar donde se elabora la sidra: se preme la manzana, fermenta el mosto y reposa el líquido en grandes toneles de madera. En Asturias hay llagares familiares, de aldea y de lagar industrial; los tres tienen su oficio y su carácter."
+    },
+    "porQue": "La exposición ya pasó por Nava; quien no la vio entonces tiene una nueva oportunidad en Xixón, a media hora en coche, el próximo martes por la tarde.",
+    "etiquetas": [
+      "sidra",
+      "CIDEREU",
+      "fotografía",
+      "Madeira"
+    ],
+    "fechaEvento": "2026-12-15",
+    "tipoEvento": "expo",
+    "lugar": "CIFP de Hostelería y Turismo de Xixón, Paseo de Begoña, 30",
+    "hora": "18:00",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-11T16:26:26.000Z",
+    "fuente": {
+      "nombre": "La Sidra",
+      "url": "https://www.lasidra.net/es/xixon-inaugura-la-exposicion-cidereu-con-una-cata-de-sidras-de-madeira/",
+      "titularOriginal": "Xixón inaugura la exposición CIDEREU con una cata de sidras de Madeira"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "CIDEREU comes to Xixón with ciders from Madeira",
+        "entradilla": "The photography exhibition on cider and apple that already visited the Museo de Nava opens on Tuesday in Xixón, with a tasting of productions from the Portuguese island that has just joined the Cider Cities network.",
+        "cuerpo": [
+          "The Fundación Asturies XXI opens on Tuesday 15 December, at 18:00, the photography exhibition of the Concurso Internacional CIDEREU at the CIFP de Hostelería y Turismo de Xixón. The exhibition had already been in Nava, at the Museo de la Sidra de Asturias, before continuing its tour of the territories involved in the European project.",
+          "The photographs bring together images of apple orchards, fruit harvests and work in the lagares (cider mills) sent from various points across Europe for the first edition of the competition. The exhibition pays special attention to the role of women in the cultivation, production and transmission of cider-making knowledge.",
+          "The opening will include a tasting of ciders from Madeira that took part in the SISGA'26. The island has just joined Cider Cities, the Red Europea de Ciudades de la Sidra y la Manzana, and in September brought to the Salón goblet ciders, sparkling ciders and other productions represented by ten lagares and organisations. The event is at Paseo de Begoña, 30."
+        ],
+        "apunte": "Cider from an Atlantic island that has just arrived on the European scene: if you missed the SISGA, Tuesday is your next chance.",
+        "enVeinte": [
+          "The CIDEREU photography exhibition, which already visited the Museo de la Sidra de Nava, opens on 15 December in Xixón.",
+          "The exhibition gathers images of lagares and apple orchards from across Europe and focuses on the work of women in cider making.",
+          "The opening includes a tasting of ciders from Madeira, an island that has just joined the European network Cider Cities."
+        ],
+        "cifra": {
+          "numero": "350",
+          "unidad": "photographs",
+          "glosa": "Nearly 350 images arrived from various points across Europe for the first edition of the Concurso Internacional CIDEREU. The exhibition shows a selection of all of them."
+        },
+        "palabra": {
+          "termino": "llagar",
+          "como": "llagar (the Asturian ll, clearly pronounced)",
+          "definicion": "The place where cider is made: the apples are pressed, the must ferments and the liquid rests in large wooden barrels. In Asturias there are family lagares, village lagares and industrial lagares; each has its own craft and character."
+        },
+        "porQue": "The exhibition has already been in Nava; anyone who missed it then has a new opportunity in Xixón, half an hour away by car, this coming Tuesday afternoon.",
+        "lugar": "CIFP de Hostelería y Turismo de Xixón, Paseo de Begoña, 30",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "CIDEREU arrive à Xixón avec des cidres de Madère",
+        "entradilla": "L'exposition photographique sur le cidre et la pomme, qui avait déjà été présentée au Museo de Nava, inaugurera mardi à Xixón, avec une dégustation de productions de l'île portugaise qui vient de rejoindre le réseau Cider Cities.",
+        "cuerpo": [
+          "La Fundación Asturies XXI inaugure mardi 15 décembre, à 18 h 00, l'exposition photographique du Concurso Internacional CIDEREU au CIFP de Hostelería y Turismo de Xixón. L'exposition avait déjà été présentée à Nava, au Museo de la Sidra de Asturias, avant de poursuivre sa tournée dans les territoires du projet européen.",
+          "Les photographies rassemblent des images de vergers, de récoltes de fruits et de travaux dans les lagares (pressoirs à cidre) envoyées de différents points d'Europe pour la première édition du concours. L'exposition accorde une attention particulière au rôle des femmes dans la culture, l'élaboration et la transmission du savoir cidricole.",
+          "L'inauguration comprendra une dégustation de cidres de Madère qui ont participé au SISGA'26. L'île vient de rejoindre Cider Cities, la Red Europea de Ciudades de la Sidra y la Manzana, et en septembre elle a apporté au Salón des cidres en verre à pied, des cidres effervescents et d'autres productions représentées par dix lagares et entités. Le rendez-vous est au Paseo de Begoña, 30."
+        ],
+        "apunte": "Le cidre d'une île atlantique qui vient de faire son entrée sur la scène européenne : si vous n'avez pas pu assister au SISGA, mardi est une nouvelle occasion à ne pas manquer.",
+        "enVeinte": [
+          "L'exposition photographique CIDEREU, qui avait déjà été présentée au Museo de la Sidra de Nava, inaugurera le 15 décembre à Xixón.",
+          "L'exposition réunit des images de lagares et de vergers de toute l'Europe et met l'accent sur le travail des femmes dans la production du cidre.",
+          "L'inauguration comprend une dégustation de cidres de Madère, île qui vient de rejoindre le réseau européen Cider Cities."
+        ],
+        "cifra": {
+          "numero": "350",
+          "unidad": "photographies",
+          "glosa": "Près de 350 images sont parvenues de différents points d'Europe pour la première édition du Concurso Internacional CIDEREU. L'exposition présente une sélection de l'ensemble d'entre elles."
+        },
+        "palabra": {
+          "termino": "llagar",
+          "como": "llagar (le ll asturien, bien marqué)",
+          "definicion": "L'endroit où le cidre est élaboré : les pommes y sont pressées, le moût fermente et le liquide repose dans de grands tonneaux en bois. En Asturias, il existe des lagares familiaux, de village et industriels ; chacun a son métier et son caractère propres."
+        },
+        "porQue": "L'exposition est déjà passée par Nava ; ceux qui ne l'ont pas vue à l'époque ont une nouvelle occasion de la découvrir à Xixón, à une demi-heure en voiture, mardi prochain en fin d'après-midi.",
+        "lugar": "CIFP de Hostelería y Turismo de Xixón, Paseo de Begoña, 30",
+        "precio": ""
+      },
+      "de": {
+        "titular": "CIDEREU kommt mit Cidres aus Madeira nach Xixón",
+        "entradilla": "Die Fotoausstellung über Cidre und Äpfel, die bereits im Museo de Nava zu sehen war, wird am Dienstag in Xixón eröffnet – mit einer Verkostung von Erzeugnissen der portugiesischen Insel, die soeben dem Netzwerk Cider Cities beigetreten ist.",
+        "cuerpo": [
+          "Die Fundación Asturies XXI eröffnet am Dienstag, dem 15. Dezember, um 18:00 Uhr die Fotoausstellung des Concurso Internacional CIDEREU im CIFP de Hostelería y Turismo de Xixón. Die Ausstellung war zuvor bereits in Nava, im Museo de la Sidra de Asturias, zu sehen gewesen, bevor sie ihre Tournee durch die Gebiete des europäischen Projekts fortsetzte.",
+          "Die Fotografien vereinen Aufnahmen von Apfelanlagen, der Ernte und der Arbeit in den Lagares (Cidre-Keltereien), die aus verschiedenen Teilen Europas für die erste Ausgabe des Wettbewerbs eingereicht wurden. Die Ausstellung widmet der Rolle der Frauen beim Anbau, der Herstellung und der Weitergabe des Cidre-Wissens besondere Aufmerksamkeit.",
+          "Die Eröffnung umfasst eine Verkostung von Cidres aus Madeira, die am SISGA'26 teilgenommen haben. Die Insel ist soeben Cider Cities beigetreten, der Red Europea de Ciudades de la Sidra y la Manzana, und brachte im September zum Salón Glas-Cidres, Schaumcidres und weitere Erzeugnisse, vertreten durch zehn Lagares und Einrichtungen. Die Veranstaltung findet im Paseo de Begoña, 30 statt."
+        ],
+        "apunte": "Cidre von einer atlantischen Insel, die gerade auf der europäischen Bühne angekommen ist: Wer den SISGA verpasst hat, bekommt am Dienstag eine neue Gelegenheit.",
+        "enVeinte": [
+          "Die Fotoausstellung CIDEREU, die bereits im Museo de la Sidra de Nava zu sehen war, wird am 15. Dezember in Xixón eröffnet.",
+          "Die Ausstellung versammelt Aufnahmen aus Lagares und Apfelanlagen aus ganz Europa und rückt die Arbeit der Frauen in der Cidre-Herstellung in den Mittelpunkt.",
+          "Die Eröffnung umfasst eine Verkostung von Cidres aus Madeira, einer Insel, die soeben dem europäischen Netzwerk Cider Cities beigetreten ist."
+        ],
+        "cifra": {
+          "numero": "350",
+          "unidad": "Fotografien",
+          "glosa": "Knapp 350 Aufnahmen trafen aus verschiedenen Teilen Europas für die erste Ausgabe des Concurso Internacional CIDEREU ein. Die Ausstellung zeigt eine Auswahl davon."
+        },
+        "palabra": {
+          "termino": "llagar",
+          "como": "llagar (das asturische ll, deutlich ausgesprochen)",
+          "definicion": "Der Ort, an dem Cidre hergestellt wird: Hier werden die Äpfel gepresst, der Most vergärt und die Flüssigkeit ruht in großen Holzfässern. In Asturias gibt es familiäre Lagares, Dorf-Lagares und industrielle Lagares; alle drei haben ihr eigenes Handwerk und ihren eigenen Charakter."
+        },
+        "porQue": "Die Ausstellung war bereits in Nava zu sehen; wer sie damals verpasst hat, hat am kommenden Dienstagnachmittag eine neue Gelegenheit – in Xixón, eine halbe Stunde Fahrt entfernt.",
+        "lugar": "CIFP de Hostelería y Turismo de Xixón, Paseo de Begoña, 30",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "el martes 15 de diciembre a las 18",
+      "martes 15 de diciembre a las 18 00",
+      "en el cifp de hosteleria y turismo de",
+      "el cifp de hosteleria y turismo de xixon",
+      "cifp de hosteleria y turismo de xixon la",
+      "al papel de las mujeres en el cultivo",
+      "la inauguracion incluira una cata de sidras de",
+      "inauguracion incluira una cata de sidras de madeira",
+      "incluira una cata de sidras de madeira que",
+      "una cata de sidras de madeira que participaron",
+      "cata de sidras de madeira que participaron en",
+      "de sidras de madeira que participaron en el",
+      "sidras de madeira que participaron en el sisga",
+      "de madeira que participaron en el sisga 26",
+      "a cider cities la red europea de ciudades",
+      "cider cities la red europea de ciudades de",
+      "cities la red europea de ciudades de la",
+      "la red europea de ciudades de la sidra",
+      "red europea de ciudades de la sidra y",
+      "europea de ciudades de la sidra y la",
+      "de ciudades de la sidra y la manzana"
+    ]
+  },
+  {
+    "id": "la-manzana-ha-caido-del-arbol-esta-ya-para-mayar",
+    "url": "/nava/la-manzana-ha-caido-del-arbol-esta-ya-para-mayar/",
+    "concejo": "Nava",
+    "concejoSlug": "nava",
+    "seccion": "deporte-y-cultura",
+    "titular": "El Lugol revela si la manzana está lista",
+    "entradilla": "El Club Sierense de Amigos de la Manzana enseñó en la pomarada a leer la madurez de la fruta por dentro, no solo por fuera.",
+    "cuerpo": [
+      "En noviembre, el club sierense celebró una jornada práctica para aprender cuándo es el momento justo de llevar la manzana al llagar. La clave estaba en una prueba sencilla: aplicar Lugol a la pulpa y observar qué mancha deja.",
+      "El Lugol tiñe el almidón de azul muy oscuro, casi negro. Según la fruta madura y ese almidón se convierte en azúcares, la mancha mengua y cambia de forma. La Universidad de Cornell tiene una guía con imágenes que sirve de referencia para comparar.",
+      "La prueba no dice qué graduación tendrá la sidra, pero sí ayuda a afinar la fecha de recogida mientras la fruta sigue en el árbol. La jornada dejó además otro dato: hay variedades, como la Durona de Tresali, en las que desprender la manzana de la rama cuesta más esfuerzo del habitual, aunque eso no tiene nada que ver con su punto de madurez."
+    ],
+    "apunte": "Con el Lugol, la manzana ya no guarda secretos.",
+    "enVeinte": [
+      "El Club Sierense de Amigos de la Manzana organizó una jornada en la pomarada para aprender a saber cuándo está lista la fruta para ir al llagar.",
+      "La prueba del Lugol tiñe el almidón de negro: cuanto menos mancha queda, más madura está la manzana y más azúcar ha desarrollado.",
+      "La técnica sirve para decidir la fecha de recogida, aunque no anticipa la graduación de la sidra; además, que una variedad cueste arrancar del árbol no significa que esté madura."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "mayar",
+      "como": "ma-yar, con la ye asturiana, igual que en castellano",
+      "definicion": "Mayar es triturar la manzana para extraer el mosto con el que se elabora la sidra. Es el primer paso dentro del llagar, y de ahí viene el nombre de la máquina que lo hace: el mayu o mayadora."
+    },
+    "porQue": "Saber cuándo está la manzana en su punto justo marca la diferencia en la calidad del mosto; esta técnica pone al alcance de cualquier llagarero una herramienta que hasta ahora era más de laboratorio que de pomarada.",
+    "etiquetas": [
+      "manzana",
+      "llagar",
+      "sidra",
+      "pomarada"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-11T14:00:23.000Z",
+    "fuente": {
+      "nombre": "La Sidra",
+      "url": "https://www.lasidra.net/es/que-dice-la-prueba-de-lugol-sobre-la-madurez-de-la-manzana/",
+      "titularOriginal": "La manzana ha caído del árbol, ¿está ya para mayar?"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Lugol reveals when the apple is ready",
+        "entradilla": "The Club Sierense de Amigos de la Manzana showed visitors at the orchard how to read ripeness from the inside of the fruit, not just the outside.",
+        "cuerpo": [
+          "In November, the club held a hands-on session to learn when the right moment has come to take the apple to the llagar (the cider mill). The key was a simple test: apply Lugol solution to the flesh and observe the stain it leaves.",
+          "Lugol stains starch a very dark blue, almost black. As the fruit ripens and that starch turns into sugars, the stain shrinks and changes shape. Cornell University has an illustrated guide that can be used as a reference for comparison.",
+          "The test does not predict what alcohol content the cider will reach, but it does help to pin down the harvest date while the fruit is still on the tree. The session also revealed another detail: some varieties, such as Durona de Tresali, require more effort than usual to pull the apple from the branch, though that has nothing to do with its ripeness."
+        ],
+        "apunte": "With Lugol, the apple holds no more secrets.",
+        "enVeinte": [
+          "The Club Sierense de Amigos de la Manzana organised a session at the orchard to learn how to tell when fruit is ready to go to the llagar (the cider mill).",
+          "The Lugol test stains starch black: the less stain remains, the riper the apple and the more sugar it has developed.",
+          "The technique helps decide the harvest date, although it does not predict the cider's alcohol content; and the fact that a variety is hard to pull from the tree does not mean it is ripe."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "mayar",
+          "como": "ma-yar, with the Asturian ye, as in Spanish",
+          "definicion": "Mayar means to crush the apple in order to extract the must used to make cider. It is the first step inside the llagar, and it gives its name to the machine that does it: the mayu or mayadora."
+        },
+        "porQue": "Knowing when an apple is at exactly the right point makes a real difference to the quality of the must; this technique puts within reach of any cider maker a tool that until now belonged more to the laboratory than to the orchard.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Le Lugol révèle quand la pomme est prête",
+        "entradilla": "Le Club Sierense de Amigos de la Manzana a appris aux participants, au verger, à lire la maturité du fruit de l'intérieur, pas seulement de l'extérieur.",
+        "cuerpo": [
+          "En novembre, le club a organisé une journée pratique pour apprendre à reconnaître le bon moment d'emmener la pomme au llagar (le pressoir à cidre). La clé résidait dans un test simple : appliquer du Lugol sur la pulpe et observer la tache laissée.",
+          "Le Lugol colore l'amidon en bleu très foncé, presque noir. À mesure que le fruit mûrit et que cet amidon se transforme en sucres, la tache diminue et change de forme. L'université Cornell propose un guide illustré qui sert de référence pour la comparaison.",
+          "Le test n'indique pas quel degré atteindra le cidre, mais il aide à préciser la date de récolte pendant que le fruit est encore sur l'arbre. La journée a également révélé un autre fait : certaines variétés, comme la Durona de Tresali, exigent plus d'effort que d'habitude pour détacher la pomme de la branche, sans que cela ait le moindre rapport avec son degré de maturité."
+        ],
+        "apunte": "Avec le Lugol, la pomme ne garde plus de secrets.",
+        "enVeinte": [
+          "Le Club Sierense de Amigos de la Manzana a organisé une journée au verger pour apprendre à savoir quand le fruit est prêt à aller au llagar (le pressoir à cidre).",
+          "Le test au Lugol colore l'amidon en noir : moins la tache est importante, plus la pomme est mûre et plus elle a développé de sucre.",
+          "La technique permet de décider la date de récolte, sans toutefois anticiper le degré du cidre ; de plus, le fait qu'une variété soit difficile à détacher de l'arbre ne signifie pas qu'elle est mûre."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "mayar",
+          "como": "ma-yar, avec le ye asturien, comme en espagnol",
+          "definicion": "Mayar signifie broyer la pomme pour en extraire le moût utilisé pour fabriquer le cidre. C'est la première étape à l'intérieur du llagar, et c'est de là que vient le nom de la machine qui l'effectue : le mayu ou mayadora."
+        },
+        "porQue": "Savoir quand la pomme est au bon point fait une vraie différence pour la qualité du moût ; cette technique met à la portée de tout producteur de cidre un outil qui jusqu'ici relevait davantage du laboratoire que du verger.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Lugol zeigt, wann der Apfel reif ist",
+        "entradilla": "Der Club Sierense de Amigos de la Manzana zeigte den Teilnehmern im Obstgarten, wie man die Reife der Frucht von innen abliest – nicht nur von außen.",
+        "cuerpo": [
+          "Im November veranstaltete der Club einen praktischen Kurs, um zu lernen, wann der richtige Zeitpunkt gekommen ist, den Apfel in die llagar (die Apfelwein-Kelterei) zu bringen. Der Schlüssel lag in einem einfachen Test: Lugol-Lösung auf das Fruchtfleisch auftragen und beobachten, welchen Fleck sie hinterlässt.",
+          "Lugol färbt Stärke sehr dunkelblau, fast schwarz. Wenn die Frucht reift und sich diese Stärke in Zucker umwandelt, schrumpft der Fleck und verändert seine Form. Die Cornell University hat einen bebilderten Leitfaden, der als Vergleichsreferenz dient.",
+          "Der Test sagt nicht voraus, welchen Alkoholgehalt der Apfelwein erreichen wird, aber er hilft, das Erntedatum festzulegen, während die Früchte noch am Baum hängen. Die Veranstaltung brachte außerdem eine weitere Erkenntnis: Bei einigen Sorten, wie der Durona de Tresali, erfordert das Ablösen des Apfels vom Ast mehr Kraft als üblich – obwohl das nichts mit dem Reifegrad zu tun hat."
+        ],
+        "apunte": "Mit Lugol hat der Apfel keine Geheimnisse mehr.",
+        "enVeinte": [
+          "Der Club Sierense de Amigos de la Manzana organisierte eine Veranstaltung im Obstgarten, um zu lernen, wann die Frucht bereit ist, in die llagar (die Apfelwein-Kelterei) zu kommen.",
+          "Der Lugol-Test färbt Stärke schwarz: Je weniger Fleck übrig bleibt, desto reifer ist der Apfel und desto mehr Zucker hat er entwickelt.",
+          "Die Technik hilft bei der Entscheidung über das Erntedatum, lässt aber keine Rückschlüsse auf den Alkoholgehalt des Apfelweins zu; außerdem bedeutet es nicht, dass eine Sorte reif ist, wenn sie sich schwer vom Baum lösen lässt."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "mayar",
+          "como": "ma-yar, mit dem asturischen ye, wie im Spanischen",
+          "definicion": "Mayar bedeutet, den Apfel zu zerkleinern, um den Most zu gewinnen, aus dem Apfelwein hergestellt wird. Es ist der erste Schritt in der llagar, und daher leitet sich der Name der Maschine ab, die diese Arbeit verrichtet: der mayu oder die mayadora."
+        },
+        "porQue": "Zu wissen, wann ein Apfel genau im richtigen Moment ist, macht einen echten Unterschied für die Qualität des Mostes; diese Technik stellt jedem Keltermeister ein Werkzeug zur Verfügung, das bisher eher ins Labor als in den Obstgarten gehörte.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "el club sierense de amigos de la manzana"
+    ]
+  },
+  {
+    "id": "villaviciosa-enciende-su-navidad-belenes-magia-musica-y-cabalgatas",
+    "url": "/villaviciosa/villaviciosa-enciende-su-navidad-belenes-magia-musica-y-cabalgatas/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "Villaviciosa enciende la Navidad con belenes y cabalgatas",
+    "entradilla": "La Ruta de los Belenes estrena sede este año en la iglesia de Santa María de la Oliva y la mayor parte del programa no cuesta nada.",
+    "cuerpo": [
+      "Villaviciosa arranca su temporada navideña con un programa que mezcla belenes, música, magia y cabalgatas. La novedad de este año es el nuevo emplazamiento de la Ruta de los Belenes, que pasa a tener su sede en Santa María de la Oliva.",
+      "La mayoría de las actividades son gratuitas, lo que las pone al alcance de cualquier familia del concejo."
+    ],
+    "apunte": "Santa María de la Oliva acoge los belenes: de los romanos a los reyes magos, todo en el mismo edificio.",
+    "enVeinte": [
+      "Villaviciosa presenta su programa de Navidad con belenes, música, magia y cabalgatas.",
+      "La Ruta de los Belenes estrena sede en la iglesia de Santa María de la Oliva.",
+      "La mayoría de las actividades del programa son gratuitas."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "Santa María de la Oliva",
+      "como": "Santa María de la Oliva",
+      "definicion": "Iglesia gótica del siglo XIII en el corazón de Villaviciosa, uno de los templos medievales mejor conservados de Asturias. Este año se convierte en sede de la Ruta de los Belenes navideños."
+    },
+    "porQue": "Si vives en el concejo y quieres llevar a los críos a ver los belenes o la cabalgata, el grueso del programa es gratuito y la sede de los belenes cambia respecto a años anteriores: ahora en Santa María de la Oliva.",
+    "etiquetas": [
+      "Navidad",
+      "Villaviciosa",
+      "belenes",
+      "cabalgata"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "fiesta",
+    "lugar": "Villaviciosa",
+    "hora": "",
+    "precio": "gratis",
+    "imagen": "",
+    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/11/villaviciosa-luces-navidad%20(9)-kTeE-U40821765428JBH-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-11T13:23:43.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-enciende-navidad-belenes-magia-musica-cabalgatas-20261211142342-nt.html",
+      "titularOriginal": "Villaviciosa enciende su Navidad: belenes, magia, música y cabalgatas"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa lights up Christmas with nativity scenes and parades",
+        "entradilla": "The Ruta de los Belenes moves to a new home this year in the church of Santa María de la Oliva, and most of the programme is free.",
+        "cuerpo": [
+          "Villaviciosa kicks off its Christmas season with a programme that blends nativity scenes, music, magic and parades. The highlight this year is the new location of the Ruta de los Belenes, which moves to Santa María de la Oliva.",
+          "Most of the events are free, putting them within reach of any family in the municipality."
+        ],
+        "apunte": "Santa María de la Oliva hosts the nativity scenes: from the Romans to the Three Kings, all under one roof.",
+        "enVeinte": [
+          "Villaviciosa presents its Christmas programme with nativity scenes, music, magic and parades.",
+          "The Ruta de los Belenes moves to the church of Santa María de la Oliva.",
+          "Most events in the programme are free."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Santa María de la Oliva",
+          "como": "Santa María de la Oliva",
+          "definicion": "A 13th-century Gothic church in the heart of Villaviciosa, one of the best-preserved medieval places of worship in Asturias. This year it becomes the home of the Ruta de los Belenes Christmas nativity trail."
+        },
+        "porQue": "If you live in the municipality and want to take the kids to see the nativity scenes or the parade, the bulk of the programme is free and the nativity venue has changed from previous years: it is now at Santa María de la Oliva.",
+        "lugar": "Villaviciosa",
+        "precio": "free"
+      },
+      "fr": {
+        "titular": "Villaviciosa illumine Noël avec crèches et défilés",
+        "entradilla": "La Ruta de los Belenes inaugure cette année un nouvel emplacement dans l'église de Santa María de la Oliva, et la majeure partie du programme est gratuite.",
+        "cuerpo": [
+          "Villaviciosa lance sa saison de Noël avec un programme mêlant crèches, musique, magie et défilés. La nouveauté de cette année est le nouvel emplacement de la Ruta de los Belenes, qui s'installe désormais à Santa María de la Oliva.",
+          "La plupart des activités sont gratuites, ce qui les rend accessibles à toutes les familles de la commune."
+        ],
+        "apunte": "Santa María de la Oliva accueille les crèches : des Romains aux Rois mages, tout dans le même édifice.",
+        "enVeinte": [
+          "Villaviciosa présente son programme de Noël avec crèches, musique, magie et défilés.",
+          "La Ruta de los Belenes inaugure un nouvel emplacement dans l'église de Santa María de la Oliva.",
+          "La plupart des activités du programme sont gratuites."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Santa María de la Oliva",
+          "como": "Santa María de la Oliva",
+          "definicion": "Église gothique du XIIIe siècle au cœur de Villaviciosa, l'un des édifices médiévaux les mieux conservés des Asturies. Cette année, elle devient le siège de la Ruta de los Belenes, le circuit des crèches de Noël."
+        },
+        "porQue": "Si vous habitez dans la commune et souhaitez emmener les enfants voir les crèches ou le défilé, l'essentiel du programme est gratuit et l'emplacement des crèches a changé par rapport aux années précédentes : c'est désormais à Santa María de la Oliva.",
+        "lugar": "Villaviciosa",
+        "precio": "gratuit"
+      },
+      "de": {
+        "titular": "Villaviciosa begrüßt Weihnachten mit Krippen und Umzügen",
+        "entradilla": "Die Ruta de los Belenes zieht dieses Jahr in die Kirche Santa María de la Oliva um, und der Großteil des Programms ist kostenlos.",
+        "cuerpo": [
+          "Villaviciosa startet in die Weihnachtssaison mit einem Programm aus Krippen, Musik, Zauberei und Umzügen. Die Neuheit in diesem Jahr ist der neue Standort der Ruta de los Belenes, die nun in Santa María de la Oliva zu Hause ist.",
+          "Die meisten Veranstaltungen sind kostenlos, sodass sie für alle Familien der Gemeinde zugänglich sind."
+        ],
+        "apunte": "Santa María de la Oliva beherbergt die Krippen: von den Römern bis zu den Heiligen Drei Königen, alles unter einem Dach.",
+        "enVeinte": [
+          "Villaviciosa stellt sein Weihnachtsprogramm mit Krippen, Musik, Zauberei und Umzügen vor.",
+          "Die Ruta de los Belenes zieht in die Kirche Santa María de la Oliva um.",
+          "Die meisten Veranstaltungen des Programms sind kostenlos."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Santa María de la Oliva",
+          "como": "Santa María de la Oliva",
+          "definicion": "Eine gotische Kirche aus dem 13. Jahrhundert im Herzen von Villaviciosa und eines der am besten erhaltenen mittelalterlichen Gotteshäuser Asturiens. In diesem Jahr wird sie zum Standort der Ruta de los Belenes, des weihnachtlichen Krippenwegs."
+        },
+        "porQue": "Wer in der Gemeinde lebt und mit den Kindern die Krippen oder den Umzug besuchen möchte: Der Großteil des Programms ist kostenlos, und der Standort der Krippen hat sich gegenüber den Vorjahren geändert — er befindet sich jetzt in Santa María de la Oliva.",
+        "lugar": "Villaviciosa",
+        "precio": "kostenlos"
+      }
+    },
+    "revisar": [
+      "y cabalgatas la ruta de los belenes estrena",
+      "cabalgatas la ruta de los belenes estrena sede"
+    ]
+  },
+  {
+    "id": "el-castro-de-antrialgo-abre-ventana-al-pasado-de-pilona-con-una-visita",
+    "url": "/pilona/el-castro-de-antrialgo-abre-ventana-al-pasado-de-pilona-con-una-visita/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "agenda",
+    "titular": "Visita guiada al castro de Antrialgo este sábado",
+    "entradilla": "El yacimiento, uno de los enclaves históricos del concejo, abre sus puertas para acercar el patrimonio arqueológico de Piloña a quien quiera conocerlo.",
+    "cuerpo": [
+      "El castro de Antrialgo organiza una visita guiada este sábado 13 de diciembre, una oportunidad para descubrir de cerca el patrimonio arqueológico de Piloña.",
+      "La actividad está pensada para acercar a los vecinos uno de los enclaves históricos más singulares del concejo."
+    ],
+    "apunte": "Un castro que lleva siglos esperando visita: el sábado no hay excusa.",
+    "enVeinte": [
+      "El castro de Antrialgo organiza una visita guiada el sábado 13 de diciembre.",
+      "La actividad busca acercar el patrimonio arqueológico del concejo de Piloña a los vecinos.",
+      "El castro es uno de los enclaves históricos más destacados de la zona."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "castro",
+      "como": "castro (igual que en castellano, pero con mucho peso por aquí)",
+      "definicion": "Poblado fortificado de la Edad del Hierro, habitual en el norte de la península. En Asturias hay centenares: ocupaban los altos de los montes y se rodeaban de fosos y murallas. El de Antrialgo es uno de los que se conservan en Piloña."
+    },
+    "porQue": "Conocer el castro de Antrialgo es asomarse a cómo vivía la gente en este territorio antes de que hubiera concejo ni parroquia que valiera.",
+    "etiquetas": [
+      "patrimonio",
+      "arqueología",
+      "Piloña",
+      "Antrialgo"
+    ],
+    "fechaEvento": "2026-12-13",
+    "tipoEvento": "taller",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/12/10/2026121015445983805.jpg",
+    "fecha": "2026-12-11T09:00:00.000Z",
+    "fuente": {
+      "nombre": "Piloña · feed propio",
+      "url": "https://www.elfielato.es/comarca-picos-europa/pilona/castro-antrialgo-abre-ventana-pasado-pilona-visita-guiada-manana-sabado/20261211090000106373.html",
+      "titularOriginal": "El castro de Antrialgo abre ventana al pasado de Piloña con una visita guiada mañana, sábado"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Guided tour of the Antrialgo castro this Saturday",
+        "entradilla": "The site, one of the municipality's historic landmarks, opens its doors to bring Piloña's archaeological heritage closer to anyone who wants to discover it.",
+        "cuerpo": [
+          "The Antrialgo castro is organising a guided tour this Saturday, 13 December — a chance to get up close to Piloña's archaeological heritage.",
+          "The activity is designed to bring residents closer to one of the most remarkable historic landmarks in the municipality."
+        ],
+        "apunte": "A castro that has been waiting centuries for a visit: no excuses on Saturday.",
+        "enVeinte": [
+          "The Antrialgo castro is organising a guided tour on Saturday, 13 December.",
+          "The activity aims to bring the archaeological heritage of the Piloña municipality closer to residents.",
+          "The castro is one of the most notable historic landmarks in the area."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "castro",
+          "como": "castro (same as in Spanish, but with a great deal of local weight)",
+          "definicion": "A fortified Iron Age settlement, common across the north of the Iberian Peninsula. Asturias has hundreds of them: they occupied hilltops and were surrounded by ditches and walls. The one at Antrialgo is among those preserved in the Piloña municipality."
+        },
+        "porQue": "Visiting the Antrialgo castro is a way of glimpsing how people lived in this territory before there was a municipality or a parish worth speaking of.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Visite guidée du castro d'Antrialgo ce samedi",
+        "entradilla": "Le site, l'un des hauts lieux historiques de la commune, ouvre ses portes pour faire découvrir le patrimoine archéologique de Piloña à qui veut le connaître.",
+        "cuerpo": [
+          "Le castro d'Antrialgo organise une visite guidée ce samedi 13 décembre, une occasion de découvrir de près le patrimoine archéologique de Piloña.",
+          "L'activité est conçue pour rapprocher les habitants de l'un des sites historiques les plus singuliers de la commune."
+        ],
+        "apunte": "Un castro qui attend des visiteurs depuis des siècles : samedi, il n'y a plus d'excuse.",
+        "enVeinte": [
+          "Le castro d'Antrialgo organise une visite guidée le samedi 13 décembre.",
+          "L'activité vise à rapprocher les habitants du patrimoine archéologique de la commune de Piloña.",
+          "Le castro est l'un des sites historiques les plus remarquables de la zone."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "castro",
+          "como": "castro (identique à l'espagnol, mais avec beaucoup de poids par ici)",
+          "definicion": "Village fortifié de l'âge du Fer, répandu dans le nord de la péninsule Ibérique. Les Asturies en comptent des centaines : ils occupaient les hauteurs des collines et étaient entourés de fossés et de murailles. Celui d'Antrialgo est l'un des mieux conservés de la commune de Piloña."
+        },
+        "porQue": "Visiter le castro d'Antrialgo, c'est entrevoir comment vivaient les gens sur ce territoire avant qu'il y ait une commune ou une paroisse digne de ce nom.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Führung durch den Castro von Antrialgo diesen Samstag",
+        "entradilla": "Die Stätte, eines der historischen Wahrzeichen der Gemeinde, öffnet ihre Tore, um das archäologische Erbe von Piloña allen Interessierten näherzubringen.",
+        "cuerpo": [
+          "Der Castro von Antrialgo veranstaltet diesen Samstag, den 13. Dezember, eine Führung — eine Gelegenheit, das archäologische Erbe von Piloña aus nächster Nähe zu entdecken.",
+          "Die Veranstaltung soll den Einwohnern einen der bemerkenswertesten historischen Orte der Gemeinde näherbringen."
+        ],
+        "apunte": "Ein Castro, der seit Jahrhunderten auf Besucher wartet: Am Samstag gibt es keine Ausrede.",
+        "enVeinte": [
+          "Der Castro von Antrialgo veranstaltet am Samstag, den 13. Dezember, eine Führung.",
+          "Die Veranstaltung soll das archäologische Erbe der Gemeinde Piloña den Einwohnern näherbringen.",
+          "Der Castro zählt zu den bedeutendsten historischen Stätten der Region."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "castro",
+          "como": "castro (wie im Spanischen, aber hier mit großem lokalem Gewicht)",
+          "definicion": "Eine befestigte Siedlung aus der Eisenzeit, im Norden der Iberischen Halbinsel weit verbreitet. Asturien zählt Hunderte davon: Sie lagen auf Berggipfeln und waren von Gräben und Mauern umgeben. Der Castro von Antrialgo ist einer der erhaltenen in der Gemeinde Piloña."
+        },
+        "porQue": "Den Castro von Antrialgo zu besuchen bedeutet, einen Blick darauf zu werfen, wie die Menschen in diesem Gebiet lebten, bevor es eine Gemeinde oder eine Pfarrei gab.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "pilona-recupera-su-memoria-local-para-incorporarla-a-wikipedia",
     "url": "/pilona/pilona-recupera-su-memoria-local-para-incorporarla-a-wikipedia/",
     "concejo": "Piloña",
@@ -6295,139 +6817,6 @@
         "precio": ""
       }
     }
-  },
-  {
-    "id": "ganador-del-vii-premio-de-novela-corta-de-terror-e-historias-fantastic",
-    "url": "/nava/ganador-del-vii-premio-de-novela-corta-de-terror-e-historias-fantastic/",
-    "concejo": "Nava",
-    "concejoSlug": "nava",
-    "seccion": "deporte-y-cultura",
-    "titular": "Nava premia una novela de terror en Peñamayor",
-    "entradilla": "Iker Pedrosa Ucero se lleva el VII Premio de Novela Corta de Terror e Historias Fantásticas 'Casa de Cultura Marta Portal' con una historia ambientada en la sierra local.",
-    "cuerpo": [
-      "El jurado del certamen navegu ha elegido 'La Niebla en Peñamayor', de Iker Pedrosa Ucero, como obra ganadora de esta séptima edición del premio literario que convoca el Ayuntamiento de Nava a través de su Concejalía de Cultura.",
-      "El fallo lo hizo público el propio consistorio, que felicitó al autor y agradeció la participación de todos los que se presentaron al concurso."
-    ],
-    "apunte": "La niebla de Peñamayor siempre tuvo pinta de ocultar algo.",
-    "enVeinte": [
-      "Iker Pedrosa Ucero gana el VII Premio de Novela Corta de Terror e Historias Fantásticas de Nava.",
-      "Su obra 'La Niebla en Peñamayor' ha sido elegida por el jurado del concurso municipal.",
-      "El Ayuntamiento de Nava organiza este certamen para impulsar la escritura en el género fantástico y de terror."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "Peñamayor",
-      "como": "Pe-ña-ma-yor, con acento en la última",
-      "definicion": "Sierra que separa los concejos de Nava y Laviana, en el interior asturiano. Sus nieblas y su monte espeso la han convertido en escenario natural de leyendas y relatos de misterio de la zona."
-    },
-    "porQue": "Un premio literario en su séptima edición demuestra que Nava lleva años apostando por la cultura local; que el título ganador lleve el nombre de una sierra del concejo le da más motivo aún para tomárselo como cosa propia.",
-    "etiquetas": [
-      "Nava",
-      "literatura",
-      "premio",
-      "terror"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "letras",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "",
-    "fecha": "2026-12-01T12:20:53.000Z",
-    "fuente": {
-      "nombre": "Ayuntamiento de Nava",
-      "url": "https://www.ayto-nava.es:443/web/ayto-nava/detalle-rss?p_p_id=56_INSTANCE_GToqljrIlzTL&p_p_lifecycle=0&refererPlid=271641&_56_INSTANCE_GToqljrIlzTL_groupId=118304&_56_INSTANCE_GToqljrIlzTL_articleId=20346315",
-      "titularOriginal": "Ganador del VII Premio de Novela Corta de Terror e Historias Fantásticas \"Casa de Cultura Marta Portal\"",
-      "oficial": true
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Nava awards a horror novel set in Peñamayor",
-        "entradilla": "Iker Pedrosa Ucero wins the VII Premio de Novela Corta de Terror e Historias Fantásticas 'Casa de Cultura Marta Portal' with a story set in the local mountain range.",
-        "cuerpo": [
-          "The jury of the Nava competition has chosen 'La Niebla en Peñamayor', by Iker Pedrosa Ucero, as the winning work in this seventh edition of the literary prize organised by the Ayuntamiento de Nava (council) through its Culture department.",
-          "The result was announced by the council itself, which congratulated the author and thanked everyone who entered the competition."
-        ],
-        "apunte": "Peñamayor's mist always looked like it was hiding something.",
-        "enVeinte": [
-          "Iker Pedrosa Ucero wins the VII Premio de Novela Corta de Terror e Historias Fantásticas de Nava.",
-          "His work 'La Niebla en Peñamayor' was chosen by the competition jury.",
-          "The Ayuntamiento de Nava organises this competition to promote writing in the fantasy and horror genres."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Peñamayor",
-          "como": "Pe-ña-ma-yor, stress on the last syllable",
-          "definicion": "A mountain range that separates the municipalities of Nava and Laviana, in inland Asturias. Its mists and dense woodland have made it a natural setting for local legends and mystery stories."
-        },
-        "porQue": "A literary prize in its seventh edition shows that Nava has spent years investing in local culture. The fact that the winning title bears the name of a mountain range in the municipality makes it all the more a matter of local pride.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Nava récompense un roman d'horreur situé à Peñamayor",
-        "entradilla": "Iker Pedrosa Ucero remporte le VII Premio de Novela Corta de Terror e Historias Fantásticas 'Casa de Cultura Marta Portal' avec une histoire se déroulant dans le massif local.",
-        "cuerpo": [
-          "Le jury du concours de Nava a choisi «La Niebla en Peñamayor», d'Iker Pedrosa Ucero, comme œuvre lauréate de cette septième édition du prix littéraire organisé par la mairie de Nava à travers sa délégation à la Culture.",
-          "Le résultat a été rendu public par la mairie elle-même, qui a félicité l'auteur et remercié tous ceux qui avaient participé au concours."
-        ],
-        "apunte": "Le brouillard de Peñamayor a toujours eu l'air de cacher quelque chose.",
-        "enVeinte": [
-          "Iker Pedrosa Ucero remporte le VII Premio de Novela Corta de Terror e Historias Fantásticas de Nava.",
-          "Son œuvre «La Niebla en Peñamayor» a été choisie par le jury du concours.",
-          "La mairie de Nava organise ce concours pour encourager l'écriture dans les genres fantastique et d'horreur."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Peñamayor",
-          "como": "Pe-ña-ma-yor, accent tonique sur la dernière syllabe",
-          "definicion": "Massif montagneux qui sépare les communes de Nava et Laviana, dans l'intérieur des Asturies. Ses brouillards et ses forêts denses en ont fait un cadre naturel pour les légendes et les récits de mystère de la région."
-        },
-        "porQue": "Un prix littéraire qui en est à sa septième édition montre que Nava mise depuis des années sur la culture locale. Le fait que le titre lauréat porte le nom d'un massif de la commune lui donne encore plus de raisons de le considérer comme une affaire qui la concerne.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Nava zeichnet einen Hororroman aus, der in Peñamayor spielt",
-        "entradilla": "Iker Pedrosa Ucero gewinnt den VII Premio de Novela Corta de Terror e Historias Fantásticas 'Casa de Cultura Marta Portal' mit einer Geschichte, die im örtlichen Gebirge angesiedelt ist.",
-        "cuerpo": [
-          "Die Jury des Wettbewerbs aus Nava hat «La Niebla en Peñamayor» von Iker Pedrosa Ucero als Siegerwerk dieser siebten Ausgabe des Literaturpreises gewählt, den das Rathaus von Nava über seine Kulturabteilung ausschreibt.",
-          "Das Ergebnis wurde vom Rathaus selbst bekannt gegeben, das dem Autor gratulierte und allen Teilnehmerinnen und Teilnehmern für ihre Einsendungen dankte."
-        ],
-        "apunte": "Der Nebel von Peñamayor sah schon immer aus, als würde er etwas verbergen.",
-        "enVeinte": [
-          "Iker Pedrosa Ucero gewinnt den VII Premio de Novela Corta de Terror e Historias Fantásticas de Nava.",
-          "Sein Werk «La Niebla en Peñamayor» wurde von der Jury des Wettbewerbs ausgewählt.",
-          "Das Rathaus von Nava veranstaltet diesen Wettbewerb, um das Schreiben in den Genres Fantasie und Horror zu fördern."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Peñamayor",
-          "como": "Pe-ña-ma-yor, Betonung auf der letzten Silbe",
-          "definicion": "Ein Gebirgszug, der die Gemeinden Nava und Laviana im Inneren Asturiens voneinander trennt. Seine Nebel und sein dichter Wald haben ihn zu einem natürlichen Schauplatz für Legenden und Mysteriengeschichten der Region gemacht."
-        },
-        "porQue": "Ein Literaturpreis in seiner siebten Ausgabe zeigt, dass Nava seit Jahren auf lokale Kultur setzt. Dass der Titel des Gewinnerwerks den Namen eines Gebirgszugs in der Gemeinde trägt, gibt noch mehr Anlass, ihn als eigene Angelegenheit zu betrachten.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "vii premio de novela corta de terror e",
-      "premio de novela corta de terror e historias",
-      "de novela corta de terror e historias fantasticas",
-      "novela corta de terror e historias fantasticas casa",
-      "corta de terror e historias fantasticas casa de",
-      "de terror e historias fantasticas casa de cultura",
-      "terror e historias fantasticas casa de cultura marta",
-      "e historias fantasticas casa de cultura marta portal",
-      "la niebla en penamayor de iker pedrosa ucero",
-      "el ayuntamiento de nava a traves de su",
-      "ayuntamiento de nava a traves de su concejalia",
-      "de nava a traves de su concejalia de",
-      "nava a traves de su concejalia de cultura"
-    ]
   },
   {
     "id": "pilona-presupuesta-7-56-millones-para-2027-sin-nueva-deuda-y-con-la-ma",
@@ -50057,262 +50446,5 @@
         "precio": ""
       }
     }
-  },
-  {
-    "id": "regata-de-piraguas-circuito-ciclista-e-hinchables-en-las-fiestas-del-p",
-    "url": "/villaviciosa/regata-de-piraguas-circuito-ciclista-e-hinchables-en-las-fiestas-del-p/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "Piraguas, bicicletas e hinchables este domingo en Villaviciosa",
-    "entradilla": "Las fiestas del Portal arrancan la jornada con la Danza del Portal, música y folclore asturiano.",
-    "cuerpo": [
-      "Este domingo Villaviciosa celebra las fiestas del Portal con una jornada que mezcla deporte y tradición: regata de piraguas, circuito ciclista e hinchables para los más pequeños.",
-      "El plato central del día es la Danza del Portal, acompañada de música y folclore asturianos."
-    ],
-    "apunte": "Piraguas, pedales y palotes: el Portal lo tiene todo menos excusa para quedarse en casa.",
-    "enVeinte": [
-      "Este domingo Villaviciosa celebra las fiestas del Portal con piraguas, circuito ciclista e hinchables.",
-      "La Danza del Portal es el acto central, con música y folclore asturianos.",
-      "La fuente no da hora ni precio de los actos."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "folclore asturiano",
-      "como": "se dice igual, pero aquí incluye danza, gaita y canto de raíz",
-      "definicion": "Conjunto de músicas, danzas y tradiciones populares propias de Asturias. La Danza del Portal es una de sus expresiones, ligada a las fiestas de barrio y parroquia."
-    },
-    "porQue": "Si vives en el concejo o tienes familia de visita, este domingo tienes plan gratuito y al aire libre sin salir de Villaviciosa.",
-    "etiquetas": [
-      "Villaviciosa",
-      "fiestas del Portal",
-      "folclore",
-      "Danza del Portal"
-    ],
-    "fechaEvento": "2026-09-13",
-    "tipoEvento": "fiesta",
-    "lugar": "Villaviciosa",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/12/WhatsApp%20Image%202026-09-12%20at%2019.13.37-RgVXn6ZcYU99LhsATstZZgI-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-09-12T18:57:05.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/regata-piraguas-circuito-ciclista-hinchables-fiestas-portal-20260912205704-nt.html",
-      "titularOriginal": "Regata de piraguas, circuito ciclista e hinchables en las fiestas del Portal de Villaviciosa"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Kayaks, bikes and inflatables this Sunday in Villaviciosa",
-        "entradilla": "The fiestas del Portal kick off the day with the Danza del Portal, music and Asturian folk traditions.",
-        "cuerpo": [
-          "This Sunday Villaviciosa celebrates the fiestas del Portal with a day that blends sport and tradition: a kayak regatta, a cycling circuit and inflatables for the little ones.",
-          "The centrepiece of the day is the Danza del Portal, accompanied by Asturian music and folklore."
-        ],
-        "apunte": "Kayaks, pedals and dance sticks: the Portal has everything except an excuse to stay home.",
-        "enVeinte": [
-          "This Sunday Villaviciosa celebrates the fiestas del Portal with kayaks, a cycling circuit and inflatables.",
-          "The Danza del Portal is the main event, with Asturian music and folklore.",
-          "The source gives no time or price for the events."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "folclore asturiano",
-          "como": "pronounced the same way; here it covers dance, bagpipe music and traditional song",
-          "definicion": "The body of music, dances and popular traditions native to Asturias. The Danza del Portal is one of its expressions, tied to neighbourhood and parish festivals."
-        },
-        "porQue": "If you live in the municipality or have family visiting, this Sunday you have a free, open-air plan without leaving Villaviciosa.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Kayaks, vélos et structures gonflables ce dimanche à Villaviciosa",
-        "entradilla": "Les fiestas del Portal débutent la journée avec la Danza del Portal, de la musique et du folklore asturien.",
-        "cuerpo": [
-          "Ce dimanche, Villaviciosa célèbre les fiestas del Portal avec une journée qui mêle sport et tradition : régate de kayaks, circuit cycliste et structures gonflables pour les plus petits.",
-          "Le temps fort de la journée est la Danza del Portal, accompagnée de musique et de folklore asturiens."
-        ],
-        "apunte": "Kayaks, pédales et bâtons de danse : le Portal a tout, sauf une bonne raison de rester chez soi.",
-        "enVeinte": [
-          "Ce dimanche, Villaviciosa célèbre les fiestas del Portal avec des kayaks, un circuit cycliste et des structures gonflables.",
-          "La Danza del Portal est l'acte central, avec musique et folklore asturiens.",
-          "La source ne précise ni l'heure ni le prix des événements."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "folclore asturiano",
-          "como": "se prononce de la même façon ; ici, il englobe la danse, la cornemuse et le chant traditionnel",
-          "definicion": "L'ensemble des musiques, danses et traditions populaires propres aux Asturies. La Danza del Portal en est l'une des expressions, liée aux fêtes de quartier et de paroisse."
-        },
-        "porQue": "Si vous habitez dans la commune ou si vous avez de la famille en visite, ce dimanche vous avez un programme gratuit et en plein air sans quitter Villaviciosa.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Kajaks, Fahrräder und Hüpfburgen diesen Sonntag in Villaviciosa",
-        "entradilla": "Die fiestas del Portal eröffnen den Tag mit der Danza del Portal, Musik und asturianischer Folklore.",
-        "cuerpo": [
-          "Diesen Sonntag feiert Villaviciosa die fiestas del Portal mit einem Tag, der Sport und Tradition verbindet: Kanuregatta, Radrennen und Hüpfburgen für die Kleinen.",
-          "Der Mittelpunkt des Tages ist die Danza del Portal, begleitet von asturianischer Musik und Folklore."
-        ],
-        "apunte": "Kajaks, Pedale und Tanzstäbe: Beim Portal fehlt alles außer einer Ausrede, zu Hause zu bleiben.",
-        "enVeinte": [
-          "Diesen Sonntag feiert Villaviciosa die fiestas del Portal mit Kajaks, einem Radrennen und Hüpfburgen.",
-          "Die Danza del Portal ist der zentrale Programmpunkt, mit asturianischer Musik und Folklore.",
-          "Die Quelle nennt weder Uhrzeit noch Eintrittspreise der Veranstaltungen."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "folclore asturiano",
-          "como": "wird gleich ausgesprochen; hier umfasst der Begriff Tanz, Dudelsackmusik und traditionellen Gesang",
-          "definicion": "Die Gesamtheit der Musikstücke, Tänze und Volksüberlieferungen, die für Asturien typisch sind. Die Danza del Portal ist ein Ausdruck davon und gehört zu den Festen der Stadtviertel und Pfarrgemeinden."
-        },
-        "porQue": "Wer in der Gemeinde lebt oder Familie zu Besuch hat, hat diesen Sonntag ein kostenloses Programm an der frischen Luft — ohne Villaviciosa zu verlassen.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "rescate-de-un-montanero-que-sufrio-una-caida-entre-la-los-cabrones-y-t",
-    "url": "/cabrales/rescate-de-un-montanero-que-sufrio-una-caida-entre-la-los-cabrones-y-t/",
-    "concejo": "Cabrales",
-    "concejoSlug": "cabrales",
-    "seccion": "actualidad",
-    "titular": "Rescatan en helicóptero a un montañero herido en Cabrales",
-    "entradilla": "El accidentado, de 29 años, cayó en la cresta entre los Cabrones y Torrecerredo y fue evacuado al Hospital de Arriondas con el tobillo lesionado.",
-    "cuerpo": [
-      "Un hombre de 29 años resultó herido este sábado tras una caída en la cresta entre los Cabrones y Torrecerredo, en Cabrales. El 112 recibió el aviso a las 11:13 horas y movilizó de inmediato al Grupo de Rescate de Bomberos de Asturias con el helicóptero medicalizado del SEPA.",
-      "Los trabajos en la zona no fueron sencillos. Un bombero-rescatador bajó primero mediante grúa para preparar un punto seguro. Después, la médica-rescatadora descendió hasta el herido, le administró analgesia y le inmovilizó el tobillo. Para izarlo al helicóptero hicieron falta unos 30 metros de cable en una operación de grúa doble.",
-      "El compañero del accidentado, que estaba ileso, fue dejado en Poncebos antes de proceder a la evacuación del herido. El equipo de rescate llegó al Hospital de Arriondas y dio la intervención por cerrada a las 13:58 horas. Además del tobillo, el montañero presentaba policontusiones en el tronco."
-    ],
-    "apunte": "Casi tres horas de operación entre cumbres para bajar a alguien que subió a verlas de cerca.",
-    "enVeinte": [
-      "Un montañero de 29 años cayó el sábado en la cresta entre los Cabrones y Torrecerredo y resultó herido en el tobillo.",
-      "El helicóptero medicalizado del SEPA y el Grupo de Rescate de Bomberos de Asturias lo evacuaron al Hospital de Arriondas tras una operación de grúa doble con 30 metros de cable.",
-      "El rescate duró desde las 11:13 hasta las 13:58 horas; su compañero, ileso, fue dejado en Poncebos."
-    ],
-    "cifra": {
-      "numero": "30",
-      "unidad": "metros de cable",
-      "glosa": "Para izar al herido desde la cresta hasta el helicóptero hicieron falta unos 30 metros de cable en una operación de grúa doble. Esa distancia da una idea de lo abrupto del terreno en el que se produjo la caída."
-    },
-    "palabra": {
-      "termino": "Poncebos",
-      "como": "Poncebos, con acento en la primera o",
-      "definicion": "Aldea de Cabrales situada al pie del desfiladero del Cares, al comienzo de la ruta que sube hacia los Picos de Europa. Es el punto más accesible por carretera en esa zona y el lugar habitual donde los equipos de rescate dejan a los acompañantes ilesos mientras continúan la intervención."
-    },
-    "porQue": "La cresta entre los Cabrones y Torrecerredo es uno de los itinerarios de alta montaña más frecuentados de Cabrales; este rescate recuerda que el terreno exige preparación y que conviene avisar al 112 cuanto antes si algo sale mal.",
-    "etiquetas": [
-      "rescate",
-      "montaña",
-      "Cabrales",
-      "SEPA"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/09/2026.09.12-RESCATE-MONTANA-CABRALES2.jpg",
-    "fecha": "2026-09-12T14:57:47.000Z",
-    "fuente": {
-      "nombre": "Cabrales · feed propio",
-      "url": "https://coperibadesella.com/12/09/2026/rescate-de-un-montanero-que-sufrio-una-caida-entre-la-los-cabrones-y-torrecerredo/",
-      "titularOriginal": "Rescate de un montañero que sufrió una caída entre la los Cabrones y Torrecerredo"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "A mountaineer is rescued by helicopter in Cabrales",
-        "entradilla": "The injured man, 29, fell on the ridge between Los Cabrones and Torrecerredo and was airlifted to the Hospital de Arriondas with an ankle injury.",
-        "cuerpo": [
-          "A 29-year-old man was injured on Saturday after a fall on the ridge between Los Cabrones and Torrecerredo, in Cabrales. The emergency services received the call at 11:13 and immediately deployed the Asturias Fire and Rescue Group with the SEPA medical helicopter.",
-          "Working conditions in the area were far from easy. A firefighter-rescuer first descended by winch to secure a safe anchor point. The rescue doctor then abseiled down to the casualty, administered pain relief and immobilised his ankle. Lifting him up to the helicopter required around 30 metres of cable in a double-winch operation.",
-          "The injured man's companion, who was unhurt, was dropped off at Poncebos before the evacuation proceeded. The rescue team reached the Hospital de Arriondas and closed the operation at 13:58. In addition to the ankle injury, the mountaineer had multiple contusions to the trunk."
-        ],
-        "apunte": "Nearly three hours of work between mountain peaks to bring down someone who had gone up for a closer look.",
-        "enVeinte": [
-          "A 29-year-old mountaineer fell on Saturday on the ridge between Los Cabrones and Torrecerredo and sustained an ankle injury.",
-          "The SEPA medical helicopter and the Asturias Fire and Rescue Group evacuated him to the Hospital de Arriondas after a double-winch operation using 30 metres of cable.",
-          "The rescue lasted from 11:13 to 13:58; his companion, unhurt, was left at Poncebos."
-        ],
-        "cifra": {
-          "numero": "30",
-          "unidad": "metres of cable",
-          "glosa": "Lifting the injured man from the ridge to the helicopter required around 30 metres of cable in a double-winch operation. That distance gives some sense of how sheer the terrain was where the fall occurred."
-        },
-        "palabra": {
-          "termino": "Poncebos",
-          "como": "Poncebos, with the stress on the first o",
-          "definicion": "A hamlet in Cabrales at the foot of the Cares gorge, at the start of the trail that leads up towards the Picos de Europa. It is the most accessible point by road in that area and the usual place where rescue teams leave uninjured companions while the intervention continues."
-        },
-        "porQue": "The ridge between Los Cabrones and Torrecerredo is one of the most frequently climbed high-mountain routes in Cabrales; this rescue is a reminder that the terrain demands preparation and that calling 112 as soon as something goes wrong makes all the difference.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Un alpiniste blessé évacué en hélicoptère à Cabrales",
-        "entradilla": "Le blessé, 29 ans, a chuté sur la crête entre Los Cabrones et Torrecerredo et a été transporté à l'Hospital de Arriondas avec une blessure à la cheville.",
-        "cuerpo": [
-          "Un homme de 29 ans a été blessé samedi après une chute sur la crête entre Los Cabrones et Torrecerredo, dans la commune de Cabrales. Le 112 a reçu l'alerte à 11 h 13 et a immédiatement mobilisé le Groupe de Rescate de Bomberos de Asturias avec l'hélicoptère médicalisé du SEPA.",
-          "Les opérations sur place n'ont pas été simples. Un pompier-secouriste est d'abord descendu par treuil pour préparer un point d'ancrage sécurisé. La médecin-secouriste a ensuite rejoint le blessé, lui a administré des antalgiques et lui a immobilisé la cheville. Pour le hisser jusqu'à l'hélicoptère, il a fallu environ 30 mètres de câble dans une opération de double treuillage.",
-          "Le compagnon du blessé, indemne, a été déposé à Poncebos avant de procéder à l'évacuation. L'équipe de secours est arrivée à l'Hospital de Arriondas et a clôturé l'intervention à 13 h 58. Outre la cheville, l'alpiniste présentait de multiples contusions au tronc."
-        ],
-        "apunte": "Près de trois heures d'opération entre les sommets pour ramener quelqu'un qui était monté les voir de près.",
-        "enVeinte": [
-          "Un alpiniste de 29 ans a chuté samedi sur la crête entre Los Cabrones et Torrecerredo et a été blessé à la cheville.",
-          "L'hélicoptère médicalisé du SEPA et le Grupo de Rescate de Bomberos de Asturias l'ont évacué vers l'Hospital de Arriondas après une opération de double treuillage avec 30 mètres de câble.",
-          "Le sauvetage a duré de 11 h 13 à 13 h 58 ; son compagnon, indemne, a été laissé à Poncebos."
-        ],
-        "cifra": {
-          "numero": "30",
-          "unidad": "mètres de câble",
-          "glosa": "Pour hisser le blessé depuis la crête jusqu'à l'hélicoptère, il a fallu environ 30 mètres de câble dans une opération de double treuillage. Cette distance donne une idée de l'escarpement du terrain où s'est produite la chute."
-        },
-        "palabra": {
-          "termino": "Poncebos",
-          "como": "Poncebos, avec l'accent tonique sur le premier o",
-          "definicion": "Hameau de Cabrales situé au pied des gorges du Cares, au départ du sentier qui monte vers les Picos de Europa. C'est le point le plus accessible par la route dans cette zone et l'endroit habituel où les équipes de secours laissent les accompagnateurs indemnes pendant que l'intervention se poursuit."
-        },
-        "porQue": "La crête entre Los Cabrones et Torrecerredo est l'un des itinéraires de haute montagne les plus fréquentés de Cabrales ; ce sauvetage rappelle que le terrain exige de la préparation et qu'il vaut mieux appeler le 112 le plus tôt possible si quelque chose tourne mal.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Bergsteiger in Cabrales per Hubschrauber gerettet",
-        "entradilla": "Der 29-jährige Verletzte stürzte auf dem Grat zwischen Los Cabrones und Torrecerredo und wurde mit einer Knöchelverletzung ins Hospital de Arriondas geflogen.",
-        "cuerpo": [
-          "Ein 29-jähriger Mann wurde am Samstag durch einen Sturz auf dem Grat zwischen Los Cabrones und Torrecerredo in der Gemeinde Cabrales verletzt. Die Notrufzentrale 112 erhielt den Alarm um 11:13 Uhr und entsandte sofort die Grupo de Rescate de Bomberos de Asturias mit dem Rettungshubschrauber des SEPA.",
-          "Der Einsatz vor Ort war alles andere als einfach. Zunächst seilte ein Feuerwehr-Retter per Winde ab, um einen sicheren Ankerpunkt vorzubereiten. Danach ließ sich die Ärztin des Rettungsteams zum Verletzten hinab, verabreichte ihm Schmerzmedikamente und schiente seinen Knöchel. Um ihn in den Hubschrauber zu heben, waren rund 30 Meter Kabel bei einem Doppelwindeneinsatz nötig.",
-          "Der Begleiter des Verletzten, der unverletzt geblieben war, wurde in Poncebos abgesetzt, bevor die Evakuierung des Verletzten erfolgte. Das Rettungsteam erreichte das Hospital de Arriondas und schloss den Einsatz um 13:58 Uhr ab. Neben dem Knöchel wies der Bergsteiger multiple Prellungen am Rumpf auf."
-        ],
-        "apunte": "Fast drei Stunden Einsatz zwischen Gipfeln, um jemanden herunterzubringen, der hinaufgestiegen war, um sie aus der Nähe zu sehen.",
-        "enVeinte": [
-          "Ein 29-jähriger Bergsteiger stürzte am Samstag auf dem Grat zwischen Los Cabrones und Torrecerredo und zog sich dabei eine Knöchelverletzung zu.",
-          "Der Rettungshubschrauber des SEPA und die Grupo de Rescate de Bomberos de Asturias flogen ihn nach einem Doppelwindeneinsatz mit 30 Metern Kabel ins Hospital de Arriondas.",
-          "Der Einsatz dauerte von 11:13 bis 13:58 Uhr; sein Begleiter, unverletzt, wurde in Poncebos zurückgelassen."
-        ],
-        "cifra": {
-          "numero": "30",
-          "unidad": "Meter Kabel",
-          "glosa": "Um den Verletzten vom Grat in den Hubschrauber zu heben, waren rund 30 Meter Kabel bei einem Doppelwindeneinsatz nötig. Diese Distanz vermittelt einen Eindruck davon, wie unwegsam das Gelände an der Unfallstelle war."
-        },
-        "palabra": {
-          "termino": "Poncebos",
-          "como": "Poncebos, mit der Betonung auf dem ersten o",
-          "definicion": "Weiler in Cabrales am Fuß der Cares-Schlucht, am Beginn des Wegs hinauf zu den Picos de Europa. Es ist der auf der Straße am besten erreichbare Punkt in dieser Zone und der übliche Ort, an dem Rettungsteams unverletzt gebliebene Begleiter zurücklassen, während der Einsatz weitergeht."
-        },
-        "porQue": "Der Grat zwischen Los Cabrones und Torrecerredo gehört zu den meistbegangenen Hochgebirgsrouten in Cabrales; dieser Einsatz erinnert daran, dass das Gelände Vorbereitung erfordert und dass es sich lohnt, die 112 so früh wie möglich anzurufen, wenn etwas schiefläuft.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "recibio el aviso a las 11 13 horas"
-    ]
   }
 ]
