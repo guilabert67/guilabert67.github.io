@@ -1,5 +1,769 @@
 [
   {
+    "id": "pilona-recupera-su-memoria-local-para-incorporarla-a-wikipedia",
+    "url": "/pilona/pilona-recupera-su-memoria-local-para-incorporarla-a-wikipedia/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "agenda",
+    "titular": "Piloña edita su historia en Wikipedia el día 15",
+    "entradilla": "La jornada es abierta a quien quiera sentarse y teclear.",
+    "cuerpo": [
+      "El 15 de diciembre, la Asociación El Prial acoge una sesión de edición colaborativa del proyecto Documenta Asturies para volcar memoria local de Piloña en Wikipedia.",
+      "Cualquier vecino puede participar: no hace falta ser experto, sino tranar lo que uno sabe del concejo y querer dejarlo por escrito."
+    ],
+    "apunte": "La memoria de Piloña no va a editarse sola.",
+    "enVeinte": [
+      "El 15 de diciembre habrá una jornada en El Prial para escribir y editar contenidos sobre Piloña en Wikipedia.",
+      "La iniciativa se enmarca en el proyecto Documenta Asturies y está abierta a toda la ciudadanía.",
+      "No se necesita experiencia previa: basta con querer aportar lo que uno conoce del concejo."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "Documenta Asturies",
+      "como": "do-KU-men-ta As-TU-ries",
+      "definicion": "Proyecto de documentación colaborativa que busca recoger y volcar en Wikipedia el patrimonio histórico, cultural y geográfico de Asturias, parroquia a parroquia."
+    },
+    "porQue": "Lo que el vecino de Piloña sabe de su pueblo —nombres de lugares, oficios, fiestas, personas— puede quedar recogido para siempre en la enciclopedia más consultada del mundo.",
+    "etiquetas": [
+      "Piloña",
+      "Wikipedia",
+      "Documenta Asturies",
+      "El Prial"
+    ],
+    "fechaEvento": "2026-12-15",
+    "tipoEvento": "taller",
+    "lugar": "Asociación El Prial",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2024/08/13/2024081310382949300.jpg",
+    "fecha": "2026-12-10T18:40:00.000Z",
+    "fuente": {
+      "nombre": "Piloña · feed propio",
+      "url": "https://www.elfielato.es/comarca-picos-europa/pilona/pilona-recupera-memoria-local-wikipedia/20261210190000106370.html",
+      "titularOriginal": "Piloña recupera su memoria local para incorporarla a Wikipedia"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Piloña writes its history on Wikipedia on the 15th",
+        "entradilla": "The session is open to anyone who wants to sit down and type.",
+        "cuerpo": [
+          "On 15 December, the Asociación El Prial will host a collaborative editing session for the Documenta Asturies project, adding local memory from the Piloña municipality to Wikipedia.",
+          "Any resident can take part: no expertise is needed, just the ability to tranar (share what one knows) about the municipality and the wish to put it in writing."
+        ],
+        "apunte": "Piloña's memory is not going to edit itself.",
+        "enVeinte": [
+          "On 15 December there will be a session at El Prial to write and edit content about Piloña on Wikipedia.",
+          "The initiative is part of the Documenta Asturies project and is open to everyone.",
+          "No previous experience is needed: all it takes is a willingness to contribute what one knows about the municipality."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Documenta Asturies",
+          "como": "do-KU-men-ta As-TU-ries",
+          "definicion": "A collaborative documentation project that aims to gather and upload to Wikipedia the historical, cultural and geographical heritage of Asturias, parish by parish."
+        },
+        "porQue": "What a Piloña resident knows about their village — place names, trades, festivals, people — can be preserved for ever in the most consulted encyclopaedia in the world.",
+        "lugar": "Asociación El Prial",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Piloña écrit son histoire sur Wikipédia le 15",
+        "entradilla": "La séance est ouverte à quiconque souhaite s'asseoir et taper au clavier.",
+        "cuerpo": [
+          "Le 15 décembre, l'Asociación El Prial accueille une séance d'édition collaborative du projet Documenta Asturies afin de verser la mémoire locale de Piloña dans Wikipédia.",
+          "Tout habitant peut participer : il n'est pas nécessaire d'être expert, il suffit de tranar (partager ce que l'on sait) sur la commune et de vouloir le coucher par écrit."
+        ],
+        "apunte": "La mémoire de Piloña ne va pas s'éditer toute seule.",
+        "enVeinte": [
+          "Le 15 décembre, une séance aura lieu à El Prial pour rédiger et éditer des contenus sur Piloña dans Wikipédia.",
+          "L'initiative s'inscrit dans le projet Documenta Asturies et est ouverte à tous les citoyens.",
+          "Aucune expérience préalable n'est nécessaire : il suffit de vouloir apporter ce que l'on connaît de la commune."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Documenta Asturies",
+          "como": "do-KU-men-ta As-TU-ries",
+          "definicion": "Un projet de documentation collaborative qui cherche à rassembler et à verser dans Wikipédia le patrimoine historique, culturel et géographique des Asturies, paroisse par paroisse."
+        },
+        "porQue": "Ce que les habitants de Piloña savent de leur village — noms de lieux, métiers, fêtes, personnes — peut être conservé pour toujours dans l'encyclopédie la plus consultée au monde.",
+        "lugar": "Asociación El Prial",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Piloña schreibt am 15. seine Geschichte in Wikipedia",
+        "entradilla": "Die Veranstaltung steht allen offen, die sich hinsetzen und tippen möchten.",
+        "cuerpo": [
+          "Am 15. Dezember richtet der Asociación El Prial eine kollaborative Bearbeitungssitzung des Projekts Documenta Asturies aus, um lokale Erinnerungen aus der Gemeinde Piloña in Wikipedia einzutragen.",
+          "Jede Einwohnerin und jeder Einwohner kann mitmachen: Fachwissen ist nicht erforderlich — es genügt, tranar (das eigene Wissen zu teilen) über die Gemeinde und es schriftlich festhalten zu wollen."
+        ],
+        "apunte": "Die Erinnerung Piloñas wird sich nicht von selbst bearbeiten.",
+        "enVeinte": [
+          "Am 15. Dezember findet bei El Prial eine Sitzung statt, um Inhalte über Piloña in Wikipedia zu schreiben und zu bearbeiten.",
+          "Die Initiative ist Teil des Projekts Documenta Asturies und steht allen Bürgerinnen und Bürgern offen.",
+          "Vorkenntnisse sind nicht nötig: Es reicht der Wille, das eigene Wissen über die Gemeinde einzubringen."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Documenta Asturies",
+          "como": "do-KU-men-ta As-TU-ries",
+          "definicion": "Ein kollaboratives Dokumentationsprojekt, das darauf abzielt, das historische, kulturelle und geographische Erbe Asturiens Kirchspiel für Kirchspiel zu sammeln und in Wikipedia einzutragen."
+        },
+        "porQue": "Was die Einwohnerinnen und Einwohner Piloñas über ihr Dorf wissen — Ortsnamen, Berufe, Feste, Personen — kann für immer in der meistgenutzten Enzyklopädie der Welt festgehalten werden.",
+        "lugar": "Asociación El Prial",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "villaviciosa-acerca-la-cultura-sidrera-a-medio-centenar-de-escolares",
+    "url": "/villaviciosa/villaviciosa-acerca-la-cultura-sidrera-a-medio-centenar-de-escolares/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "Cincuenta escolares aprenden la cultura sidrera",
+    "entradilla": "Villaviciosa lleva el patrimonio de la sidra a las aulas como parte de su compromiso con la Red Cider Europe.",
+    "cuerpo": [
+      "Una cincuentena de escolares de Villaviciosa ha participado en una actividad para acercarse a la cultura sidrera del concejo, una iniciativa que el municipio impulsa como miembro de la Red Cider Europe.",
+      "La propuesta se enmarca en la apuesta local por poner en valor el patrimonio vinculado a la sidra entre los más jóvenes."
+    ],
+    "apunte": "La mejor aula es un llagar.",
+    "enVeinte": [
+      "Unos cincuenta escolares de Villaviciosa han participado en una actividad sobre la cultura sidrera del concejo.",
+      "La iniciativa forma parte del compromiso del municipio como integrante de la Red Cider Europe.",
+      "El objetivo es acercar el patrimonio sidreru a los más jóvenes."
+    ],
+    "cifra": {
+      "numero": "50",
+      "unidad": "escolares",
+      "glosa": "Medio centenar de niños y niñas participaron en la actividad. Es el dato más concreto que ofrece el material disponible."
+    },
+    "palabra": {
+      "termino": "Red Cider Europe",
+      "como": "Red Sáider Yúrop",
+      "definicion": "Agrupación de territorios europeos con tradición sidrera que colaboran para preservar y difundir este patrimonio cultural. Villaviciosa forma parte de ella por su larga historia ligada a la sidra y la manzana."
+    },
+    "porQue": "Que el concejo invierta en llevar la cultura sidrera a las aulas refuerza una seña de identidad local y da sentido práctico a pertenecer a una red europea con recursos y proyección.",
+    "etiquetas": [
+      "sidra",
+      "escolares",
+      "Villaviciosa",
+      "patrimonio"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/10/sidrocole-RZGb40WVvCKkmgtwfHSYwLP-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-10T18:18:54.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-acerca-cultura-sidrera-medio-centenar-escolares-20261210191853-nt.html",
+      "titularOriginal": "Villaviciosa acerca la cultura sidrera a medio centenar de escolares"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Fifty schoolchildren learn about cider culture",
+        "entradilla": "Villaviciosa brings the cider heritage into classrooms as part of its commitment to the Red Cider Europe network.",
+        "cuerpo": [
+          "Around fifty schoolchildren from Villaviciosa have taken part in an activity to discover the cider culture of their municipality, an initiative the town promotes as a member of the Red Cider Europe network.",
+          "The proposal is part of a local effort to highlight the heritage linked to cider among the youngest generations."
+        ],
+        "apunte": "The best classroom is a llagar (a traditional cider mill).",
+        "enVeinte": [
+          "Around fifty schoolchildren from Villaviciosa have taken part in an activity about the cider culture of the municipality.",
+          "The initiative is part of the town's commitment as a member of the Red Cider Europe network.",
+          "The aim is to bring the sidreru (cider-related) heritage closer to young people."
+        ],
+        "cifra": {
+          "numero": "50",
+          "unidad": "schoolchildren",
+          "glosa": "Around fifty boys and girls took part in the activity. This is the most specific figure the available material provides."
+        },
+        "palabra": {
+          "termino": "Red Cider Europe",
+          "como": "Red Sáider Yúrop",
+          "definicion": "A network of European territories with a cider-making tradition that work together to preserve and promote this cultural heritage. Villaviciosa is a member thanks to its long history tied to cider and apples. Pronunciation guide: Red Sáider Yúrop."
+        },
+        "porQue": "The municipality's investment in bringing cider culture into classrooms strengthens a local mark of identity and gives practical meaning to belonging to a European network with resources and reach.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Cinquante écoliers découvrent la culture du cidre",
+        "entradilla": "Villaviciosa fait entrer le patrimoine du cidre dans les salles de classe dans le cadre de son engagement au sein du réseau Red Cider Europe.",
+        "cuerpo": [
+          "Une cinquantaine d'écoliers de Villaviciosa ont participé à une activité pour se familiariser avec la culture cidricole de la commune, une initiative que la ville porte en tant que membre du réseau Red Cider Europe.",
+          "Cette proposition s'inscrit dans la volonté locale de mettre en valeur le patrimoine lié au cidre auprès des plus jeunes."
+        ],
+        "apunte": "La meilleure salle de classe, c'est un llagar (un pressoir à cidre traditionnel).",
+        "enVeinte": [
+          "Une cinquantaine d'écoliers de Villaviciosa ont participé à une activité sur la culture cidricole de la commune.",
+          "L'initiative fait partie de l'engagement de la ville en tant que membre du réseau Red Cider Europe.",
+          "L'objectif est de rapprocher le patrimoine sidreru (lié au cidre) des jeunes générations."
+        ],
+        "cifra": {
+          "numero": "50",
+          "unidad": "écoliers",
+          "glosa": "Une cinquantaine de filles et de garçons ont participé à l'activité. C'est le chiffre le plus précis que fournit le matériel disponible."
+        },
+        "palabra": {
+          "termino": "Red Cider Europe",
+          "como": "Red Sáider Yúrop",
+          "definicion": "Regroupement de territoires européens ayant une tradition cidricole, qui collaborent pour préserver et diffuser ce patrimoine culturel. Villaviciosa en fait partie grâce à sa longue histoire liée au cidre et à la pomme. Guide de prononciation : Red Sáider Yúrop."
+        },
+        "porQue": "L'investissement de la commune pour faire entrer la culture du cidre dans les classes renforce un marqueur d'identité locale et donne un sens concret à l'appartenance à un réseau européen disposant de ressources et d'un rayonnement réel.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Fünfzig Schulkinder entdecken die Apfelweinkultur",
+        "entradilla": "Villaviciosa bringt das Apfelweinerbe in die Klassenzimmer – als Teil seines Engagements im Netzwerk Red Cider Europe.",
+        "cuerpo": [
+          "Rund fünfzig Schulkinder aus Villaviciosa haben an einer Veranstaltung teilgenommen, bei der sie die Apfelweinkultur ihrer Gemeinde kennenlernen konnten. Die Initiative trägt die Stadt als Mitglied des Netzwerks Red Cider Europe.",
+          "Das Projekt ist Teil des lokalen Engagements, das mit der Apfelweinherstellung verbundene Erbe bei den Jüngsten sichtbar zu machen."
+        ],
+        "apunte": "Das beste Klassenzimmer ist ein llagar (eine traditionelle Apfelweinpresse).",
+        "enVeinte": [
+          "Rund fünfzig Schulkinder aus Villaviciosa haben an einer Veranstaltung zur Apfelweinkultur der Gemeinde teilgenommen.",
+          "Die Initiative ist Teil des Engagements der Stadt als Mitglied des Netzwerks Red Cider Europe.",
+          "Ziel ist es, das sidreru (apfelweinbezogene) Erbe den Jüngsten näherzubringen."
+        ],
+        "cifra": {
+          "numero": "50",
+          "unidad": "Schulkinder",
+          "glosa": "Rund fünfzig Mädchen und Jungen nahmen an der Veranstaltung teil. Dies ist die konkreteste Zahl, die das verfügbare Material liefert."
+        },
+        "palabra": {
+          "termino": "Red Cider Europe",
+          "como": "Red Sáider Yúrop",
+          "definicion": "Zusammenschluss europäischer Gebiete mit einer Apfelweintradition, die zusammenarbeiten, um dieses Kulturerbe zu bewahren und zu verbreiten. Villaviciosa gehört dem Netzwerk aufgrund seiner langen Geschichte rund um Apfelwein und Äpfel an. Aussprachehinweis: Red Sáider Yúrop."
+        },
+        "porQue": "Die Investition der Gemeinde darin, die Apfelweinkultur in die Schulen zu tragen, stärkt ein lokales Identitätsmerkmal und gibt der Mitgliedschaft in einem europäischen Netzwerk mit Ressourcen und Reichweite einen praktischen Sinn.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "el-pueblo-de-sotres-sufre-una-invasion-de-vacas-para-la-que-reclaman-u",
+    "url": "/cabrales/el-pueblo-de-sotres-sufre-una-invasion-de-vacas-para-la-que-reclaman-u/",
+    "concejo": "Cabrales",
+    "concejoSlug": "cabrales",
+    "seccion": "actualidad",
+    "titular": "Vacas sueltas toman las calles de Sotres",
+    "entradilla": "Desde el 1 de noviembre, decenas de reses ajenas al pueblo campan por el parque infantil, el aparcamiento y las puertas de las casas sin que nadie las controle.",
+    "cuerpo": [
+      "Sotres lleva años aguantando lo mismo cada otoño: en cuanto se abren las fincas privadas del pueblo al pastoreo, el 1 de noviembre, el ganado de otros ganaderos del concejo de Cabrales entra en la localidad y no hay quien lo saque. Vacas por el parque, por el merendero, por las calles. Excrementos en cada esquina.",
+      "Jessica López, ganadera y quesera del pueblo y expresidenta del Consejo Regulador de la DOP Cabrales, explica que el problema no es el ganado en sí, sino que esas reses no tienen a nadie detrás que las cuide. Sus propietarios viven fuera de Sotres y no se hacen cargo. «No son ganaderos, son caraduras», dice López, que sí controla sus propias cabras para que no molesten a los vecinos.",
+      "Los sotrinos han llevado sus quejas al Ayuntamiento de Cabrales, al Seprona, al Defensor del Pueblo y cuentan incluso con una sentencia judicial a su favor. Nada ha cambiado. Mientras tanto, la situación afecta sobre todo a mayores y niños, y ya hay coches con daños."
+    ],
+    "apunte": "Tienen sentencia, tienen queja al Defensor del Pueblo y tienen estiércol en la puerta de casa. Lo que no tienen es solución.",
+    "enVeinte": [
+      "Cada 1 de noviembre, cuando se abren las fincas de Sotres al pastoreo, el ganado de propietarios de fuera del pueblo entra en el casco urbano y nadie lo controla.",
+      "Las vacas aparecen en el parque infantil, el aparcamiento y junto a las casas, generando suciedad y peligro, especialmente para niños y personas mayores.",
+      "Los vecinos han agotado vías: Ayuntamiento, Guardia Civil, Defensor del Pueblo y los tribunales les han dado la razón, pero la situación no ha mejorado."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "cotos y derrotas",
+      "como": "cotos y derrotas (tal cual)",
+      "definicion": "Sistema tradicional de gestión de pastos que regula cuándo y cómo se pueden usar las fincas particulares que rodean un pueblo. En Sotres, mantiene esas tierras cerradas al ganado durante buena parte del año y las abre el 1 de noviembre, fecha en que arranca el problema."
+    },
+    "porQue": "Lo que ocurre en Sotres es el choque entre una costumbre ganadera centenaria y la realidad de hoy: propietarios que ya no viven en el pueblo y no responden por sus animales. Si no se regula, otros núcleos rurales del concejo pueden acabar en la misma situación.",
+    "etiquetas": [
+      "Sotres",
+      "Cabrales",
+      "ganadería",
+      "convivencia"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/SOTRES-Invasion-Vacas-4-scaled.jpg",
+    "fecha": "2026-12-10T16:37:26.000Z",
+    "fuente": {
+      "nombre": "Cabrales · feed propio",
+      "url": "https://coperibadesella.com/10/12/2026/el-pueblo-de-sotres-sufre-una-invasion-de-vacas-para-la-que-reclaman-una-solucion/",
+      "titularOriginal": "El pueblo de Sotres sufre una invasión de vacas para la que reclaman una solución"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Loose cattle take over the streets of Sotres",
+        "entradilla": "Since 1 November, dozens of cattle from outside the village have been roaming the playground, the car park and the doorsteps of homes with no one to control them.",
+        "cuerpo": [
+          "Sotres has been putting up with the same thing every autumn for years: as soon as the village's private land is opened to grazing on 1 November, cattle belonging to other farmers from the municipality of Cabrales enter the village and there is no getting them out. Cows in the playground, at the picnic area, in the streets. Dung on every corner.",
+          "Jessica López, a farmer and cheesemaker from the village and former chair of the Consejo Regulador de la DOP Cabrales, explains that the problem is not the animals themselves, but that these cattle have no one behind them to look after them. Their owners live outside Sotres and take no responsibility. «They are not farmers, they are freeloaders», says López, who does keep her own goats in check so they do not bother the neighbours.",
+          "The people of Sotres have taken their complaints to the council of Cabrales, to the Seprona, to the Defensor del Pueblo, and they even have a court ruling in their favour. Nothing has changed. In the meantime, the situation affects elderly people and children most of all, and cars have already been damaged."
+        ],
+        "apunte": "They have a court ruling, they have a complaint before the Defensor del Pueblo, and they have dung on their doorstep. What they do not have is a solution.",
+        "enVeinte": [
+          "Every 1 November, when Sotres's land is opened to grazing, cattle belonging to owners from outside the village enter the built-up area and no one controls them.",
+          "The cows appear in the children's playground, the car park and next to houses, creating filth and danger, especially for children and elderly people.",
+          "Residents have exhausted every avenue: the council, the Civil Guard, the Defensor del Pueblo and the courts have all ruled in their favour, but the situation has not improved."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "cotos y derrotas",
+          "como": "cotos y derrotas (as written)",
+          "definicion": "A traditional pasture-management system that regulates when and how the private land surrounding a village may be used. In Sotres, it keeps that land closed to livestock for much of the year and opens it on 1 November — the date on which the problem begins. Pronunciation roughly: KOH-tos ee deh-ROH-tas."
+        },
+        "porQue": "What is happening in Sotres is the collision between a centuries-old farming custom and today's reality: owners who no longer live in the village and take no responsibility for their animals. If this is not regulated, other rural settlements in the municipality could end up in the same situation.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Des vaches en liberté envahissent les rues de Sotres",
+        "entradilla": "Depuis le 1er novembre, des dizaines de bêtes étrangères au village circulent librement dans l'aire de jeux, le parking et sur le pas des maisons, sans que personne ne les surveille.",
+        "cuerpo": [
+          "Sotres subit la même chose chaque automne depuis des années : dès que les terres privées du village s'ouvrent au pâturage, le 1er novembre, le bétail appartenant à d'autres éleveurs de la commune de Cabrales entre dans le village et rien ne permet de l'en faire sortir. Des vaches dans l'aire de jeux, à l'espace pique-nique, dans les rues. Des excréments à chaque coin.",
+          "Jessica López, éleveuse et fromagère du village et ancienne présidente du Consejo Regulador de la DOP Cabrales, explique que le problème n'est pas le bétail en lui-même, mais que ces bêtes n'ont personne derrière elles pour en prendre soin. Leurs propriétaires vivent en dehors de Sotres et ne s'en occupent pas. «Ce ne sont pas des éleveurs, ce sont des profiteurs», dit López, qui, elle, surveille ses propres chèvres pour qu'elles ne dérangent pas les voisins.",
+          "Les habitants de Sotres ont porté leurs plaintes à la mairie de Cabrales, au Seprona, au Defensor del Pueblo, et ils disposent même d'un jugement en leur faveur. Rien n'a changé. Entre-temps, la situation touche surtout les personnes âgées et les enfants, et des voitures ont déjà été endommagées."
+        ],
+        "apunte": "Ils ont un jugement, ils ont une plainte devant le Defensor del Pueblo et ils ont du fumier devant leur porte. Ce qu'ils n'ont pas, c'est une solution.",
+        "enVeinte": [
+          "Chaque 1er novembre, lorsque les terres de Sotres s'ouvrent au pâturage, le bétail appartenant à des propriétaires extérieurs au village entre dans le centre habité et personne ne le contrôle.",
+          "Les vaches apparaissent dans l'aire de jeux, le parking et à proximité des maisons, générant saleté et danger, en particulier pour les enfants et les personnes âgées.",
+          "Les riverains ont épuisé tous les recours : la mairie, la Guardia Civil, le Defensor del Pueblo et les tribunaux leur ont donné raison, mais la situation ne s'est pas améliorée."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "cotos y derrotas",
+          "como": "cotos y derrotas (tel quel)",
+          "definicion": "Système traditionnel de gestion des pâturages qui réglemente quand et comment les terres privées entourant un village peuvent être utilisées. À Sotres, il maintient ces terres fermées au bétail pendant une grande partie de l'année et les ouvre le 1er novembre — date à laquelle le problème commence. Prononciation approximative : KO-tos i dé-RO-tas."
+        },
+        "porQue": "Ce qui se passe à Sotres est le choc entre une coutume pastorale vieille de plusieurs siècles et la réalité d'aujourd'hui : des propriétaires qui ne vivent plus dans le village et ne répondent pas de leurs animaux. Si rien n'est régulé, d'autres hameaux ruraux de la commune pourraient se retrouver dans la même situation.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Freilaufende Kühe übernehmen die Straßen von Sotres",
+        "entradilla": "Seit dem 1. November streifen Dutzende dorffremde Rinder durch den Spielplatz, den Parkplatz und vor die Haustüren — unkontrolliert von niemandem.",
+        "cuerpo": [
+          "Sotres erlebt das jeden Herbst seit Jahren: Sobald die privaten Grundstücke des Dorfes am 1. November für den Weidegang geöffnet werden, dringt das Vieh anderer Landwirte aus der Gemeinde Cabrales in den Ort ein und ist nicht mehr herauszubekommen. Kühe auf dem Spielplatz, am Rastplatz, in den Straßen. Kot an jeder Ecke.",
+          "Jessica López, Landwirtin und Käsemacherin aus dem Dorf und ehemalige Vorsitzende des Consejo Regulador de la DOP Cabrales, erklärt, das Problem seien nicht die Tiere an sich, sondern dass sich niemand um sie kümmere. Ihre Besitzer wohnen außerhalb von Sotres und fühlen sich für nichts verantwortlich. «Es sind keine Bauern, sondern Schmarotzer», sagt López, die ihre eigenen Ziegen sehr wohl im Zaum hält, damit sie den Nachbarn nicht zur Last fallen.",
+          "Die Bewohner von Sotres haben ihre Beschwerden beim Rathaus von Cabrales, beim Seprona, beim Defensor del Pueblo eingereicht und verfügen sogar über ein Gerichtsurteil zu ihren Gunsten. Geändert hat sich nichts. Derweil trifft die Lage vor allem ältere Menschen und Kinder, und bereits mehrere Autos wurden beschädigt."
+        ],
+        "apunte": "Sie haben ein Urteil, sie haben eine Beschwerde beim Defensor del Pueblo — und Mist vor der Haustür. Was sie nicht haben, ist eine Lösung.",
+        "enVeinte": [
+          "Jedes Jahr am 1. November, wenn die Grundstücke von Sotres für den Weidegang geöffnet werden, dringt Vieh von Besitzern außerhalb des Dorfes in den bebauten Ortskern ein, ohne dass jemand es kontrolliert.",
+          "Die Kühe tauchen auf dem Kinderspielplatz, dem Parkplatz und neben den Häusern auf und verursachen Verschmutzung und Gefahr, besonders für Kinder und ältere Menschen.",
+          "Die Dorfbewohner haben alle Wege ausgeschöpft: Das Rathaus, die Guardia Civil, der Defensor del Pueblo und die Gerichte haben ihnen recht gegeben — doch die Lage hat sich nicht verbessert."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "cotos y derrotas",
+          "como": "cotos y derrotas (so geschrieben)",
+          "definicion": "Traditionelles System zur Beweidungsverwaltung, das regelt, wann und wie die privaten Grundstücke rund um ein Dorf genutzt werden dürfen. In Sotres hält es diese Flächen während eines Großteils des Jahres für das Vieh gesperrt und öffnet sie am 1. November — dem Datum, an dem das Problem beginnt. Aussprache ungefähr: KO-tos i deh-RO-tas."
+        },
+        "porQue": "Was in Sotres geschieht, ist der Zusammenstoß zwischen einem jahrhundertealten Weidebrauch und der heutigen Wirklichkeit: Besitzer, die nicht mehr im Dorf leben und keine Verantwortung für ihre Tiere übernehmen. Wenn keine Regelung gefunden wird, könnten andere ländliche Ortschaften der Gemeinde in dieselbe Lage geraten.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "ultimas-plazas-para-resolver-dudas-sobre-proteccion-de-datos-en-cabran",
+    "url": "/cabranes/ultimas-plazas-para-resolver-dudas-sobre-proteccion-de-datos-en-cabran/",
+    "concejo": "Cabranes",
+    "concejoSlug": "cabranes",
+    "seccion": "agenda",
+    "titular": "Quedan pocas plazas para la jornada de datos en Cabranes",
+    "entradilla": "La Cámara de Comercio de Oviedo organiza el encuentro para el 15 de diciembre.",
+    "cuerpo": [
+      "Las plazas disponibles se agotan para la jornada sobre protección de datos que tendrá lugar en Cabranes el próximo 15 de diciembre, según avisa la Cámara de Comercio de Oviedo.",
+      "Quien quiera resolver dudas sobre esta materia tiene poco margen: las plazas que quedan son las últimas."
+    ],
+    "apunte": "Si lo ibas dejando para mañana, mañana ya no hay sitio.",
+    "enVeinte": [
+      "La Cámara de Comercio de Oviedo organiza una jornada sobre protección de datos en Cabranes el 15 de diciembre.",
+      "Las plazas disponibles están a punto de agotarse.",
+      "Quien quiera asistir debe apuntarse cuanto antes."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Si tienes un negocio o gestionas datos de clientes en el concejo, esta jornada puede ahorrarte más de un disgusto con la normativa.",
+    "etiquetas": [
+      "protección de datos",
+      "Cabranes",
+      "Cámara de Comercio",
+      "jornada"
+    ],
+    "fechaEvento": "2026-12-15",
+    "tipoEvento": "taller",
+    "lugar": "Cabranes",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/ultimas-plazas-para-resolver-dudas-sobre-proteccio-87a09e89.jpg",
+    "fecha": "2026-12-10T15:47:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-cabranes/ultimas-plazas-para-resolver-dudas-sobre-proteccion-de-datos-en-cabranes-11277533.html",
+      "titularOriginal": "Últimas plazas para resolver dudas sobre protección de datos en Cabranes"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Few places left for the data protection day in Cabranes",
+        "entradilla": "The Oviedo Chamber of Commerce is organising the event for 15 December.",
+        "cuerpo": [
+          "Available places are running out for the data protection day taking place in Cabranes on 15 December, as the Oviedo Chamber of Commerce has warned.",
+          "Anyone wanting to clear up doubts on this matter has little time: the remaining places are the last ones."
+        ],
+        "apunte": "If you kept putting it off until tomorrow, tomorrow there will be no room left.",
+        "enVeinte": [
+          "The Oviedo Chamber of Commerce is organising a data protection day in Cabranes on 15 December.",
+          "Available places are almost gone.",
+          "Anyone wishing to attend should sign up as soon as possible."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "If you run a business or handle customer data in the municipality, this day could save you more than one headache with the regulations.",
+        "lugar": "Cabranes",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Il reste peu de places pour la journée sur les données à Cabranes",
+        "entradilla": "La Chambre de commerce d'Oviedo organise la rencontre pour le 15 décembre.",
+        "cuerpo": [
+          "Les places disponibles s'épuisent pour la journée sur la protection des données qui se tiendra à Cabranes le 15 décembre prochain, selon l'avertissement de la Chambre de commerce d'Oviedo.",
+          "Ceux qui souhaitent résoudre des doutes sur ce sujet ont peu de marge : les places restantes sont les dernières."
+        ],
+        "apunte": "Si vous remettiez ça à demain, demain il n'y aura plus de place.",
+        "enVeinte": [
+          "La Chambre de commerce d'Oviedo organise une journée sur la protection des données à Cabranes le 15 décembre.",
+          "Les places disponibles sont sur le point de s'épuiser.",
+          "Ceux qui souhaitent participer doivent s'inscrire dès que possible."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Si vous avez une entreprise ou gérez des données de clients dans la commune, cette journée pourrait vous éviter plus d'un problème avec la réglementation.",
+        "lugar": "Cabranes",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Nur noch wenige Plätze für den Datenschutztag in Cabranes",
+        "entradilla": "Die Handelskammer Oviedo organisiert die Veranstaltung für den 15. Dezember.",
+        "cuerpo": [
+          "Die verfügbaren Plätze für den Datenschutztag, der am 15. Dezember in Cabranes stattfindet, sind fast ausgebucht, wie die Handelskammer Oviedo mitteilt.",
+          "Wer Fragen zu diesem Thema klären möchte, hat wenig Spielraum: Die verbleibenden Plätze sind die letzten."
+        ],
+        "apunte": "Wer es auf morgen verschoben hat: Morgen gibt es keinen Platz mehr.",
+        "enVeinte": [
+          "Die Handelskammer Oviedo organisiert am 15. Dezember einen Datenschutztag in Cabranes.",
+          "Die verfügbaren Plätze sind fast vergeben.",
+          "Wer teilnehmen möchte, sollte sich so bald wie möglich anmelden."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Wer in der Gemeinde ein Unternehmen betreibt oder Kundendaten verwaltet, kann sich mit diesem Tag so manchen Ärger mit den Vorschriften ersparen.",
+        "lugar": "Cabranes",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "de datos en cabranes la camara de comercio",
+      "datos en cabranes la camara de comercio de",
+      "en cabranes la camara de comercio de oviedo"
+    ]
+  },
+  {
+    "id": "sidraforum-da-voz-a-las-mujeres-de-la-sidra-en-nava",
+    "url": "/nava/sidraforum-da-voz-a-las-mujeres-de-la-sidra-en-nava/",
+    "concejo": "Nava",
+    "concejoSlug": "nava",
+    "seccion": "agenda",
+    "titular": "Las mujeres del lagar toman la palabra en Nava",
+    "entradilla": "El viernes por la tarde, el Museo de la Sidra acoge una mesa redonda sobre el papel femenino en toda la cadena sidrería.",
+    "cuerpo": [
+      "Este viernes 11 de diciembre, a las 19:00 h, el salón de actos del Museo de la Sidra de Asturias, en Nava, reúne a mujeres que trabajan a lo largo de toda la cadena de la sidra: desde el cuidado de los manzanales y las tareas del lagar hasta la vida diaria en chigres, bares y sidrerías, pasando por la divulgación que se hace desde el propio museo.",
+      "La sesión, organizada bajo el sello SIDRAFORUM, clausura la exposición itinerante del Concurso Internacional de Fotografía CIDEREU, abierta en Nava desde el 28 de noviembre. La muestra recoge veinte fotografías premiadas que siguen el ciclo completo de la sidra, del manzanal al embotellado, y llega de la mano del municipio portugués de Carrazeda de Ansiães, que lidera el proyecto.",
+      "La entrada es libre hasta completar el aforo. El Ayuntamiento de Nava, socio del proyecto europeo CIDEREU, es quien organiza el acto."
+    ],
+    "apunte": "Del manzanal al micrófono: por fin ellas llevan la voz cantante.",
+    "enVeinte": [
+      "El viernes 11 de diciembre a las 19:00 h, el Museo de la Sidra de Nava celebra una mesa redonda con mujeres que trabajan en la cultura sidrería.",
+      "El acto cierra la exposición fotográfica del certamen internacional CIDEREU, con veinte imágenes sobre el ciclo de la sidra.",
+      "La entrada es libre hasta completar el aforo y la organiza el Ayuntamiento de Nava como parte del proyecto europeo CIDEREU."
+    ],
+    "cifra": {
+      "numero": "20",
+      "unidad": "fotografías",
+      "glosa": "La exposición de CIDEREU que se clausura este viernes reúne veinte imágenes premiadas y seleccionadas en el concurso internacional. Recorren todo el proceso de la sidra, desde la recogida de la manzana hasta el embotellado."
+    },
+    "palabra": {
+      "termino": "lagar",
+      "como": "lagar (igual que en castellano, pero aquí es cosa seria)",
+      "definicion": "Espacio donde se prensa la manzana para obtener el mosto que luego fermentará y se convertirá en sidra. En Asturias, el lagar es el corazón de cualquier llagar familiar o industrial, y la temporada de llagar coincide con el otoño."
+    },
+    "porQue": "Si tienes relación con la cultura sidrería —ya sea como productora, hostelera o simplemente aficionada— esta tarde en Nava es la ocasión de escuchar experiencias de primera mano y de forma gratuita.",
+    "etiquetas": [
+      "sidra",
+      "Nava",
+      "SIDRAFORUM",
+      "CIDEREU"
+    ],
+    "fechaEvento": "2026-12-11",
+    "tipoEvento": "taller",
+    "lugar": "Museo de la Sidra de Asturias, Nava",
+    "hora": "19:00",
+    "precio": "gratis",
+    "imagen": "",
+    "imagenFuente": "https://www.lasidra.net/wp-content/uploads/2026/12/cartel-sidraforum-nava.jpg",
+    "fecha": "2026-12-10T12:28:11.000Z",
+    "fuente": {
+      "nombre": "La Sidra",
+      "url": "https://www.lasidra.net/es/sidraforum-da-voz-a-las-mujeres-de-la-sidra-en-nava/",
+      "titularOriginal": "SIDRAFORUM da voz a las mujeres de la sidra en Nava"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The women of the lagar (cider press) take the floor in Nava",
+        "entradilla": "On Friday afternoon, the Museo de la Sidra hosts a round table on the role of women across the entire cider-making chain.",
+        "cuerpo": [
+          "This Friday, 11 December, at 19:00, the auditorium of the Museo de la Sidra de Asturias, in Nava, brings together women who work throughout the entire cider chain: from tending the apple orchards and working in the lagar (cider press) to daily life in chigres (traditional cider bars), bars and cider houses, as well as the outreach work carried out by the museum itself.",
+          "The session, organised under the SIDRAFORUM banner, closes the travelling exhibition of the Concurso Internacional de Fotografía CIDEREU, which has been open in Nava since 28 November. The exhibition brings together twenty award-winning photographs that follow the complete cycle of cider, from the orchard to the bottle, and arrives in partnership with the Portuguese municipality of Carrazeda de Ansiães, which leads the project.",
+          "Entry is free until capacity is reached. The council of Nava, a partner in the European CIDEREU project, is organising the event."
+        ],
+        "apunte": "From the orchard to the microphone: at last, they are calling the shots.",
+        "enVeinte": [
+          "On Friday, 11 December at 19:00, the Museo de la Sidra de Nava holds a round table with women who work in cider culture.",
+          "The event closes the CIDEREU international competition's photography exhibition, featuring twenty images on the cider cycle.",
+          "Entry is free until capacity is reached, and it is organised by the council of Nava as part of the European CIDEREU project."
+        ],
+        "cifra": {
+          "numero": "20",
+          "unidad": "photographs",
+          "glosa": "The CIDEREU exhibition closing this Friday brings together twenty award-winning images selected in the international competition. They cover the entire cider-making process, from apple picking to bottling."
+        },
+        "palabra": {
+          "termino": "lagar",
+          "como": "lagar (same as in Spanish, but here it is a serious matter)",
+          "definicion": "The space where apples are pressed to obtain the juice that will ferment and become cider. In Asturias, the lagar is the heart of any family or industrial llagar, and the llagar season coincides with autumn."
+        },
+        "porQue": "If you have any connection with cider culture — whether as a producer, a hospitality professional or simply an enthusiast — this Friday afternoon in Nava is the chance to hear first-hand experiences, free of charge.",
+        "lugar": "Museo de la Sidra de Asturias, Nava",
+        "precio": "free"
+      },
+      "fr": {
+        "titular": "Les femmes du lagar (pressoir à cidre) prennent la parole à Nava",
+        "entradilla": "Vendredi après-midi, le Museo de la Sidra accueille une table ronde sur le rôle des femmes dans toute la filière cidricole.",
+        "cuerpo": [
+          "Ce vendredi 11 décembre, à 19 h 00, la salle de conférences du Museo de la Sidra de Asturias, à Nava, réunit des femmes qui travaillent tout au long de la filière du cidre : depuis l'entretien des vergers et les travaux du lagar (pressoir à cidre) jusqu'à la vie quotidienne dans les chigres (bars à cidre traditionnels), bars et cidreries, en passant par la médiation culturelle assurée par le musée lui-même.",
+          "La séance, organisée sous l'égide de SIDRAFORUM, clôture l'exposition itinérante du Concurso Internacional de Fotografía CIDEREU, ouverte à Nava depuis le 28 novembre. L'exposition rassemble vingt photographies primées qui suivent le cycle complet du cidre, du verger à la mise en bouteille, et arrive en partenariat avec la commune portugaise de Carrazeda de Ansiães, qui pilote le projet.",
+          "L'entrée est libre dans la limite des places disponibles. La mairie de Nava, partenaire du projet européen CIDEREU, est l'organisatrice de l'événement."
+        ],
+        "apunte": "Du verger au micro : elles ont enfin la parole.",
+        "enVeinte": [
+          "Le vendredi 11 décembre à 19 h 00, le Museo de la Sidra de Nava organise une table ronde avec des femmes qui travaillent dans la culture cidricole.",
+          "L'événement clôture l'exposition photographique du concours international CIDEREU, avec vingt images sur le cycle du cidre.",
+          "L'entrée est libre dans la limite des places disponibles ; l'événement est organisé par la mairie de Nava dans le cadre du projet européen CIDEREU."
+        ],
+        "cifra": {
+          "numero": "20",
+          "unidad": "photographies",
+          "glosa": "L'exposition CIDEREU qui se clôture ce vendredi réunit vingt images primées et sélectionnées lors du concours international. Elles parcourent l'intégralité du processus de fabrication du cidre, de la cueillette de la pomme à la mise en bouteille."
+        },
+        "palabra": {
+          "termino": "lagar",
+          "como": "lagar (identique à l'espagnol, mais ici c'est une affaire sérieuse)",
+          "definicion": "L'espace où l'on presse les pommes pour obtenir le moût qui fermentera ensuite et deviendra du cidre. En Asturias, le lagar est le cœur de tout llagar familial ou industriel, et la saison du llagar coïncide avec l'automne."
+        },
+        "porQue": "Si vous avez un lien avec la culture cidricole — que ce soit en tant que productrice, professionnelle de la restauration ou simple passionnée — ce vendredi après-midi à Nava est l'occasion d'entendre des témoignages de première main, et gratuitement.",
+        "lugar": "Museo de la Sidra de Asturias, Nava",
+        "precio": "gratuit"
+      },
+      "de": {
+        "titular": "Die Frauen des lagar (Apfelpresse) ergreifen das Wort in Nava",
+        "entradilla": "Am Freitagnachmittag lädt das Museo de la Sidra zu einer Podiumsdiskussion über die Rolle der Frauen in der gesamten Apfelwein-Produktionskette ein.",
+        "cuerpo": [
+          "An diesem Freitag, dem 11. Dezember, um 19:00 Uhr, versammelt der Vortragssaal des Museo de la Sidra de Asturias in Nava Frauen, die entlang der gesamten Apfelweinkette arbeiten: von der Pflege der Apfelplantagen und den Arbeiten im lagar (Apfelpresse) über den Alltag in chigres (traditionellen Apfelweinlokalen), Bars und Sidrerías bis hin zur Öffentlichkeitsarbeit des Museums selbst.",
+          "Die Veranstaltung, die unter dem Dach von SIDRAFORUM organisiert wird, schließt die Wanderausstellung des Concurso Internacional de Fotografía CIDEREU ab, die seit dem 28. November in Nava zu sehen ist. Die Ausstellung vereint zwanzig preisgekrönte Fotografien, die den vollständigen Zyklus des Apfelweins vom Obstgarten bis zur Abfüllung verfolgen, und kommt in Zusammenarbeit mit der portugiesischen Gemeinde Carrazeda de Ansiães, die das Projekt leitet.",
+          "Der Eintritt ist frei bis die Kapazität erschöpft ist. Das Rathaus von Nava, Partner des europäischen Projekts CIDEREU, ist der Veranstalter."
+        ],
+        "apunte": "Vom Obstgarten zum Mikrofon: endlich haben sie das Wort.",
+        "enVeinte": [
+          "Am Freitag, dem 11. Dezember, um 19:00 Uhr, veranstaltet das Museo de la Sidra de Nava eine Podiumsdiskussion mit Frauen, die in der Apfelweinkultur tätig sind.",
+          "Die Veranstaltung schließt die Fotoausstellung des internationalen Wettbewerbs CIDEREU ab, mit zwanzig Bildern zum Apfelweinzyklus.",
+          "Der Eintritt ist frei bis die Kapazität erschöpft ist; organisiert wird die Veranstaltung vom Rathaus Nava im Rahmen des europäischen Projekts CIDEREU."
+        ],
+        "cifra": {
+          "numero": "20",
+          "unidad": "Fotografien",
+          "glosa": "Die CIDEREU-Ausstellung, die diesen Freitag endet, vereint zwanzig preisgekrönte und im internationalen Wettbewerb ausgewählte Bilder. Sie zeigen den gesamten Apfelwein-Herstellungsprozess, von der Apfelernte bis zur Abfüllung."
+        },
+        "palabra": {
+          "termino": "lagar",
+          "como": "lagar (wie im Spanischen, aber hier ist es eine ernste Sache)",
+          "definicion": "Der Raum, in dem die Äpfel gepresst werden, um den Most zu gewinnen, der später gärt und zu Apfelwein wird. In Asturias ist der lagar das Herzstück jedes familiären oder industriellen llagar, und die llagar-Saison fällt mit dem Herbst zusammen."
+        },
+        "porQue": "Wenn Sie einen Bezug zur Apfelweinkultur haben — sei es als Produzentin, Gastgewerblerin oder einfach als Liebhaberin — ist dieser Freitagnachmittag in Nava die Gelegenheit, Erfahrungsberichte aus erster Hand zu hören, und das kostenlos.",
+        "lugar": "Museo de la Sidra de Asturias, Nava",
+        "precio": "kostenlos"
+      }
+    },
+    "revisar": [
+      "el salon de actos del museo de la",
+      "salon de actos del museo de la sidra",
+      "de actos del museo de la sidra de",
+      "actos del museo de la sidra de asturias",
+      "del museo de la sidra de asturias en",
+      "museo de la sidra de asturias en nava",
+      "la entrada es libre hasta completar el aforo",
+      "el ayuntamiento de nava socio del proyecto europeo",
+      "ayuntamiento de nava socio del proyecto europeo cidereu"
+    ]
+  },
+  {
+    "id": "del-queso-a-la-musica-y-la-danza-cabrales-se-lleva-tres-de-los-diez-pr",
+    "url": "/cabrales/del-queso-a-la-musica-y-la-danza-cabrales-se-lleva-tres-de-los-diez-pr/",
+    "concejo": "Cabrales",
+    "concejoSlug": "cabrales",
+    "seccion": "deporte-y-cultura",
+    "titular": "Cabrales arrasa: tres premios al Patrimoniu Cultural",
+    "entradilla": "El Principado reconoce en la misma convocatoria al Cabrales quesero, al folclórico y al musicólogo.",
+    "cuerpo": [
+      "El concejo de Cabrales se lleva tres de los diez premios del Patrimoniu Cultural que otorga el Principado de Asturias. Los galardonados son el consejo regulador de la DOP Cabrales, el grupo folclórico Corri-Corri y el etnomusicólogo Héctor Braga.",
+      "El reconocimiento al consejo regulador premia su trabajo de años manteniendo viva la cultura en torno al queso de cueva. Corri-Corri y Héctor Braga suman desde la música y la danza tradicional."
+    ],
+    "apunte": "Tres de diez. No está mal para un concejo que cabe en un valle.",
+    "enVeinte": [
+      "El Principado ha entregado los premios del Patrimoniu Cultural y Cabrales se ha llevado tres de los diez galardones.",
+      "Los premiados son el consejo regulador de la DOP Cabrales, el grupo folclórico Corri-Corri y el etnomusicólogo Héctor Braga.",
+      "El reconocimiento abarca la cultura quesera, la danza y la música tradicional del concejo."
+    ],
+    "cifra": {
+      "numero": "3 de 10",
+      "unidad": "premios",
+      "glosa": "De los diez premios del Patrimoniu Cultural que reparte el Principado, tres recaen en Cabrales. Es una proporción notable para un único concejo compitiendo con toda Asturias."
+    },
+    "palabra": {
+      "termino": "Patrimoniu",
+      "como": "pa-tri-MO-niu, tal cual en asturiano",
+      "definicion": "Forma asturiana de 'patrimonio'. El Principado usa esta denominación en los premios oficiales dedicados a reconocer la conservación y difusión de la cultura y las tradiciones de Asturias."
+    },
+    "porQue": "Tres premios oficiales del Principado en una sola convocatoria ponen a Cabrales en el mapa cultural de Asturias más allá del queso, y dan visibilidad a iniciativas que viven del voluntarismo y la constancia.",
+    "etiquetas": [
+      "Cabrales",
+      "Patrimoniu Cultural",
+      "Corri-Corri",
+      "DOP Cabrales"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "escena",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/12/10/2026121010561144988.jpg",
+    "fecha": "2026-12-10T11:00:00.000Z",
+    "fuente": {
+      "nombre": "Cabrales · feed propio",
+      "url": "https://www.elfielato.es/comarca-picos-europa/cabrales/cabrales-doble-premio-primeros-galardones-patrimoniu-cultural-dasturies/20261210120000106349.html",
+      "titularOriginal": "Del queso a la música y la danza: Cabrales se lleva tres de los diez premios del Patrimoniu Cultural"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Cabrales sweeps the board: three Patrimoniu Cultural awards",
+        "entradilla": "The Principality recognises the cheese-making, folkloric and musicological sides of Cabrales in a single call.",
+        "cuerpo": [
+          "The municipality of Cabrales takes three of the ten Patrimoniu Cultural awards granted by the Principality of Asturias. The winners are the regulatory council of the DOP Cabrales, the folk group Corri-Corri, and ethnomusicologist Héctor Braga.",
+          "The recognition of the regulatory council rewards years of work keeping the culture around cave-aged cheese alive. Corri-Corri and Héctor Braga contribute through traditional music and dance."
+        ],
+        "apunte": "Three out of ten. Not bad for a municipality that fits inside a single valley.",
+        "enVeinte": [
+          "The Principality has presented the Patrimoniu Cultural awards, and Cabrales has taken three of the ten prizes.",
+          "The winners are the regulatory council of the DOP Cabrales, the folk group Corri-Corri, and ethnomusicologist Héctor Braga.",
+          "The awards cover the cheese culture, traditional dance and traditional music of the municipality."
+        ],
+        "cifra": {
+          "numero": "3 out of 10",
+          "unidad": "awards",
+          "glosa": "Of the ten Patrimoniu Cultural awards handed out by the Principality, three go to Cabrales. That is a remarkable share for a single municipality competing against the whole of Asturias."
+        },
+        "palabra": {
+          "termino": "Patrimoniu",
+          "como": "pa-tri-MO-niu, exactly as in Asturian",
+          "definicion": "The Asturian form of 'patrimonio' (heritage). The Principality uses this name for the official awards dedicated to recognising the preservation and promotion of Asturian culture and traditions."
+        },
+        "porQue": "Three official Principality awards in a single call put Cabrales on Asturias's cultural map beyond cheese, and give visibility to initiatives that run on voluntary effort and perseverance.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Cabrales rafle tout : trois prix du Patrimoniu Cultural",
+        "entradilla": "La Principauté récompense dans le même appel le Cabrales fromager, le Cabrales folklorique et le Cabrales musicologique.",
+        "cuerpo": [
+          "La commune de Cabrales remporte trois des dix prix du Patrimoniu Cultural décernés par la Principauté des Asturies. Les lauréats sont le conseil régulateur de la DOP Cabrales, le groupe folklorique Corri-Corri et l'ethnomusicologue Héctor Braga.",
+          "La récompense attribuée au conseil régulateur salue des années de travail pour maintenir vivante la culture autour du fromage de grotte. Corri-Corri et Héctor Braga y contribuent par la musique et la danse traditionnelles."
+        ],
+        "apunte": "Trois sur dix. Pas mal pour une commune qui tient tout entière dans une vallée.",
+        "enVeinte": [
+          "La Principauté a remis les prix du Patrimoniu Cultural et Cabrales a obtenu trois des dix récompenses.",
+          "Les lauréats sont le conseil régulateur de la DOP Cabrales, le groupe folklorique Corri-Corri et l'ethnomusicologue Héctor Braga.",
+          "Les prix couvrent la culture fromagère, la danse et la musique traditionnelles de la commune."
+        ],
+        "cifra": {
+          "numero": "3 sur 10",
+          "unidad": "prix",
+          "glosa": "Sur les dix prix du Patrimoniu Cultural distribués par la Principauté, trois reviennent à Cabrales. C'est une proportion remarquable pour une seule commune en concurrence avec toutes les Asturies."
+        },
+        "palabra": {
+          "termino": "Patrimoniu",
+          "como": "pa-tri-MO-niu, tel quel en asturien",
+          "definicion": "Forme asturienne de «patrimonio» (patrimoine). La Principauté utilise cette dénomination pour les prix officiels destinés à récompenser la conservation et la diffusion de la culture et des traditions des Asturies."
+        },
+        "porQue": "Trois prix officiels de la Principauté dans un seul appel placent Cabrales sur la carte culturelle des Asturies au-delà du fromage, et donnent de la visibilité à des initiatives qui vivent du bénévolat et de la constance.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Cabrales räumt ab: drei Preise beim Patrimoniu Cultural",
+        "entradilla": "Das Fürstentum zeichnet in einem einzigen Wettbewerb das käserische, das folkloristische und das musikwissenschaftliche Cabrales aus.",
+        "cuerpo": [
+          "Die Gemeinde Cabrales gewinnt drei der zehn Preise des Patrimoniu Cultural, die das Fürstentum Asturien vergibt. Die Ausgezeichneten sind der Regulierungsrat der DOP Cabrales, die Folkloregruppe Corri-Corri und der Ethnomusikolog Héctor Braga.",
+          "Die Auszeichnung für den Regulierungsrat würdigt jahrelange Arbeit, um die Kultur rund um den Höhlenkäse lebendig zu halten. Corri-Corri und Héctor Braga tragen dies durch traditionelle Musik und Tanz bei."
+        ],
+        "apunte": "Drei von zehn. Nicht schlecht für eine Gemeinde, die in ein einziges Tal passt.",
+        "enVeinte": [
+          "Das Fürstentum hat die Preise des Patrimoniu Cultural vergeben, und Cabrales hat drei der zehn Auszeichnungen erhalten.",
+          "Die Preisträger sind der Regulierungsrat der DOP Cabrales, die Folkloregruppe Corri-Corri und der Ethnomusikolog Héctor Braga.",
+          "Die Auszeichnungen umfassen die Käsekultur sowie den traditionellen Tanz und die traditionelle Musik der Gemeinde."
+        ],
+        "cifra": {
+          "numero": "3 von 10",
+          "unidad": "Preise",
+          "glosa": "Von den zehn Preisen des Patrimoniu Cultural, die das Fürstentum vergibt, gehen drei an Cabrales. Das ist ein bemerkenswerter Anteil für eine einzige Gemeinde im Wettbewerb mit ganz Asturien."
+        },
+        "palabra": {
+          "termino": "Patrimoniu",
+          "como": "pa-tri-MO-niu, genau so im Asturischen",
+          "definicion": "Asturische Form von «patrimonio» (Erbe). Das Fürstentum verwendet diese Bezeichnung für die offiziellen Preise, die der Bewahrung und Verbreitung der Kultur und Traditionen Asturiens gewidmet sind."
+        },
+        "porQue": "Drei offizielle Preise des Fürstentums in einem einzigen Wettbewerb setzen Cabrales auf der Kulturlandkarte Asturiens jenseits des Käses in Szene und verschaffen Initiativen Sichtbarkeit, die von Ehrenamt und Beharrlichkeit leben.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "cabrales se lleva tres de los diez premios",
+      "se lleva tres de los diez premios del",
+      "lleva tres de los diez premios del patrimoniu",
+      "tres de los diez premios del patrimoniu cultural"
+    ]
+  },
+  {
     "id": "el-corri-corri-y-la-dop-cabrales-recogen-el-premio-patrimoniu-cultural",
     "url": "/cabrales/el-corri-corri-y-la-dop-cabrales-recogen-el-premio-patrimoniu-cultural/",
     "concejo": "Cabrales",
@@ -3476,148 +4240,6 @@
         "precio": ""
       }
     }
-  },
-  {
-    "id": "ribadesella-entra-en-la-navidad-a-ritmo-de-violin-y-violonchelo",
-    "url": "/pilona/ribadesella-entra-en-la-navidad-a-ritmo-de-violin-y-violonchelo/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "deporte-y-cultura",
-    "titular": "Ribadesella enciende la Navidad con violín y chocolate",
-    "entradilla": "Un dúo de cuerda y trescientas raciones de chocolate caliente abrieron el viernes la temporada navideña en la Plaza de la Reina María Cristina.",
-    "cuerpo": [
-      "Vecinos, familias y visitantes se concentraron en la plaza riosellana poco antes de las cinco y media de la tarde del viernes para ver encenderse las luces de Navidad. Los niños fueron quienes accionaron el interruptor, aunque los fuegos artificiales y el confeti tardaron un poco más de la cuenta en seguirles.",
-      "Antes del encendido, el Dúo Amati —Ana Fernández al violín e Ignacio Alonso al violonchelo— puso música a la espera. Entre el público circularon cerca de 300 raciones de chocolate con bizcochos y unos 50 litros de vino con higos y dulces navideños.",
-      "La programación continúa este sábado 5 de diciembre en el mismo escenario con la instalación del Árbol de los Deseos, donde los niños podrán colgar peticiones solidarias, y el arranque de la campaña comercial «La Magia de la Navidad está en Ribadesella», que cuenta con 68 establecimientos y más de 8.000 euros en premios. Durante todo el puente, el comercio local tiene stands en la calle hasta el martes."
-    ],
-    "apunte": "Los fuegos llegaron tarde, pero el chocolate llegó a tiempo.",
-    "enVeinte": [
-      "Ribadesella inauguró el viernes su Navidad con un concierto de violín y violonchelo y el encendido de luces en la Plaza de la Reina María Cristina.",
-      "Se repartieron cerca de 300 raciones de chocolate y 50 litros de vino especiado; los niños fueron quienes pulsaron el interruptor del encendido.",
-      "La agenda navideña sigue el sábado 5 con el Árbol de los Deseos y la campaña comercial con 68 negocios y más de 8.000 euros en premios."
-    ],
-    "cifra": {
-      "numero": "8.000",
-      "unidad": "euros en premios",
-      "glosa": "La campaña «La Magia de la Navidad está en Ribadesella» reparte más de 8.000 euros entre los participantes. La respaldan 68 establecimientos locales, lo que la convierte en una apuesta colectiva del comercio del concejo para animar las compras en las semanas previas a las fiestas."
-    },
-    "palabra": null,
-    "porQue": "Aunque la noticia es de Ribadesella, la programación navideña de los concejos vecinos arranca en estas mismas fechas: saber cómo lo hacen otros ayuda a comparar y a elegir plan para el puente.",
-    "etiquetas": [
-      "Ribadesella",
-      "Navidad",
-      "comercio local",
-      "programación"
-    ],
-    "fechaEvento": "2025-12-05",
-    "tipoEvento": "fiesta",
-    "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/NAVIDAD-RIBADESELLA-2026-encendido-2.jpg",
-    "fecha": "2026-12-04T19:51:00.000Z",
-    "fuente": {
-      "nombre": "COPE Ribadesella",
-      "url": "https://coperibadesella.com/04/12/2026/ribadesella-entra-en-la-navidad-a-ritmo-de-violin-y-violonchelo/",
-      "titularOriginal": "Ribadesella entra en la Navidad a ritmo de violín y violonchelo"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Ribadesella lights up Christmas with violin and chocolate",
-        "entradilla": "A string duo and three hundred servings of hot chocolate opened the Christmas season on Friday in the Plaza de la Reina María Cristina.",
-        "cuerpo": [
-          "Residents, families and visitors gathered in the Ribadesella square shortly before half past five on Friday afternoon to watch the Christmas lights being switched on. It was the children who flipped the switch, though the fireworks and confetti took a little longer than expected to follow.",
-          "Before the switch-on, the Dúo Amati — Ana Fernández on violin and Ignacio Alonso on cello — provided the music for the wait. Around 300 servings of chocolate with sponge fingers and some 50 litres of wine with figs and Christmas sweets were handed out among the crowd.",
-          "The programme continues this Saturday, 5 December, at the same venue with the installation of the Árbol de los Deseos, where children will be able to hang charitable wishes, and the launch of the commercial campaign «La Magia de la Navidad está en Ribadesella», which involves 68 businesses and more than 8,000 euros in prizes. Throughout the long weekend, local shops have street stands until Tuesday."
-        ],
-        "apunte": "The fireworks were late, but the chocolate was right on time.",
-        "enVeinte": [
-          "Ribadesella opened its Christmas season on Friday with a violin and cello concert and the switching on of the lights in the Plaza de la Reina María Cristina.",
-          "Around 300 servings of chocolate and 50 litres of spiced wine were handed out; the children were the ones who pressed the switch.",
-          "The Christmas programme continues on Saturday the 5th with the Árbol de los Deseos and the commercial campaign with 68 businesses and more than 8,000 euros in prizes."
-        ],
-        "cifra": {
-          "numero": "8,000",
-          "unidad": "euros in prizes",
-          "glosa": "The campaign «La Magia de la Navidad está en Ribadesella» distributes more than 8,000 euros among participants. It is backed by 68 local businesses, making it a collective effort by the municipality's traders to encourage shopping in the weeks leading up to the festivities."
-        },
-        "palabra": null,
-        "porQue": "Although the news comes from Ribadesella, the Christmas programmes of the neighbouring municipalities get under way at these same dates: knowing what others are doing helps to compare options and plan for the long weekend.",
-        "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Ribadesella allume Noël avec violon et chocolat",
-        "entradilla": "Un duo à cordes et trois cents portions de chocolat chaud ont ouvert vendredi la saison de Noël sur la Plaza de la Reina María Cristina.",
-        "cuerpo": [
-          "Habitants, familles et visiteurs se sont rassemblés sur la place de Ribadesella peu avant dix-sept heures trente vendredi pour assister à l'illumination des lumières de Noël. Ce sont les enfants qui ont actionné l'interrupteur, même si les feux d'artifice et les confettis ont mis un peu plus de temps que prévu à suivre.",
-          "Avant l'illumination, le Dúo Amati — Ana Fernández au violon et Ignacio Alonso au violoncelle — a mis de la musique sur l'attente. Quelque 300 portions de chocolat avec des biscuits et environ 50 litres de vin aux figues et aux douceurs de Noël ont circulé parmi le public.",
-          "Le programme se poursuit ce samedi 5 décembre au même endroit avec l'installation de l'Árbol de los Deseos, où les enfants pourront accrocher des vœux solidaires, et le lancement de la campagne commerciale «La Magia de la Navidad está en Ribadesella», qui regroupe 68 établissements et plus de 8 000 euros de prix. Pendant tout le pont, le commerce local dispose de stands dans la rue jusqu'au mardi."
-        ],
-        "apunte": "Les feux d'artifice sont arrivés en retard, mais le chocolat était à l'heure.",
-        "enVeinte": [
-          "Ribadesella a inauguré vendredi son Noël avec un concert de violon et violoncelle et l'illumination des lumières sur la Plaza de la Reina María Cristina.",
-          "Quelque 300 portions de chocolat et 50 litres de vin épicé ont été distribués ; ce sont les enfants qui ont appuyé sur l'interrupteur.",
-          "L'agenda de Noël se poursuit samedi 5 avec l'Árbol de los Deseos et la campagne commerciale réunissant 68 commerces et plus de 8 000 euros de prix."
-        ],
-        "cifra": {
-          "numero": "8 000",
-          "unidad": "euros de prix",
-          "glosa": "La campagne «La Magia de la Navidad está en Ribadesella» distribue plus de 8 000 euros parmi les participants. Elle est soutenue par 68 établissements locaux, ce qui en fait un pari collectif du commerce de la commune pour stimuler les achats dans les semaines précédant les fêtes."
-        },
-        "palabra": null,
-        "porQue": "Bien que l'information concerne Ribadesella, les programmes de Noël des communes voisines démarrent aux mêmes dates : savoir ce que font les autres aide à comparer et à choisir un programme pour le pont.",
-        "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Ribadesella leuchtet zur Weihnachtszeit mit Geige und Schokolade",
-        "entradilla": "Ein Streicher-Duo und dreihundert Portionen heißer Schokolade eröffneten am Freitag die Weihnachtssaison auf der Plaza de la Reina María Cristina.",
-        "cuerpo": [
-          "Anwohner, Familien und Besucher versammelten sich am Freitag kurz vor halb sechs Uhr nachmittags auf dem Platz von Ribadesella, um das Einschalten der Weihnachtsbeleuchtung zu erleben. Die Kinder betätigten den Schalter, auch wenn Feuerwerk und Konfetti etwas länger als erwartet auf sich warten ließen.",
-          "Vor dem Einschalten sorgte das Dúo Amati — Ana Fernández an der Geige und Ignacio Alonso am Cello — für die musikalische Untermalung des Wartens. Unter dem Publikum wurden rund 300 Portionen Schokolade mit Biskuits sowie etwa 50 Liter Wein mit Feigen und weihnachtlichem Gebäck verteilt.",
-          "Das Programm wird an diesem Samstag, dem 5. Dezember, am selben Ort fortgesetzt: mit der Aufstellung des Árbol de los Deseos, an dem Kinder solidarische Wünsche aufhängen können, und dem Start der Handelskampagne «La Magia de la Navidad está en Ribadesella», an der 68 Geschäfte beteiligt sind und die mehr als 8.000 Euro an Preisen ausschüttet. Während des gesamten langen Wochenendes haben die lokalen Händler Stände auf der Straße, bis einschließlich Dienstag."
-        ],
-        "apunte": "Das Feuerwerk ließ auf sich warten — die Schokolade nicht.",
-        "enVeinte": [
-          "Ribadesella eröffnete am Freitag seine Weihnachtssaison mit einem Konzert für Geige und Cello und dem Einschalten der Lichter auf der Plaza de la Reina María Cristina.",
-          "Rund 300 Portionen Schokolade und 50 Liter Glühwein wurden verteilt; die Kinder drückten den Schalter.",
-          "Das Weihnachtsprogramm geht am Samstag, dem 5., weiter mit dem Árbol de los Deseos und der Handelskampagne mit 68 Geschäften und mehr als 8.000 Euro an Preisen."
-        ],
-        "cifra": {
-          "numero": "8.000",
-          "unidad": "Euro an Preisen",
-          "glosa": "Die Kampagne «La Magia de la Navidad está en Ribadesella» verteilt mehr als 8.000 Euro unter den Teilnehmern. Sie wird von 68 lokalen Betrieben getragen, was sie zu einem gemeinsamen Einsatz des Handels der Gemeinde macht, um in den Wochen vor den Feiertagen die Einkäufe anzukurbeln."
-        },
-        "palabra": null,
-        "porQue": "Auch wenn diese Meldung aus Ribadesella stammt: Die Weihnachtsprogramme der benachbarten Gemeinden beginnen zu denselben Terminen. Zu wissen, wie andere es machen, hilft beim Vergleichen und bei der Planung für das lange Wochenende.",
-        "lugar": "Plaza de la Reina María Cristina, Ribadesella",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "antes de las cinco y media de la",
-      "de las cinco y media de la tarde",
-      "cerca de 300 raciones de chocolate con bizcochos",
-      "de 300 raciones de chocolate con bizcochos y",
-      "50 litros de vino con higos y dulces",
-      "litros de vino con higos y dulces navidenos",
-      "sabado 5 de diciembre en el mismo escenario",
-      "5 de diciembre en el mismo escenario con",
-      "de diciembre en el mismo escenario con la",
-      "diciembre en el mismo escenario con la instalacion",
-      "en el mismo escenario con la instalacion del",
-      "el mismo escenario con la instalacion del arbol",
-      "mismo escenario con la instalacion del arbol de",
-      "escenario con la instalacion del arbol de los",
-      "con la instalacion del arbol de los deseos",
-      "la campana comercial la magia de la navidad",
-      "campana comercial la magia de la navidad esta",
-      "comercial la magia de la navidad esta en",
-      "la magia de la navidad esta en ribadesella"
-    ]
   },
   {
     "id": "tres-heridos-leves-en-un-accidente-entre-dos-turismos-en-carenes-villa",

@@ -1,36 +1,36 @@
 {
-  "actualizado": "2026-12-10T10:23:56.436Z",
+  "actualizado": "2026-12-11T03:45:05.238Z",
   "fuente": "Open-Meteo",
   "concejos": {
     "pilona": {
-      "max": 12,
-      "min": 3,
-      "estado": "Nuboso",
-      "lluvia": 0
+      "max": 13,
+      "min": 6,
+      "estado": "Orbayu",
+      "lluvia": 13
     },
     "nava": {
-      "max": 11,
-      "min": 1,
-      "estado": "Nuboso",
-      "lluvia": 0
+      "max": 12,
+      "min": 4,
+      "estado": "Orbayu",
+      "lluvia": 15
     },
     "cabranes": {
       "max": 12,
-      "min": 4,
-      "estado": "Nuboso",
-      "lluvia": 0
+      "min": 6,
+      "estado": "Orbayu",
+      "lluvia": 13
     },
     "cabrales": {
-      "max": 10,
-      "min": 3,
-      "estado": "Nuboso",
-      "lluvia": 0
+      "max": 11,
+      "min": 4,
+      "estado": "Orbayu",
+      "lluvia": 3
     },
     "villaviciosa": {
       "max": 14,
-      "min": 3,
-      "estado": "Nuboso",
-      "lluvia": 0
+      "min": 6,
+      "estado": "Orbayu",
+      "lluvia": 18
     }
   }
 }
