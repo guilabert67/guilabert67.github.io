@@ -1,20 +1,10 @@
 {
-  "fecha": "2026-12-11T20:16:04.553Z",
+  "fecha": "2026-12-12T10:38:13.336Z",
   "puntos": [
     {
-      "concejo": "Villaviciosa",
-      "frase": "Villaviciosa enciende la Navidad: belenes, cabalgatas y casi todo gratis.",
-      "enlace": "/villaviciosa/villaviciosa-enciende-su-navidad-belenes-magia-musica-y-cabalgatas/"
-    },
-    {
       "concejo": "Piloña",
-      "frase": "Este sábado hay visita guiada al castro de Antrialgo, en Piloña.",
-      "enlace": "/pilona/el-castro-de-antrialgo-abre-ventana-al-pasado-de-pilona-con-una-visita/"
-    },
-    {
-      "concejo": "Nava",
-      "frase": "La exposición de CIDEREU llega a Xixón el martes, con sidras de Madeira.",
-      "enlace": "/nava/xixon-inaugura-la-exposicion-cidereu-con-una-cata-de-sidras-de-madeira/"
+      "frase": "Un coche ardió en la N-634 a su paso por Carancos; los bomberos lo apagaron.",
+      "enlace": "/pilona/sofocado-el-incendio-de-un-coche-en-la-carretera-n-634-a-la-altura-de-/"
     }
   ]
 }
