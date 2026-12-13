@@ -1,10 +1,15 @@
 {
-  "fecha": "2026-12-12T10:38:13.336Z",
+  "fecha": "2026-12-13T02:22:21.461Z",
   "puntos": [
     {
+      "concejo": "Villaviciosa",
+      "frase": "Villaviciosa mueve ficha para regularizar la residencia municipal de mayores.",
+      "enlace": "/villaviciosa/villaviciosa-inicia-los-tramites-para-integrar-el-geriatrico-municipal/"
+    },
+    {
       "concejo": "Piloña",
-      "frase": "Un coche ardió en la N-634 a su paso por Carancos; los bomberos lo apagaron.",
-      "enlace": "/pilona/sofocado-el-incendio-de-un-coche-en-la-carretera-n-634-a-la-altura-de-/"
+      "frase": "Bouzán y Llera ya tienen dos baldosas en Ribadesella: ¿llegará la tercera?",
+      "enlace": "/pilona/una-segunda-baldosa-en-el-paseo-de-los-vencedores-del-sella-habra-una-/"
     }
   ]
 }
