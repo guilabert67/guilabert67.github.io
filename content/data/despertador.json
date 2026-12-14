@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-13T16:21:35.586Z",
+  "fecha": "2026-12-14T06:38:40.916Z",
   "puntos": [
     {
+      "concejo": "Cabrales",
+      "frase": "El queso de Cabrales conquista Avilés y el Cheesecake Fest volverá en 2027.",
+      "enlace": "/cabrales/la-tarta-de-queso-toma-aviles-con-15-propuestas-diferentes/"
+    },
+    {
       "concejo": "Piloña",
-      "frase": "Villaviciosa busca nuevos vecinos en Barcelona con un convenio firmado esta semana.",
+      "frase": "Villaviciosa firma un convenio en Barcelona para atraer nuevos vecinos al concejo.",
       "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     },
     {
-      "concejo": "Nava",
-      "frase": "Cinco mujeres de Nava destaparon el viernes la historia real del llagar.",
-      "enlace": "/nava/cinco-mujeres-de-nava-cuentan-la-historia-de-la-sidra-desde-la-pomarad/"
-    },
-    {
-      "concejo": "Nava",
-      "frase": "Casa Dominganes de Nava apuesta por las croquetas de calamar en su tinta.",
-      "enlace": "/nava/tinta-de-calamar-bajo-el-rebozado-dorado-de-las-croquetas-de-casa-domi/"
+      "concejo": "Cabrales",
+      "frase": "Cabrales tiene 70 puntos más de cobertura de fibra que su vecino Tresviso.",
+      "enlace": "/cabrales/cabrales-y-tresviso-comparten-codigo-postal-pero-presentan-una-diferen/"
     }
   ]
 }

@@ -1,34 +1,527 @@
 [
   {
+    "id": "cabrales-y-tresviso-comparten-codigo-postal-pero-presentan-una-diferen",
+    "url": "/cabrales/cabrales-y-tresviso-comparten-codigo-postal-pero-presentan-una-diferen/",
+    "concejo": "Cabrales",
+    "concejoSlug": "cabrales",
+    "seccion": "actualidad",
+    "titular": "Cabrales, 70 puntos más de fibra que Tresviso",
+    "entradilla": "El mismo código postal esconde dos realidades digitales muy distintas a un lado y otro de la raya con Cantabria.",
+    "cuerpo": [
+      "Cabrales y Tresviso comparten el código postal 33554, pero ahí se acaba la igualdad: en Cabrales la fibra óptica llega al 70,06 % de las viviendas, una cobertura que Tresviso ni se acerca a alcanzar.",
+      "La diferencia de 70 puntos porcentuales entre ambos municipios pone en evidencia que estar en el mismo saco postal no garantiza las mismas opciones de conexión a internet."
+    ],
+    "apunte": "Mismo código postal, mundo aparte en el router.",
+    "enVeinte": [
+      "Cabrales y Tresviso comparten el código postal 33554 pese a ser uno asturiano y el otro cántabro.",
+      "En cobertura de fibra óptica, Cabrales supera el 70 % mientras Tresviso se queda muy por debajo.",
+      "La brecha entre los dos municipios ronda los 70 puntos porcentuales."
+    ],
+    "cifra": {
+      "numero": "70,06 %",
+      "unidad": "de cobertura de fibra óptica",
+      "glosa": "Más de siete de cada diez viviendas de Cabrales pueden contratar fibra óptica. Es el dato que separa al concejo de su vecino cántabro Tresviso, con una diferencia de unos 70 puntos porcentuales."
+    },
+    "palabra": null,
+    "porQue": "Saber dónde llega la fibra y dónde no ayuda a entender qué vecinos siguen con conexiones lentas o sin servicio, algo que afecta al teletrabajo, a los servicios online y al día a día en zonas rurales del concejo.",
+    "etiquetas": [
+      "fibra óptica",
+      "conectividad",
+      "Cabrales",
+      "Tresviso"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/cabrales-y-tresviso-comparten-codigo-postal-pero-p-9f4b3b28.jpg",
+    "fecha": "2026-12-13T20:58:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-de-cabrales/cabrales-y-tresviso-comparten-codigo-postal-pero-presentan-una-diferencia-de-70-puntos-en-cobertura-de-fibra-optica-11277579.html",
+      "titularOriginal": "Cabrales y Tresviso comparten código postal, pero presentan una diferencia de 70 puntos en cobertura de fibra óptica"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Cabrales, 70 points more fibre than Tresviso",
+        "entradilla": "The same postcode hides two very different digital realities on either side of the border with Cantabria.",
+        "cuerpo": [
+          "Cabrales and Tresviso share the postcode 33554, but that is where the similarity ends: in Cabrales, fibre optic coverage reaches 70.06% of homes, a level Tresviso comes nowhere close to matching.",
+          "The 70-percentage-point gap between the two municipalities makes it clear that sharing a postcode does not guarantee the same internet connection options."
+        ],
+        "apunte": "Same postcode, worlds apart when it comes to the router.",
+        "enVeinte": [
+          "Cabrales and Tresviso share the postcode 33554, even though one is Asturian and the other belongs to Cantabria.",
+          "For fibre optic coverage, Cabrales exceeds 70% while Tresviso falls well short.",
+          "The gap between the two municipalities is around 70 percentage points."
+        ],
+        "cifra": {
+          "numero": "70.06%",
+          "unidad": "fibre optic coverage",
+          "glosa": "More than seven in ten homes in Cabrales can sign up for fibre optic broadband. That is the figure that sets the municipality apart from its Cantabrian neighbour Tresviso, with a difference of around 70 percentage points."
+        },
+        "palabra": null,
+        "porQue": "Knowing where fibre reaches and where it does not helps to understand which residents are still left with slow connections or no service at all — something that affects remote working, online services and daily life in rural parts of the municipality.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Cabrales, 70 points de fibre de plus que Tresviso",
+        "entradilla": "Le même code postal cache deux réalités numériques très différentes de part et d'autre de la frontière avec la Cantabrie.",
+        "cuerpo": [
+          "Cabrales et Tresviso partagent le code postal 33554, mais la ressemblance s'arrête là : à Cabrales, la fibre optique couvre 70,06 % des logements, un taux que Tresviso est loin d'atteindre.",
+          "L'écart de 70 points de pourcentage entre les deux communes montre qu'avoir le même code postal ne garantit pas les mêmes possibilités de connexion à internet."
+        ],
+        "apunte": "Même code postal, mais des mondes à part du côté du routeur.",
+        "enVeinte": [
+          "Cabrales et Tresviso partagent le code postal 33554, bien que l'une soit asturienne et l'autre cantabre.",
+          "En matière de couverture fibre optique, Cabrales dépasse les 70 % tandis que Tresviso reste bien en deçà.",
+          "L'écart entre les deux communes avoisine les 70 points de pourcentage."
+        ],
+        "cifra": {
+          "numero": "70,06 %",
+          "unidad": "de couverture fibre optique",
+          "glosa": "Plus de sept logements sur dix à Cabrales peuvent souscrire à la fibre optique. C'est le chiffre qui distingue la commune de sa voisine cantabre Tresviso, avec un écart d'environ 70 points de pourcentage."
+        },
+        "palabra": null,
+        "porQue": "Savoir où la fibre arrive et où elle n'arrive pas permet de comprendre quels habitants restent encore avec des connexions lentes ou sans service, ce qui touche au télétravail, aux services en ligne et au quotidien dans les zones rurales de la commune.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Cabrales, 70 Prozentpunkte mehr Glasfaser als Tresviso",
+        "entradilla": "Dieselbe Postleitzahl verbirgt zwei sehr unterschiedliche digitale Realitäten, zu beiden Seiten der Grenze zu Kantabrien.",
+        "cuerpo": [
+          "Cabrales und Tresviso teilen die Postleitzahl 33554, doch damit enden die Gemeinsamkeiten: In Cabrales erreicht das Glasfasernetz 70,06 % der Wohnungen — ein Versorgungsgrad, den Tresviso bei Weitem nicht erreicht.",
+          "Der Unterschied von 70 Prozentpunkten zwischen den beiden Gemeinden zeigt deutlich, dass dieselbe Postleitzahl keine gleichen Internetverbindungsmöglichkeiten garantiert."
+        ],
+        "apunte": "Gleiche Postleitzahl, völlig andere Welt beim Router.",
+        "enVeinte": [
+          "Cabrales und Tresviso teilen die Postleitzahl 33554, obwohl die eine asturisch und die andere kantabrisch ist.",
+          "Bei der Glasfaserversorgung überschreitet Cabrales die 70 %-Marke, während Tresviso weit darunter bleibt.",
+          "Die Lücke zwischen den beiden Gemeinden beträgt rund 70 Prozentpunkte."
+        ],
+        "cifra": {
+          "numero": "70,06 %",
+          "unidad": "Glasfaserversorgung",
+          "glosa": "Mehr als sieben von zehn Wohnungen in Cabrales können einen Glasfaseranschluss beantragen. Das ist die Zahl, die die Gemeinde von ihrer kantabrischen Nachbarin Tresviso unterscheidet — mit einem Unterschied von rund 70 Prozentpunkten."
+        },
+        "palabra": null,
+        "porQue": "Zu wissen, wo Glasfaser verfügbar ist und wo nicht, hilft zu verstehen, welche Einwohner noch mit langsamen Verbindungen oder gar keinem Dienst auskommen müssen — etwas, das das Homeoffice, Online-Dienste und den Alltag in den ländlichen Gebieten der Gemeinde betrifft.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "villaviciosa-se-promociona-en-barcelona-y-firmara-un-convenio-de-colab",
+    "url": "/villaviciosa/villaviciosa-se-promociona-en-barcelona-y-firmara-un-convenio-de-colab/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "Villaviciosa lleva su turismo a Barcelona",
+    "entradilla": "El concejo maliayo firmará un convenio con el Centro Asturiano de la capital catalana tras hacerse presente en el Día de la Tierra.",
+    "cuerpo": [
+      "Villaviciosa aprovechó la celebración del Día de la Tierra en Barcelona para mostrar fuera de Asturias su patrimonio, su cultura y su oferta turística.",
+      "Del encuentro sale también un convenio de colaboración con el Centro Asturiano de Barcelona, lo que abre una vía estable para seguir proyectando el concejo entre la diáspora asturiana y el público catalán."
+    ],
+    "apunte": "Cuando Villaviciosa sale a ligar, firma convenio.",
+    "enVeinte": [
+      "Villaviciosa participó en el Día de la Tierra en Barcelona para promocionar su turismo y su patrimonio.",
+      "El concejo maliayo firmará un convenio de colaboración con el Centro Asturiano de Barcelona.",
+      "El acuerdo sienta las bases de una relación más estable para dar a conocer el concejo fuera de Asturias."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "maliayo",
+      "como": "ma-LIA-yo",
+      "definicion": "Gentilicio tradicional de Villaviciosa y su concejo. Viene del nombre antiguo del río que atraviesa la villa, el Maliayo, y lo usan con orgullo los de aquí para distinguirse del resto de Asturias."
+    },
+    "porQue": "Un convenio con el Centro Asturiano de Barcelona puede abrir puertas para que negocios y productores de Villaviciosa lleguen a un público nuevo fuera de la región.",
+    "etiquetas": [
+      "Villaviciosa",
+      "turismo",
+      "Barcelona",
+      "Centro Asturiano"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/villaviciosa-se-promociona-en-barcelona-y-firmara-11277577.jpg",
+    "fecha": "2026-12-13T20:49:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-villaviciosa/villaviciosa-se-promociona-en-barcelona-y-firmara-un-convenio-de-colaboracion-con-el-centro-asturiano-11277577.html",
+      "titularOriginal": "Villaviciosa se promociona en Barcelona y firmará un convenio de colaboración con el Centro Asturiano"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa takes its tourism to Barcelona",
+        "entradilla": "The maliayo municipality will sign an agreement with the Centro Asturiano of the Catalan capital after making its presence felt at the Día de la Tierra.",
+        "cuerpo": [
+          "Villaviciosa took advantage of the Día de la Tierra celebrations in Barcelona to showcase its heritage, culture and tourism offer beyond Asturias.",
+          "The event also produced a cooperation agreement with the Centro Asturiano de Barcelona, opening a stable channel to keep raising the municipality's profile among the Asturian diaspora and the Catalan public."
+        ],
+        "apunte": "When Villaviciosa goes out to charm, it comes back with a signed agreement.",
+        "enVeinte": [
+          "Villaviciosa took part in the Día de la Tierra in Barcelona to promote its tourism and heritage.",
+          "The maliayo municipality will sign a cooperation agreement with the Centro Asturiano de Barcelona.",
+          "The deal lays the groundwork for a more lasting relationship to raise the municipality's profile beyond Asturias."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "maliayo",
+          "como": "ma-LIA-yo",
+          "definicion": "The traditional demonym for Villaviciosa and its municipality. It comes from the old name of the river that runs through the town, the Maliayo, and locals use it with pride to set themselves apart from the rest of Asturias."
+        },
+        "porQue": "An agreement with the Centro Asturiano de Barcelona could open doors for businesses and producers from Villaviciosa to reach a new audience outside the area.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa porte son tourisme à Barcelone",
+        "entradilla": "La commune maliayo signera une convention avec le Centro Asturiano de la capitale catalane après s'être fait remarquer lors du Día de la Tierra.",
+        "cuerpo": [
+          "Villaviciosa a profité de la célébration du Día de la Tierra à Barcelone pour faire rayonner hors des Asturies son patrimoine, sa culture et son offre touristique.",
+          "Cette rencontre débouche également sur une convention de collaboration avec le Centro Asturiano de Barcelona, ce qui ouvre une voie pérenne pour continuer à faire connaître la commune auprès de la diaspora asturienne et du public catalan."
+        ],
+        "apunte": "Quand Villaviciosa sort séduire, elle revient avec une convention signée.",
+        "enVeinte": [
+          "Villaviciosa a participé au Día de la Tierra à Barcelone pour promouvoir son tourisme et son patrimoine.",
+          "La commune maliayo signera une convention de collaboration avec le Centro Asturiano de Barcelona.",
+          "L'accord pose les bases d'une relation plus durable pour faire connaître la commune hors des Asturies."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "maliayo",
+          "como": "ma-LIA-yo",
+          "definicion": "Le gentilé traditionnel de Villaviciosa et de sa commune. Il vient de l'ancien nom de la rivière qui traverse la ville, le Maliayo, et les habitants l'utilisent avec fierté pour se distinguer du reste des Asturies."
+        },
+        "porQue": "Une convention avec le Centro Asturiano de Barcelona pourrait ouvrir des portes pour que les entreprises et les producteurs de Villaviciosa atteignent un nouveau public en dehors de la zone.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa wirbt für seinen Tourismus in Barcelona",
+        "entradilla": "Die maliayo Gemeinde wird nach ihrer Teilnahme am Día de la Tierra ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt unterzeichnen.",
+        "cuerpo": [
+          "Villaviciosa nutzte die Feierlichkeiten zum Día de la Tierra in Barcelona, um sein Erbe, seine Kultur und sein touristisches Angebot außerhalb Asturiens zu präsentieren.",
+          "Aus der Begegnung geht auch ein Kooperationsabkommen mit dem Centro Asturiano de Barcelona hervor, das einen stabilen Weg eröffnet, die Gemeinde der asturischen Diaspora und dem katalanischen Publikum näherzubringen."
+        ],
+        "apunte": "Wenn Villaviciosa auf Werbetour geht, kommt es mit einem unterzeichneten Abkommen zurück.",
+        "enVeinte": [
+          "Villaviciosa nahm am Día de la Tierra in Barcelona teil, um seinen Tourismus und sein Erbe zu fördern.",
+          "Die maliayo Gemeinde wird ein Kooperationsabkommen mit dem Centro Asturiano de Barcelona unterzeichnen.",
+          "Die Vereinbarung legt die Grundlage für eine dauerhaftere Beziehung, um die Gemeinde außerhalb Asturiens bekanntzumachen."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "maliayo",
+          "como": "ma-LIA-yo",
+          "definicion": "Das traditionelle Adjektiv und Einwohnername für Villaviciosa und seine Gemeinde. Es leitet sich vom alten Namen des Flusses ab, der durch die Stadt fließt, dem Maliayo, und die Einheimischen verwenden es mit Stolz, um sich vom Rest Asturiens abzugrenzen."
+        },
+        "porQue": "Ein Abkommen mit dem Centro Asturiano de Barcelona könnte Türen öffnen, damit Unternehmen und Erzeuger aus Villaviciosa ein neues Publikum außerhalb der Gegend erreichen.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "la celebracion del dia de la tierra en",
+      "un convenio de colaboracion con el centro asturiano"
+    ]
+  },
+  {
+    "id": "el-alcalde-de-villaviciosa-invitado-especial-en-barcelona",
+    "url": "/villaviciosa/el-alcalde-de-villaviciosa-invitado-especial-en-barcelona/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "Villaviciosa, protagonista en Barcelona por el Día de la Tierra",
+    "entradilla": "El alcalde representó al concejo en el Centro Asturiano de la ciudad condal durante la celebración de esa efeméride.",
+    "cuerpo": [
+      "Villaviciosa ocupó un lugar destacado en la jornada del Día de la Tierra que organizó el Centro Asturiano de Barcelona, con el alcalde como invitado especial del acto.",
+      "El concejo mallorquín —uno de los más identificados con la manzana y la sidra en Asturias— fue el referente de la velada ante la comunidad asturiana residente en Cataluña."
+    ],
+    "apunte": "La manzana llega más lejos que el AVE.",
+    "enVeinte": [
+      "El alcalde de Villaviciosa fue invitado especial en la celebración del Día de la Tierra que organizó el Centro Asturiano de Barcelona.",
+      "El concejo actuó como protagonista del acto ante la comunidad asturiana de la ciudad condal.",
+      "El material no precisa fecha exacta ni detalles del programa."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "concejo",
+      "como": "con-CE-xo",
+      "definicion": "En Asturias, 'concejo' es la división administrativa equivalente al municipio en el resto de España. Villaviciosa es uno de los 78 concejos asturianos, con capital en la villa del mismo nombre."
+    },
+    "porQue": "Que el concejo sea llamado como referente fuera de Asturias refuerza su proyección, algo que puede repercutir en turismo y en el reconocimiento de sus productos, especialmente la sidra y la manzana.",
+    "etiquetas": [
+      "Villaviciosa",
+      "Centro Asturiano de Barcelona",
+      "alcalde",
+      "Día de la Tierra"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "Centro Asturiano de Barcelona",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/12/13/2026121320165332389.jpg",
+    "fecha": "2026-12-13T19:17:54.000Z",
+    "fuente": {
+      "nombre": "Villaviciosa · feed propio",
+      "url": "https://www.elfielato.es/comarca-de-la-sidra/villaviciosa/villaviciosa-promocion-turistica-barcelona/20261213201754106466.html",
+      "titularOriginal": "El alcalde de Villaviciosa, invitado especial en Barcelona"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa takes centre stage in Barcelona on Earth Day",
+        "entradilla": "The mayor represented the municipality at the Centro Asturiano in the Catalan capital during the celebration of that occasion.",
+        "cuerpo": [
+          "Villaviciosa had a prominent place at the Earth Day event organised by the Centro Asturiano de Barcelona, with the mayor as special guest of honour.",
+          "The Mallorquín municipality — one of the most closely identified with apples and cider in Asturias — was the focus of the evening for the Asturian community living in Catalonia."
+        ],
+        "apunte": "The apple travels further than the high-speed train.",
+        "enVeinte": [
+          "The mayor of Villaviciosa was special guest at the Earth Day celebration organised by the Centro Asturiano de Barcelona.",
+          "The municipality served as the centrepiece of the event before the Asturian community in the Catalan capital.",
+          "The source material provides no exact date or programme details."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "concejo",
+          "como": "con-CE-xo",
+          "definicion": "In Asturias, 'concejo' is the administrative division equivalent to a municipality elsewhere in Spain. Villaviciosa is one of Asturias's 78 concejos, with its capital in the town of the same name."
+        },
+        "porQue": "Being called upon as a point of reference outside Asturias strengthens the municipality's profile, which may have a positive impact on tourism and on the recognition of its products, especially cider and apples.",
+        "lugar": "Centro Asturiano de Barcelona",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa à l'honneur à Barcelone pour le Jour de la Terre",
+        "entradilla": "Le maire a représenté la commune au Centro Asturiano de la capitale catalane lors de la célébration de cet événement.",
+        "cuerpo": [
+          "Villaviciosa a occupé une place de choix lors de la journée du Jour de la Terre organisée par le Centro Asturiano de Barcelona, le maire étant l'invité spécial de la soirée.",
+          "La commune de Mallorquín — l'une de celles qui s'identifient le plus à la pomme et au cidre en Asturies — était à l'honneur devant la communauté asturienne résidant en Catalogne."
+        ],
+        "apunte": "La pomme va plus loin que le train à grande vitesse.",
+        "enVeinte": [
+          "Le maire de Villaviciosa était l'invité spécial de la célébration du Jour de la Terre organisée par le Centro Asturiano de Barcelona.",
+          "La commune a joué le rôle de protagoniste de l'événement devant la communauté asturienne de la capitale catalane.",
+          "Le document source ne précise ni date exacte ni détails du programme."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "concejo",
+          "como": "con-CE-xo",
+          "definicion": "En Asturies, le 'concejo' est la division administrative équivalant à la commune dans le reste de l'Espagne. Villaviciosa est l'une des 78 concejos asturiennes, dont le chef-lieu est la ville du même nom."
+        },
+        "porQue": "Le fait que la commune soit citée comme référence hors d'Asturies renforce son rayonnement, ce qui peut avoir des retombées positives sur le tourisme et sur la reconnaissance de ses produits, notamment le cidre et la pomme.",
+        "lugar": "Centro Asturiano de Barcelona",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa im Mittelpunkt in Barcelona am Tag der Erde",
+        "entradilla": "Der Bürgermeister vertrat die Gemeinde beim Centro Asturiano in der katalanischen Hauptstadt anlässlich dieses Ereignisses.",
+        "cuerpo": [
+          "Villaviciosa stand beim Tag der Erde, den das Centro Asturiano de Barcelona veranstaltete, im Mittelpunkt — der Bürgermeister war Ehrengast des Abends.",
+          "Die Gemeinde Mallorquín — eine der in Asturien am stärksten mit Äpfeln und Apfelwein verbundenen — war der Mittelpunkt des Abends für die in Katalonien lebende asturische Gemeinschaft."
+        ],
+        "apunte": "Der Apfel reist weiter als der Hochgeschwindigkeitszug.",
+        "enVeinte": [
+          "Der Bürgermeister von Villaviciosa war Ehrengast bei der Feier zum Tag der Erde, die das Centro Asturiano de Barcelona ausrichtete.",
+          "Die Gemeinde stand als Hauptprotagonist des Ereignisses vor der asturischen Gemeinschaft in der katalanischen Hauptstadt im Vordergrund.",
+          "Das Quellmaterial nennt weder ein genaues Datum noch Einzelheiten zum Programm."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "concejo",
+          "como": "con-CE-xo",
+          "definicion": "In Asturien ist das 'concejo' die Verwaltungseinheit, die der Gemeinde im übrigen Spanien entspricht. Villaviciosa ist eine der 78 asturischen Gemeinden; ihr Hauptort trägt denselben Namen."
+        },
+        "porQue": "Dass die Gemeinde außerhalb Asturiens als Referenz herangezogen wird, stärkt ihre Außenwirkung, was sich positiv auf den Tourismus und die Bekanntheit ihrer Produkte — vor allem Apfelwein und Äpfel — auswirken kann.",
+        "lugar": "Centro Asturiano de Barcelona",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "la-tarta-de-queso-toma-aviles-con-15-propuestas-diferentes",
+    "url": "/cabrales/la-tarta-de-queso-toma-aviles-con-15-propuestas-diferentes/",
+    "concejo": "Cabrales",
+    "concejoSlug": "cabrales",
+    "seccion": "deporte-y-cultura",
+    "titular": "El queso de Cabrales triunfa en Avilés",
+    "entradilla": "La primera edición del Cheesecake Fest cerró el domingo con quince variedades y ya confirma que vuelve en 2027.",
+    "cuerpo": [
+      "El festival de tartas de queso de Avilés echó el cierre este domingo en el pabellón de Exposiciones de La Magdalena con muy buena respuesta del público. Arrancó el jueves y durante cuatro días siete puestos de venta compitieron con quince propuestas distintas.",
+      "Entre las elaboraciones más llamativas había tartas con sabor a Cabrales, a pistacho y hasta a pastel de pantera rosa. Esta última fue la más vendida de toda la feria.",
+      "La organización da por buena la primera edición y ya anuncia que el festival volverá el año que viene."
+    ],
+    "apunte": "La tarta de pantera rosa ganó en Avilés, pero el Cabrales fue el que dio que hablar.",
+    "enVeinte": [
+      "El Cheesecake Fest de Avilés celebró su primera edición entre el jueves y el domingo con siete puestos y quince tipos de tarta de queso.",
+      "Entre las variedades había una con sabor a Cabrales, que fue de las más destacadas, aunque la de pantera rosa resultó ser la más vendida.",
+      "Los organizadores confirman que el festival volverá en 2027 tras la buena acogida de esta primera edición."
+    ],
+    "cifra": {
+      "numero": "15",
+      "unidad": "variedades de tarta de queso",
+      "glosa": "Siete puestos distintos presentaron en total quince elaboraciones diferentes durante el festival. Desde recetas clásicas hasta combinaciones con queso de Cabrales o pistacho."
+    },
+    "palabra": {
+      "termino": "Cabrales",
+      "como": "Ca-bra-les",
+      "definicion": "Queso asturiano de pasta azul elaborado en el concejo del mismo nombre, en los Picos de Europa. Se madura en cuevas naturales y tiene denominación de origen protegida; su sabor intenso lo hace inconfundible en cualquier receta."
+    },
+    "porQue": "Que una feria gastronómica de Avilés apueste por el Cabrales como sabor de referencia es publicidad de primera para el concejo y para los queseros de la zona.",
+    "etiquetas": [
+      "Cabrales",
+      "gastronomía",
+      "queso",
+      "Avilés"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "gastro",
+    "lugar": "Pabellón de Exposiciones de La Magdalena, Avilés",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.rtpa.es//26/12//20261213143928_RTPA8976825.webp",
+    "fecha": "2026-12-13T17:58:00.000Z",
+    "fuente": {
+      "nombre": "RTPA",
+      "url": "https://www.rtpa.es/noticias-sociedad/2026-12-13/La-tarta-de-queso-toma-Aviles-con-15-propuestas-diferentes_111797166156.html",
+      "titularOriginal": "La tarta de queso toma Avilés con 15 propuestas diferentes"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Cabrales cheese triumphs in Avilés",
+        "entradilla": "The first edition of the Cheesecake Fest closed on Sunday with fifteen varieties and has already confirmed it will return in 2027.",
+        "cuerpo": [
+          "Avilés's cheesecake festival drew to a close this Sunday at the Pabellón de Exposiciones de La Magdalena to a very strong public response. It opened on Thursday and over four days seven stalls competed with fifteen different offerings.",
+          "Among the most eye-catching creations were cakes flavoured with Cabrales, pistachio and even pink panther cake. The last of these was the best-selling item at the entire fair.",
+          "The organisers consider the first edition a success and have already announced that the festival will return next year."
+        ],
+        "apunte": "The pink panther cake won in Avilés, but it was the Cabrales that got everyone talking.",
+        "enVeinte": [
+          "The Cheesecake Fest in Avilés held its first edition from Thursday to Sunday with seven stalls and fifteen types of cheesecake.",
+          "Among the varieties was one flavoured with Cabrales, which was among the most talked-about, although the pink panther one turned out to be the best seller.",
+          "The organisers confirm that the festival will return in 2027 following the warm reception of this first edition."
+        ],
+        "cifra": {
+          "numero": "15",
+          "unidad": "cheesecake varieties",
+          "glosa": "Seven different stalls presented a total of fifteen different creations during the festival. From classic recipes to combinations featuring Cabrales cheese or pistachio."
+        },
+        "palabra": {
+          "termino": "Cabrales",
+          "como": "Ca-bra-les",
+          "definicion": "An Asturian blue-veined cheese made in the municipality of the same name, in the Picos de Europa. It is aged in natural caves and holds a protected designation of origin; its intense flavour makes it unmistakable in any recipe."
+        },
+        "porQue": "A food fair in Avilés choosing Cabrales as its signature flavour is first-rate publicity for the municipality and for the area's cheesemakers.",
+        "lugar": "Pabellón de Exposiciones de La Magdalena, Avilés",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Le fromage de Cabrales triomphe à Avilés",
+        "entradilla": "La première édition du Cheesecake Fest a fermé ses portes dimanche avec quinze variétés et confirme déjà son retour en 2027.",
+        "cuerpo": [
+          "Le festival de cheesecakes d'Avilés a tiré sa révérence ce dimanche au Pabellón de Exposiciones de La Magdalena, avec une très bonne réponse du public. Il avait ouvert jeudi et pendant quatre jours, sept stands ont rivalisé avec quinze propositions différentes.",
+          "Parmi les créations les plus remarquables figuraient des gâteaux aux saveurs de Cabrales, de pistache et même de gâteau panthère rose. Ce dernier a été le plus vendu de toute la foire.",
+          "Les organisateurs jugent cette première édition réussie et annoncent déjà que le festival reviendra l'année prochaine."
+        ],
+        "apunte": "Le gâteau panthère rose a gagné à Avilés, mais c'est le Cabrales qui a fait parler de lui.",
+        "enVeinte": [
+          "Le Cheesecake Fest d'Avilés a tenu sa première édition du jeudi au dimanche avec sept stands et quinze types de cheesecake.",
+          "Parmi les variétés, l'une était parfumée au Cabrales, qui a été l'une des plus remarquées, même si celle à la panthère rose s'est révélée être la plus vendue.",
+          "Les organisateurs confirment que le festival reviendra en 2027 après le bel accueil réservé à cette première édition."
+        ],
+        "cifra": {
+          "numero": "15",
+          "unidad": "variétés de cheesecake",
+          "glosa": "Sept stands différents ont présenté au total quinze créations différentes pendant le festival. Des recettes classiques aux associations avec le fromage de Cabrales ou la pistache."
+        },
+        "palabra": null,
+        "porQue": "Qu'une foire gastronomique d'Avilés choisisse le Cabrales comme saveur de référence constitue une publicité de premier ordre pour la commune et pour les fromagers de la zone.",
+        "lugar": "Pabellón de Exposiciones de La Magdalena, Avilés",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Cabrales-Käse triumphiert in Avilés",
+        "entradilla": "Die erste Ausgabe des Cheesecake Fest schloss am Sonntag mit fünfzehn Varianten und hat bereits bestätigt, dass es 2027 zurückkommt.",
+        "cuerpo": [
+          "Das Käsekuchen-Festival von Avilés schloss diesen Sonntag im Pabellón de Exposiciones de La Magdalena mit sehr guter Resonanz beim Publikum. Es hatte am Donnerstag begonnen, und an vier Tagen traten sieben Stände mit fünfzehn verschiedenen Angeboten gegeneinander an.",
+          "Zu den auffälligsten Kreationen gehörten Kuchen mit Cabrales-, Pistazien- und sogar Pantherrosenkuchen-Geschmack. Letzterer war der meistverkaufte Artikel der gesamten Messe.",
+          "Die Veranstalter werten die erste Ausgabe als Erfolg und kündigen bereits an, dass das Festival im nächsten Jahr zurückkehren wird."
+        ],
+        "apunte": "Der Pantherrosenkuchen gewann in Avilés, doch der Cabrales war es, der für Gesprächsstoff sorgte.",
+        "enVeinte": [
+          "Das Cheesecake Fest in Avilés feierte seine erste Ausgabe von Donnerstag bis Sonntag mit sieben Ständen und fünfzehn Käsekuchen-Sorten.",
+          "Unter den Varianten befand sich eine mit Cabrales-Geschmack, die zu den herausragendsten zählte, obwohl sich die Pantherrosenvariante als die meistverkaufte herausstellte.",
+          "Die Veranstalter bestätigen, dass das Festival nach der guten Aufnahme dieser ersten Ausgabe 2027 zurückkehren wird."
+        ],
+        "cifra": {
+          "numero": "15",
+          "unidad": "Käsekuchen-Varianten",
+          "glosa": "Sieben verschiedene Stände präsentierten während des Festivals insgesamt fünfzehn unterschiedliche Kreationen. Von klassischen Rezepten bis hin zu Kombinationen mit Cabrales-Käse oder Pistazie."
+        },
+        "palabra": {
+          "termino": "Cabrales",
+          "como": "Ca-bra-les",
+          "definicion": "Asturischer Blauschimmelkäse, der in der gleichnamigen Gemeinde in den Picos de Europa hergestellt wird. Er reift in natürlichen Höhlen und trägt eine geschützte Ursprungsbezeichnung; sein intensiver Geschmack macht ihn in jedem Rezept unverwechselbar."
+        },
+        "porQue": "Dass eine Lebensmittelmesse in Avilés Cabrales als ihren charakteristischen Geschmack wählt, ist erstklassige Werbung für die Gemeinde und für die Käsemacher der Region.",
+        "lugar": "Pabellón de Exposiciones de La Magdalena, Avilés",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "este domingo en el pabellon de exposiciones de",
+      "domingo en el pabellon de exposiciones de la",
+      "en el pabellon de exposiciones de la magdalena"
+    ]
+  },
+  {
     "id": "villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali",
     "url": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/",
     "concejo": "Piloña",
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un convenio con el Centro Asturiano de la ciudad condal para atraer personas interesadas en vivir o instalarse en el concejo.",
+    "entradilla": "El alcalde Alejandro Vega firma un convenio con el Centro Asturiano de la ciudad condal para atraer población y visitas.",
     "cuerpo": [
-      "El Ayuntamiento de Villaviciosa ha sellado un acuerdo con el Centro Asturiano de Barcelona para promover conjuntamente los recursos naturales y las opciones residenciales del concejo ante la comunidad asturiana emigrada y el público en general de la capital catalana.",
-      "El alcalde, Alejandro Vega, fue quien rubricó el convenio. Las acciones concretas que se derivarán del acuerdo no han sido detalladas en la información disponible."
+      "Villaviciosa ha dado el paso de promocionarse fuera de Asturias. El alcalde Alejandro Vega cerró un acuerdo con el Centro Asturiano de Barcelona para trabajar juntos en dar a conocer el concejo: sus espacios naturales y su oferta residencial.",
+      "El Centro Asturiano barcelonés actúa de puente: agrupa a asturianos emigrados y a personas con vínculos con la región, un público que ya conoce Asturias y al que puede resultarle atractivo volver o instalarse."
     ],
-    "apunte": "El retorno de los asturianos de la diáspora, ahora convertido en política municipal con traje de acuerdo.",
+    "apunte": "Cuando la montaña no viene a Mahoma, Mahoma coge el AVE.",
     "enVeinte": [
-      "El Ayuntamiento de Villaviciosa y el Centro Asturiano de Barcelona han firmado un convenio de colaboración.",
-      "El objetivo es dar a conocer las posibilidades naturales y residenciales del concejo entre el público catalán y la emigración asturiana.",
-      "El acuerdo lo firmó el alcalde, Alejandro Vega, aunque aún no se han concretado las acciones que se pondrán en marcha."
+      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona.",
+      "El objetivo es promover los recursos naturales y la oferta residencial del concejo entre el público barcelonés y la diáspora asturiana.",
+      "No se han dado detalles sobre las acciones concretas que se desarrollarán al amparo del convenio."
     ],
     "cifra": null,
     "palabra": {
       "termino": "concejo",
-      "como": "con-CE-xo",
-      "definicion": "En Asturias, el concejo es la división administrativa equivalente al municipio en el resto de España. Villaviciosa, como Piloña o Cabrales, es un concejo con su propio ayuntamiento y territorio."
+      "como": "con-ce-jo, igual que en castellano",
+      "definicion": "En Asturias, el concejo es la división administrativa equivalente al municipio. Villaviciosa es el concejo; el ayuntamiento es su órgano de gobierno. Aquí los dos términos conviven, pero 'concejo' tiene más raigambre local."
     },
-    "porQue": "Si el acuerdo atrae nuevos residentes a Villaviciosa, puede ayudar a frenar la despoblación que también presiona a los concejos vecinos del oriente asturiano.",
+    "porQue": "Si el acuerdo cuaja, Villaviciosa podría atraer familias o jubilados dispuestos a instalarse, lo que se traduce en más vecinos, más servicios y más vida para el pueblo.",
     "etiquetas": [
       "Villaviciosa",
       "promoción",
       "Barcelona",
-      "Centro Asturiano"
+      "población"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -44,77 +537,7 @@
       "titularOriginal": "Villaviciosa promociona sus recursos naturales y residenciales «de calidad» en Barcelona"
     },
     "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to attract people interested in living or settling in the municipality.",
-        "cuerpo": [
-          "The council of Villaviciosa has reached an agreement with the Centro Asturiano de Barcelona to jointly promote the natural resources and residential options of the municipality to the Asturian emigrant community and the general public in the Catalan capital.",
-          "Mayor Alejandro Vega was the one who signed the agreement. The specific actions that will follow from it have not been detailed in the information available."
-        ],
-        "apunte": "The return of Asturians from the diaspora, now turned into municipal policy dressed up as an agreement.",
-        "enVeinte": [
-          "The council of Villaviciosa and the Centro Asturiano de Barcelona have signed a collaboration agreement.",
-          "The aim is to raise awareness of the natural and residential possibilities of the municipality among the Catalan public and the Asturian emigrant community.",
-          "The agreement was signed by Mayor Alejandro Vega, though the actions to be carried out have not yet been specified."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "concejo",
-          "como": "con-CE-xo",
-          "definicion": "In Asturias, a concejo is the administrative division equivalent to a municipality in the rest of Spain. Villaviciosa, like Piloña or Cabrales, is a concejo with its own council and territory."
-        },
-        "porQue": "If the agreement attracts new residents to Villaviciosa, it could help slow the depopulation that is also putting pressure on the neighbouring municipalities of eastern Asturias.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Villaviciosa cherche de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe une convention avec le Centro Asturiano de la capitale catalane pour attirer des personnes souhaitant vivre ou s'installer dans la commune.",
-        "cuerpo": [
-          "La mairie de Villaviciosa a conclu un accord avec le Centro Asturiano de Barcelona pour promouvoir conjointement les ressources naturelles et les possibilités résidentielles de la commune auprès de la communauté asturienne émigrée et du grand public de la capitale catalane.",
-          "C'est le maire, Alejandro Vega, qui a signé la convention. Les actions concrètes qui découleront de l'accord n'ont pas été précisées dans les informations disponibles."
-        ],
-        "apunte": "Le retour des Asturiens de la diaspora, désormais érigé en politique municipale sous les traits d'une convention.",
-        "enVeinte": [
-          "La mairie de Villaviciosa et le Centro Asturiano de Barcelona ont signé une convention de collaboration.",
-          "L'objectif est de faire connaître les atouts naturels et résidentiels de la commune auprès du public catalan et de l'émigration asturienne.",
-          "L'accord a été signé par le maire, Alejandro Vega, bien que les actions qui seront mises en œuvre n'aient pas encore été précisées."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "concejo",
-          "como": "con-CE-xo",
-          "definicion": "En Asturies, le concejo est la division administrative équivalente à la commune dans le reste de l'Espagne. Villaviciosa, comme Piloña ou Cabrales, est un concejo doté de sa propre mairie et de son propre territoire."
-        },
-        "porQue": "Si l'accord attire de nouveaux habitants à Villaviciosa, il pourrait contribuer à freiner la dépopulation qui pèse également sur les communes voisines de l'est des Asturies.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet eine Vereinbarung mit dem Centro Asturiano der katalanischen Hauptstadt, um Menschen anzuziehen, die in der Gemeinde leben oder sich niederlassen möchten.",
-        "cuerpo": [
-          "Das Rathaus von Villaviciosa hat eine Vereinbarung mit dem Centro Asturiano de Barcelona geschlossen, um gemeinsam die natürlichen Ressourcen und Wohnmöglichkeiten der Gemeinde gegenüber der ausgewanderten asturischen Gemeinschaft und der breiten Öffentlichkeit in der katalanischen Hauptstadt zu bewerben.",
-          "Bürgermeister Alejandro Vega war derjenige, der die Vereinbarung unterzeichnete. Die konkreten Maßnahmen, die sich aus der Vereinbarung ergeben werden, wurden in den verfügbaren Informationen nicht näher ausgeführt."
-        ],
-        "apunte": "Die Rückkehr der Asturier aus der Diaspora – nun als Kommunalpolitik im Gewand einer Vereinbarung.",
-        "enVeinte": [
-          "Das Rathaus von Villaviciosa und das Centro Asturiano de Barcelona haben eine Kooperationsvereinbarung unterzeichnet.",
-          "Ziel ist es, die natürlichen und wohnlichen Möglichkeiten der Gemeinde sowohl dem katalanischen Publikum als auch der asturischen Auswanderergemeinschaft näherzubringen.",
-          "Die Vereinbarung wurde von Bürgermeister Alejandro Vega unterzeichnet, obwohl die umzusetzenden Maßnahmen noch nicht konkretisiert wurden."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "concejo",
-          "como": "con-CE-xo",
-          "definicion": "In Asturien ist ein concejo die Verwaltungseinheit, die dem Municipio im übrigen Spanien entspricht. Villaviciosa ist, wie Piloña oder Cabrales, ein concejo mit eigenem Rathaus und eigenem Gebiet."
-        },
-        "porQue": "Wenn die Vereinbarung neue Einwohner nach Villaviciosa bringt, könnte sie dazu beitragen, den Bevölkerungsrückgang zu bremsen, der auch die benachbarten Gemeinden im östlichen Asturien unter Druck setzt.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
+    "trad": {},
     "revisar": [
       "con el centro asturiano de la ciudad condal",
       "el centro asturiano de la ciudad condal para"
