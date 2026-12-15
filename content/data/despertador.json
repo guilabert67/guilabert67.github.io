@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-14T06:38:40.916Z",
+  "fecha": "2026-12-15T02:47:52.870Z",
   "puntos": [
     {
-      "concejo": "Cabrales",
-      "frase": "El queso de Cabrales conquista Avilés y el Cheesecake Fest volverá en 2027.",
-      "enlace": "/cabrales/la-tarta-de-queso-toma-aviles-con-15-propuestas-diferentes/"
-    },
-    {
-      "concejo": "Piloña",
-      "frase": "Villaviciosa firma un convenio en Barcelona para atraer nuevos vecinos al concejo.",
-      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
+      "concejo": "Villaviciosa",
+      "frase": "La AS-330 lleva cerrada desde el 21 de diciembre y no abrirá en casi dos meses.",
+      "enlace": "/villaviciosa/la-as-330-estara-cortada-a-partir-del-21-de-diciembre-por-el-asfaltado/"
     },
     {
       "concejo": "Cabrales",
-      "frase": "Cabrales tiene 70 puntos más de cobertura de fibra que su vecino Tresviso.",
-      "enlace": "/cabrales/cabrales-y-tresviso-comparten-codigo-postal-pero-presentan-una-diferen/"
+      "frase": "Sotres lleva días sin cobertura móvil: negocios y sanidad, en riesgo.",
+      "enlace": "/cabrales/sotres-lleva-varios-dias-incomunicada-sin-telefonia-movil/"
+    },
+    {
+      "concejo": "Villaviciosa",
+      "frase": "El TSJA anula el cierre de cinco negocios turísticos en Villaviciosa por un trámite saltado.",
+      "enlace": "/villaviciosa/el-tsja-anula-el-cierre-de-cinco-establecimientos-turisticos-que-decre/"
     }
   ]
 }

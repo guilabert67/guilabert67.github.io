@@ -1,21 +1,21 @@
 {
-  "actualizado": "2026-12-14T06:38:41.094Z",
+  "actualizado": "2026-12-15T02:47:53.006Z",
   "fuente": "Open-Meteo",
   "concejos": {
     "pilona": {
-      "max": 14,
+      "max": 15,
       "min": 4,
       "estado": "Nuboso",
       "lluvia": 0
     },
     "nava": {
       "max": 14,
-      "min": 2,
+      "min": 3,
       "estado": "Nuboso",
       "lluvia": 0
     },
     "cabranes": {
-      "max": 14,
+      "max": 15,
       "min": 4,
       "estado": "Nuboso",
       "lluvia": 0

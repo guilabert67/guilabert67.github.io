@@ -1,5 +1,873 @@
 [
   {
+    "id": "el-tsja-anula-el-cierre-de-cinco-establecimientos-turisticos-que-decre",
+    "url": "/villaviciosa/el-tsja-anula-el-cierre-de-cinco-establecimientos-turisticos-que-decre/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "El TSJA tumba el cierre de cinco negocios turísticos",
+    "entradilla": "El tribunal considera que el Principado se saltó un trámite obligatorio al decretar las clausuras en julio de 2025.",
+    "cuerpo": [
+      "La Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia de Asturias ha dado la razón a cinco establecimientos turísticos al anular la resolución con la que el Gobierno regional ordenó su cierre el pasado julio.",
+      "Los jueces estiman que en aquel procedimiento se omitió un trámite esencial, lo que dejó a los afectados sin poder defenderse como es debido. El Principado, además, tendrá que pagar las costas del proceso."
+    ],
+    "apunte": "Cerrar sin escuchar sale caro: el Principado se va a casa con la condena en costas.",
+    "enVeinte": [
+      "El TSJA anula el cierre de cinco establecimientos turísticos que el Principado decretó en julio de 2025.",
+      "El tribunal aprecia que se omitió un trámite esencial del procedimiento, lo que generó indefensión a los afectados.",
+      "El Gobierno regional ha sido condenado en costas."
+    ],
+    "cifra": {
+      "numero": "5",
+      "unidad": "establecimientos turísticos",
+      "glosa": "Son cinco los negocios cuyo cierre ha quedado sin efecto tras la sentencia. El Principado los clausuró en julio de 2025 y ahora el TSJA obliga a dar marcha atrás."
+    },
+    "palabra": null,
+    "porQue": "Si tienes o frecuentas un negocio turístico en el concejo, la sentencia recuerda que la Administración no puede cerrar un establecimiento sin respetar el derecho a ser escuchado antes de decidir.",
+    "etiquetas": [
+      "Villaviciosa",
+      "TSJA",
+      "turismo",
+      "Principado de Asturias"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/14/maletas-rural-RTstFX3v88gVufEf98mN1QK-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-14T18:29:43.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/tsja-anula-cierre-cinco-establecimientos-turisticos-decreto-20261214124426-nt.html",
+      "titularOriginal": "El TSJA anula el cierre de cinco establecimientos turísticos que decretó el Principado: «Nos generó indefensión»"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The TSJA strikes down the closure of five tourist businesses",
+        "entradilla": "The court finds that the Principality skipped a mandatory step when it ordered the closures in July 2025.",
+        "cuerpo": [
+          "The Administrative Chamber of the High Court of Justice of Asturias has ruled in favour of five tourist establishments, annulling the order by which the regional government decreed their closure last July.",
+          "The judges find that an essential procedural step was omitted, leaving those affected unable to defend themselves properly. The Principality will also have to pay the legal costs."
+        ],
+        "apunte": "Closing without a hearing comes at a price: the Principality goes home with the costs ruling against it.",
+        "enVeinte": [
+          "The TSJA annuls the closure of five tourist establishments that the Principality ordered in July 2025.",
+          "The court finds that an essential procedural step was omitted, leaving those affected without the means to defend themselves.",
+          "The regional government has been ordered to pay legal costs."
+        ],
+        "cifra": {
+          "numero": "5",
+          "unidad": "tourist establishments",
+          "glosa": "Five are the businesses whose closure has been set aside following the ruling. The Principality shut them down in July 2025; the TSJA now orders that decision to be reversed."
+        },
+        "palabra": null,
+        "porQue": "If you own or regularly visit a tourist business in the municipality, the ruling is a reminder that the Administration cannot close an establishment without respecting the right to be heard before a decision is made.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Le TSJA annule la fermeture de cinq établissements touristiques",
+        "entradilla": "Le tribunal estime que la Principauté a omis une étape obligatoire lorsqu'elle a ordonné les fermetures en juillet 2025.",
+        "cuerpo": [
+          "La chambre administrative du Tribunal supérieur de justice des Asturies a donné raison à cinq établissements touristiques en annulant la décision par laquelle le gouvernement régional avait ordonné leur fermeture le mois de juillet dernier.",
+          "Les juges estiment qu'une étape essentielle de la procédure a été omise, ce qui a privé les intéressés de la possibilité de se défendre convenablement. La Principauté devra en outre prendre en charge les dépens."
+        ],
+        "apunte": "Fermer sans entendre coûte cher : la Principauté repart avec la condamnation aux dépens.",
+        "enVeinte": [
+          "Le TSJA annule la fermeture de cinq établissements touristiques que la Principauté avait ordonnée en juillet 2025.",
+          "Le tribunal relève qu'une étape essentielle de la procédure a été omise, ce qui a placé les intéressés en situation de ne pouvoir se défendre.",
+          "Le gouvernement régional a été condamné aux dépens."
+        ],
+        "cifra": {
+          "numero": "5",
+          "unidad": "établissements touristiques",
+          "glosa": "Cinq établissements voient leur fermeture annulée à la suite du jugement. La Principauté les avait fermés en juillet 2025 ; le TSJA oblige désormais à revenir en arrière."
+        },
+        "palabra": null,
+        "porQue": "Si vous êtes propriétaire ou habitué d'un établissement touristique dans la commune, le jugement rappelle que l'Administration ne peut fermer un établissement sans respecter le droit d'être entendu avant toute décision.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "TSJA kippt die Schließung von fünf Tourismusbetrieben",
+        "entradilla": "Das Gericht stellt fest, dass das Fürstentum beim Erlass der Schließungen im Juli 2025 einen zwingend vorgeschriebenen Verfahrensschritt übergangen hat.",
+        "cuerpo": [
+          "Die Verwaltungskammer des Obersten Gerichtshofs von Asturien hat fünf Tourismusbetrieben Recht gegeben und den Beschluss aufgehoben, mit dem die Regionalregierung im vergangenen Juli deren Schließung angeordnet hatte.",
+          "Die Richter stellen fest, dass ein wesentlicher Verfahrensschritt ausgelassen wurde, wodurch die Betroffenen keine Möglichkeit hatten, sich angemessen zu verteidigen. Das Fürstentum muss darüber hinaus die Verfahrenskosten tragen."
+        ],
+        "apunte": "Schließen ohne Anhörung kommt teuer: Das Fürstentum geht mit der Kostenentscheidung nach Hause.",
+        "enVeinte": [
+          "Der TSJA hebt die Schließung von fünf Tourismusbetrieben auf, die das Fürstentum im Juli 2025 angeordnet hatte.",
+          "Das Gericht stellt fest, dass ein wesentlicher Verfahrensschritt übergangen wurde, was die Betroffenen in eine Lage versetzte, in der sie sich nicht verteidigen konnten.",
+          "Die Regionalregierung wurde zur Tragung der Verfahrenskosten verurteilt."
+        ],
+        "cifra": {
+          "numero": "5",
+          "unidad": "Tourismusbetriebe",
+          "glosa": "Fünf Betriebe, deren Schließung infolge des Urteils aufgehoben wurde. Das Fürstentum hatte sie im Juli 2025 geschlossen; der TSJA verpflichtet nun zur Rücknahme dieser Entscheidung."
+        },
+        "palabra": null,
+        "porQue": "Wenn Sie in der Gemeinde einen Tourismusbetrieb führen oder regelmäßig besuchen, erinnert das Urteil daran, dass die Verwaltung einen Betrieb nicht schließen darf, ohne das Recht auf Anhörung vor der Entscheidung zu wahren.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "la-feria-del-regalo-en-villaviciosa-busca-reforzar-su-apuesta-por-el-c",
+    "url": "/villaviciosa/la-feria-del-regalo-en-villaviciosa-busca-reforzar-su-apuesta-por-el-c/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "agenda",
+    "titular": "La Feria del Regalo llega esta semana a Villaviciosa",
+    "entradilla": "Tres días para comprar de cerquina, en pleno corazón de la capital maliaya.",
+    "cuerpo": [
+      "La Plaza de Abastos y la calle Mercado acogen del 18 al 20 de diciembre la Feria del Regalo, una cita pensada para dar un empujón al comercio local en los días previos a las fiestas.",
+      "La iniciativa apuesta por acercar la oferta de los negocios de la zona a quienes buscan alternativas al consumo a distancia, poniendo en valor lo que da de sí el propio concejo."
+    ],
+    "apunte": "El regalo más sostenible: el que no viaja más de diez minutos.",
+    "enVeinte": [
+      "Villaviciosa celebra la Feria del Regalo del 18 al 20 de diciembre en la Plaza de Abastos y la calle Mercado.",
+      "El evento busca impulsar el comercio de proximidad en plenas fiestas navideñas.",
+      "No se han publicado datos sobre horarios ni precio de acceso."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "maliaya",
+      "como": "ma-LIA-ya",
+      "definicion": "Gentilicio informal con el que se conoce todo lo relacionado con Villaviciosa. Sus vecinos son los maliayas, y así llaman también a lo que es de allí: 'la capital maliaya' es, sin más, Villaviciosa."
+    },
+    "porQue": "Si piensas en tus regalos de Navidad, tienes tres días para encontrarlos a un paseo de casa y dejar el dinero en el concejo.",
+    "etiquetas": [
+      "Villaviciosa",
+      "comercio local",
+      "Feria del Regalo",
+      "Navidad"
+    ],
+    "fechaEvento": "2026-12-18",
+    "tipoEvento": "feria",
+    "lugar": "Plaza de Abastos y calle Mercado, Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/14/regalo-feria-villaviciosa-RO2xTqdnP4YPaNGhX0aw3MN-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-14T18:10:33.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/feria-regalo-villaviciosa-busca-reforzar-apuesta-comercio-20261214191032-nt.html",
+      "titularOriginal": "La Feria del Regalo en Villaviciosa busca reforzar su apuesta por el comercio de proximidad"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The Feria del Regalo comes to Villaviciosa this week",
+        "entradilla": "Three days to shop close to home, in the very heart of the maliaya capital.",
+        "cuerpo": [
+          "Plaza de Abastos and calle Mercado host the Feria del Regalo from 18 to 20 December, an event designed to give local trade a boost in the days leading up to the festivities.",
+          "The initiative aims to bring the offer of local businesses closer to those looking for alternatives to online shopping, highlighting what the municipality itself has to offer."
+        ],
+        "apunte": "The most sustainable gift: the one that travels no more than ten minutes.",
+        "enVeinte": [
+          "Villaviciosa holds the Feria del Regalo from 18 to 20 December at Plaza de Abastos and calle Mercado.",
+          "The event aims to boost neighbourhood commerce in the middle of the Christmas season.",
+          "No information has been published on opening hours or admission."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "maliaya",
+          "como": "ma-LIA-ya",
+          "definicion": "An informal adjective used to describe everything connected with Villaviciosa. Its residents are called maliayas, and so is anything that comes from there: 'the maliaya capital' is simply Villaviciosa."
+        },
+        "porQue": "If you are thinking about your Christmas presents, you have three days to find them within walking distance of home and keep your money in the municipality.",
+        "lugar": "Plaza de Abastos and calle Mercado, Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La Feria del Regalo arrive cette semaine à Villaviciosa",
+        "entradilla": "Trois jours pour faire ses achats tout près de chez soi, au cœur même de la capitale maliaya.",
+        "cuerpo": [
+          "La Plaza de Abastos et la calle Mercado accueillent du 18 au 20 décembre la Feria del Regalo, un rendez-vous conçu pour donner un coup de pouce au commerce local dans les jours précédant les fêtes.",
+          "L'initiative cherche à rapprocher l'offre des commerces de la zone de ceux qui cherchent des alternatives à la consommation à distance, en mettant en valeur ce que la commune elle-même a à offrir."
+        ],
+        "apunte": "Le cadeau le plus durable : celui qui ne voyage pas plus de dix minutes.",
+        "enVeinte": [
+          "Villaviciosa célèbre la Feria del Regalo du 18 au 20 décembre à la Plaza de Abastos et à la calle Mercado.",
+          "L'événement vise à soutenir le commerce de proximité en pleine période de fêtes de Noël.",
+          "Aucune information n'a été publiée sur les horaires ni sur le prix d'entrée."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "maliaya",
+          "como": "ma-LIA-ya",
+          "definicion": "Gentilé informel désignant tout ce qui se rapporte à Villaviciosa. Ses habitants sont appelés les maliayas, et le mot s'applique aussi à tout ce qui vient de là-bas : «la capitale maliaya», c'est tout simplement Villaviciosa."
+        },
+        "porQue": "Si vous pensez à vos cadeaux de Noël, vous avez trois jours pour les trouver à deux pas de chez vous et laisser votre argent dans la commune.",
+        "lugar": "Plaza de Abastos et calle Mercado, Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Die Feria del Regalo kommt diese Woche nach Villaviciosa",
+        "entradilla": "Drei Tage zum Einkaufen gleich um die Ecke, mitten im Herzen der maliaya-Hauptstadt.",
+        "cuerpo": [
+          "Die Plaza de Abastos und die calle Mercado empfangen vom 18. bis 20. Dezember die Feria del Regalo, eine Veranstaltung, die dem lokalen Handel in den Tagen vor den Feiertagen einen Schub geben soll.",
+          "Die Initiative will das Angebot der Betriebe vor Ort denjenigen näherbringen, die Alternativen zum Fernkauf suchen, und zeigen, was die eigene Gemeinde zu bieten hat."
+        ],
+        "apunte": "Das nachhaltigste Geschenk: das, das nicht mehr als zehn Minuten reist.",
+        "enVeinte": [
+          "Villaviciosa veranstaltet die Feria del Regalo vom 18. bis 20. Dezember auf der Plaza de Abastos und der calle Mercado.",
+          "Die Veranstaltung soll den Nahhandel mitten in der Weihnachtszeit ankurbeln.",
+          "Es wurden keine Angaben zu Öffnungszeiten oder Eintrittspreisen veröffentlicht."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "maliaya",
+          "como": "ma-LIA-ya",
+          "definicion": "Ein informelles Adjektiv für alles, was mit Villaviciosa zu tun hat. Die Einwohner heißen maliayas, und so bezeichnet man auch alles, was von dort stammt: «die maliaya-Hauptstadt» ist schlicht und einfach Villaviciosa."
+        },
+        "porQue": "Wer schon an seine Weihnachtsgeschenke denkt, hat drei Tage Zeit, sie zu Fuß von zu Hause zu finden und sein Geld in der Gemeinde zu lassen.",
+        "lugar": "Plaza de Abastos und calle Mercado, Villaviciosa",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "la plaza de abastos y la calle mercado"
+    ]
+  },
+  {
+    "id": "sotres-lleva-varios-dias-incomunicada-sin-telefonia-movil",
+    "url": "/cabrales/sotres-lleva-varios-dias-incomunicada-sin-telefonia-movil/",
+    "concejo": "Cabrales",
+    "concejoSlug": "cabrales",
+    "seccion": "avisos",
+    "titular": "Sotres lleva días sin cobertura móvil",
+    "entradilla": "Ningún operador funciona en el pueblo, y el aislamiento amenaza tanto a los negocios como a la asistencia sanitaria.",
+    "cuerpo": [
+      "Sotres, el pueblo más alto de Cabrales, enclavado en los Picos de Europa, lleva varios días sin telefonía móvil. El corte afecta a todas las compañías, lo que deja a sus vecinos completamente incomunicados por esa vía.",
+      "La situación pesa especialmente en un entorno de alta montaña: sin señal, la actividad económica —casas rurales, turismo— se resiente, y atender una urgencia médica se complica de forma considerable."
+    ],
+    "apunte": "Alta montaña, sin cobertura y en diciembre: combinación que no le desea nadie a su pueblo.",
+    "enVeinte": [
+      "Sotres lleva varios días sin cobertura móvil de ningún operador.",
+      "El corte compromete la actividad económica y la atención sanitaria en un pueblo de alta montaña.",
+      "No hay plazo de restablecimiento conocido hasta la fecha."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Un vecino de Sotres sin móvil no puede llamar a urgencias, gestionar una reserva ni avisar a la familia: en alta montaña, la cobertura no es un lujo sino una cuerda de seguridad.",
+    "etiquetas": [
+      "Sotres",
+      "telefonía",
+      "Cabrales",
+      "Picos de Europa"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2024/10/24/2024102419523145907.jpg",
+    "fecha": "2026-12-14T17:15:52.000Z",
+    "fuente": {
+      "nombre": "Cabrales · feed propio",
+      "url": "https://www.elfielato.es/comarca-picos-europa/cabrales/sotres-incomunicada-telefonia-movil/20261214181552106492.html",
+      "titularOriginal": "Sotres lleva varios días incomunicada, sin telefonía móvil"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Sotres has been without mobile coverage for days",
+        "entradilla": "No carrier works in the village, and the blackout threatens both local businesses and emergency healthcare.",
+        "cuerpo": [
+          "Sotres, the highest village in the Cabrales municipality, nestled in the Picos de Europa, has had no mobile phone service for several days. The outage affects all carriers, leaving residents completely cut off from communication by that means.",
+          "The situation weighs especially heavily in a high-mountain setting: with no signal, economic activity — rural guesthouses, tourism — suffers, and responding to a medical emergency becomes considerably more complicated."
+        ],
+        "apunte": "High mountain, no coverage, and in December: a combination nobody would wish on their village.",
+        "enVeinte": [
+          "Sotres has been without mobile coverage from any carrier for several days.",
+          "The outage is undermining economic activity and healthcare provision in a high-mountain village.",
+          "No restoration deadline is known at this time."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "A Sotres resident without a mobile phone cannot call emergency services, manage a booking or notify family: in the high mountains, coverage is not a luxury but a lifeline.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Sotres est sans réseau mobile depuis plusieurs jours",
+        "entradilla": "Aucun opérateur ne fonctionne dans le village, et l'isolement menace aussi bien les commerces que les secours médicaux.",
+        "cuerpo": [
+          "Sotres, le village le plus haut de la commune de Cabrales, niché dans les Picos de Europa, est privé de téléphonie mobile depuis plusieurs jours. La coupure touche tous les opérateurs, laissant les habitants totalement sans communication par ce biais.",
+          "La situation est particulièrement lourde à porter en milieu de haute montagne : sans signal, l'activité économique — maisons rurales, tourisme — en pâtit, et la prise en charge d'une urgence médicale devient considérablement plus compliquée."
+        ],
+        "apunte": "Haute montagne, sans réseau et en décembre : une combinaison que personne ne souhaiterait à son village.",
+        "enVeinte": [
+          "Sotres est sans réseau mobile, tous opérateurs confondus, depuis plusieurs jours.",
+          "La coupure compromet l'activité économique et les soins médicaux dans un village de haute montagne.",
+          "Aucune date de rétablissement n'est connue à ce jour."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Un habitant de Sotres sans téléphone mobile ne peut ni appeler les urgences, ni gérer une réservation, ni prévenir sa famille : en haute montagne, le réseau n'est pas un luxe, c'est une corde de sécurité.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Sotres ist seit Tagen ohne Mobilfunkempfang",
+        "entradilla": "In dem Dorf funktioniert kein einziger Anbieter, und die Isolation gefährdet sowohl die Betriebe als auch die medizinische Versorgung.",
+        "cuerpo": [
+          "Sotres, das höchstgelegene Dorf der Gemeinde Cabrales, eingebettet in die Picos de Europa, ist seit mehreren Tagen ohne Mobilfunk. Der Ausfall betrifft alle Anbieter und lässt die Einwohner auf diesem Weg vollständig von der Außenwelt abgeschnitten.",
+          "Die Lage wiegt in einem Hochgebirgsumfeld besonders schwer: Ohne Empfang leidet die wirtschaftliche Aktivität — Ferienhäuser, Tourismus —, und die Versorgung im medizinischen Notfall wird erheblich erschwert."
+        ],
+        "apunte": "Hochgebirge, kein Empfang und das im Dezember: eine Kombination, die niemand seinem Dorf wünscht.",
+        "enVeinte": [
+          "Sotres ist seit mehreren Tagen bei keinem einzigen Anbieter erreichbar.",
+          "Der Ausfall gefährdet die wirtschaftliche Aktivität und die Gesundheitsversorgung in einem Hochgebirgsdorf.",
+          "Ein Datum für die Wiederherstellung des Empfangs ist bislang nicht bekannt."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Ein Bewohner von Sotres ohne Mobiltelefon kann weder den Notruf wählen, noch eine Buchung verwalten, noch die Familie benachrichtigen: Im Hochgebirge ist Netzempfang kein Luxus, sondern ein Sicherheitsseil.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "asturias-castilla-y-leon-y-cantabria-fijan-6-7-millones-para-proyectos",
+    "url": "/cabrales/asturias-castilla-y-leon-y-cantabria-fijan-6-7-millones-para-proyectos/",
+    "concejo": "Cabrales",
+    "concejoSlug": "cabrales",
+    "seccion": "actualidad",
+    "titular": "6,7 millones para Picos de Europa en 2027",
+    "entradilla": "El Patronato del Parque Nacional aprueba el presupuesto más alto de las tres comunidades, con 2,4 millones para la vertiente asturiana.",
+    "cuerpo": [
+      "Las tres comunidades que comparten Picos de Europa —Asturias, Cantabria y Castilla y León— han acordado un presupuesto conjunto de 6,75 millones de euros para el año que viene. De esa cantidad, 2,4 millones irán a la parte asturiana del parque, destinados a conservación de ecosistemas, mejora de infraestructuras y apoyo a los municipios del entorno.",
+      "El acuerdo salió de la vigésimo-séptima reunión del Patronato del Parque Nacional, la primera desde que las tres regiones aprobaron el nuevo Plan Rector de Uso y Gestión. Entre los vecinos de Cabrales, el encuentro tiene una novedad de peso: el Patronato ratificó el acuerdo para pedir a la Unesco que el concejo de Peñamellera Alta se incorpore a la Reserva de la Biosfera de los Picos de Europa.",
+      "Por la parte castellanoleonesa se anunciaron actuaciones concretas para 2027: terminar el mirador de Pandetrave, completar el aparcamiento del centro de visitantes de Posada de Valdeón y mejorar la senda del Cares. Las obras en la vertiente asturiana no se detallan en el acuerdo."
+    ],
+    "apunte": "Peñamellera Alta llama a la puerta de la Biosfera: a ver si la Unesco le abre.",
+    "enVeinte": [
+      "Las tres comunidades autónomas que gestionan Picos de Europa han aprobado un presupuesto conjunto de 6,75 millones para 2027, de los que 2,4 millones corresponden a la vertiente asturiana.",
+      "El Patronato ratificó además el acuerdo para solicitar a la Unesco que el concejo de Peñamellera Alta se sume a la Reserva de la Biosfera de los Picos de Europa.",
+      "El dinero se destinará a conservación de ecosistemas, mejora de infraestructuras y apoyo a los municipios del entorno del parque."
+    ],
+    "cifra": {
+      "numero": "2,4 millones",
+      "unidad": "euros",
+      "glosa": "Es la parte del presupuesto total de 6,75 millones que se invertirá en la vertiente asturiana del Parque Nacional en 2027. El resto se reparte entre Cantabria y Castilla y León según sus tramos del parque."
+    },
+    "palabra": {
+      "termino": "PRUG",
+      "como": "pe-erre-u-ge, por sus siglas",
+      "definicion": "El Plan Rector de Uso y Gestión es el reglamento que fija qué se puede y qué no se puede hacer dentro del Parque Nacional: desde las obras hasta el pastoreo, pasando por el turismo. Las tres comunidades acaban de aprobar uno nuevo de forma conjunta."
+    },
+    "porQue": "Para los concejos del entorno del parque —Cabrales el primero—, más presupuesto puede traducirse en mejor acceso, infraestructuras cuidadas y algo de oxígeno económico para quienes viven y trabajan dentro del espacio protegido.",
+    "etiquetas": [
+      "Picos de Europa",
+      "Cabrales",
+      "medio ambiente",
+      "Reserva de la Biosfera"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://static.eldiario.es/clip/6814963e-98cf-4f4f-8700-6582d71ec5af_16-9-discover-aspect-ratio_default_0.jpg",
+    "fecha": "2026-12-14T16:41:25.000Z",
+    "fuente": {
+      "nombre": "elDiario.es Asturias",
+      "url": "https://www.eldiario.es/asturias/asturias-castilla-leon-cantabria-fijan-6-7-millones-proyectos-picos-europa_1_13735851.html",
+      "titularOriginal": "Asturias, Castilla y León y Cantabria fijan 6,7 millones para proyectos en Picos de Europa"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "€6.7 million for Picos de Europa in 2027",
+        "entradilla": "The National Park Board approves the highest budget across the three regions, with €2.4 million for the Asturian side.",
+        "cuerpo": [
+          "The three regions sharing Picos de Europa — Asturias, Cantabria and Castilla y León — have agreed a joint budget of €6.75 million for next year. Of that amount, €2.4 million will go to the Asturian section of the park, earmarked for ecosystem conservation, infrastructure improvements and support for the municipalities in the surrounding area.",
+          "The agreement came out of the twenty-seventh meeting of the National Park Board, the first since the three regions approved the new Plan Rector de Uso y Gestión. For residents of Cabrales, the meeting brought one significant piece of news: the Board ratified the agreement to ask Unesco to incorporate the municipality of Peñamellera Alta into the Reserva de la Biosfera de los Picos de Europa.",
+          "On the Castile and León side, specific actions for 2027 were announced: completing the Pandetrave viewpoint, finishing the visitor centre car park at Posada de Valdeón and improving the Cares trail. Works on the Asturian side are not detailed in the agreement."
+        ],
+        "apunte": "Peñamellera Alta is knocking on the Biosphere's door — now to see whether Unesco answers.",
+        "enVeinte": [
+          "The three autonomous regions managing Picos de Europa have approved a joint budget of €6.75 million for 2027, of which €2.4 million corresponds to the Asturian side.",
+          "The Board also ratified the agreement to ask Unesco to bring the municipality of Peñamellera Alta into the Reserva de la Biosfera de los Picos de Europa.",
+          "The money will go towards ecosystem conservation, infrastructure improvements and support for the municipalities surrounding the park."
+        ],
+        "cifra": {
+          "numero": "2.4 million",
+          "unidad": "euros",
+          "glosa": "This is the share of the total €6.75 million budget that will be invested in the Asturian side of the National Park in 2027. The remainder is divided between Cantabria and Castilla y León according to their sections of the park."
+        },
+        "palabra": {
+          "termino": "PRUG",
+          "como": "pe-erre-u-ge, spelled out as initials",
+          "definicion": "The Plan Rector de Uso y Gestión is the regulation that sets out what may and may not be done inside the National Park: from construction works to grazing, including tourism. The three regions have just jointly approved a new one."
+        },
+        "porQue": "For the municipalities surrounding the park — Cabrales first among them — a higher budget can translate into better access, well-maintained infrastructure and a degree of economic breathing room for those who live and work within the protected area.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "6,7 millions d'euros pour les Picos de Europa en 2027",
+        "entradilla": "Le Patronato du Parc National approuve le budget le plus élevé des trois communautés, avec 2,4 millions pour le versant asturien.",
+        "cuerpo": [
+          "Les trois communautés qui se partagent les Picos de Europa — Asturias, Cantabrie et Castille-et-León — ont arrêté un budget conjoint de 6,75 millions d'euros pour l'année prochaine. Sur cette somme, 2,4 millions iront à la partie asturienne du parc, destinés à la conservation des écosystèmes, à l'amélioration des infrastructures et au soutien des communes environnantes.",
+          "L'accord est sorti de la vingt-septième réunion du Patronato du Parc National, la première depuis que les trois communautés ont approuvé le nouveau Plan Rector de Uso y Gestión. Pour les habitants de Cabrales, la réunion apporte une nouveauté de taille : le Patronato a ratifié l'accord pour demander à l'Unesco d'intégrer la commune de Peñamellera Alta à la Reserva de la Biosfera de los Picos de Europa.",
+          "Du côté castillan-léonais, des actions concrètes pour 2027 ont été annoncées : achever le belvédère de Pandetrave, compléter le parking du centre de visiteurs de Posada de Valdeón et améliorer le sentier du Cares. Les travaux sur le versant asturien ne sont pas détaillés dans l'accord."
+        ],
+        "apunte": "Peñamellera Alta frappe à la porte de la Réserve de biosphère : reste à savoir si l'Unesco lui ouvre.",
+        "enVeinte": [
+          "Les trois communautés autonomes qui gèrent les Picos de Europa ont approuvé un budget conjoint de 6,75 millions d'euros pour 2027, dont 2,4 millions correspondent au versant asturien.",
+          "Le Patronato a également ratifié l'accord pour demander à l'Unesco que la commune de Peñamellera Alta rejoigne la Reserva de la Biosfera de los Picos de Europa.",
+          "L'argent sera consacré à la conservation des écosystèmes, à l'amélioration des infrastructures et au soutien des communes entourant le parc."
+        ],
+        "cifra": {
+          "numero": "2,4 millions",
+          "unidad": "euros",
+          "glosa": "C'est la part du budget total de 6,75 millions d'euros qui sera investie dans le versant asturien du Parc National en 2027. Le reste est réparti entre la Cantabrie et la Castille-et-León selon leurs tronçons du parc."
+        },
+        "palabra": {
+          "termino": "PRUG",
+          "como": "pe-erre-u-ge, épelé lettre par lettre",
+          "definicion": "Le Plan Rector de Uso y Gestión est le règlement qui fixe ce qui est autorisé ou non à l'intérieur du Parc National : des travaux de construction au pastoralisme, en passant par le tourisme. Les trois communautés viennent d'en approuver conjointement un nouveau."
+        },
+        "porQue": "Pour les communes entourant le parc — Cabrales en premier lieu — un budget plus élevé peut se traduire par un meilleur accès, des infrastructures entretenues et un peu d'oxygène économique pour ceux qui vivent et travaillent à l'intérieur de l'espace protégé.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "6,7 Millionen Euro für Picos de Europa im Jahr 2027",
+        "entradilla": "Das Patronato des Nationalparks verabschiedet das höchste Budget aller drei Regionen, davon 2,4 Millionen für die asturische Seite.",
+        "cuerpo": [
+          "Die drei Regionen, die sich die Picos de Europa teilen — Asturien, Kantabrien und Kastilien-León — haben ein gemeinsames Budget von 6,75 Millionen Euro für das kommende Jahr beschlossen. Davon fließen 2,4 Millionen in den asturischen Teil des Parks: für den Schutz der Ökosysteme, die Verbesserung der Infrastruktur und die Unterstützung der umliegenden Gemeinden.",
+          "Die Einigung entstand in der siebenundzwanzigsten Sitzung des Patronato des Nationalparks, der ersten seit der gemeinsamen Verabschiedung des neuen Plan Rector de Uso y Gestión durch die drei Regionen. Für die Bewohner von Cabrales bringt das Treffen eine wichtige Neuigkeit: Das Patronato ratifizierte das Abkommen, die Unesco zu ersuchen, die Gemeinde Peñamellera Alta in die Reserva de la Biosfera de los Picos de Europa aufzunehmen.",
+          "Für die kastilisch-leonesische Seite wurden konkrete Maßnahmen für 2027 angekündigt: die Fertigstellung des Aussichtspunkts Pandetrave, die Vervollständigung des Parkplatzes am Besucherzentrum von Posada de Valdeón und die Verbesserung des Cares-Weges. Die Arbeiten auf der asturischen Seite werden in der Vereinbarung nicht näher ausgeführt."
+        ],
+        "apunte": "Peñamellera Alta klopft an die Tür der Biosphäre — bleibt abzuwarten, ob die Unesco öffnet.",
+        "enVeinte": [
+          "Die drei autonomen Regionen, die die Picos de Europa verwalten, haben ein gemeinsames Budget von 6,75 Millionen Euro für 2027 beschlossen, wovon 2,4 Millionen auf die asturische Seite entfallen.",
+          "Das Patronato ratifizierte außerdem das Abkommen, die Unesco zu ersuchen, die Gemeinde Peñamellera Alta in die Reserva de la Biosfera de los Picos de Europa aufzunehmen.",
+          "Das Geld wird für den Schutz der Ökosysteme, die Verbesserung der Infrastruktur und die Unterstützung der Gemeinden im Umfeld des Parks eingesetzt."
+        ],
+        "cifra": {
+          "numero": "2,4 Millionen",
+          "unidad": "Euro",
+          "glosa": "Das ist der Anteil am Gesamtbudget von 6,75 Millionen Euro, der 2027 in die asturische Seite des Nationalparks investiert wird. Der Rest verteilt sich auf Kantabrien und Kastilien-León entsprechend ihren jeweiligen Parkabschnitten."
+        },
+        "palabra": {
+          "termino": "PRUG",
+          "como": "pe-erre-u-ge, buchstabiert als Abkürzung",
+          "definicion": "Der Plan Rector de Uso y Gestión ist die Verordnung, die festlegt, was innerhalb des Nationalparks erlaubt ist und was nicht: von Bauvorhaben über Viehweide bis hin zum Tourismus. Die drei Regionen haben gemeinsam eine neue Fassung verabschiedet."
+        },
+        "porQue": "Für die Gemeinden rund um den Park — allen voran Cabrales — kann ein höheres Budget bessere Zugänglichkeit, gepflegte Infrastruktur und etwas wirtschaftliche Luft für diejenigen bedeuten, die innerhalb des Schutzgebiets leben und arbeiten.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "a la reserva de la biosfera de los",
+      "la reserva de la biosfera de los picos",
+      "reserva de la biosfera de los picos de",
+      "de la biosfera de los picos de europa",
+      "aparcamiento del centro de visitantes de posada de",
+      "del centro de visitantes de posada de valdeon",
+      "centro de visitantes de posada de valdeon y"
+    ]
+  },
+  {
+    "id": "el-guia-de-alta-montana-jordi-corominas-distinguido-con-el-primer-prem",
+    "url": "/cabrales/el-guia-de-alta-montana-jordi-corominas-distinguido-con-el-primer-prem/",
+    "concejo": "Cabrales",
+    "concejoSlug": "cabrales",
+    "seccion": "agenda",
+    "titular": "Jordi Corominas gana el primer Premio Picu Urriellu 2027",
+    "entradilla": "El alpinista catalán, conocido por coronar en solitario la Magic Line del K2, recibe el galardón dedicado a los guías de montaña.",
+    "cuerpo": [
+      "La Asociación de Escaladores Históricos del Naranjo de Bulnes-Picu Urriellu acaba de anunciar el primer galardonado de su tercera edición: Jordi Corominas se lleva el Premio Alfonso Martínez a los Guías de Montaña. El colectivo lo preside el parragués Bernabé Aguirre.",
+      "Corominas subió en solitario y sin oxígeno la Magic Line del K2 en agosto de 2004, una de las rutas más exigentes del himalayismo. En 2024 recibió el Piolet d'Or Internacional por toda su trayectoria. Ahora suma este reconocimiento asturiano.",
+      "La entrega de los seis premios de esta edición está prevista para el sábado 13 de marzo de 2027 en el Auditorio Príncipe Felipe de Oviedo. Quedan por fallar cinco galardones más, entre ellos los dedicados a escalada y alpinismo, cultura montañera, turismo y divulgación, joven promesa y solidaridad."
+    ],
+    "apunte": "El Naranjo sigue repartiendo gloria, aunque haya que ir a Oviedo a recogerla.",
+    "enVeinte": [
+      "El alpinista Jordi Corominas gana el Premio Alfonso Martínez a los Guías de Montaña, primer galardón fallado de los Premios Picu Urriellu 2027.",
+      "Corominas es conocido por haber coronado en solitario la Magic Line del K2 en 2004 y por el Piolet d'Or Internacional que recibió en 2024.",
+      "La entrega de los seis premios tendrá lugar el 13 de marzo de 2027 en el Auditorio Príncipe Felipe de Oviedo."
+    ],
+    "cifra": {
+      "numero": "6",
+      "unidad": "premios",
+      "glosa": "Los Premios Picu Urriellu reparten seis distinciones en cada edición. Esta tercera arranca con el galardón a los guías de montaña; los otros cinco se irán anunciando antes de la gala de marzo."
+    },
+    "palabra": {
+      "termino": "Picu Urriellu",
+      "como": "Picu Urriellu (en asturiano); en castellano, Naranjo de Bulnes",
+      "definicion": "Aguja de caliza de 2.519 metros en el macizo central de los Picos de Europa, en el concejo de Cabrales. Es uno de los grandes iconos del alpinismo español y da nombre a estos premios."
+    },
+    "porQue": "Un premio impulsado desde Cabrales —con un presidente de Parres al frente— pone el nombre del Picu Urriellu en boca de la comunidad alpinista internacional cada año.",
+    "etiquetas": [
+      "Picu Urriellu",
+      "montañismo",
+      "Cabrales",
+      "premios"
+    ],
+    "fechaEvento": "2027-03-13",
+    "tipoEvento": "feria",
+    "lugar": "Auditorio Príncipe Felipe de Oviedo",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/PREMIOS-PICU-URRIELLU-2027-Guia-de-Montana-Jordi-Corominas.jpg",
+    "fecha": "2026-12-14T16:11:59.000Z",
+    "fuente": {
+      "nombre": "Cabrales · feed propio",
+      "url": "https://coperibadesella.com/14/12/2026/el-guia-de-alta-montana-jordi-corominas-distinguido-con-el-primer-premio-picu-urriellu-2027/",
+      "titularOriginal": "El guía de alta montaña Jordi Corominas distinguido con el primer Premio Picu Urriellu 2027"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Jordi Corominas wins the first Premio Picu Urriellu 2027",
+        "entradilla": "The Catalan alpinist, known for his solo ascent of the Magic Line on K2, receives the award dedicated to mountain guides.",
+        "cuerpo": [
+          "The Asociación de Escaladores Históricos del Naranjo de Bulnes-Picu Urriellu has just announced the first winner of its third edition: Jordi Corominas takes the Premio Alfonso Martínez a los Guías de Montaña. The association is chaired by Bernabé Aguirre, from the municipality of Parres.",
+          "Corominas climbed the Magic Line on K2 solo and without oxygen in August 2004, one of the most demanding routes in Himalayan mountaineering. In 2024 he received the Piolet d'Or Internacional for his entire career. He now adds this Asturian recognition to his list.",
+          "The ceremony for all six awards in this edition is scheduled for Saturday, 13 March 2027, at the Auditorio Príncipe Felipe in Oviedo. Five more awards have yet to be decided, including those for climbing and alpinism, mountain culture, tourism and outreach, young talent, and solidarity."
+        ],
+        "apunte": "The Naranjo keeps handing out glory — even if you have to go all the way to Oviedo to collect it.",
+        "enVeinte": [
+          "Alpinist Jordi Corominas wins the Premio Alfonso Martínez a los Guías de Montaña, the first award decided in the Premios Picu Urriellu 2027.",
+          "Corominas is known for his solo ascent of the Magic Line on K2 in 2004 and for the Piolet d'Or Internacional he received in 2024.",
+          "The six awards will be presented on 13 March 2027 at the Auditorio Príncipe Felipe in Oviedo."
+        ],
+        "cifra": {
+          "numero": "6",
+          "unidad": "awards",
+          "glosa": "The Premios Picu Urriellu present six distinctions each edition. This third edition opens with the award for mountain guides; the other five will be announced before the March gala."
+        },
+        "palabra": {
+          "termino": "Picu Urriellu",
+          "como": "Picu Urriellu (in Asturian); in Spanish, Naranjo de Bulnes",
+          "definicion": "A limestone pinnacle of 2,519 metres in the central massif of the Picos de Europa, in the municipality of Cabrales. It is one of the great icons of Spanish alpinism and lends its name to these awards. Pronounced roughly: PEE-koo oo-RRYEH-lyoo."
+        },
+        "porQue": "An award driven from Cabrales — with a president from Parres at its head — puts the name of Picu Urriellu on the lips of the international alpinist community every year.",
+        "lugar": "Auditorio Príncipe Felipe de Oviedo",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Jordi Corominas remporte le premier Premio Picu Urriellu 2027",
+        "entradilla": "L'alpiniste catalan, connu pour avoir gravi en solitaire la Magic Line du K2, reçoit le prix dédié aux guides de montagne.",
+        "cuerpo": [
+          "L'Asociación de Escaladores Históricos del Naranjo de Bulnes-Picu Urriellu vient d'annoncer le premier lauréat de sa troisième édition : Jordi Corominas remporte le Premio Alfonso Martínez a los Guías de Montaña. L'association est présidée par Bernabé Aguirre, originaire de la commune de Parres.",
+          "Corominas a gravi la Magic Line du K2 en solitaire et sans oxygène en août 2004, l'une des voies les plus exigeantes de l'himalayisme. En 2024, il a reçu le Piolet d'Or Internacional pour l'ensemble de sa carrière. Il ajoute aujourd'hui cette distinction asturienne à son palmarès.",
+          "La remise des six prix de cette édition est prévue le samedi 13 mars 2027 à l'Auditorio Príncipe Felipe d'Oviedo. Cinq récompenses restent encore à décerner, dont celles dédiées à l'escalade et à l'alpinisme, à la culture montagnarde, au tourisme et à la vulgarisation, aux jeunes espoirs et à la solidarité."
+        ],
+        "apunte": "Le Naranjo continue de distribuer la gloire, même s'il faut aller jusqu'à Oviedo pour la recevoir.",
+        "enVeinte": [
+          "L'alpiniste Jordi Corominas remporte le Premio Alfonso Martínez a los Guías de Montaña, premier prix décerné lors des Premios Picu Urriellu 2027.",
+          "Corominas est connu pour avoir gravi en solitaire la Magic Line du K2 en 2004 et pour le Piolet d'Or Internacional reçu en 2024.",
+          "La remise des six prix aura lieu le 13 mars 2027 à l'Auditorio Príncipe Felipe d'Oviedo."
+        ],
+        "cifra": {
+          "numero": "6",
+          "unidad": "prix",
+          "glosa": "Les Premios Picu Urriellu décernent six distinctions à chaque édition. Cette troisième édition s'ouvre avec le prix des guides de montagne ; les cinq autres seront annoncés avant la cérémonie de mars."
+        },
+        "palabra": {
+          "termino": "Picu Urriellu",
+          "como": "Picu Urriellu (en asturien) ; en espagnol, Naranjo de Bulnes",
+          "definicion": "Aiguille calcaire de 2 519 mètres dans le massif central des Picos de Europa, dans la commune de Cabrales. C'est l'un des grands symboles de l'alpinisme espagnol et il donne son nom à ces prix. Prononciation approximative : PEE-kou ou-RRYEH-lyou."
+        },
+        "porQue": "Un prix porté depuis Cabrales — avec à sa tête un président originaire de Parres — met chaque année le nom du Picu Urriellu sur les lèvres de la communauté alpiniste internationale.",
+        "lugar": "Auditorio Príncipe Felipe de Oviedo",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Jordi Corominas gewinnt den ersten Premio Picu Urriellu 2027",
+        "entradilla": "Der katalanische Bergsteiger, bekannt für seine Solobesteigung der Magic Line am K2, erhält den Preis für Bergführer.",
+        "cuerpo": [
+          "Die Asociación de Escaladores Históricos del Naranjo de Bulnes-Picu Urriellu hat soeben den ersten Preisträger ihrer dritten Ausgabe bekanntgegeben: Jordi Corominas erhält den Premio Alfonso Martínez a los Guías de Montaña. Den Verein leitet Bernabé Aguirre aus der Gemeinde Parres.",
+          "Corominas bestieg die Magic Line am K2 im August 2004 allein und ohne Sauerstoff — eine der anspruchsvollsten Routen im Himalaya-Bergsteigen. 2024 erhielt er den Piolet d'Or Internacional für sein Lebenswerk. Nun kommt diese asturische Auszeichnung hinzu.",
+          "Die Verleihung aller sechs Preise dieser Ausgabe ist für Samstag, den 13. März 2027, im Auditorio Príncipe Felipe in Oviedo geplant. Fünf weitere Auszeichnungen stehen noch aus, darunter jene für Klettern und Alpinismus, Bergkultur, Tourismus und Wissensvermittlung, Nachwuchstalent und Solidarität."
+        ],
+        "apunte": "Der Naranjo verteilt weiter Ruhm — auch wenn man dafür bis nach Oviedo fahren muss.",
+        "enVeinte": [
+          "Der Bergsteiger Jordi Corominas gewinnt den Premio Alfonso Martínez a los Guías de Montaña, den ersten vergebenen Preis der Premios Picu Urriellu 2027.",
+          "Corominas ist bekannt für seine Solobesteigung der Magic Line am K2 im Jahr 2004 und für den Piolet d'Or Internacional, den er 2024 erhielt.",
+          "Die Verleihung der sechs Preise findet am 13. März 2027 im Auditorio Príncipe Felipe in Oviedo statt."
+        ],
+        "cifra": {
+          "numero": "6",
+          "unidad": "Preise",
+          "glosa": "Die Premios Picu Urriellu vergeben in jeder Ausgabe sechs Auszeichnungen. Diese dritte Ausgabe beginnt mit dem Preis für Bergführer; die anderen fünf werden vor der Gala im März bekanntgegeben."
+        },
+        "palabra": {
+          "termino": "Picu Urriellu",
+          "como": "Picu Urriellu (auf Asturisch); auf Spanisch: Naranjo de Bulnes",
+          "definicion": "Ein Kalksteingipfel mit 2.519 Metern im Zentralmassiv der Picos de Europa, in der Gemeinde Cabrales. Er gilt als eines der großen Symbole des spanischen Alpinismus und gibt diesen Preisen seinen Namen. Aussprache ungefähr: PEE-ku u-RRYEH-lyu."
+        },
+        "porQue": "Ein Preis, der aus Cabrales heraus getragen wird — mit einem Vorsitzenden aus Parres an der Spitze — bringt den Namen des Picu Urriellu jedes Jahr in aller Munde der internationalen Bergsteigergemeinschaft.",
+        "lugar": "Auditorio Príncipe Felipe de Oviedo",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "la asociacion de escaladores historicos del naranjo de",
+      "asociacion de escaladores historicos del naranjo de bulnes",
+      "de escaladores historicos del naranjo de bulnes picu",
+      "escaladores historicos del naranjo de bulnes picu urriellu",
+      "el premio alfonso martinez a los guias de",
+      "premio alfonso martinez a los guias de montana",
+      "la magic line del k2 en agosto de",
+      "magic line del k2 en agosto de 2004"
+    ]
+  },
+  {
+    "id": "cortes-en-la-carretera-de-miravalles-en-villaviciosa-las-obras-de-refo",
+    "url": "/villaviciosa/cortes-en-la-carretera-de-miravalles-en-villaviciosa-las-obras-de-refo/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "avisos",
+    "titular": "Las obras de Miravalles llegan a su recta final",
+    "entradilla": "Los cortes de tráfico en esa carretera de Villaviciosa seguirán mientras los trabajos concluyen.",
+    "cuerpo": [
+      "Las obras de reforma de la carretera de Miravalles, en Villaviciosa, están en su fase final. Los vecinos que circulan por ese vial deben contar todavía con cortes puntuales en el tráfico.",
+      "Los trabajos arrancaron en febrero y manejan un presupuesto de 2,6 millones de euros."
+    ],
+    "apunte": "Casi un año de obras y ya se ve el final del túnel, aunque de momento el túnel sigue cortado.",
+    "enVeinte": [
+      "Las obras en la carretera de Miravalles, en Villaviciosa, están a punto de terminar.",
+      "Los trabajos empezaron en febrero y tienen un presupuesto de 2,6 millones de euros.",
+      "Mientras dure la recta final, habrá cortes de tráfico en ese vial."
+    ],
+    "cifra": {
+      "numero": "2,6 millones",
+      "unidad": "euros",
+      "glosa": "Es el dinero destinado a reformar la carretera de Miravalles. Una inversión de ese calibre en una vía local indica una intervención de calado, no un simple bacheo."
+    },
+    "palabra": null,
+    "porQue": "Quien use la carretera de Miravalles a diario sabe que los cortes no han terminado, pero la noticia es que el final está cerca.",
+    "etiquetas": [
+      "Villaviciosa",
+      "obras",
+      "carretera",
+      "Miravalles"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "carretera de Miravalles, Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/14/villaviciosa-carretera-miravalles-RRyJfri7CR7HouHeLUCIhvN-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-14T16:06:44.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/cortes-carretera-miravalles-villaviciosa-obras-reforma-entran-20261214162927-nt.html",
+      "titularOriginal": "Cortes en la carretera de Miravalles, en Villaviciosa: las obras de reforma entran en su recta final"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The Miravalles road works are entering the final stretch",
+        "entradilla": "Traffic cuts on that road in Villaviciosa will continue until the works are finished.",
+        "cuerpo": [
+          "The renovation works on the Miravalles road, in Villaviciosa, are in their final phase. Residents who use that road should still expect occasional traffic cuts.",
+          "The works began in February and have a budget of 2.6 million euros."
+        ],
+        "apunte": "Almost a year of works and the end is finally in sight — though for now the tunnel itself remains closed.",
+        "enVeinte": [
+          "The works on the Miravalles road, in Villaviciosa, are nearly finished.",
+          "The works began in February and have a budget of 2.6 million euros.",
+          "Until the final stretch is complete, there will be traffic cuts on that road."
+        ],
+        "cifra": {
+          "numero": "2.6 million",
+          "unidad": "euros",
+          "glosa": "This is the money allocated to renovating the Miravalles road. An investment of that size on a local road points to a major intervention, not a simple pothole patch."
+        },
+        "palabra": null,
+        "porQue": "Anyone who uses the Miravalles road every day knows the cuts are not over yet, but the news is that the end is close.",
+        "lugar": "Miravalles road, Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Les travaux de Miravalles entrent dans la dernière ligne droite",
+        "entradilla": "Les coupures de circulation sur cette route de Villaviciosa se poursuivront jusqu'à la fin des travaux.",
+        "cuerpo": [
+          "Les travaux de réfection de la route de Miravalles, à Villaviciosa, sont en phase finale. Les riverains qui empruntent cet axe doivent encore s'attendre à des coupures ponctuelles de la circulation.",
+          "Les travaux ont démarré en février et disposent d'un budget de 2,6 millions d'euros."
+        ],
+        "apunte": "Près d'un an de travaux et le bout du tunnel se profile enfin — même si, pour l'heure, le tunnel reste fermé.",
+        "enVeinte": [
+          "Les travaux sur la route de Miravalles, à Villaviciosa, sont sur le point de s'achever.",
+          "Les travaux ont commencé en février et disposent d'un budget de 2,6 millions d'euros.",
+          "Tant que durera la dernière ligne droite, des coupures de circulation sont à prévoir sur cet axe."
+        ],
+        "cifra": {
+          "numero": "2,6 millions",
+          "unidad": "euros",
+          "glosa": "C'est la somme allouée à la réfection de la route de Miravalles. Un investissement de cette ampleur sur une voie locale témoigne d'une intervention d'envergure, et non d'un simple colmatage de nids-de-poule."
+        },
+        "palabra": null,
+        "porQue": "Quiconque emprunte la route de Miravalles au quotidien sait que les coupures ne sont pas terminées, mais la nouvelle est que la fin est proche.",
+        "lugar": "route de Miravalles, Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Die Bauarbeiten an der Miravalles-Straße gehen in die Zielgerade",
+        "entradilla": "Die Verkehrssperrungen auf dieser Straße in Villaviciosa dauern bis zum Abschluss der Arbeiten an.",
+        "cuerpo": [
+          "Die Sanierungsarbeiten an der Miravalles-Straße in Villaviciosa befinden sich in ihrer Abschlussphase. Anwohner, die diese Straße nutzen, müssen weiterhin mit punktuellen Verkehrssperrungen rechnen.",
+          "Die Arbeiten begannen im Februar und haben ein Budget von 2,6 Millionen Euro."
+        ],
+        "apunte": "Fast ein Jahr Bauarbeiten — und nun ist das Ende in Sicht, auch wenn der Tunnel selbst vorerst noch gesperrt bleibt.",
+        "enVeinte": [
+          "Die Arbeiten an der Miravalles-Straße in Villaviciosa stehen kurz vor dem Abschluss.",
+          "Die Arbeiten begannen im Februar und haben ein Budget von 2,6 Millionen Euro.",
+          "Bis die Zielgerade abgeschlossen ist, wird es auf dieser Straße Verkehrssperrungen geben."
+        ],
+        "cifra": {
+          "numero": "2,6 Millionen",
+          "unidad": "Euro",
+          "glosa": "Das ist das Geld, das für die Sanierung der Miravalles-Straße vorgesehen ist. Eine Investition dieser Größenordnung auf einer lokalen Straße deutet auf einen grundlegenden Eingriff hin — und nicht auf eine einfache Ausbesserung von Schlaglöchern."
+        },
+        "palabra": null,
+        "porQue": "Wer die Miravalles-Straße täglich nutzt, weiß, dass die Sperrungen noch nicht vorbei sind — aber die Nachricht ist, dass das Ende nah ist.",
+        "lugar": "Miravalles-Straße, Villaviciosa",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "un presupuesto de 2 6 millones de euros"
+    ]
+  },
+  {
+    "id": "la-as-330-estara-cortada-a-partir-del-21-de-diciembre-por-el-asfaltado",
+    "url": "/villaviciosa/la-as-330-estara-cortada-a-partir-del-21-de-diciembre-por-el-asfaltado/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "avisos",
+    "titular": "La AS-330 cortada desde el 21 de diciembre",
+    "entradilla": "El cierre afecta a más de diez kilómetros entre Villaviciosa y Puente Agüera, y durará casi dos meses.",
+    "cuerpo": [
+      "El Principado cortará el tráfico en la AS-330 a partir del 21 de diciembre para asfaltar el tramo de las obras de Miravalles. El corte cubre los 10,6 kilómetros que van desde Villaviciosa hasta Puente Agüera.",
+      "La carretera quedará cerrada tanto en horario de mañana como de tarde. El plazo previsto ronda las siete semanas y media."
+    ],
+    "apunte": "Siete semanas y media sin poder pasar: hay que buscar camino antes de que lleguen las fiestas.",
+    "enVeinte": [
+      "La AS-330 entre Villaviciosa y Puente Agüera cerrará al tráfico a partir del 21 de diciembre.",
+      "El corte afecta a 10,6 kilómetros y se prolongará unas siete semanas y media, en horario de mañana y tarde.",
+      "El motivo es el asfaltado de las obras de Miravalles, impulsadas por el Principado."
+    ],
+    "cifra": {
+      "numero": "10,6",
+      "unidad": "kilómetros cortados",
+      "glosa": "Es el tramo completo de la AS-330 que quedará sin tráfico entre Villaviciosa y Puente Agüera. Durante casi dos meses habrá que buscar ruta alternativa para circular por esa zona del concejo."
+    },
+    "palabra": null,
+    "porQue": "Quien use la AS-330 a diario para ir a trabajar o moverse por el concejo tendrá que cambiar de ruta durante semana y media más que un mes, justo en plenas fiestas navideñas.",
+    "etiquetas": [
+      "AS-330",
+      "obras",
+      "Villaviciosa",
+      "tráfico"
+    ],
+    "fechaEvento": "2026-12-21",
+    "tipoEvento": "",
+    "lugar": "AS-330, entre Villaviciosa y Puente Agüera",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/11/02/2026110205301935806.jpg",
+    "fecha": "2026-12-14T15:00:00.000Z",
+    "fuente": {
+      "nombre": "Villaviciosa · feed propio",
+      "url": "https://www.elfielato.es/comarca-de-la-sidra/villaviciosa/330-estara-cortada-partir-21-diciembre-asfaltado-obras-miravalles-villaviciosa/20261214160000106487.html",
+      "titularOriginal": "La AS-330 estará cortada a partir del 21 de diciembre por el asfaltado de las obras de Miravalles, en Villaviciosa"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The AS-330 closed from 21 December",
+        "entradilla": "The closure affects more than ten kilometres between Villaviciosa and Puente Agüera and will last almost two months.",
+        "cuerpo": [
+          "The Principado will close the AS-330 to traffic from 21 December to resurface the Miravalles works section. The closure covers the 10.6 kilometres between Villaviciosa and Puente Agüera.",
+          "The road will be closed during both morning and afternoon hours. The expected duration is around seven and a half weeks."
+        ],
+        "apunte": "Seven and a half weeks without being able to get through: find an alternative route before the holidays arrive.",
+        "enVeinte": [
+          "The AS-330 between Villaviciosa and Puente Agüera will be closed to traffic from 21 December.",
+          "The closure affects 10.6 kilometres and will last around seven and a half weeks, during morning and afternoon hours.",
+          "The reason is the resurfacing of the Miravalles works, carried out by the Principado."
+        ],
+        "cifra": {
+          "numero": "10.6",
+          "unidad": "kilometres closed",
+          "glosa": "This is the full stretch of the AS-330 that will be closed to traffic between Villaviciosa and Puente Agüera. For almost two months, an alternative route will be needed to travel through that part of the municipality."
+        },
+        "palabra": null,
+        "porQue": "Anyone who uses the AS-330 daily to get to work or move around the municipality will have to change their route for a week and a half more than a month, right in the middle of the Christmas holidays.",
+        "lugar": "AS-330, between Villaviciosa and Puente Agüera",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La AS-330 coupée à partir du 21 décembre",
+        "entradilla": "La fermeture concerne plus de dix kilomètres entre Villaviciosa et Puente Agüera et durera près de deux mois.",
+        "cuerpo": [
+          "La Principauté fermera la AS-330 à la circulation à partir du 21 décembre pour procéder au goudronnage du tronçon des travaux de Miravalles. La fermeture couvre les 10,6 kilomètres qui séparent Villaviciosa de Puente Agüera.",
+          "La route sera fermée aussi bien le matin que l'après-midi. La durée prévue est d'environ sept semaines et demie."
+        ],
+        "apunte": "Sept semaines et demie sans pouvoir passer : il faut trouver un itinéraire alternatif avant l'arrivée des fêtes.",
+        "enVeinte": [
+          "La AS-330 entre Villaviciosa et Puente Agüera sera fermée à la circulation à partir du 21 décembre.",
+          "La fermeture concerne 10,6 kilomètres et se prolongera environ sept semaines et demie, le matin et l'après-midi.",
+          "La raison en est le goudronnage des travaux de Miravalles, menés par la Principauté."
+        ],
+        "cifra": {
+          "numero": "10,6",
+          "unidad": "kilomètres fermés",
+          "glosa": "Il s'agit du tronçon complet de la AS-330 qui sera fermé à la circulation entre Villaviciosa et Puente Agüera. Pendant près de deux mois, il faudra emprunter un itinéraire alternatif pour circuler dans cette partie de la commune."
+        },
+        "palabra": null,
+        "porQue": "Quiconque emprunte la AS-330 quotidiennement pour aller travailler ou se déplacer dans la commune devra changer d'itinéraire pendant une semaine et demie de plus qu'un mois, en plein cœur des fêtes de Noël.",
+        "lugar": "AS-330, entre Villaviciosa et Puente Agüera",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Die AS-330 ab dem 21. Dezember gesperrt",
+        "entradilla": "Die Sperrung betrifft mehr als zehn Kilometer zwischen Villaviciosa und Puente Agüera und wird fast zwei Monate dauern.",
+        "cuerpo": [
+          "Das Principado wird die AS-330 ab dem 21. Dezember für den Verkehr sperren, um den Streckenabschnitt der Bauarbeiten bei Miravalles zu asphaltieren. Die Sperrung umfasst die 10,6 Kilometer zwischen Villaviciosa und Puente Agüera.",
+          "Die Straße wird sowohl vormittags als auch nachmittags gesperrt sein. Die vorgesehene Dauer beträgt etwa sieben einhalb Wochen."
+        ],
+        "apunte": "Sieben einhalb Wochen ohne Durchfahrtsmöglichkeit: Eine Ausweichroute sollte gefunden werden, bevor die Festtage beginnen.",
+        "enVeinte": [
+          "Die AS-330 zwischen Villaviciosa und Puente Agüera wird ab dem 21. Dezember für den Verkehr gesperrt.",
+          "Die Sperrung betrifft 10,6 Kilometer und wird etwa sieben einhalb Wochen dauern, jeweils vormittags und nachmittags.",
+          "Grund ist die Asphaltierung der Bauarbeiten bei Miravalles, die vom Principado durchgeführt werden."
+        ],
+        "cifra": {
+          "numero": "10,6",
+          "unidad": "gesperrte Kilometer",
+          "glosa": "Dies ist der gesamte Abschnitt der AS-330, der zwischen Villaviciosa und Puente Agüera für den Verkehr gesperrt wird. Für fast zwei Monate muss eine alternative Route gefunden werden, um diesen Teil der Gemeinde zu durchqueren."
+        },
+        "palabra": null,
+        "porQue": "Wer die AS-330 täglich nutzt, um zur Arbeit zu fahren oder sich in der Gemeinde zu bewegen, muss seine Route für eine Woche und mehr als einen Monat ändern — genau mitten in der Weihnachtszeit.",
+        "lugar": "AS-330, zwischen Villaviciosa und Puente Agüera",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "cabrales-y-tresviso-comparten-codigo-postal-pero-presentan-una-diferen",
     "url": "/cabrales/cabrales-y-tresviso-comparten-codigo-postal-pero-presentan-una-diferen/",
     "concejo": "Cabrales",
@@ -499,29 +1367,25 @@
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un convenio con el Centro Asturiano de la ciudad condal para atraer población y visitas.",
+    "entradilla": "El alcalde Alejandro Vega firma un convenio con el Centro Asturiano de la ciudad condal para atraer personas interesadas en vivir y disfrutar el concejo.",
     "cuerpo": [
-      "Villaviciosa ha dado el paso de promocionarse fuera de Asturias. El alcalde Alejandro Vega cerró un acuerdo con el Centro Asturiano de Barcelona para trabajar juntos en dar a conocer el concejo: sus espacios naturales y su oferta residencial.",
-      "El Centro Asturiano barcelonés actúa de puente: agrupa a asturianos emigrados y a personas con vínculos con la región, un público que ya conoce Asturias y al que puede resultarle atractivo volver o instalarse."
+      "El Ayuntamiento de Villaviciosa se ha plantado en Barcelona con un mensaje claro: el concejo tiene naturaleza, calidad de vida y vivienda, y quiere que se sepa. El alcalde Alejandro Vega cerró allí un acuerdo con el Centro Asturiano para desarrollar acciones conjuntas de promoción.",
+      "El Centro Asturiano de Barcelona agrupa a emigrantes y descendientes de asturianos, una red que puede actuar de correa de transmisión hacia quienes ya tienen vínculos sentimentales con la región y podrían plantearse el retorno o una segunda residencia."
     ],
-    "apunte": "Cuando la montaña no viene a Mahoma, Mahoma coge el AVE.",
+    "apunte": "Vender Villaviciosa en Barcelona: de la espicha a la feria de muestras, pero en el Eixample.",
     "enVeinte": [
-      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona.",
-      "El objetivo es promover los recursos naturales y la oferta residencial del concejo entre el público barcelonés y la diáspora asturiana.",
-      "No se han dado detalles sobre las acciones concretas que se desarrollarán al amparo del convenio."
+      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona para promover el concejo allí.",
+      "El objetivo es dar a conocer los recursos naturales y residenciales del municipio entre la comunidad asturiana de la ciudad condal.",
+      "El convenio abre la puerta a acciones conjuntas de promoción, aunque aún no se han detallado cuáles serán."
     ],
     "cifra": null,
-    "palabra": {
-      "termino": "concejo",
-      "como": "con-ce-jo, igual que en castellano",
-      "definicion": "En Asturias, el concejo es la división administrativa equivalente al municipio. Villaviciosa es el concejo; el ayuntamiento es su órgano de gobierno. Aquí los dos términos conviven, pero 'concejo' tiene más raigambre local."
-    },
-    "porQue": "Si el acuerdo cuaja, Villaviciosa podría atraer familias o jubilados dispuestos a instalarse, lo que se traduce en más vecinos, más servicios y más vida para el pueblo.",
+    "palabra": null,
+    "porQue": "Más gente que elija Villaviciosa para vivir o instalarse significa más actividad económica y más servicios para quienes ya viven allí.",
     "etiquetas": [
       "Villaviciosa",
       "promoción",
       "Barcelona",
-      "población"
+      "Alejandro Vega"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -537,7 +1401,65 @@
       "titularOriginal": "Villaviciosa promociona sus recursos naturales y residenciales «de calidad» en Barcelona"
     },
     "reescrito": true,
-    "trad": {},
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa looks for new residents in Barcelona",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in Barcelona to attract people interested in living in and enjoying the municipality.",
+        "cuerpo": [
+          "The Villaviciosa council has arrived in Barcelona with a clear message: the municipality has nature, quality of life and housing, and wants people to know it. Mayor Alejandro Vega signed an agreement there with the Centro Asturiano to develop joint promotional activities.",
+          "The Centro Asturiano de Barcelona brings together emigrants and descendants of Asturians — a network that can act as a bridge to those who already have emotional ties to the region and might consider returning or buying a second home."
+        ],
+        "apunte": "Selling Villaviciosa in Barcelona: from the espicha (a cider-house feast) to the trade fair, but in the Eixample.",
+        "enVeinte": [
+          "Villaviciosa mayor Alejandro Vega has signed an agreement with the Centro Asturiano de Barcelona to promote the municipality there.",
+          "The aim is to raise awareness of the area's natural and residential assets among the Asturian community in Barcelona.",
+          "The agreement opens the door to joint promotional activities, though the specifics have yet to be announced."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "More people choosing Villaviciosa as a place to live or settle means more economic activity and better services for those already living there.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa cherche de nouveaux habitants à Barcelone",
+        "entradilla": "Le maire Alejandro Vega signe une convention avec le Centro Asturiano de la capitale catalane pour attirer des personnes souhaitant vivre et profiter de la commune.",
+        "cuerpo": [
+          "La mairie de Villaviciosa s'est rendue à Barcelone avec un message clair : la commune offre nature, qualité de vie et logement, et veut le faire savoir. Le maire Alejandro Vega y a signé un accord avec le Centro Asturiano pour mener des actions de promotion communes.",
+          "Le Centro Asturiano de Barcelone regroupe des émigrés et des descendants d'Asturiens — un réseau qui peut servir de courroie de transmission vers ceux qui ont déjà des liens affectifs avec la région et pourraient envisager un retour ou une résidence secondaire."
+        ],
+        "apunte": "Vendre Villaviciosa à Barcelone : de l'espicha (une fête autour du cidre) à la foire, mais dans l'Eixample.",
+        "enVeinte": [
+          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelone pour y promouvoir la commune.",
+          "L'objectif est de faire connaître les atouts naturels et résidentiels du territoire auprès de la communauté asturienne de la ville.",
+          "La convention ouvre la voie à des actions de promotion conjointes, dont les modalités n'ont pas encore été précisées."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Plus de personnes choisissant Villaviciosa pour s'y installer signifie davantage d'activité économique et de meilleurs services pour ceux qui y vivent déjà.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Metropole, um Menschen anzuziehen, die in der Gemeinde leben und sie genießen möchten.",
+        "cuerpo": [
+          "Das Rathaus von Villaviciosa ist mit einer klaren Botschaft nach Barcelona gereist: Die Gemeinde hat Natur, Lebensqualität und Wohnraum zu bieten — und das soll bekannt werden. Bürgermeister Alejandro Vega unterzeichnete dort ein Abkommen mit dem Centro Asturiano, um gemeinsame Aktionen zur Förderung der Gemeinde zu entwickeln.",
+          "Das Centro Asturiano de Barcelona vereint Auswanderer und Nachkommen von Asturiern — ein Netzwerk, das als Vermittler zu jenen dienen kann, die bereits emotionale Verbindungen zur Region haben und eine Rückkehr oder einen Zweitwohnsitz in Betracht ziehen könnten."
+        ],
+        "apunte": "Villaviciosa in Barcelona vermarkten: von der espicha (ein Fest rund um den Apfelwein) bis zur Handelsmesse, aber im Eixample.",
+        "enVeinte": [
+          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet, um die Gemeinde dort zu bewerben.",
+          "Ziel ist es, die natürlichen und wohnungsbezogenen Vorzüge des Gebiets in der asturischen Gemeinschaft der Stadt bekannt zu machen.",
+          "Das Abkommen ebnet den Weg für gemeinsame Förderaktionen, deren genaue Ausgestaltung noch nicht festgelegt wurde."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Je mehr Menschen sich für Villaviciosa als Wohn- oder Lebensort entscheiden, desto mehr wirtschaftliche Aktivität und bessere Dienstleistungen gibt es für alle, die dort bereits leben.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
     "revisar": [
       "con el centro asturiano de la ciudad condal",
       "el centro asturiano de la ciudad condal para"
@@ -50782,401 +51704,5 @@
         "precio": ""
       }
     }
-  },
-  {
-    "id": "villaviciosa-se-reivindica-como-tierra-ganadera",
-    "url": "/villaviciosa/villaviciosa-se-reivindica-como-tierra-ganadera/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "Villaviciosa celebra este miércoles su Día Ganadero",
-    "entradilla": "Juan Robledo, de La Llera, recibirá el título de 'Ganaderu del añu' junto a la familia de Dani Trivín y al grupo Los Caserinos.",
-    "cuerpo": [
-      "El concejo de Villaviciosa dedica este miércoles una jornada a reivindicar su raíz ganadera, con un acto en el que se reconocerá a quienes sostienen esa tradición desde el día a día.",
-      "El premio más personal irá a Juan Robledo, ganadero de La Llera, que recibe el título de 'Ganaderu del añu'. La familia de Dani Trivín y el grupo Los Caserinos también serán homenajeados en la misma ceremonia."
-    ],
-    "apunte": "El 'Ganaderu del añu' es de La Llera, pero el orgullo es de todo el concejo.",
-    "enVeinte": [
-      "Este miércoles Villaviciosa celebra un acto para reivindicar su identidad ganadera.",
-      "Juan Robledo, de La Llera, recibe el reconocimiento de 'Ganaderu del añu'.",
-      "La familia de Dani Trivín y Los Caserinos también serán homenajeados en la misma jornada."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "Ganaderu del añu",
-      "como": "ga-na-dé-ru del a-ñu",
-      "definicion": "Premio que reconoce, en asturiano, al ganadero del año. El uso de la lengua propia no es folclore: subraya que quien trabaja el ganado aquí lo lleva en el nombre y en la boca desde siempre."
-    },
-    "porQue": "El acto pone cara y nombre a quienes mantienen viva la cabaña ganadera del concejo, un sector que da forma al paisaje y a la economía de Villaviciosa.",
-    "etiquetas": [
-      "ganadería",
-      "Villaviciosa",
-      "reconocimientos",
-      "La Llera"
-    ],
-    "fechaEvento": "2026-09-17",
-    "tipoEvento": "fiesta",
-    "lugar": "Villaviciosa",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/15/22-RAopQpqvqYuVSte44FDubII-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-09-15T21:29:18.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-reivindica-tierra-ganadera-20260915232917-nt.html",
-      "titularOriginal": "Villaviciosa se reivindica como Tierra Ganadera"
-    },
-    "reescrito": true,
-    "trad": {}
-  },
-  {
-    "id": "wilkin-aquiles-gana-el-concurso-de-escanciadores-de-villaviciosa",
-    "url": "/villaviciosa/wilkin-aquiles-gana-el-concurso-de-escanciadores-de-villaviciosa/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "Wilkin Aquiles, mejor escanciador de Villaviciosa",
-    "entradilla": "Salvador Ondó y Jorge Vargas se subieron al podio tras él en un concurso que pone a prueba el arte del pitu.",
-    "cuerpo": [
-      "Wilkin Aquiles se llevó el primer puesto en el concurso de escanciadores celebrado en Villaviciosa. Por detrás quedaron Salvador Ondó, de sidrerías Tierra Astur, en segundo lugar, y Jorge Vargas, de La Montera Picona, en tercero.",
-      "Un podio con representación de dos de las casas de sidra más conocidas del concejo, y un ganador que demuestra que el buen escancio no entiende de apellidos de aquí."
-    ],
-    "apunte": "El brazo manda, la espuma confirma.",
-    "enVeinte": [
-      "Wilkin Aquiles ganó el concurso de escanciadores de Villaviciosa.",
-      "Salvador Ondó, de Tierra Astur, quedó segundo y Jorge Vargas, de La Montera Picona, tercero.",
-      "El certamen reúne a los mejores brazos del concejo para decidir quién sirve la sidra con más arte."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "escanciar",
-      "como": "es-can-CIAR, y al que lo hace se le llama escanciador",
-      "definicion": "Servir la sidra alzando la botella por encima de la cabeza y dejando caer el chorro hasta el vaso que se sostiene abajo, para que el líquido se airee y espume. En Asturias es un oficio con orgullo propio, y hacerlo bien lleva años de práctica."
-    },
-    "porQue": "Villaviciosa es tierra de manzana y de sidra, y un concurso así recuerda que el modo de servirla es parte del patrimonio del concejo, no solo la bebida en sí.",
-    "etiquetas": [
-      "escanciadores",
-      "sidra",
-      "Villaviciosa",
-      "concurso"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "feria",
-    "lugar": "Villaviciosa",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/15/v1-R5FWNC8PMBiD8SsE9NrBoaO-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-09-15T21:15:17.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/wilkin-aquiles-gana-concurso-escanciadores-villaviciosa-20260915231517-nt.html",
-      "titularOriginal": "Wilkin Aquiles gana el concurso de escanciadores de Villaviciosa"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Wilkin Aquiles, best escanciador in Villaviciosa",
-        "entradilla": "Salvador Ondó and Jorge Vargas stepped onto the podium behind him in a contest that puts the art of the pitu to the test.",
-        "cuerpo": [
-          "Wilkin Aquiles took first place in the escanciadores contest held in Villaviciosa. Behind him came Salvador Ondó, from Tierra Astur cider houses, in second place, and Jorge Vargas, from La Montera Picona, in third.",
-          "A podium with representation from two of the best-known cider houses in the municipality, and a winner who proves that the art of escancio has nothing to do with local surnames."
-        ],
-        "apunte": "The arm commands, the foam confirms.",
-        "enVeinte": [
-          "Wilkin Aquiles won the escanciadores contest in Villaviciosa.",
-          "Salvador Ondó, from Tierra Astur, came second and Jorge Vargas, from La Montera Picona, third.",
-          "The contest brings together the best arms in the municipality to decide who serves cider with the most skill."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "escanciar",
-          "como": "es-kan-SYAR; the person who does it is called an escanciador",
-          "definicion": "To serve cider by raising the bottle above the head and letting the stream fall down into a glass held low, so that the liquid aerates and froths. In Asturias it is a trade with its own pride, and doing it well takes years of practice."
-        },
-        "porQue": "Villaviciosa is apple and cider country, and a contest like this is a reminder that the way cider is served is part of the municipality's heritage, not just the drink itself.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Wilkin Aquiles, meilleur escanciador de Villaviciosa",
-        "entradilla": "Salvador Ondó et Jorge Vargas ont rejoint le podium derrière lui lors d'un concours qui met à l'épreuve l'art du pitu.",
-        "cuerpo": [
-          "Wilkin Aquiles a remporté la première place au concours d'escanciadores organisé à Villaviciosa. Derrière lui sont arrivés Salvador Ondó, des sidrerías Tierra Astur, en deuxième position, et Jorge Vargas, de La Montera Picona, en troisième.",
-          "Un podium qui réunit deux des maisons de cidre les plus connues de la commune, et un vainqueur qui prouve que le bon escancio ne regarde pas les origines."
-        ],
-        "apunte": "Le bras commande, la mousse confirme.",
-        "enVeinte": [
-          "Wilkin Aquiles a remporté le concours d'escanciadores de Villaviciosa.",
-          "Salvador Ondó, de Tierra Astur, a terminé deuxième et Jorge Vargas, de La Montera Picona, troisième.",
-          "Le concours rassemble les meilleurs bras de la commune pour désigner celui qui sert le cidre avec le plus de talent."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "escanciar",
-          "como": "es-kan-SIAR ; celui qui le fait s'appelle escanciador",
-          "definicion": "Servir le cidre en levant la bouteille au-dessus de la tête et en laissant le jet tomber jusqu'au verre tenu en bas, afin que le liquide s'aère et mousse. En Asturias, c'est un métier dont on est fier, et le maîtriser demande des années de pratique."
-        },
-        "porQue": "Villaviciosa est une terre de pommes et de cidre, et un tel concours rappelle que la façon de servir le cidre fait partie du patrimoine de la commune, pas seulement la boisson elle-même.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Wilkin Aquiles, bester Escanciador in Villaviciosa",
-        "entradilla": "Salvador Ondó und Jorge Vargas folgten ihm auf dem Podium in einem Wettbewerb, der die Kunst des Pitu auf die Probe stellt.",
-        "cuerpo": [
-          "Wilkin Aquiles belegte den ersten Platz beim Escanciadores-Wettbewerb in Villaviciosa. Hinter ihm kamen Salvador Ondó von den Sidrerías Tierra Astur auf dem zweiten Platz und Jorge Vargas von La Montera Picona auf dem dritten.",
-          "Ein Podium, das zwei der bekanntesten Apfelweinhäuser der Gemeinde vereint, und ein Sieger, der beweist, dass gutes Escancio nichts mit einheimischen Nachnamen zu tun hat."
-        ],
-        "apunte": "Der Arm gibt den Ton an, der Schaum bestätigt es.",
-        "enVeinte": [
-          "Wilkin Aquiles gewann den Escanciadores-Wettbewerb in Villaviciosa.",
-          "Salvador Ondó von Tierra Astur wurde Zweiter, Jorge Vargas von La Montera Picona Dritter.",
-          "Der Wettbewerb versammelt die besten Arme der Gemeinde, um zu entscheiden, wer den Apfelwein am kunstvollsten einschenkt."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "escanciar",
-          "como": "es-kan-SIAR; derjenige, der es ausführt, heißt Escanciador",
-          "definicion": "Apfelwein servieren, indem man die Flasche über den Kopf hebt und den Strahl in ein unten gehaltenes Glas fallen lässt, damit die Flüssigkeit belüftet wird und Schaum bildet. In Asturias ist das ein Handwerk mit eigenem Stolz, und es gut zu beherrschen erfordert jahrelange Übung."
-        },
-        "porQue": "Villaviciosa ist ein Land der Äpfel und des Apfelweins, und ein solcher Wettbewerb erinnert daran, dass die Art, ihn zu servieren, zum Erbe der Gemeinde gehört – nicht nur das Getränk selbst.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "el-miercoles-del-portal-de-la-villa-homenajeara-a-juan-robledo-la-fami",
-    "url": "/villaviciosa/el-miercoles-del-portal-de-la-villa-homenajeara-a-juan-robledo-la-fami/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "Villaviciosa celebra razas, juegos y música en La Barquerina",
-    "entradilla": "El Miércoles del Portal de La Villa cede su sitio este año a una jornada dedicada al mundo rural, con mercado, ganado autóctono y actuaciones en directo.",
-    "cuerpo": [
-      "El certamen habitual no se celebra y en su lugar llega 'Villaviciosa, Tierra Ganadera', una jornada que reúne mercado rural, exhibición de razas autóctonas, deporte tradicional y música en directo en La Barquerina.",
-      "La jornada también sirve de homenaje a Juan Robledo, a la familia de Dani Trivín y a Los Caserinos, tres referencias del concejo que recibirán su reconocimiento en el marco de la celebración."
-    ],
-    "apunte": "Cuando el certamen falla, el ganado no.",
-    "enVeinte": [
-      "El Miércoles del Portal de La Villa no se celebra este año y lo sustituye 'Villaviciosa, Tierra Ganadera'.",
-      "La jornada incluye mercado rural, razas autóctonas, deporte tradicional y música en directo en La Barquerina.",
-      "Juan Robledo, la familia de Dani Trivín y Los Caserinos recibirán homenaje durante el evento."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "prau",
-      "como": "prau (sin la d final, como se dice por aquí)",
-      "definicion": "Prado, la finca de hierba que se siega para forraje o donde pace el ganado. En el concejo de Villaviciosa, el prau es el corazón de la ganadería de la que habla esta jornada."
-    },
-    "porQue": "Para quien vive en el concejo, la jornada es una oportunidad de ver en el centro de Villaviciosa lo que sostiene buena parte de su economía y su identidad: el ganado de raza autóctona y las tradiciones que vienen con él.",
-    "etiquetas": [
-      "Villaviciosa",
-      "mundo rural",
-      "ganadería",
-      "cultura"
-    ],
-    "fechaEvento": "2026-09-15",
-    "tipoEvento": "feria",
-    "lugar": "La Barquerina, Villaviciosa",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2025/09/18/2025091816452661099.jpg",
-    "fecha": "2026-09-15T17:00:00.000Z",
-    "fuente": {
-      "nombre": "Villaviciosa · feed propio",
-      "url": "https://www.elfielato.es/articulo/villaviciosa/miercoles-portal-villaviciosa-homenaje-juan-robledo-caserinos/20260915190000103553.html",
-      "titularOriginal": "El Miércoles del Portal de La Villa homenajeará a Juan Robledo, la familia de Dani Trivín y Los Caserinos"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa celebrates breeds, games and music at La Barquerina",
-        "entradilla": "El Miércoles del Portal de La Villa gives way this year to a day dedicated to rural life, with a market, native livestock and live performances.",
-        "cuerpo": [
-          "The usual certamen is not being held; in its place comes 'Villaviciosa, Tierra Ganadera', a day bringing together a rural market, a display of native breeds, traditional sport and live music at La Barquerina.",
-          "The day also serves as a tribute to Juan Robledo, to the family of Dani Trivín and to Los Caserinos, three references of the municipality who will receive their recognition as part of the celebration."
-        ],
-        "apunte": "When the certamen falls through, the livestock does not.",
-        "enVeinte": [
-          "El Miércoles del Portal de La Villa is not taking place this year and is replaced by 'Villaviciosa, Tierra Ganadera'.",
-          "The day includes a rural market, native breeds, traditional sport and live music at La Barquerina.",
-          "Juan Robledo, the family of Dani Trivín and Los Caserinos will be honoured during the event."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "prau",
-          "como": "prau (no final d, as they say around here)",
-          "definicion": "A meadow, the grass plot that is cut for fodder or where livestock graze. In the municipality of Villaviciosa, the prau is the heart of the cattle farming this day is all about."
-        },
-        "porQue": "For those who live in the municipality, the day is a chance to see in the centre of Villaviciosa what sustains a good part of its economy and identity: native-breed livestock and the traditions that come with it.",
-        "lugar": "La Barquerina, Villaviciosa",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Villaviciosa célèbre races, jeux et musique à La Barquerina",
-        "entradilla": "El Miércoles del Portal de La Villa laisse sa place cette année à une journée consacrée au monde rural, avec marché, bétail autochtone et concerts en direct.",
-        "cuerpo": [
-          "Le certamen habituel n'aura pas lieu ; à sa place arrive 'Villaviciosa, Tierra Ganadera', une journée qui réunit marché rural, présentation de races autochtones, sport traditionnel et musique en direct à La Barquerina.",
-          "La journée est aussi l'occasion de rendre hommage à Juan Robledo, à la famille de Dani Trivín et à Los Caserinos, trois figures de la commune qui seront honorées dans le cadre de la célébration."
-        ],
-        "apunte": "Quand le certamen fait défaut, le bétail, lui, ne faillit pas.",
-        "enVeinte": [
-          "El Miércoles del Portal de La Villa n'a pas lieu cette année et est remplacé par 'Villaviciosa, Tierra Ganadera'.",
-          "La journée comprend un marché rural, des races autochtones, du sport traditionnel et de la musique en direct à La Barquerina.",
-          "Juan Robledo, la famille de Dani Trivín et Los Caserinos recevront un hommage lors de l'événement."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "prau",
-          "como": "prau (sans le d final, comme on dit par ici)",
-          "definicion": "Une prairie, la parcelle d'herbe fauchée pour le fourrage ou où pâit le bétail. Dans la commune de Villaviciosa, le prau est le cœur de l'élevage dont parle cette journée."
-        },
-        "porQue": "Pour ceux qui vivent dans la commune, la journée est l'occasion de voir au centre de Villaviciosa ce qui soutient une bonne partie de son économie et de son identité : le bétail de race autochtone et les traditions qui l'accompagnent.",
-        "lugar": "La Barquerina, Villaviciosa",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Villaviciosa feiert Rassen, Spiele und Musik in La Barquerina",
-        "entradilla": "El Miércoles del Portal de La Villa macht in diesem Jahr einer Veranstaltung Platz, die der ländlichen Welt gewidmet ist: mit Markt, einheimischem Vieh und Live-Auftritten.",
-        "cuerpo": [
-          "Das gewohnte Certamen findet nicht statt; an seiner Stelle kommt 'Villaviciosa, Tierra Ganadera', ein Tag, der einen Landmarkt, eine Schau einheimischer Rassen, traditionellen Sport und Live-Musik in La Barquerina vereint.",
-          "Der Tag dient zugleich als Ehrung für Juan Robledo, die Familie von Dani Trivín und Los Caserinos, drei Persönlichkeiten der Gemeinde, die im Rahmen der Veranstaltung gewürdigt werden."
-        ],
-        "apunte": "Wenn das Certamen ausfällt, das Vieh nicht.",
-        "enVeinte": [
-          "El Miércoles del Portal de La Villa findet in diesem Jahr nicht statt und wird durch 'Villaviciosa, Tierra Ganadera' ersetzt.",
-          "Der Tag umfasst einen Landmarkt, einheimische Rassen, traditionellen Sport und Live-Musik in La Barquerina.",
-          "Juan Robledo, die Familie von Dani Trivín und Los Caserinos werden während der Veranstaltung geehrt."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "prau",
-          "como": "prau (ohne das abschließende d, so sagt man es hier)",
-          "definicion": "Eine Wiese, das Grünstück, das als Heu für Futter gemäht wird oder auf dem das Vieh weidet. In der Gemeinde Villaviciosa ist der prau das Herzstück der Viehwirtschaft, um die es an diesem Tag geht."
-        },
-        "porQue": "Für die Menschen, die in der Gemeinde leben, ist der Tag eine Gelegenheit, im Zentrum von Villaviciosa zu erleben, was einen guten Teil der Wirtschaft und Identität trägt: das Vieh einheimischer Rassen und die Traditionen, die damit verbunden sind.",
-        "lugar": "La Barquerina, Villaviciosa",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "mercado rural exhibicion de razas autoctonas deporte tradicional",
-      "rural exhibicion de razas autoctonas deporte tradicional y",
-      "exhibicion de razas autoctonas deporte tradicional y musica",
-      "de razas autoctonas deporte tradicional y musica en",
-      "razas autoctonas deporte tradicional y musica en directo",
-      "autoctonas deporte tradicional y musica en directo en",
-      "deporte tradicional y musica en directo en la",
-      "tradicional y musica en directo en la barquerina"
-    ]
-  },
-  {
-    "id": "un-camion-arde-por-completo-en-la-n-634-a-su-paso-por-ceceda-en-nava",
-    "url": "/nava/un-camion-arde-por-completo-en-la-n-634-a-su-paso-por-ceceda-en-nava/",
-    "concejo": "Nava",
-    "concejoSlug": "nava",
-    "seccion": "actualidad",
-    "titular": "Un camión arde entero en la N-634 a su paso por Ceceda",
-    "entradilla": "El vehículo llevaba, entre otras cosas, un generador de gasolina.",
-    "cuerpo": [
-      "Un camión quedó destruido por el fuego este martes en la N-634, a la altura de Ceceda, en el concejo de Nava. El incendio afectó al vehículo por completo.",
-      "Entre la carga que transportaba había un generador de gasolina, lo que pudo alimentar las llamas."
-    ],
-    "apunte": "El generador no generó exactamente lo que esperaba el conductor.",
-    "enVeinte": [
-      "Un camión se incendió y quedó destruido por completo en la N-634 a su paso por Ceceda, en Nava.",
-      "El vehículo transportaba diverso material, entre él un generador de gasolina.",
-      "El suceso ocurrió el martes 15 de septiembre."
-    ],
-    "cifra": null,
-    "palabra": null,
-    "porQue": "La N-634 es una vía de paso habitual para vecinos de Nava y concejos cercanos; un siniestro de este tipo puede cortar o entorpecer el tráfico durante horas.",
-    "etiquetas": [
-      "incendio",
-      "Ceceda",
-      "Nava",
-      "N-634"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "N-634, Ceceda, Nava",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/09/15/2026091511485966849.jpg",
-    "fecha": "2026-09-15T09:49:52.000Z",
-    "fuente": {
-      "nombre": "Nava · feed propio",
-      "url": "https://www.elfielato.es/articulo/nava/camion-arde-completo-n-634-paso-ceceda-nava/20260915114952103546.html",
-      "titularOriginal": "Un camión arde por completo en la N-634 a su paso por Ceceda, en Nava"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "A lorry burns out completely on the N-634 near Ceceda",
-        "entradilla": "The vehicle was carrying, among other things, a petrol generator.",
-        "cuerpo": [
-          "A lorry was completely destroyed by fire this Tuesday on the N-634, near Ceceda, in the municipality of Nava. The blaze engulfed the vehicle entirely.",
-          "Among the cargo it was carrying was a petrol generator, which may have fed the flames."
-        ],
-        "apunte": "The generator did not generate exactly what the driver was expecting.",
-        "enVeinte": [
-          "A lorry caught fire and was completely destroyed on the N-634 near Ceceda, in Nava.",
-          "The vehicle was carrying various materials, including a petrol generator.",
-          "The incident took place on Tuesday 15 September."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "The N-634 is a road used daily by residents of Nava and nearby municipalities; an incident of this kind can block or disrupt traffic for hours.",
-        "lugar": "N-634, Ceceda, Nava",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Un camion entièrement détruit par les flammes sur la N-634 à hauteur de Ceceda",
-        "entradilla": "Le véhicule transportait, entre autres, un groupe électrogène à essence.",
-        "cuerpo": [
-          "Un camion a été entièrement détruit par le feu ce mardi sur la N-634, à hauteur de Ceceda, dans la commune de Nava. L'incendie a ravagé le véhicule en totalité.",
-          "Parmi le chargement transporté se trouvait un groupe électrogène à essence, ce qui a pu alimenter les flammes."
-        ],
-        "apunte": "Le groupe électrogène n'a pas tout à fait généré ce que le conducteur espérait.",
-        "enVeinte": [
-          "Un camion a pris feu et a été entièrement détruit sur la N-634 à hauteur de Ceceda, à Nava.",
-          "Le véhicule transportait divers matériaux, dont un groupe électrogène à essence.",
-          "L'incident s'est produit le mardi 15 septembre."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "La N-634 est un axe de passage quotidien pour les habitants de Nava et des communes voisines ; un sinistre de ce type peut bloquer ou perturber la circulation pendant plusieurs heures.",
-        "lugar": "N-634, Ceceda, Nava",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Lastwagen auf der N-634 bei Ceceda vollständig ausgebrannt",
-        "entradilla": "Das Fahrzeug hatte unter anderem einen Benzingenerator geladen.",
-        "cuerpo": [
-          "Ein Lastwagen ist diesen Dienstag auf der N-634 bei Ceceda, in der Gemeinde Nava, vollständig durch einen Brand zerstört worden. Das Feuer erfasste das Fahrzeug vollständig.",
-          "Zur Ladung gehörte ein Benzingenerator, der die Flammen möglicherweise zusätzlich genährt hat."
-        ],
-        "apunte": "Der Generator erzeugte nicht ganz das, was der Fahrer erwartet hatte.",
-        "enVeinte": [
-          "Ein Lastwagen fing Feuer und wurde auf der N-634 bei Ceceda, in Nava, vollständig zerstört.",
-          "Das Fahrzeug transportierte verschiedene Materialien, darunter einen Benzingenerator.",
-          "Der Vorfall ereignete sich am Dienstag, dem 15. September."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Die N-634 ist eine täglich genutzte Durchgangsstraße für Bewohner von Nava und umliegenden Gemeinden; ein Vorfall dieser Art kann den Verkehr stundenlang blockieren oder erheblich behindern.",
-        "lugar": "N-634, Ceceda, Nava",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "en la n 634 a su paso por",
-      "la n 634 a su paso por ceceda"
-    ]
   }
 ]
