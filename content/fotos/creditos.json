@@ -131,18 +131,6 @@
     "pie": "File:Iglesia de Espinaréu , Piloña, Asturias- España. - panoramio.jpg",
     "consulta": "iglesia asturias Piloña"
   },
-  "los-cuatro-ases-del-queso-asturiano-en-fromago-cheese-experience": {
-    "archivo": "los-cuatro-ases-del-queso-asturiano-en-fromago-cheese-experience.jpg",
-    "autor": "Robot8A",
-    "licencia": "CC BY-SA 4.0",
-    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "atribucion": true,
-    "redimensionada": true,
-    "origen": "https://commons.wikimedia.org/w/index.php?curid=94206865",
-    "fuente": "wikimedia",
-    "pie": "Queso Cabrales",
-    "consulta": "queso cabrales asturias Cabrales"
-  },
   "flor-rapera": {
     "archivo": "flor-rapera.jpg",
     "autor": "Ricardo Yagüe",
@@ -154,18 +142,6 @@
     "fuente": "Wikimedia Commons",
     "pie": "Fiesta del Asturcon 2016 (majada de Espineres) Piloña-Asturias 02",
     "consulta": "gaita banda asturias Piloña"
-  },
-  "villaviciosa-rinde-un-homenaje-al-mundo-rural-con-un-nuevo-banco-escul": {
-    "archivo": "villaviciosa-rinde-un-homenaje-al-mundo-rural-con-un-nuevo-banco-escul.jpg",
-    "autor": "Manuel M",
-    "licencia": "CC BY 2.0",
-    "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
-    "atribucion": true,
-    "redimensionada": true,
-    "origen": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_de_la_Oliva_(Villaviciosa,_Asturias)_01.jpg",
-    "fuente": "Wikimedia Commons",
-    "pie": "Santa María de la Oliva (Villaviciosa, Asturias) 01",
-    "consulta": "iglesia asturias Villaviciosa"
   },
   "el-puente-de-ribadesella-permanecera-totalmente-abierto-durante-el-fin": {
     "archivo": "el-puente-de-ribadesella-permanecera-totalmente-abierto-durante-el-fin.jpg",
@@ -909,6 +885,18 @@
     "origen": "https://commons.wikimedia.org/wiki/File:Queso_Cabrales_15_44_47_591000.jpeg",
     "fuente": "Wikimedia Commons",
     "pie": "Queso Cabrales 15 44 47 591000",
+    "consulta": "queso cabrales asturias Cabrales"
+  },
+  "llamedo-destaca-en-onis-el-papel-de-las-familias-ganaderas-y-queseras-": {
+    "archivo": "llamedo-destaca-en-onis-el-papel-de-las-familias-ganaderas-y-queseras-.jpg",
+    "autor": "Robot8A",
+    "licencia": "CC BY-SA 4.0",
+    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "atribucion": true,
+    "redimensionada": true,
+    "origen": "https://commons.wikimedia.org/w/index.php?curid=94206865",
+    "fuente": "wikimedia",
+    "pie": "Queso Cabrales",
     "consulta": "queso cabrales asturias Cabrales"
   }
 }
