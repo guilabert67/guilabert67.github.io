@@ -1,15 +1,20 @@
 {
-  "fecha": "2026-12-17T07:45:17.793Z",
+  "fecha": "2026-12-17T14:42:27.167Z",
   "puntos": [
     {
-      "concejo": "Villaviciosa",
-      "frase": "Mil euros en premios por comprar estas navidades en Villaviciosa.",
-      "enlace": "/villaviciosa/villaviciosa-reparte-1-000-euros-en-premios-con-la-llamada-de-la-suert/"
+      "concejo": "Piloña",
+      "frase": "Villaviciosa sale a buscar nuevos vecinos e inversores hasta Barcelona.",
+      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     },
     {
-      "concejo": "Piloña",
-      "frase": "Villaviciosa busca nuevos vecinos entre los asturianos afincados en Barcelona.",
-      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
+      "concejo": "Cabranes",
+      "frase": "Patricia Blanco gana en Cabranes el maratón fotográfico que ganaba su padre.",
+      "enlace": "/cabranes/lluz-de-seronda-doce-ediciones-retratando-cabranes/"
+    },
+    {
+      "concejo": "Nava",
+      "frase": "La revista La Sidra traza una ruta de sidrerías que arranca en Nava.",
+      "enlace": "/nava/tres-palos-para-tres-paradas-de-sidreria-entre-nava-y-xixon/"
     }
   ]
 }

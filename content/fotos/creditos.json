@@ -95,18 +95,6 @@
     "pie": "Santa María de Llugás - 06",
     "consulta": "iglesia asturias Villaviciosa"
   },
-  "un-cuarto-de-siglo-del-funicular-de-bulnes": {
-    "archivo": "un-cuarto-de-siglo-del-funicular-de-bulnes.jpg",
-    "autor": "Mick Stephenson mixpix",
-    "licencia": "CC BY-SA 3.0",
-    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "atribucion": true,
-    "redimensionada": true,
-    "origen": "https://commons.wikimedia.org/w/index.php?curid=2639331",
-    "fuente": "wikimedia",
-    "pie": "File:SotresPanorama.jpg",
-    "consulta": "picos de europa asturias Cabrales"
-  },
   "julio-cesar-quintes-presenta-en-villaviciosa-su-primera-exposicion-car": {
     "archivo": "julio-cesar-quintes-presenta-en-villaviciosa-su-primera-exposicion-car.jpg",
     "autor": "Ramón",
@@ -898,5 +886,17 @@
     "fuente": "wikimedia",
     "pie": "Queso Cabrales",
     "consulta": "queso cabrales asturias Cabrales"
+  },
+  "sotres-lleva-varios-dias-incomunicada-sin-telefonia-movil": {
+    "archivo": "sotres-lleva-varios-dias-incomunicada-sin-telefonia-movil.jpg",
+    "autor": "Mick Stephenson mixpix",
+    "licencia": "CC BY-SA 3.0",
+    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "atribucion": true,
+    "redimensionada": true,
+    "origen": "https://commons.wikimedia.org/w/index.php?curid=2639331",
+    "fuente": "wikimedia",
+    "pie": "File:SotresPanorama.jpg",
+    "consulta": "picos de europa asturias Cabrales"
   }
 }
