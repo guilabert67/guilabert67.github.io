@@ -1,5 +1,295 @@
 [
   {
+    "id": "villaviciosa-plantea-una-concesion-a-diez-anos-para-la-piscina-con-una",
+    "url": "/villaviciosa/villaviciosa-plantea-una-concesion-a-diez-anos-para-la-piscina-con-una/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "avisos",
+    "titular": "Villaviciosa busca empresa para gestionar la piscina",
+    "entradilla": "El Ayuntamiento plantea una concesión de diez años con una inversión obligatoria de 340.409 euros a cargo del operador.",
+    "cuerpo": [
+      "El Ayuntamiento de Villaviciosa ha puesto en información pública la estructura de costes de la piscina municipal, primer paso para adjudicar su gestión a una empresa privada durante una década.",
+      "El concesionario que se haga cargo tendrá que invertir 340.409 euros en las instalaciones, que están terminando una reforma integral y aún no han reabierto al público."
+    ],
+    "apunte": "Diez años y 340.000 euros: no es poco para una piscina que todavía no está abierta.",
+    "enVeinte": [
+      "Villaviciosa quiere ceder la gestión de su piscina municipal a una empresa privada durante diez años.",
+      "El futuro concesionario deberá invertir 340.409 euros en las instalaciones.",
+      "El expediente está en información pública mientras la piscina termina su reforma."
+    ],
+    "cifra": {
+      "numero": "340.409",
+      "unidad": "euros",
+      "glosa": "Es la inversión mínima que tendrá que asumir la empresa que gane la concesión. No la pone el Ayuntamiento: la pone el operador privado a cambio del derecho a gestionar la piscina durante diez años."
+    },
+    "palabra": null,
+    "porQue": "De cómo quede el pliego dependerá quién gestiona la piscina los próximos diez años y en qué condiciones podrán usarla los vecinos de Villaviciosa.",
+    "etiquetas": [
+      "Villaviciosa",
+      "piscina municipal",
+      "concesión",
+      "obras"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/17/alcalde-interior-piscina-RtImnPQBc4CE8P1rbtRhxTM-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-17T18:00:28.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-plantea-concesion-diez-anos-piscina-inversion-20261217185715-nt.html",
+      "titularOriginal": "Villaviciosa plantea una concesión a diez años para la piscina con una inversión de la empresa de 340.409 euros"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa looks for a company to run the swimming pool",
+        "entradilla": "The council is proposing a ten-year concession with a mandatory investment of 340,409 euros to be made by the operator.",
+        "cuerpo": [
+          "Villaviciosa council has opened a public consultation on the cost structure of the municipal swimming pool, the first step towards awarding its management to a private company for a decade.",
+          "The concessionaire that takes over will have to invest 340,409 euros in the facilities, which are finishing a full refurbishment and have not yet reopened to the public."
+        ],
+        "apunte": "Ten years and 340,000 euros: no small commitment for a pool that is not even open yet.",
+        "enVeinte": [
+          "Villaviciosa wants to hand the management of its municipal swimming pool to a private company for ten years.",
+          "The future concessionaire will have to invest 340,409 euros in the facilities.",
+          "The file is under public consultation while the pool completes its refurbishment."
+        ],
+        "cifra": {
+          "numero": "340,409",
+          "unidad": "euros",
+          "glosa": "This is the minimum investment the winning company must put in. It does not come from the council: the private operator provides it in exchange for the right to run the pool for ten years."
+        },
+        "palabra": null,
+        "porQue": "Who manages the pool for the next ten years, and on what terms residents of Villaviciosa can use it, will depend on how the tender specifications are drawn up.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa cherche une entreprise pour gérer sa piscine",
+        "entradilla": "La mairie envisage une concession de dix ans assortie d'un investissement obligatoire de 340 409 euros à la charge de l'opérateur.",
+        "cuerpo": [
+          "La mairie de Villaviciosa a soumis à consultation publique la structure des coûts de la piscine municipale, première étape en vue d'en confier la gestion à une entreprise privée pour dix ans.",
+          "Le concessionnaire retenu devra investir 340 409 euros dans les installations, qui achèvent une rénovation complète et n'ont pas encore rouvert au public."
+        ],
+        "apunte": "Dix ans et 340 000 euros : ce n'est pas rien pour une piscine qui n'est pas encore ouverte.",
+        "enVeinte": [
+          "Villaviciosa souhaite confier la gestion de sa piscine municipale à une entreprise privée pour dix ans.",
+          "Le futur concessionnaire devra investir 340 409 euros dans les installations.",
+          "Le dossier est en consultation publique pendant que la piscine termine sa rénovation."
+        ],
+        "cifra": {
+          "numero": "340 409",
+          "unidad": "euros",
+          "glosa": "Il s'agit de l'investissement minimum que devra assumer l'entreprise lauréate. Ce n'est pas la mairie qui le finance : c'est l'opérateur privé, en contrepartie du droit de gérer la piscine pendant dix ans."
+        },
+        "palabra": null,
+        "porQue": "La façon dont sera rédigé le cahier des charges déterminera qui gérera la piscine au cours des dix prochaines années et dans quelles conditions les habitants de Villaviciosa pourront l'utiliser.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa sucht ein Unternehmen für den Betrieb des Schwimmbads",
+        "entradilla": "Das Rathaus plant eine zehnjährige Konzession, bei der der Betreiber verpflichtend 340.409 Euro investieren muss.",
+        "cuerpo": [
+          "Das Rathaus von Villaviciosa hat die Kostenstruktur des städtischen Schwimmbads zur öffentlichen Einsichtnahme freigegeben — der erste Schritt zur Vergabe des Betriebs an ein privates Unternehmen für ein Jahrzehnt.",
+          "Das Unternehmen, das den Betrieb übernimmt, muss 340.409 Euro in die Anlage investieren, die gerade eine Generalsanierung abschließt und noch nicht wieder für die Öffentlichkeit zugänglich ist."
+        ],
+        "apunte": "Zehn Jahre und 340.000 Euro — kein kleiner Einsatz für ein Schwimmbad, das noch nicht einmal geöffnet ist.",
+        "enVeinte": [
+          "Villaviciosa möchte den Betrieb seines städtischen Schwimmbads für zehn Jahre an ein privates Unternehmen abgeben.",
+          "Der künftige Konzessionär muss 340.409 Euro in die Anlage investieren.",
+          "Die Ausschreibungsunterlagen liegen zur öffentlichen Einsichtnahme aus, während das Schwimmbad seine Sanierung abschließt."
+        ],
+        "cifra": {
+          "numero": "340.409",
+          "unidad": "Euro",
+          "glosa": "Dies ist die Mindestinvestition, die das Gewinnerunternehmen tragen muss. Das Rathaus stellt diesen Betrag nicht bereit: Der private Betreiber bringt ihn auf — als Gegenleistung für das Recht, das Schwimmbad zehn Jahre lang zu betreiben."
+        },
+        "palabra": null,
+        "porQue": "Wie die Ausschreibungsunterlagen gestaltet werden, entscheidet darüber, wer das Schwimmbad in den nächsten zehn Jahren betreibt und zu welchen Bedingungen die Bewohner von Villaviciosa es nutzen können.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "extremoduro-suena-en-la-residencia-el-sueve-gracias-a-las-voces-del-co",
+    "url": "/pilona/extremoduro-suena-en-la-residencia-el-sueve-gracias-a-las-voces-del-co/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "deporte-y-cultura",
+    "titular": "El coro del Plaganón canta Extremoduro en El Sueve",
+    "entradilla": "Veintidós niños de Sevares cruzaron el concejo para llevar música en directo a los residentes de Cereceda.",
+    "cuerpo": [
+      "El coro escolar El Plaganón, del CP El Plaganón de Sevares, visitó esta mañana la Residencia El Sueve en Cereceda. Fue el primer encuentro intergeneracional entre el centro y la residencia, y la música lo centró todo: canciones internacionales, temas populares españoles y hasta una versión del 'Ama, ama, ama y ensancha el alma' de Extremoduro.",
+      "Participaron 22 de los 26 integrantes del coro, chavales de entre 6 y 12 años que cursan primaria. La profesora de música Sonia Valencia, que coordinó la actividad, lo definió como un encuentro muy emocionante y una experiencia para repetir. Al terminar el mini concierto, residentes y niños bailaron y cantaron villancicos juntos.",
+      "El colegio cierra el trimestre con dos citas abiertas al público: el lunes, un mercadillo solidario con artesanía hecha por cada clase; el martes 22, festival de despedida y último día lectivo antes de las vacaciones de Navidad."
+    ],
+    "apunte": "Extremoduro en una residencia de mayores: hay setlists que no te esperas.",
+    "enVeinte": [],
+    "cifra": {
+      "numero": "72",
+      "unidad": "alumnos",
+      "glosa": "El CP El Plaganón de Sevares tiene 72 matriculados en total, procedentes de varios pueblos de la parroquia. De ellos, 26 forman parte del coro escolar que hoy actuó en la residencia."
+    },
+    "palabra": {
+      "termino": "parroquia",
+      "como": "parroquia, igual que en castellano pero con un sentido distinto",
+      "definicion": "En Asturias, la parroquia es la división territorial básica dentro de un concejo, equivalente aproximadamente a un municipio menor. El Plaganón atiende a niños de varios pueblos de la misma parroquia: Cereceda, Antrialgo, Caldevilla, Samalea y otros."
+    },
+    "porQue": "Un colegio rural con 72 alumnos tiende puentes entre generaciones y demuestra que la dispersión geográfica del concejo no impide hacer comunidad.",
+    "etiquetas": [
+      "Piloña",
+      "educación",
+      "música",
+      "intergeneracional"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "concierto",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/CORO-EL-PLAGANON-Sevares.jpeg",
+    "fecha": "2026-12-17T16:23:37.000Z",
+    "fuente": {
+      "nombre": "Piloña · feed propio",
+      "url": "https://coperibadesella.com/17/12/2026/extremoduro-suena-en-la-residencia-el-sueve-gracias-a-las-voces-del-coro-escolar-el-plaganon-de-sevares/",
+      "titularOriginal": "Extremoduro suena en la residencia El Sueve gracias a las voces del coro escolar El Plaganón de Sevares"
+    },
+    "reescrito": true,
+    "trad": {},
+    "revisar": [
+      "ama ama ama y ensancha el alma de",
+      "ama ama y ensancha el alma de extremoduro",
+      "un encuentro muy emocionante y una experiencia para",
+      "encuentro muy emocionante y una experiencia para repetir",
+      "ultimo dia lectivo antes de las vacaciones de",
+      "dia lectivo antes de las vacaciones de navidad"
+    ]
+  },
+  {
+    "id": "tenemos-la-esperanza-de-que-el-ano-que-viene-sea-el-primero-en-el-que-",
+    "url": "/villaviciosa/tenemos-la-esperanza-de-que-el-ano-que-viene-sea-el-primero-en-el-que-/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "La Danza del Portal, camino de ser BIC",
+    "entradilla": "El Ayuntamiento de Villaviciosa ha abierto el expediente para declarar Bien de Interés Cultural una de las tradiciones más arraigadas del concejo.",
+    "cuerpo": [
+      "El alcalde de Villaviciosa confía en que el expediente recién iniciado culmine a tiempo para que la Danza del Portal estrene su nueva condición de BIC ya en la próxima edición.",
+      "La declaración supondría el mayor reconocimiento oficial que puede recibir una manifestación del patrimonio cultural asturiano, y blindaría legalmente su protección y continuidad."
+    ],
+    "apunte": "Si todo va bien, el año que viene el Portal bailará ya con escudo.",
+    "enVeinte": [
+      "Villaviciosa ha arrancado el trámite para declarar Bien de Interés Cultural la Danza del Portal.",
+      "El alcalde espera que la declaración llegue antes de la próxima celebración.",
+      "El BIC es la máxima protección que reconoce la ley para el patrimonio cultural asturiano."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "BIC",
+      "como": "be-i-ce",
+      "definicion": "Bien de Interés Cultural: la categoría de protección más alta que contempla la legislación de patrimonio en España. Obtenerla exige abrir un expediente administrativo formal y supone que cualquier alteración de la tradición o del bien queda sometida a control público."
+    },
+    "porQue": "Si la declaración prospera, la Danza del Portal pasa a estar protegida por ley, lo que garantiza su continuidad y puede abrir puertas a financiación pública para mantenerla.",
+    "etiquetas": [
+      "Villaviciosa",
+      "Danza del Portal",
+      "BIC",
+      "patrimonio"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "escena",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/17/danza-portal-RbKI1H6GDgMLZweKPk4sJpM-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-17T15:54:26.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/esperanza-ano-viene-primero-baile-danza-portal-20261217165426-nt.html",
+      "titularOriginal": "«Tenemos la esperanza de que el año que viene sea el primero en el que baile la Danza del Portal en Villaviciosa como BIC»"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "La Danza del Portal on its way to becoming a BIC",
+        "entradilla": "The council of Villaviciosa has opened the file to declare one of the municipality's most deep-rooted traditions a Bien de Interés Cultural.",
+        "cuerpo": [
+          "The mayor of Villaviciosa is confident that the recently opened file will conclude in time for La Danza del Portal to debut its new BIC status at the next edition.",
+          "The declaration would be the highest official recognition a manifestation of Asturian cultural heritage can receive, and would give its protection and continuity a legal shield."
+        ],
+        "apunte": "If all goes well, next year the Portal will dance under a coat of arms.",
+        "enVeinte": [
+          "Villaviciosa has started the process to declare La Danza del Portal a Bien de Interés Cultural.",
+          "The mayor hopes the declaration will come before the next celebration.",
+          "The BIC is the highest protection the law recognises for Asturian cultural heritage."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "BIC",
+          "como": "be-i-ce",
+          "definicion": "Bien de Interés Cultural: the highest category of protection provided for under heritage legislation in Spain. Obtaining it requires opening a formal administrative file and means that any alteration to the tradition or the asset becomes subject to public oversight."
+        },
+        "porQue": "If the declaration goes through, La Danza del Portal will be protected by law, guaranteeing its continuity and potentially opening doors to public funding to sustain it.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La Danza del Portal en route vers le statut de BIC",
+        "entradilla": "La mairie de Villaviciosa a ouvert le dossier pour déclarer Bien de Interés Cultural l'une des traditions les plus ancrées de la commune.",
+        "cuerpo": [
+          "Le maire de Villaviciosa espère que le dossier récemment ouvert aboutira à temps pour que la Danza del Portal inaugure son nouveau statut de BIC dès la prochaine édition.",
+          "La déclaration représenterait la plus haute reconnaissance officielle qu'une manifestation du patrimoine culturel asturien puisse recevoir, et garantirait légalement sa protection et sa pérennité."
+        ],
+        "apunte": "Si tout se passe bien, l'année prochaine le Portal dansera déjà sous les armes.",
+        "enVeinte": [
+          "Villaviciosa a lancé la procédure pour déclarer la Danza del Portal Bien de Interés Cultural.",
+          "Le maire espère que la déclaration interviendra avant la prochaine célébration.",
+          "Le BIC est la protection maximale que la loi reconnaît au patrimoine culturel asturien."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "BIC",
+          "como": "be-i-ce",
+          "definicion": "Bien de Interés Cultural : la catégorie de protection la plus élevée prévue par la législation sur le patrimoine en Espagne. L'obtenir exige l'ouverture d'un dossier administratif formel et implique que toute modification de la tradition ou du bien est soumise à un contrôle public."
+        },
+        "porQue": "Si la déclaration aboutit, la Danza del Portal sera protégée par la loi, ce qui garantit sa pérennité et peut ouvrir la voie à des financements publics pour la maintenir.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "La Danza del Portal auf dem Weg zum BIC",
+        "entradilla": "Das Rathaus von Villaviciosa hat das Verfahren eingeleitet, um eine der verwurzeltsten Traditionen der Gemeinde zum Bien de Interés Cultural zu erklären.",
+        "cuerpo": [
+          "Der Bürgermeister von Villaviciosa ist zuversichtlich, dass das kürzlich eingeleitete Verfahren rechtzeitig abgeschlossen wird, damit la Danza del Portal ihren neuen BIC-Status bereits bei der nächsten Ausgabe tragen kann.",
+          "Die Erklärung wäre die höchste offizielle Anerkennung, die eine Erscheinungsform des asturischen Kulturerbes erhalten kann, und würde deren Schutz und Fortbestand rechtlich absichern."
+        ],
+        "apunte": "Wenn alles gut geht, tanzt das Portal nächstes Jahr bereits unter Wappen.",
+        "enVeinte": [
+          "Villaviciosa hat das Verfahren gestartet, um la Danza del Portal zum Bien de Interés Cultural zu erklären.",
+          "Der Bürgermeister hofft, dass die Erklärung vor der nächsten Feier erfolgt.",
+          "Der BIC ist der höchste Schutz, den das Gesetz für das asturische Kulturerbe vorsieht."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "BIC",
+          "como": "be-i-ce",
+          "definicion": "Bien de Interés Cultural: die höchste Schutzkategorie, die das Denkmalschutzrecht in Spanien vorsieht. Um sie zu erlangen, muss ein formelles Verwaltungsverfahren eingeleitet werden; anschließend unterliegt jede Veränderung der Tradition oder des Kulturguts der öffentlichen Kontrolle."
+        },
+        "porQue": "Sollte die Erklärung Erfolg haben, steht la Danza del Portal unter gesetzlichem Schutz, was ihre Fortführung sichert und den Weg zu öffentlichen Fördermitteln für ihren Erhalt öffnen kann.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "tres-palos-para-tres-paradas-de-sidreria-entre-nava-y-xixon",
     "url": "/nava/tres-palos-para-tres-paradas-de-sidreria-entre-nava-y-xixon/",
     "concejo": "Nava",
@@ -3988,25 +4278,29 @@
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un convenio con el Centro Asturiano de la ciudad condal para atraer personas que quieran vivir o invertir en el concejo.",
+    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para difundir allí los atractivos naturales y residenciales del concejo.",
     "cuerpo": [
-      "Villaviciosa ha dado un paso para venderse fuera de Asturias. El alcalde Alejandro Vega viajó a Barcelona y cerró un acuerdo con el Centro Asturiano de allí para promover conjuntamente los recursos naturales y las posibilidades residenciales del concejo.",
-      "La idea es llegar a quienes ya tienen un vínculo con Asturias —emigrantes, hijos de emigrantes, veraneantes— y convencerles de que Villaviciosa es un buen sitio donde quedarse o instalarse."
+      "Villaviciosa ha dado el salto a Barcelona para captarse residentes. El alcalde Alejandro Vega cerró un acuerdo con el Centro Asturiano de la ciudad condal con el que ambas instituciones impulsarán acciones conjuntas de promoción.",
+      "El objetivo es dar a conocer entre los asturianos emigrados —y entre quien quiera escuchar— lo que ofrece el concejo: entorno natural y vivienda de calidad como argumentos principales para volver o instalarse."
     ],
-    "apunte": "Vender la vida tranquila desde la capital del agobio tiene su lógica.",
+    "apunte": "Vender Villaviciosa en Barcelona: hay que ir donde está la gente.",
     "enVeinte": [
-      "El alcalde de Villaviciosa, Alejandro Vega, firmó un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo fuera de Asturias.",
-      "El objetivo es atraer residentes y visitantes destacando los recursos naturales y la calidad de vida del municipio.",
-      "Las acciones concretas que se deriven del convenio están por concretar."
+      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo de colaboración con el Centro Asturiano de Barcelona.",
+      "El pacto busca promover los recursos naturales y las posibilidades residenciales del concejo entre el público catalán y la emigración asturiana.",
+      "No se han dado detalles sobre las acciones concretas ni el calendario previsto."
     ],
     "cifra": null,
-    "palabra": null,
-    "porQue": "Si el acuerdo funciona, Villaviciosa podría ganar nuevos vecinos y frenarse un poco la sangría de población que sufre la zona costera como el resto del oriente asturiano.",
+    "palabra": {
+      "termino": "concejo",
+      "como": "con-CE-jo",
+      "definicion": "En Asturias, el concejo es la división administrativa equivalente al municipio en el resto de España. Villaviciosa, como Piloña o Cabrales, es un concejo con su propio ayuntamiento y territorio."
+    },
+    "porQue": "Si el acuerdo da frutos, Villaviciosa podría atraer nuevos vecinos y familias que revitalicen el concejo, con lo que eso supone para el comercio, los servicios y el padrón municipal.",
     "etiquetas": [
       "Villaviciosa",
       "promoción",
-      "despoblación",
-      "Barcelona"
+      "Barcelona",
+      "Centro Asturiano"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -4025,63 +4319,77 @@
     "trad": {
       "en": {
         "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to attract people who want to live or invest in the municipality.",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to promote the municipality's natural and residential attractions there.",
         "cuerpo": [
-          "Villaviciosa has taken a step to market itself beyond Asturias. Mayor Alejandro Vega travelled to Barcelona and reached an agreement with the Centro Asturiano there to jointly promote the municipality's natural assets and residential possibilities.",
-          "The idea is to reach people who already have a connection to Asturias — emigrants, children of emigrants, summer visitors — and convince them that Villaviciosa is a good place to stay or settle."
+          "Villaviciosa has taken the leap to Barcelona to attract new residents. Mayor Alejandro Vega sealed an agreement with the Centro Asturiano in the Catalan capital, through which both institutions will drive joint promotional activities.",
+          "The aim is to show Asturian emigrants — and anyone willing to listen — what the municipality has to offer: natural surroundings and quality housing as the main arguments for returning or settling here."
         ],
-        "apunte": "Selling the quiet life from the capital of stress has its own logic.",
+        "apunte": "Selling Villaviciosa in Barcelona: you have to go where the people are.",
         "enVeinte": [
-          "Villaviciosa's mayor, Alejandro Vega, signed an agreement with the Centro Asturiano de Barcelona to promote the municipality outside Asturias.",
-          "The aim is to attract residents and visitors by highlighting the area's natural resources and quality of life.",
-          "The specific actions that will follow from the agreement have yet to be defined."
+          "Villaviciosa mayor Alejandro Vega has signed a cooperation agreement with the Centro Asturiano de Barcelona.",
+          "The agreement seeks to promote the municipality's natural assets and residential possibilities among the Catalan public and the Asturian diaspora.",
+          "No details have been given about specific actions or the planned timetable."
         ],
         "cifra": null,
-        "palabra": null,
-        "porQue": "If the agreement works, Villaviciosa could gain new residents and slow the population drain that the coastal area has been suffering, like the rest of eastern Asturias.",
+        "palabra": {
+          "termino": "concejo",
+          "como": "con-CE-jo",
+          "definicion": "In Asturias, a concejo is the administrative division equivalent to a municipality elsewhere in Spain. Villaviciosa, like Piloña or Cabrales, is a concejo with its own council and territory."
+        },
+        "porQue": "If the agreement bears fruit, Villaviciosa could attract new residents and families who would revitalise the municipality — with all that means for local commerce, services and the official population register.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
-        "titular": "Villaviciosa cherche de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe une convention avec le Centro Asturiano de la capitale catalane pour attirer des personnes souhaitant vivre ou investir dans la commune.",
+        "titular": "Villaviciosa part à la recherche de nouveaux habitants à Barcelone",
+        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour y diffuser les atouts naturels et résidentiels de la commune.",
         "cuerpo": [
-          "Villaviciosa a fait un pas pour se faire connaître hors d'Asturies. Le maire Alejandro Vega s'est rendu à Barcelone et a conclu un accord avec le Centro Asturiano local pour promouvoir conjointement les ressources naturelles et les possibilités résidentielles de la commune.",
-          "L'idée est de toucher ceux qui ont déjà un lien avec les Asturies — émigrés, enfants d'émigrés, estivants — et de les convaincre que Villaviciosa est un bon endroit où s'installer ou rester."
+          "Villaviciosa a fait le grand saut jusqu'à Barcelone pour attirer de nouveaux habitants. Le maire Alejandro Vega a conclu un accord avec le Centro Asturiano de la capitale catalane, grâce auquel les deux institutions mèneront des actions de promotion communes.",
+          "L'objectif est de faire connaître aux Asturiens émigrés — et à quiconque voudra bien l'entendre — ce que la commune a à offrir : un environnement naturel et un logement de qualité comme principaux arguments pour y revenir ou s'y installer."
         ],
-        "apunte": "Vendre la vie tranquille depuis la capitale du stress, ça a sa logique.",
+        "apunte": "Vendre Villaviciosa à Barcelone : il faut aller là où se trouvent les gens.",
         "enVeinte": [
-          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelone pour promouvoir la commune hors des Asturies.",
-          "L'objectif est d'attirer des résidents et des visiteurs en mettant en avant les ressources naturelles et la qualité de vie du territoire.",
-          "Les actions concrètes découlant de la convention restent à définir."
+          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord de coopération avec le Centro Asturiano de Barcelona.",
+          "Le pacte vise à promouvoir les ressources naturelles et les possibilités résidentielles de la commune auprès du public catalan et de la diaspora asturienne.",
+          "Aucun détail n'a été communiqué sur les actions concrètes ni sur le calendrier prévu."
         ],
         "cifra": null,
-        "palabra": null,
-        "porQue": "Si l'accord porte ses fruits, Villaviciosa pourrait gagner de nouveaux habitants et freiner un peu l'hémorragie démographique que subit la zone côtière, comme le reste de l'est des Asturies.",
+        "palabra": {
+          "termino": "concejo",
+          "como": "con-CE-jo",
+          "definicion": "En Asturies, le concejo est la division administrative équivalente à la commune dans le reste de l'Espagne. Villaviciosa, comme Piloña ou Cabrales, est un concejo doté de sa propre mairie et de son propre territoire."
+        },
+        "porQue": "Si l'accord porte ses fruits, Villaviciosa pourrait attirer de nouveaux habitants et de nouvelles familles qui revitaliseraient la commune — avec tout ce que cela implique pour le commerce, les services et le registre municipal de population.",
         "lugar": "",
         "precio": ""
       },
       "de": {
         "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano in der katalanischen Hauptstadt, um Menschen anzuziehen, die in der Gemeinde leben oder investieren möchten.",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano in der katalanischen Hauptstadt, um dort die Natur- und Wohnvorzüge der Gemeinde bekannt zu machen.",
         "cuerpo": [
-          "Villaviciosa hat einen Schritt unternommen, um sich außerhalb Asturiens bekannt zu machen. Bürgermeister Alejandro Vega reiste nach Barcelona und schloss dort mit dem Centro Asturiano ein Abkommen, um gemeinsam die natürlichen Ressourcen und die Wohnmöglichkeiten der Gemeinde zu bewerben.",
-          "Die Idee ist, Menschen zu erreichen, die bereits eine Verbindung zu Asturien haben — Auswanderer, Kinder von Auswanderern, Sommerurlauber — und sie davon zu überzeugen, dass Villaviciosa ein guter Ort zum Bleiben oder Niederlassen ist."
+          "Villaviciosa hat den Sprung nach Barcelona gewagt, um neue Einwohner zu gewinnen. Bürgermeister Alejandro Vega schloss ein Abkommen mit dem Centro Asturiano in der katalanischen Hauptstadt, durch das beide Institutionen gemeinsame Promocionaktivitäten vorantreiben werden.",
+          "Ziel ist es, ausgewanderten Asturiern — und allen, die zuhören möchten — zu zeigen, was die Gemeinde zu bieten hat: natürliche Umgebung und hochwertige Wohnmöglichkeiten als Hauptargumente, um zurückzukehren oder sich hier niederzulassen."
         ],
-        "apunte": "Das ruhige Leben von der Hauptstadt des Stresses aus zu verkaufen hat seine eigene Logik.",
+        "apunte": "Villaviciosa in Barcelona verkaufen: Man muss dorthin gehen, wo die Menschen sind.",
         "enVeinte": [
-          "Der Bürgermeister von Villaviciosa, Alejandro Vega, unterzeichnete ein Abkommen mit dem Centro Asturiano de Barcelona, um die Gemeinde außerhalb Asturiens zu bewerben.",
-          "Ziel ist es, Einwohner und Besucher anzuziehen, indem die natürlichen Ressourcen und die Lebensqualität des Gebiets hervorgehoben werden.",
-          "Die konkreten Maßnahmen, die sich aus dem Abkommen ergeben, sind noch festzulegen."
+          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Kooperationsabkommen mit dem Centro Asturiano de Barcelona unterzeichnet.",
+          "Der Pakt soll die Naturressourcen und Wohnmöglichkeiten der Gemeinde beim katalanischen Publikum und bei der asturischen Diaspora bekannt machen.",
+          "Über konkrete Maßnahmen oder einen geplanten Zeitplan wurden keine Einzelheiten mitgeteilt."
         ],
         "cifra": null,
-        "palabra": null,
-        "porQue": "Wenn das Abkommen Früchte trägt, könnte Villaviciosa neue Einwohner gewinnen und den Bevölkerungsschwund, unter dem das Küstengebiet wie der Rest Ostasturiens leidet, ein wenig bremsen.",
+        "palabra": {
+          "termino": "concejo",
+          "como": "con-CE-jo",
+          "definicion": "In Asturien ist ein concejo die Verwaltungseinheit, die dem Municipio im übrigen Spanien entspricht. Villaviciosa ist, wie Piloña oder Cabrales, ein concejo mit eigenem Rathaus und eigenem Gebiet."
+        },
+        "porQue": "Trägt das Abkommen Früchte, könnte Villaviciosa neue Einwohner und Familien anziehen, die die Gemeinde beleben würden — mit allem, was das für Handel, Dienstleistungen und das kommunale Einwohnermelderegister bedeutet.",
         "lugar": "",
         "precio": ""
       }
     },
     "revisar": [
+      "un acuerdo con el centro asturiano de la",
+      "acuerdo con el centro asturiano de la ciudad",
       "con el centro asturiano de la ciudad condal",
       "el centro asturiano de la ciudad condal para"
     ]
@@ -53341,139 +53649,6 @@
           "definicion": "Schokolade vollständig in derselben Manufaktur herstellen, angefangen bei der Kakaobohne: Rösten, Schälen, Mahlen und Conchieren. In der Branche ist es üblich, fertige industrielle Kuvertüre zu kaufen und ihr lediglich eine Form zu geben; hier macht man das Gegenteil, was mehr Arbeit bedeutet, aber erlaubt anzugeben, von welcher Plantage der Kakao stammt."
         },
         "porQue": "In einer kleinen Gemeinde ist jedes Unternehmen, das produziert statt weiterzuverkaufen, ein Arbeitsplatz, der vor Ort bleibt – und ein weiterer Grund, nicht wegzuziehen.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "villaviciosa-y-la-camara-de-oviedo-refuerzan-su-colaboracion",
-    "url": "/villaviciosa/villaviciosa-y-la-camara-de-oviedo-refuerzan-su-colaboracion/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "actualidad",
-    "titular": "La antena cameral de Villaviciosa supera los 500 servicios",
-    "entradilla": "La oficina de la Cámara de Oviedo en el concejo lleva 511 gestiones en lo que va de año.",
-    "cuerpo": [
-      "La Antena Cameral de Villaviciosa ha atendido 511 servicios desde enero hasta el 17 de septiembre de 2026, según los datos de la propia oficina.",
-      "La cifra refleja la actividad acumulada en menos de nueve meses, lo que supone más de un servicio diario de media a empresas y autónomos del concejo."
-    ],
-    "apunte": "",
-    "enVeinte": [
-      "La Antena Cameral de Villaviciosa ha prestado 511 servicios entre enero y el 17 de septiembre de 2026.",
-      "La oficina depende de la Cámara de Comercio de Oviedo y atiende a empresas y autónomos del concejo.",
-      "La cifra representa más de una gestión diaria de media en lo que va de año."
-    ],
-    "cifra": {
-      "numero": "511",
-      "unidad": "servicios",
-      "glosa": "Los ha prestado la Antena Cameral de Villaviciosa entre el 1 de enero y el 17 de septiembre de 2026. Salen más de dos servicios por cada día laborable, lo que da una idea del uso real que hacen los negocios del concejo de esta oficina."
-    },
-    "palabra": {
-      "termino": "antena cameral",
-      "como": "antena cameral",
-      "definicion": "Oficina descentralizada de una Cámara de Comercio que acerca sus servicios a municipios alejados de la sede principal. En este caso, la de Oviedo tiene una en Villaviciosa para que las empresas y autónomos del concejo no tengan que desplazarse a la capital."
-    },
-    "porQue": "Quien tenga un negocio en Villaviciosa puede resolver trámites mercantiles o pedir asesoramiento sin salir del concejo, y los datos muestran que el servicio se usa bastante.",
-    "etiquetas": [
-      "Villaviciosa",
-      "Cámara de Comercio",
-      "empresas",
-      "autónomos"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/09/18/2026091818270525298.jpg",
-    "fecha": "2026-09-18T17:28:09.000Z",
-    "fuente": {
-      "nombre": "Villaviciosa · feed propio",
-      "url": "https://www.elfielato.es/articulo/villaviciosa/camara-comercio-oviedo-villaviciosa-convenio/20260918192809103658.html",
-      "titularOriginal": "Villaviciosa y la Cámara de Oviedo refuerzan su colaboración"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa's chamber office passes 500 services",
-        "entradilla": "The Oviedo Chamber of Commerce office in the municipality has handled 511 cases so far this year.",
-        "cuerpo": [
-          "The Antena Cameral de Villaviciosa has handled 511 services from January to 17 September 2026, according to the office's own figures.",
-          "The number reflects activity accumulated in under nine months, averaging more than one service per day for businesses and self-employed workers in the municipality."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "The Antena Cameral de Villaviciosa has provided 511 services between January and 17 September 2026.",
-          "The office depends on the Cámara de Comercio de Oviedo and serves businesses and self-employed workers in the municipality.",
-          "The figure amounts to more than one case per day on average so far this year."
-        ],
-        "cifra": {
-          "numero": "511",
-          "unidad": "services",
-          "glosa": "Provided by the Antena Cameral de Villaviciosa between 1 January and 17 September 2026. That works out to more than two services per working day, which gives a sense of how much local businesses in the municipality actually use this office."
-        },
-        "palabra": {
-          "termino": "antena cameral",
-          "como": "antena cameral",
-          "definicion": "A decentralised office of a Chamber of Commerce that brings its services closer to municipalities far from the main headquarters. In this case, the Oviedo chamber has one in Villaviciosa so that businesses and self-employed workers in the municipality do not have to travel to the regional capital."
-        },
-        "porQue": "Anyone running a business in Villaviciosa can handle commercial paperwork or get advice without leaving the municipality, and the figures show the service is well used.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "L'antenne camerale de Villaviciosa dépasse les 500 services",
-        "entradilla": "Le bureau de la Chambre de commerce d'Oviedo dans la commune a traité 511 dossiers depuis le début de l'année.",
-        "cuerpo": [
-          "L'Antena Cameral de Villaviciosa a traité 511 services de janvier au 17 septembre 2026, selon les chiffres du bureau lui-même.",
-          "Ce chiffre reflète l'activité cumulée en moins de neuf mois, soit en moyenne plus d'un service par jour pour les entreprises et les travailleurs indépendants de la commune."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "L'Antena Cameral de Villaviciosa a fourni 511 services entre janvier et le 17 septembre 2026.",
-          "Le bureau dépend de la Cámara de Comercio de Oviedo et s'adresse aux entreprises et aux travailleurs indépendants de la commune.",
-          "Le chiffre représente plus d'un dossier traité par jour en moyenne depuis le début de l'année."
-        ],
-        "cifra": {
-          "numero": "511",
-          "unidad": "services",
-          "glosa": "Fournis par l'Antena Cameral de Villaviciosa entre le 1er janvier et le 17 septembre 2026. Cela représente plus de deux services par jour ouvrable, ce qui donne une idée de l'usage réel que les entreprises de la commune font de ce bureau."
-        },
-        "palabra": {
-          "termino": "antena cameral",
-          "como": "antena cameral",
-          "definicion": "Bureau décentralisé d'une Chambre de commerce qui rapproche ses services des communes éloignées du siège principal. Dans ce cas, la chambre d'Oviedo dispose d'un bureau à Villaviciosa afin que les entreprises et les travailleurs indépendants de la commune n'aient pas à se déplacer jusqu'à la capitale régionale."
-        },
-        "porQue": "Toute personne ayant une activité à Villaviciosa peut effectuer des démarches commerciales ou obtenir des conseils sans quitter la commune, et les chiffres montrent que le service est bien utilisé.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Kammeranlaufstelle Villaviciosa überschreitet 500 Leistungen",
-        "entradilla": "Das Büro der Handelskammer Oviedo in der Gemeinde hat in diesem Jahr bisher 511 Vorgänge bearbeitet.",
-        "cuerpo": [
-          "Die Antena Cameral de Villaviciosa hat von Januar bis zum 17. September 2026 511 Leistungen erbracht, wie aus den Zahlen des Büros selbst hervorgeht.",
-          "Die Zahl spiegelt die in weniger als neun Monaten angehäufte Tätigkeit wider und entspricht im Durchschnitt mehr als einer Leistung pro Tag für Unternehmen und Selbstständige in der Gemeinde."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Die Antena Cameral de Villaviciosa hat zwischen Januar und dem 17. September 2026 511 Leistungen erbracht.",
-          "Das Büro untersteht der Cámara de Comercio de Oviedo und richtet sich an Unternehmen und Selbstständige in der Gemeinde.",
-          "Die Zahl entspricht bisher im Durchschnitt mehr als einem bearbeiteten Vorgang pro Tag."
-        ],
-        "cifra": {
-          "numero": "511",
-          "unidad": "Leistungen",
-          "glosa": "Erbracht von der Antena Cameral de Villaviciosa zwischen dem 1. Januar und dem 17. September 2026. Das ergibt mehr als zwei Leistungen pro Werktag und vermittelt eine Vorstellung davon, wie intensiv die Unternehmen der Gemeinde dieses Büro tatsächlich nutzen."
-        },
-        "palabra": {
-          "termino": "antena cameral",
-          "como": "antena cameral",
-          "definicion": "Dezentrales Büro einer Handelskammer, das deren Dienstleistungen in Gemeinden bringt, die weit vom Hauptsitz entfernt liegen. In diesem Fall unterhält die Handelskammer Oviedo ein solches Büro in Villaviciosa, damit Unternehmen und Selbstständige in der Gemeinde nicht in die Regionalhauptstadt fahren müssen."
-        },
-        "porQue": "Wer in Villaviciosa ein Unternehmen betreibt, kann Handelsformalitäten erledigen oder sich beraten lassen, ohne die Gemeinde zu verlassen – und die Zahlen zeigen, dass der Dienst rege genutzt wird.",
         "lugar": "",
         "precio": ""
       }
