@@ -1,20 +1,15 @@
 {
-  "fecha": "2026-12-16T19:58:16.050Z",
+  "fecha": "2026-12-17T07:45:17.793Z",
   "puntos": [
     {
       "concejo": "Villaviciosa",
-      "frase": "La danza prima podría convertirse en Bien Cultural del Principado.",
-      "enlace": "/villaviciosa/cultura-inicia-el-expediente-para-declarar-la-danza-prima-como-bien-de/"
+      "frase": "Mil euros en premios por comprar estas navidades en Villaviciosa.",
+      "enlace": "/villaviciosa/villaviciosa-reparte-1-000-euros-en-premios-con-la-llamada-de-la-suert/"
     },
     {
-      "concejo": "Cabranes",
-      "frase": "El jueves en Santolaya, taller práctico de inteligencia artificial para todos.",
-      "enlace": "/cabranes/cabranes-acoge-este-jueves-un-taller-practico-para-aprender-a-utilizar/"
-    },
-    {
-      "concejo": "Villaviciosa",
-      "frase": "Catorce caminos de costa de Villaviciosa entran en obras durante cuatro meses.",
-      "enlace": "/villaviciosa/el-ayuntamiento-de-villaviciosa-adjudica-la-mejora-de-catorce-caminos-/"
+      "concejo": "Piloña",
+      "frase": "Villaviciosa busca nuevos vecinos entre los asturianos afincados en Barcelona.",
+      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     }
   ]
 }
