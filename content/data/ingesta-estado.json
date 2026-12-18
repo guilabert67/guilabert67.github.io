@@ -1196,6 +1196,11 @@
       "motivo": "duplicado de /pilona/libres-un-cabare-anarcosicaliptico/",
       "fecha": "2026-12-17T19:27:10.359Z",
       "titulo": "Un Cabaré Anarcosicalípticu"
+    },
+    "elbuscolu.com/noticias-villaviciosa/la-danza-del-portal-de-villaviciosa-un-paso-mas-cerca-de-ser-bien-de-interes-cultural-11277679.html": {
+      "motivo": "mismo hecho que /villaviciosa/cultura-inicia-el-expediente-para-declarar-la-danza-prima-como-bien-de/",
+      "fecha": "2026-12-18T15:17:33.727Z",
+      "titulo": "La Danza del Portal de Villaviciosa, un paso más cerca de ser Bien de Interés Cultural"
     }
   },
   "juicios": {
@@ -1410,6 +1415,10 @@
     "elcomercio.es/area-metropolitana-asturias/villaviciosa/villacabra-trail-llena-villaviciosa-deportistas-20261213164133-nt.html|vuelve-el-villacabra-trail-villaviciosa-se-llena-el-domingo-con-cerca-": {
       "r": "mismo",
       "fecha": "2026-12-13T16:19:30.964Z"
+    },
+    "elbuscolu.com/noticias-villaviciosa/la-danza-del-portal-de-villaviciosa-un-paso-mas-cerca-de-ser-bien-de-interes-cultural-11277679.html|cultura-inicia-el-expediente-para-declarar-la-danza-prima-como-bien-de": {
+      "r": "mismo",
+      "fecha": "2026-12-18T15:17:33.727Z"
     }
   }
 }

@@ -1,5 +1,732 @@
 [
   {
+    "id": "villaviciosa-estrena-su-primer-parque-de-calistenia-urbano-en-el-riano",
+    "url": "/villaviciosa/villaviciosa-estrena-su-primer-parque-de-calistenia-urbano-en-el-riano/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "Villaviciosa estrena un parque de calistenia en El Riaño",
+    "entradilla": "Las nuevas barras se instalan junto al camino que lleva a La Barquerina y están abiertas a quien mida más de 1,4 metros.",
+    "cuerpo": [
+      "Villaviciosa tiene ya su primer espacio urbano dedicado a la calistenia, el deporte de calle que usa barras y el peso del propio cuerpo para entrenar. La instalación se ha puesto en marcha en El Riaño.",
+      "El lugar elegido es el recorrido peatonal que conecta con La Barquerina, así que quienes ya usen ese itinerario para caminar o correr tienen el espacio de paso."
+    ],
+    "apunte": "Al menos no piden carnet de socio.",
+    "enVeinte": [
+      "Villaviciosa ha inaugurado su primer parque de calistenia urbano en El Riaño.",
+      "La instalación, con barras para entrenar con el peso corporal, está en el camino peatonal hacia La Barquerina.",
+      "Solo pueden usarla quienes midan más de 1,4 metros."
+    ],
+    "cifra": {
+      "numero": "1,4",
+      "unidad": "metros de altura mínima",
+      "glosa": "Las barras están pensadas para adultos y jóvenes ya crecidos. Por debajo de esa estatura, el equipo no es seguro ni está adaptado."
+    },
+    "palabra": null,
+    "porQue": "Los vecinos de Villaviciosa tienen por primera vez un espacio gratuito y al aire libre para hacer ejercicio de fuerza sin necesidad de ir a un gimnasio.",
+    "etiquetas": [
+      "Villaviciosa",
+      "deporte urbano",
+      "El Riaño",
+      "calistenia"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "El Riaño, Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/18/calistenia-villaviciosa-Rx4zpzkfWVJHulNZn7WVE6N-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-18T14:34:04.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-estrena-primer-parque-calistenia-urbano-riano-20261218153404-nt.html",
+      "titularOriginal": "Villaviciosa estrena su primer parque de calistenia urbano en El Riaño"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa opens its first calisthenics park at El Riaño",
+        "entradilla": "The new bars are installed along the path leading to La Barquerina and are open to anyone taller than 1.4 metres.",
+        "cuerpo": [
+          "Villaviciosa now has its first urban space dedicated to calisthenics, the street sport that uses bars and bodyweight for training. The facility has been set up at El Riaño.",
+          "The chosen spot is the pedestrian path that connects to La Barquerina, so those who already use that route for walking or running have the space on their way."
+        ],
+        "apunte": "At least they don't ask for a membership card.",
+        "enVeinte": [
+          "Villaviciosa has opened its first urban calisthenics park at El Riaño.",
+          "The facility, with bars for bodyweight training, is on the pedestrian path towards La Barquerina.",
+          "Only those taller than 1.4 metres may use it."
+        ],
+        "cifra": {
+          "numero": "1.4",
+          "unidad": "metres minimum height",
+          "glosa": "The bars are designed for adults and older teenagers. Below that height, the equipment is neither safe nor suitable."
+        },
+        "palabra": null,
+        "porQue": "Residents of Villaviciosa now have, for the first time, a free, open-air space to do strength training without needing to go to a gym.",
+        "lugar": "El Riaño, Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa inaugure son premier parc de callisthénie à El Riaño",
+        "entradilla": "Les nouvelles barres sont installées le long du chemin menant à La Barquerina et sont ouvertes à toute personne mesurant plus de 1,4 mètre.",
+        "cuerpo": [
+          "Villaviciosa dispose désormais de son premier espace urbain dédié à la callisthénie, le sport de rue qui utilise des barres et le poids du corps pour s'entraîner. L'équipement a été mis en place à El Riaño.",
+          "L'emplacement retenu est le parcours piétonnier qui rejoint La Barquerina, si bien que ceux qui empruntent déjà cet itinéraire pour marcher ou courir trouvent l'espace en chemin."
+        ],
+        "apunte": "Au moins, ils ne demandent pas de carte de membre.",
+        "enVeinte": [
+          "Villaviciosa a inauguré son premier parc de callisthénie urbain à El Riaño.",
+          "L'équipement, avec des barres pour s'entraîner au poids du corps, se trouve sur le chemin piétonnier vers La Barquerina.",
+          "Seules les personnes mesurant plus de 1,4 mètre peuvent l'utiliser."
+        ],
+        "cifra": {
+          "numero": "1,4",
+          "unidad": "mètre de taille minimale",
+          "glosa": "Les barres sont conçues pour les adultes et les jeunes ayant fini leur croissance. En dessous de cette taille, l'équipement n'est ni sûr ni adapté."
+        },
+        "palabra": null,
+        "porQue": "Les habitants de Villaviciosa disposent pour la première fois d'un espace gratuit et en plein air pour faire des exercices de force sans avoir à se rendre dans une salle de sport.",
+        "lugar": "El Riaño, Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa eröffnet seinen ersten Calisthenics-Park in El Riaño",
+        "entradilla": "Die neuen Stangen wurden am Weg zur La Barquerina aufgestellt und sind für alle zugänglich, die mehr als 1,4 Meter messen.",
+        "cuerpo": [
+          "Villaviciosa hat nun seinen ersten städtischen Bereich für Calisthenics, den Straßensport, bei dem man mit Stangen und dem eigenen Körpergewicht trainiert. Die Anlage wurde in El Riaño eingerichtet.",
+          "Der gewählte Standort ist der Fußweg, der zur La Barquerina führt, sodass alle, die diese Strecke bereits zum Gehen oder Laufen nutzen, den Bereich auf ihrem Weg vorfinden."
+        ],
+        "apunte": "Wenigstens verlangen sie keinen Mitgliedsausweis.",
+        "enVeinte": [
+          "Villaviciosa hat seinen ersten städtischen Calisthenics-Park in El Riaño eröffnet.",
+          "Die Anlage mit Stangen für das Training mit dem eigenen Körpergewicht befindet sich auf dem Fußweg in Richtung La Barquerina.",
+          "Nur Personen, die mehr als 1,4 Meter groß sind, dürfen sie nutzen."
+        ],
+        "cifra": {
+          "numero": "1,4",
+          "unidad": "Meter Mindestgröße",
+          "glosa": "Die Stangen sind für Erwachsene und ältere Jugendliche gedacht. Unterhalb dieser Körpergröße ist die Ausrüstung weder sicher noch geeignet."
+        },
+        "palabra": null,
+        "porQue": "Die Bewohner von Villaviciosa haben erstmals einen kostenlosen Freiplatz für Krafttraining, ohne dafür ein Fitnessstudio aufsuchen zu müssen.",
+        "lugar": "El Riaño, Villaviciosa",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "noticia-tarjeta-navidad",
+    "url": "/villaviciosa/noticia-tarjeta-navidad/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "Un alumno del San Rafael gana el concurso de postales navideñas",
+    "entradilla": "Alejandro Bejan Rodríguez, de 6º de Primaria, se lleva el VIII Concurso de Postales Escolares de Navidad de Villaviciosa.",
+    "cuerpo": [
+      "El Ayuntamiento de Villaviciosa ha fallado la octava edición de su concurso de postales navideñas escolares, y el ganador es Alejandro Bejan Rodríguez, alumno de sexto de Primaria del Colegio San Rafael.",
+      "El certamen lleva ya ocho años animando a los escolares del concejo a dar forma a la felicitación oficial de las fiestas."
+    ],
+    "apunte": "Ocho ediciones, y el San Rafael sigue dando guerra en las postales.",
+    "enVeinte": [
+      "Alejandro Bejan Rodríguez, de 6º de Primaria del Colegio San Rafael, gana el VIII Concurso de Postales Escolares de Navidad de Villaviciosa.",
+      "El certamen, organizado por el Ayuntamiento, lleva ocho años convocándose entre los escolares del concejo.",
+      "Su diseño se convierte en la felicitación navideña oficial del municipio."
+    ],
+    "cifra": {
+      "numero": "VIII",
+      "unidad": "ediciones",
+      "glosa": "El concurso de postales escolares de Navidad de Villaviciosa celebra su octava convocatoria. Ocho años invitando a los niños y niñas del concejo a que sean ellos quienes le pongan cara a la Navidad municipal."
+    },
+    "palabra": null,
+    "porQue": "La postal ganadora representa al concejo en sus felicitaciones navideñas oficiales, así que es, literalmente, la cara de Villaviciosa en estas fiestas.",
+    "etiquetas": [
+      "Villaviciosa",
+      "Navidad",
+      "escolares",
+      "concurso"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "feria",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-18T12:25:02.000Z",
+    "fuente": {
+      "nombre": "Ayuntamiento de Villaviciosa",
+      "url": "https://www.villaviciosa.es/-/noticia-tarjeta-navidad",
+      "titularOriginal": "noticia: tarjeta navidad",
+      "oficial": true
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "A San Rafael pupil wins the Christmas card contest",
+        "entradilla": "Alejandro Bejan Rodríguez, a Year 6 pupil, takes the VIII Concurso de Postales Escolares de Navidad de Villaviciosa.",
+        "cuerpo": [
+          "The council of Villaviciosa has announced the winner of the eighth edition of its school Christmas card contest: Alejandro Bejan Rodríguez, a Year 6 pupil at Colegio San Rafael.",
+          "The competition has spent eight years encouraging schoolchildren across the municipality to design the official seasonal greeting card."
+        ],
+        "apunte": "Eight editions in, and San Rafael is still a force to be reckoned with in the card contest.",
+        "enVeinte": [
+          "Alejandro Bejan Rodríguez, a Year 6 pupil at Colegio San Rafael, wins the VIII Concurso de Postales Escolares de Navidad de Villaviciosa.",
+          "The contest, organised by the council, has been running for eight years among schoolchildren in the municipality.",
+          "His design becomes the official Christmas greeting card of the municipality."
+        ],
+        "cifra": {
+          "numero": "VIII",
+          "unidad": "editions",
+          "glosa": "The Villaviciosa school Christmas card contest reaches its eighth edition. Eight years of inviting the children of the municipality to put a face to the town's official Christmas."
+        },
+        "palabra": null,
+        "porQue": "The winning card represents the municipality in its official Christmas greetings — it is, quite literally, the face of Villaviciosa during the festive season.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Un élève du San Rafael remporte le concours de cartes de vœux de Noël",
+        "entradilla": "Alejandro Bejan Rodríguez, en CM2, remporte le VIII Concurso de Postales Escolares de Navidad de Villaviciosa.",
+        "cuerpo": [
+          "La mairie de Villaviciosa a désigné le lauréat de la huitième édition de son concours scolaire de cartes de Noël : Alejandro Bejan Rodríguez, élève de CM2 au Colegio San Rafael.",
+          "Depuis huit ans, le concours invite les écoliers de la commune à imaginer le vœu officiel des fêtes."
+        ],
+        "apunte": "Huit éditions au compteur, et le San Rafael continue de faire parler de lui dans les cartes de vœux.",
+        "enVeinte": [
+          "Alejandro Bejan Rodríguez, élève de CM2 au Colegio San Rafael, remporte le VIII Concurso de Postales Escolares de Navidad de Villaviciosa.",
+          "Le concours, organisé par la mairie, est lancé depuis huit ans auprès des écoliers de la commune.",
+          "Son dessin devient le vœu de Noël officiel de la commune."
+        ],
+        "cifra": {
+          "numero": "VIII",
+          "unidad": "éditions",
+          "glosa": "Le concours scolaire de cartes de Noël de Villaviciosa fête sa huitième édition. Huit ans à inviter les enfants de la commune à donner un visage au Noël municipal."
+        },
+        "palabra": null,
+        "porQue": "La carte gagnante représente la commune dans ses vœux officiels de Noël : elle est, au sens propre, le visage de Villaviciosa pendant les fêtes.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Ein Schüler des San Rafael gewinnt den Weihnachtskarten-Wettbewerb",
+        "entradilla": "Alejandro Bejan Rodríguez aus der sechsten Klasse gewinnt den VIII Concurso de Postales Escolares de Navidad de Villaviciosa.",
+        "cuerpo": [
+          "Das Rathaus von Villaviciosa hat den Gewinner der achten Ausgabe seines schulischen Weihnachtskarten-Wettbewerbs bekanntgegeben: Alejandro Bejan Rodríguez, Sechstklässler am Colegio San Rafael.",
+          "Seit acht Jahren motiviert der Wettbewerb die Schulkinder der Gemeinde dazu, die offizielle Weihnachtsgrußkarte zu gestalten."
+        ],
+        "apunte": "Acht Ausgaben, und das San Rafael mischt beim Kartenwettbewerb weiterhin ganz vorne mit.",
+        "enVeinte": [
+          "Alejandro Bejan Rodríguez, Sechstklässler am Colegio San Rafael, gewinnt den VIII Concurso de Postales Escolares de Navidad de Villaviciosa.",
+          "Der vom Rathaus organisierte Wettbewerb wird seit acht Jahren unter den Schulkindern der Gemeinde ausgeschrieben.",
+          "Sein Entwurf wird zur offiziellen Weihnachtsgrußkarte der Gemeinde."
+        ],
+        "cifra": {
+          "numero": "VIII",
+          "unidad": "Ausgaben",
+          "glosa": "Der schulische Weihnachtskarten-Wettbewerb von Villaviciosa feiert seine achte Ausgabe. Acht Jahre, in denen die Kinder der Gemeinde eingeladen werden, dem offiziellen Weihnachten der Stadt ein Gesicht zu geben."
+        },
+        "palabra": null,
+        "porQue": "Die Gewinnerpostkarte vertritt die Gemeinde bei den offiziellen Weihnachtsgrüßen — sie ist buchstäblich das Gesicht von Villaviciosa in der Festzeit.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "pilona-arranca-la-27-campana-de-recogida-de-juguetes-de-proteccion-civ",
+    "url": "/pilona/pilona-arranca-la-27-campana-de-recogida-de-juguetes-de-proteccion-civ/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "avisos",
+    "titular": "Piloña recoge juguetes hasta el 4 de enero",
+    "entradilla": "Protección Civil del concejo pone en marcha su 27.ª campaña de donación.",
+    "cuerpo": [
+      "Un año más, Protección Civil de Piloña organiza su recogida de juguetes. Es la 27.ª edición de una iniciativa ya bien asentada en el concejo.",
+      "Quien quiera donar tiene tiempo hasta el 4 de enero de 2027."
+    ],
+    "apunte": "Veintisiete años recogiendo juguetes: pocos municipios tienen una racha así.",
+    "enVeinte": [
+      "Protección Civil de Piloña arranca la 27.ª campaña de recogida de juguetes.",
+      "Las donaciones se admiten hasta el 4 de enero de 2027.",
+      "Es una iniciativa ya consolidada en el concejo, que lleva casi tres décadas repitiéndose."
+    ],
+    "cifra": {
+      "numero": "27",
+      "unidad": "ediciones",
+      "glosa": "La campaña de recogida de juguetes de Protección Civil de Piloña llega este año a su 27.ª edición. Casi tres décadas de continuidad para una iniciativa solidaria de carácter local."
+    },
+    "palabra": null,
+    "porQue": "Quien tenga juguetes en buen estado que donar sabe que tiene hasta el 4 de enero para hacerlo a través de Protección Civil.",
+    "etiquetas": [
+      "Piloña",
+      "Protección Civil",
+      "juguetes",
+      "solidaridad"
+    ],
+    "fechaEvento": "2027-01-04",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/12/18/2026121811090291462.jpg",
+    "fecha": "2026-12-18T12:09:23.000Z",
+    "fuente": {
+      "nombre": "Piloña · feed propio",
+      "url": "https://www.elfielato.es/comarca-picos-europa/pilona/pilona-campana-juguetes-proteccion-civil/20261218110923106587.html",
+      "titularOriginal": "Piloña arranca la 27.ª campaña de recogida de juguetes de Protección Civil"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Piloña collects toys until 4 January",
+        "entradilla": "Protección Civil of the municipality launches its 27th donation campaign.",
+        "cuerpo": [
+          "Once again, Protección Civil de Piloña is organising its toy collection. This is the 27th edition of an initiative that is now well established in the municipality.",
+          "Anyone wishing to donate has until 4 January 2027."
+        ],
+        "apunte": "Twenty-seven years collecting toys: few municipalities can match that record.",
+        "enVeinte": [
+          "Protección Civil de Piloña launches its 27th toy collection campaign.",
+          "Donations are accepted until 4 January 2027.",
+          "It is an initiative already well rooted in the municipality, repeated for almost three decades."
+        ],
+        "cifra": {
+          "numero": "27",
+          "unidad": "editions",
+          "glosa": "The Protección Civil de Piloña toy collection campaign reaches its 27th edition this year. Almost three decades of continuity for a solidarity initiative of local character."
+        },
+        "palabra": null,
+        "porQue": "Anyone with toys in good condition to donate knows they have until 4 January to do so through Protección Civil.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Piloña collecte des jouets jusqu'au 4 janvier",
+        "entradilla": "La Protección Civil de la commune lance sa 27e campagne de dons.",
+        "cuerpo": [
+          "Une fois de plus, la Protección Civil de Piloña organise sa collecte de jouets. C'est la 27e édition d'une initiative désormais bien ancrée dans la commune.",
+          "Les personnes souhaitant faire un don ont jusqu'au 4 janvier 2027."
+        ],
+        "apunte": "Vingt-sept ans à collecter des jouets : peu de communes peuvent se targuer d'une telle série.",
+        "enVeinte": [
+          "La Protección Civil de Piloña lance sa 27e campagne de collecte de jouets.",
+          "Les dons sont acceptés jusqu'au 4 janvier 2027.",
+          "C'est une initiative déjà bien établie dans la commune, qui se répète depuis près de trois décennies."
+        ],
+        "cifra": {
+          "numero": "27",
+          "unidad": "éditions",
+          "glosa": "La campagne de collecte de jouets de la Protección Civil de Piloña atteint cette année sa 27e édition. Près de trois décennies de continuité pour une initiative solidaire à caractère local."
+        },
+        "palabra": null,
+        "porQue": "Toute personne disposant de jouets en bon état à donner sait qu'elle a jusqu'au 4 janvier pour le faire par l'intermédiaire de la Protección Civil.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Piloña sammelt Spielzeug bis zum 4. Januar",
+        "entradilla": "Die Protección Civil der Gemeinde startet ihre 27. Spendenkampagne.",
+        "cuerpo": [
+          "Auch in diesem Jahr organisiert die Protección Civil de Piloña ihre Spielzeugsammlung. Es ist die 27. Ausgabe einer Initiative, die in der Gemeinde bereits fest verwurzelt ist.",
+          "Wer spenden möchte, hat bis zum 4. Januar 2027 Zeit."
+        ],
+        "apunte": "Siebenundzwanzig Jahre Spielzeugsammlung: Nur wenige Gemeinden können auf eine solche Serie verweisen.",
+        "enVeinte": [
+          "Die Protección Civil de Piloña startet ihre 27. Spielzeugsammelkampagne.",
+          "Spenden werden bis zum 4. Januar 2027 angenommen.",
+          "Es ist eine in der Gemeinde bereits fest etablierte Initiative, die sich seit fast drei Jahrzehnten wiederholt."
+        ],
+        "cifra": {
+          "numero": "27",
+          "unidad": "Ausgaben",
+          "glosa": "Die Spielzeugsammelkampagne der Protección Civil de Piloña erreicht in diesem Jahr ihre 27. Ausgabe. Fast drei Jahrzehnte Kontinuität für eine Solidaritätsinitiative lokalen Charakters."
+        },
+        "palabra": null,
+        "porQue": "Wer Spielzeug in gutem Zustand zu spenden hat, weiß, dass er bis zum 4. Januar Zeit hat, dies über die Protección Civil zu tun.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "cabranes-contara-con-un-nuevo-area-de-voluminosos-cogersa-licita-las-o",
+    "url": "/cabranes/cabranes-contara-con-un-nuevo-area-de-voluminosos-cogersa-licita-las-o/",
+    "concejo": "Cabranes",
+    "concejoSlug": "cabranes",
+    "seccion": "avisos",
+    "titular": "Cogersa construye un área de voluminosos en Cabranes",
+    "entradilla": "El polígono industrial Benjamín Prida acogerá las instalaciones donde los vecinos podrán dejar muebles, escombros, chatarra y restos vegetales.",
+    "cuerpo": [
+      "Cogersa ha sacado a concurso las obras para levantar un área de voluminosos en Cabranes. El presupuesto supera los 355.000 euros y la instalación se ubicará en el polígono industrial Benjamín Prida, en Santolaya.",
+      "Cuando esté en marcha, los cabraneses tendrán un punto cercano donde depositar los residuos que no caben en el cubo habitual: sillas y armarios viejos, restos de obra, hierros y podas del jardín o la finca."
+    ],
+    "apunte": "Al menos el sofá viejo ya tendrá destino.",
+    "enVeinte": [
+      "Cogersa licita por más de 355.000 euros la construcción de un área de voluminosos en el polígono Benjamín Prida de Santolaya.",
+      "La instalación permitirá deshacerse de muebles, escombros, chatarra y restos vegetales sin salir del concejo.",
+      "De momento solo se ha licitado la obra; aún no hay fecha de apertura."
+    ],
+    "cifra": {
+      "numero": "355.000",
+      "unidad": "euros",
+      "glosa": "Es el importe mínimo por el que Cogersa saca a concurso las obras. Las empresas que se presenten podrán ofrecer un precio menor, pero no mayor."
+    },
+    "palabra": {
+      "termino": "voluminosos",
+      "como": "vo-lu-mi-NO-sos",
+      "definicion": "En la jerga de la gestión de residuos, se llaman voluminosos a los objetos que por tamaño o peso no caben en los contenedores normales: muebles, electrodomésticos, restos de obra o podas grandes. Necesitan un punto de recogida propio."
+    },
+    "porQue": "Hasta ahora los vecinos de Cabranes tenían que desplazarse fuera del concejo para deshacerse de este tipo de residuos; con la nueva área lo podrán hacer en casa.",
+    "etiquetas": [
+      "Cabranes",
+      "residuos",
+      "Cogersa",
+      "polígono Benjamín Prida"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "Polígono industrial Benjamín Prida, Santolaya",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/12/18/2026121812511488426.jpg",
+    "fecha": "2026-12-18T11:51:56.000Z",
+    "fuente": {
+      "nombre": "Cabranes · feed propio",
+      "url": "https://www.elfielato.es/comarca-de-la-sidra/cabranes/cogersa-area-voluminosos-cabranes/20261218125156106589.html",
+      "titularOriginal": "Cabranes contará con un nuevo Área de Voluminosos: Cogersa licita las obras por más de 355.000 euros"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Cogersa to build a bulky waste area in Cabranes",
+        "entradilla": "The Benjamín Prida industrial estate will host the facility where residents can drop off furniture, rubble, scrap metal and garden waste.",
+        "cuerpo": [
+          "Cogersa has put out to tender the works to build a bulky waste area in Cabranes. The budget exceeds 355,000 euros and the facility will be located at the Benjamín Prida industrial estate, in Santolaya.",
+          "Once up and running, residents of Cabranes will have a nearby point where they can drop off waste that does not fit in the standard bin: old chairs and wardrobes, construction rubble, scrap metal, and garden or smallholding prunings."
+        ],
+        "apunte": "At least the old sofa will finally have somewhere to go.",
+        "enVeinte": [
+          "Cogersa puts out to tender, for more than 355,000 euros, the construction of a bulky waste area at the Benjamín Prida estate in Santolaya.",
+          "The facility will allow residents to dispose of furniture, rubble, scrap metal and garden waste without leaving the municipality.",
+          "Only the construction contract has been tendered so far; no opening date has been set yet."
+        ],
+        "cifra": {
+          "numero": "355,000",
+          "unidad": "euros",
+          "glosa": "This is the minimum amount at which Cogersa puts the works out to tender. Bidding companies may offer a lower price, but not a higher one."
+        },
+        "palabra": {
+          "termino": "voluminosos",
+          "como": "vo-lu-mi-NO-sos",
+          "definicion": "In waste management jargon, voluminosos refers to objects that, due to their size or weight, do not fit in standard bins: furniture, household appliances, construction rubble or large prunings. They require a dedicated collection point."
+        },
+        "porQue": "Until now, residents of Cabranes had to travel outside the municipality to dispose of this type of waste; with the new area they will be able to do so locally.",
+        "lugar": "Benjamín Prida industrial estate, Santolaya",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Cogersa va construire une déchetterie pour encombrants à Cabranes",
+        "entradilla": "La zone industrielle Benjamín Prida accueillera les installations où les habitants pourront déposer meubles, gravats, ferraille et déchets végétaux.",
+        "cuerpo": [
+          "Cogersa a lancé un appel d'offres pour la construction d'une déchetterie pour encombrants à Cabranes. Le budget dépasse 355 000 euros et l'installation sera implantée dans la zone industrielle Benjamín Prida, à Santolaya.",
+          "Une fois ouverte, les habitants de Cabranes disposeront d'un point proche où déposer les déchets qui ne rentrent pas dans les bacs habituels : vieilles chaises et armoires, gravats, ferraille, et tailles du jardin ou de la parcelle."
+        ],
+        "apunte": "Le vieux canapé aura enfin une destination.",
+        "enVeinte": [
+          "Cogersa lance un appel d'offres pour plus de 355 000 euros pour la construction d'une déchetterie pour encombrants dans la zone Benjamín Prida à Santolaya.",
+          "L'installation permettra de se débarrasser de meubles, gravats, ferraille et déchets végétaux sans quitter la commune.",
+          "Seul le marché de travaux a été lancé pour l'instant ; aucune date d'ouverture n'est encore fixée."
+        ],
+        "cifra": {
+          "numero": "355 000",
+          "unidad": "euros",
+          "glosa": "Il s'agit du montant minimum auquel Cogersa met les travaux en appel d'offres. Les entreprises candidates peuvent proposer un prix inférieur, mais pas supérieur."
+        },
+        "palabra": {
+          "termino": "voluminosos",
+          "como": "vo-lu-mi-NO-sos",
+          "definicion": "Dans le jargon de la gestion des déchets, les voluminosos désignent les objets qui, en raison de leur taille ou de leur poids, ne rentrent pas dans les conteneurs ordinaires : meubles, électroménager, gravats ou grandes tailles. Ils nécessitent un point de collecte spécifique."
+        },
+        "porQue": "Jusqu'à présent, les habitants de Cabranes devaient se déplacer hors de la commune pour se débarrasser de ce type de déchets ; avec la nouvelle aire, ils pourront le faire sur place.",
+        "lugar": "Zone industrielle Benjamín Prida, Santolaya",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Cogersa baut eine Sperrmüll-Annahmestelle in Cabranes",
+        "entradilla": "Das Industriegebiet Benjamín Prida soll die Anlage beherbergen, wo Anwohner Möbel, Bauschutt, Schrott und Grünabfälle abgeben können.",
+        "cuerpo": [
+          "Cogersa hat die Bauarbeiten für eine Sperrmüll-Annahmestelle in Cabranes ausgeschrieben. Das Budget übersteigt 355.000 Euro; die Anlage wird im Industriegebiet Benjamín Prida in Santolaya errichtet.",
+          "Sobald die Anlage in Betrieb ist, haben die Bewohner von Cabranes einen nahe gelegenen Ort, an dem sie Abfälle abgeben können, die nicht in die übliche Tonne passen: alte Stühle und Schränke, Bauschutt, Schrott sowie Schnittgut aus Garten oder Grundstück."
+        ],
+        "apunte": "Das alte Sofa hat endlich ein Ziel.",
+        "enVeinte": [
+          "Cogersa schreibt den Bau einer Sperrmüll-Annahmestelle im Gewerbegebiet Benjamín Prida in Santolaya für mehr als 355.000 Euro aus.",
+          "Die Anlage ermöglicht es, Möbel, Bauschutt, Schrott und Grünabfälle loszuwerden, ohne die Gemeinde zu verlassen.",
+          "Bislang wurde nur der Bauauftrag ausgeschrieben; ein Eröffnungstermin steht noch nicht fest."
+        ],
+        "cifra": {
+          "numero": "355.000",
+          "unidad": "Euro",
+          "glosa": "Dies ist der Mindestbetrag, zu dem Cogersa die Arbeiten ausschreibt. Die Bieter können einen niedrigeren Preis anbieten, aber keinen höheren."
+        },
+        "palabra": {
+          "termino": "voluminosos",
+          "como": "vo-lu-mi-NO-sos",
+          "definicion": "Im Fachjargon der Abfallwirtschaft bezeichnet voluminosos Gegenstände, die aufgrund ihrer Größe oder ihres Gewichts nicht in normale Container passen: Möbel, Haushaltsgeräte, Bauschutt oder größeres Schnittgut. Sie benötigen eine eigene Annahmestelle."
+        },
+        "porQue": "Bisher mussten die Bewohner von Cabranes die Gemeinde verlassen, um solche Abfälle zu entsorgen; mit der neuen Anlage können sie das vor Ort erledigen.",
+        "lugar": "Industriegebiet Benjamín Prida, Santolaya",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "la-durona-de-tresali-se-resiste-a-soltar-la-rama",
+    "url": "/nava/la-durona-de-tresali-se-resiste-a-soltar-la-rama/",
+    "concejo": "Nava",
+    "concejoSlug": "nava",
+    "seccion": "deporte-y-cultura",
+    "titular": "La Durona de Tresali: recoger manzana ya no dobla la espalda",
+    "entradilla": "El Club Sierense de Amigos de la Manzana enseñó en noviembre cómo han cambiado las herramientas del vareo y la recogida en la pomarada.",
+    "cuerpo": [
+      "La Durona de Tresali es una variedad que se agarra a la rama con ganas, sobre todo cuando crece en el interior de la copa. Comprobarlo costó trabajo al club sierense durante la jornada de noviembre en que varearon y recogieron fruta.",
+      "Para llimir —hacer caer la manzana— se sigue usando vara, pero los modelos actuales llevan un gancho en la punta que permite aferrar la rama y moverla sin trabajar a ciegas entre el follaje, como obligaban las antiguas varas lisas de avellano o castaño.",
+      "Al pañar, el cambio más agradecido lo nota la espalda: un rodillo rueda por el prau recogiendo la fruta sin necesidad de agacharse por cada pieza. La máquina no resuelve, en cambio, cuándo llevar la cosecha al llagar; eso sigue dependiendo de estimar el almidón que queda en la pulpa, algo que el club también mostró en la jornada."
+    ],
+    "apunte": "La Durona de Tresali lleva siglos sin dejarse convencer fácilmente, pero al menos ahora la espalda aguanta mejor.",
+    "enVeinte": [
+      "El Club Sierense de Amigos de la Manzana realizó en noviembre una jornada de vareo y recogida con la variedad Durona de Tresali, especialmente difícil de desprender de la rama.",
+      "Las varas de avellano y castaño han dado paso a herramientas con gancho, y la recogida a mano se hace ahora con rodillos que evitan agacharse por cada manzana.",
+      "La única decisión que sigue sin automatizarse es saber cuándo llevar la fruta al llagar, algo que se estima observando el almidón que queda en la pulpa."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "llimir",
+      "como": "llimir (con elle asturiana, como en «lluvia»)",
+      "definicion": "Hacer caer la manzana del árbol golpeando o agitando las ramas con una vara. Es el primer paso de la recogida en la pomarada y da nombre a toda la faena del vareo."
+    },
+    "porQue": "Para quien tenga pomarada en Nava o los concejos vecinos, la jornada del club sierense muestra que modernizar el utillaje no traiciona la tradición y que la faena puede hacerse con menos coste físico.",
+    "etiquetas": [
+      "manzana",
+      "pomarada",
+      "Club Sierense",
+      "llagar"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-18T11:00:34.000Z",
+    "fuente": {
+      "nombre": "La Sidra",
+      "url": "https://www.lasidra.net/es/varear-y-recoger-el-trabajo-que-precede-al-llagar/",
+      "titularOriginal": "La Durona de Tresali se resiste a soltar la rama"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "La Durona de Tresali: harvesting apples no longer breaks your back",
+        "entradilla": "The Club Sierense de Amigos de la Manzana showed in November how the tools for knocking down and picking apples in the orchard have changed.",
+        "cuerpo": [
+          "La Durona de Tresali is a variety that clings tightly to the branch, especially when it grows on the inside of the canopy. Finding that out took some effort from the club during the November session in which they knocked down and collected the fruit.",
+          "To llimir (to make the apples fall) a pole is still used, but current models have a hook at the tip that lets you grip the branch and shake it without working blind through the foliage, as the old smooth poles of hazel or chestnut used to require.",
+          "When pañar (picking up from the ground), the most welcome change is felt in the back: a roller moves across the prau (orchard meadow) collecting the fruit without anyone having to bend down for each piece. The machine does not solve, however, the question of when to take the harvest to the llagar (cider mill); that still depends on estimating the starch remaining in the flesh, something the club also demonstrated during the session."
+        ],
+        "apunte": "La Durona de Tresali has spent centuries resisting easy picking, but at least now your back holds up better.",
+        "enVeinte": [
+          "The Club Sierense de Amigos de la Manzana held a knocking-down and harvesting session in November with the Durona de Tresali variety, which is particularly difficult to detach from the branch.",
+          "Hazel and chestnut poles have given way to hooked tools, and hand-picking is now done with rollers that spare pickers from bending down for each apple.",
+          "The one decision that still cannot be automated is knowing when to take the fruit to the llagar, something estimated by observing the starch remaining in the flesh."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "llimir",
+          "como": "llimir (with the Asturian 'elle', like the 'll' in «lluvia»)",
+          "definicion": "To make the apples fall from the tree by striking or shaking the branches with a pole. It is the first step of the harvest in the orchard and gives its name to the whole pole-knocking task."
+        },
+        "porQue": "For anyone with an orchard in the municipality of Nava or neighbouring municipalities, the club's session shows that modernising the tools does not betray tradition and that the job can be done with less physical cost.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La Durona de Tresali: cueillir les pommes ne brise plus le dos",
+        "entradilla": "Le Club Sierense de Amigos de la Manzana a montré en novembre comment les outils pour gauler et ramasser les pommes dans le verger ont évolué.",
+        "cuerpo": [
+          "La Durona de Tresali est une variété qui s'accroche solidement à la branche, surtout lorsqu'elle pousse à l'intérieur de la couronne. S'en rendre compte a demandé quelques efforts au club lors de la journée de novembre consacrée au gaulage et à la cueillette.",
+          "Pour llimir (faire tomber les pommes), on utilise toujours une perche, mais les modèles actuels sont dotés d'un crochet à l'extrémité qui permet d'agripper la branche et de la secouer sans travailler à l'aveugle dans le feuillage, comme l'imposaient les anciennes perches lisses en noisetier ou en châtaignier.",
+          "Lors du pañar (ramassage au sol), le changement le plus apprécié se ressent dans le dos : un rouleau parcourt le prau (prairie du verger) en récoltant les fruits sans qu'il soit nécessaire de se baisser pour chaque pièce. La machine ne résout pas, en revanche, la question de savoir quand porter la récolte au llagar (pressoir à cidre) ; cela dépend toujours de l'estimation de l'amidon restant dans la pulpe, ce que le club a également démontré lors de la journée."
+        ],
+        "apunte": "La Durona de Tresali résiste à la cueillette facile depuis des siècles, mais au moins le dos tient mieux maintenant.",
+        "enVeinte": [
+          "Le Club Sierense de Amigos de la Manzana a organisé en novembre une journée de gaulage et de cueillette avec la variété Durona de Tresali, particulièrement difficile à détacher de la branche.",
+          "Les perches en noisetier et en châtaignier ont cédé la place à des outils munis d'un crochet, et le ramassage à la main se fait désormais avec des rouleaux qui évitent de se baisser pour chaque pomme.",
+          "La seule décision qui reste impossible à automatiser est de savoir quand porter les fruits au llagar, ce que l'on estime en observant l'amidon restant dans la pulpe."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "llimir",
+          "como": "llimir (avec le «elle» asturien, comme dans «lluvia»)",
+          "definicion": "Faire tomber les pommes de l'arbre en frappant ou en agitant les branches avec une perche. C'est la première étape de la récolte dans le verger et ce terme désigne l'ensemble de la tâche de gaulage."
+        },
+        "porQue": "Pour ceux qui possèdent un verger dans la commune de Nava ou dans les communes voisines, la journée du club montre que moderniser les outils ne trahit pas la tradition et que la tâche peut s'accomplir avec un moindre coût physique.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "La Durona de Tresali: Äpfel ernten macht nicht mehr krumm",
+        "entradilla": "Der Club Sierense de Amigos de la Manzana zeigte im November, wie sich die Werkzeuge zum Stangen und Aufsammeln der Äpfel im Obstgarten verändert haben.",
+        "cuerpo": [
+          "La Durona de Tresali ist eine Sorte, die fest am Ast hängt, besonders wenn sie im Inneren der Baumkrone wächst. Das musste der Club bei der Novemberjornada, an der gestangt und geerntet wurde, mit einigem Aufwand feststellen.",
+          "Zum llimir (Äpfel vom Baum schlagen) wird nach wie vor eine Stange verwendet, doch die heutigen Modelle haben einen Haken an der Spitze, mit dem man den Ast greifen und schütteln kann, ohne blind im Laub zu arbeiten, wie es die alten glatten Stangen aus Haselnuss oder Kastanienholz erforderten.",
+          "Beim pañar (Aufsammeln vom Boden) spürt der Rücken die angenehmste Veränderung: Eine Walze rollt über den prau (Obstwiesengrund) und sammelt die Früchte auf, ohne dass man sich für jedes Stück bücken muss. Die Maschine löst jedoch nicht die Frage, wann die Ernte zum llagar (Mostpresse) gebracht werden soll; das hängt nach wie vor davon ab, die verbleibende Stärke im Fruchtfleisch einzuschätzen, was der Club bei der Jornada ebenfalls demonstrierte."
+        ],
+        "apunte": "La Durona de Tresali widersteht seit Jahrhunderten dem leichten Pflücken, aber wenigstens hält der Rücken jetzt besser durch.",
+        "enVeinte": [
+          "Der Club Sierense de Amigos de la Manzana veranstaltete im November eine Jornada zum Stangen und Ernten mit der Sorte Durona de Tresali, die sich besonders schwer vom Ast lösen lässt.",
+          "Haselnuss- und Kastanienstangen haben Werkzeugen mit Haken Platz gemacht, und das Aufsammeln von Hand erfolgt nun mit Walzen, die das Bücken nach jedem einzelnen Apfel ersparen.",
+          "Die einzige Entscheidung, die sich nach wie vor nicht automatisieren lässt, ist zu wissen, wann die Früchte zum llagar gebracht werden sollen – etwas, das anhand der im Fruchtfleisch verbleibenden Stärke geschätzt wird."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "llimir",
+          "como": "llimir (mit dem asturischen «elle», wie in «lluvia»)",
+          "definicion": "Die Äpfel durch Schlagen oder Schütteln der Äste mit einer Stange vom Baum fallen lassen. Es ist der erste Schritt der Ernte im Obstgarten und gibt der gesamten Stangearbeit ihren Namen."
+        },
+        "porQue": "Wer in der Gemeinde Nava oder den benachbarten Gemeinden einen Obstgarten besitzt, sieht an der Jornada des Clubs, dass die Modernisierung des Werkzeugs der Tradition nicht schadet und die Arbeit mit deutlich weniger körperlichem Aufwand erledigt werden kann.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "el club sierense de amigos de la manzana",
+      "fruta para llimir hacer caer la manzana se"
+    ]
+  },
+  {
+    "id": "la-danza-del-portal-de-los-franciscanos-del-siglo-xviii-a-sena-de-iden",
+    "url": "/villaviciosa/la-danza-del-portal-de-los-franciscanos-del-siglo-xviii-a-sena-de-iden/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "La Danza del Portal camina hacia el BIC",
+    "entradilla": "El baile más antiguo de Villaviciosa tiene cantera asegurada y puede convertirse pronto en Bien de Interés Cultural.",
+    "cuerpo": [
+      "La Danza del Portal, que nació de la mano de los franciscanos en el siglo XVIII como homenaje a la patrona, atraviesa uno de sus mejores momentos: la tradición se mantiene viva y los más jóvenes ya están formados para seguir con ella.",
+      "El reconocimiento oficial también avanza: la danza está en camino de lograr la declaración como Bien de Interés Cultural, el mayor grado de protección que existe para el patrimonio inmaterial."
+    ],
+    "apunte": "Tres siglos aguantando el tipo: no está mal para un baile.",
+    "enVeinte": [
+      "La Danza del Portal de Villaviciosa, con raíces franciscanas del siglo XVIII, es ya una seña de identidad del concejo.",
+      "La tradición pasa por buen momento: hay relevo generacional garantizado.",
+      "El baile avanza hacia su declaración como Bien de Interés Cultural."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "BIC",
+      "como": "B-I-C, por sus siglas",
+      "definicion": "Bien de Interés Cultural: la categoría más alta de protección del patrimonio en España. Conseguirla obliga a las administraciones a preservar y difundir lo que lleva ese sello."
+    },
+    "porQue": "Si la Danza del Portal logra el BIC, Villaviciosa tendrá respaldo legal e institucional para proteger y financiar una de sus tradiciones más antiguas.",
+    "etiquetas": [
+      "Villaviciosa",
+      "patrimonio",
+      "Danza del Portal",
+      "BIC"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "escena",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/17/primera-danza-RWxJ27DazmfRx2qcjZWh7gP-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-18T09:52:22.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/danza-portal-franciscanos-siglo-xviii-sena-identidad-20261217191616-nt.html",
+      "titularOriginal": "La Danza del Portal: de los franciscanos del siglo XVIII a seña de identidad de Villaviciosa"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "La Danza del Portal moves toward BIC status",
+        "entradilla": "The oldest dance in Villaviciosa has a new generation ready to carry it on, and it may soon be declared a Bien de Interés Cultural.",
+        "cuerpo": [
+          "La Danza del Portal, born under the Franciscans in the eighteenth century as a tribute to the patron saint, is going through one of its best periods: the tradition is alive and the youngest performers are already trained to continue it.",
+          "Official recognition is also advancing: the dance is on its way to being declared a Bien de Interés Cultural, the highest level of protection that exists for intangible heritage."
+        ],
+        "apunte": "Three centuries and still going strong — not bad for a dance.",
+        "enVeinte": [
+          "La Danza del Portal of Villaviciosa, with Franciscan roots dating to the eighteenth century, has become a defining mark of the municipality.",
+          "The tradition is in good shape: a new generation is guaranteed.",
+          "The dance is moving toward its declaration as a Bien de Interés Cultural."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "BIC",
+          "como": "B-I-C, as an acronym",
+          "definicion": "Bien de Interés Cultural: the highest category of heritage protection in Spain. Achieving it obliges public authorities to preserve and promote whatever carries that designation."
+        },
+        "porQue": "If La Danza del Portal achieves BIC status, Villaviciosa will have legal and institutional backing to protect and fund one of its oldest traditions.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La Danza del Portal sur la voie du BIC",
+        "entradilla": "La danse la plus ancienne de Villaviciosa a sa relève assurée et pourrait bientôt être déclarée Bien de Interés Cultural.",
+        "cuerpo": [
+          "La Danza del Portal, née sous l'impulsion des franciscains au XVIIIe siècle en hommage à la sainte patronne, traverse l'une de ses meilleures périodes : la tradition est vivante et les plus jeunes sont déjà formés pour la perpétuer.",
+          "La reconnaissance officielle progresse également : la danse est en passe d'obtenir la déclaration de Bien de Interés Cultural, le plus haut niveau de protection qui existe pour le patrimoine immatériel."
+        ],
+        "apunte": "Trois siècles à tenir bon : ce n'est pas mal pour une danse.",
+        "enVeinte": [
+          "La Danza del Portal de Villaviciosa, aux racines franciscaines du XVIIIe siècle, est devenue un marqueur identitaire de la commune.",
+          "La tradition se porte bien : la relève générationnelle est assurée.",
+          "La danse avance vers sa déclaration en tant que Bien de Interés Cultural."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "BIC",
+          "como": "B-I-C, par ses initiales",
+          "definicion": "Bien de Interés Cultural : la catégorie la plus haute de protection du patrimoine en Espagne. L'obtenir oblige les administrations à préserver et à diffuser ce qui porte ce label."
+        },
+        "porQue": "Si La Danza del Portal obtient le BIC, Villaviciosa disposera d'un soutien juridique et institutionnel pour protéger et financer l'une de ses traditions les plus anciennes.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "La Danza del Portal auf dem Weg zum BIC",
+        "entradilla": "Der älteste Tanz von Villaviciosa hat Nachwuchs gesichert und könnte bald zum Bien de Interés Cultural erklärt werden.",
+        "cuerpo": [
+          "La Danza del Portal, die im 18. Jahrhundert von den Franziskanern als Hommage an die Schutzpatronin ins Leben gerufen wurde, erlebt eine ihrer besten Phasen: Die Tradition ist lebendig, und die Jüngsten sind bereits ausgebildet, um sie fortzuführen.",
+          "Auch die offizielle Anerkennung macht Fortschritte: Der Tanz ist auf dem Weg zur Erklärung als Bien de Interés Cultural, dem höchsten Schutzgrad, den es für immaterielles Kulturerbe gibt."
+        ],
+        "apunte": "Drei Jahrhunderte durchgehalten — für einen Tanz keine schlechte Leistung.",
+        "enVeinte": [
+          "La Danza del Portal aus Villaviciosa, mit franziskanischen Wurzeln aus dem 18. Jahrhundert, ist längst ein Erkennungszeichen der Gemeinde.",
+          "Die Tradition steht gut da: der Generationenwechsel ist gesichert.",
+          "Der Tanz bewegt sich auf seine Erklärung als Bien de Interés Cultural zu."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "BIC",
+          "como": "B-I-C, als Abkürzung gesprochen",
+          "definicion": "Bien de Interés Cultural: die höchste Kategorie des Denkmalschutzes in Spanien. Wer dieses Siegel trägt, verpflichtet die Behörden dazu, das betreffende Gut zu bewahren und bekannt zu machen."
+        },
+        "porQue": "Wenn La Danza del Portal den BIC-Status erhält, bekommt Villaviciosa rechtliche und institutionelle Rückendeckung, um eine seiner ältesten Traditionen zu schützen und zu fördern.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "cubas-y-cubas-de-hormigon-para-reforzar-una-pilastra-del-puente-de-rib",
     "url": "/pilona/cubas-y-cubas-de-hormigon-para-reforzar-una-pilastra-del-puente-de-rib/",
     "concejo": "Piloña",
@@ -4418,6 +5145,113 @@
       "este domingo en el pabellon de exposiciones de",
       "domingo en el pabellon de exposiciones de la",
       "en el pabellon de exposiciones de la magdalena"
+    ]
+  },
+  {
+    "id": "villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali",
+    "url": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "actualidad",
+    "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
+    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para atraer personas interesadas en vivir y disfrutar el concejo.",
+    "cuerpo": [
+      "Villaviciosa ha dado el paso de promocionarse fuera de Asturias. El alcalde Alejandro Vega viajó a Barcelona y cerró un acuerdo de colaboración con el Centro Asturiano de allí para difundir lo que ofrece el concejo: naturaleza y opciones residenciales.",
+      "El trato abre la puerta a acciones conjuntas entre el ayuntamiento y la entidad barcelonesa, aunque el material disponible no detalla todavía qué actividades concretas se pondrán en marcha ni en qué plazos."
+    ],
+    "apunte": "Cuando el pueblo se vende solo, ayuda tener oficina en Barcelona.",
+    "enVeinte": [
+      "El alcalde de Villaviciosa, Alejandro Vega, firmó un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo fuera de Asturias.",
+      "El objetivo es dar a conocer los recursos naturales y las posibilidades residenciales de Villaviciosa entre el público barcelonés y la diáspora asturiana.",
+      "El acuerdo prevé acciones conjuntas, aunque aún no se han concretado qué iniciativas ni en qué fechas."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Si el acuerdo cuaja en campañas reales, puede traer nuevos residentes y visitantes al concejo, algo que se nota en el comercio, los servicios y la vida del pueblo.",
+    "etiquetas": [
+      "Villaviciosa",
+      "promoción",
+      "Barcelona",
+      "Alejandro Vega"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/13/villavicisoa-RXYw3GX1sVlme9XRObEsKYJ-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-13T15:22:37.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-promociona-recursos-naturales-residenciales-calidad-barcelona-20261213162237-nt.html",
+      "titularOriginal": "Villaviciosa promociona sus recursos naturales y residenciales «de calidad» en Barcelona"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa looks for new residents in Barcelona",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to attract people interested in living in and enjoying the municipality.",
+        "cuerpo": [
+          "Villaviciosa has taken the step of promoting itself outside Asturias. Mayor Alejandro Vega travelled to Barcelona and reached a cooperation agreement with the Centro Asturiano there to spread the word about what the municipality has to offer: nature and residential options.",
+          "The deal opens the door to joint actions between the council and the Barcelona-based organisation, although the available material does not yet detail what specific activities will be launched or on what timescale."
+        ],
+        "apunte": "When the village sells itself, it helps to have an office in Barcelona.",
+        "enVeinte": [
+          "Villaviciosa's mayor, Alejandro Vega, signed an agreement with the Centro Asturiano de Barcelona to promote the municipality outside Asturias.",
+          "The aim is to raise awareness of Villaviciosa's natural resources and residential possibilities among Barcelona audiences and the Asturian diaspora.",
+          "The agreement provides for joint actions, though no specific initiatives or dates have yet been confirmed."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "If the agreement leads to real campaigns, it could bring new residents and visitors to the municipality — something that makes a difference to local shops, services and village life.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa part à la recherche de nouveaux habitants à Barcelone",
+        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour attirer des personnes souhaitant vivre et profiter de la commune.",
+        "cuerpo": [
+          "Villaviciosa a franchi le pas de se promouvoir en dehors des Asturies. Le maire Alejandro Vega s'est rendu à Barcelone et a conclu un accord de coopération avec le Centro Asturiano local pour faire connaître ce que la commune a à offrir : nature et possibilités résidentielles.",
+          "Cet accord ouvre la porte à des actions conjointes entre la mairie et l'entité barcelonaise, même si les documents disponibles ne précisent pas encore quelles activités concrètes seront lancées ni dans quels délais."
+        ],
+        "apunte": "Quand le village se vend tout seul, avoir un bureau à Barcelone ne fait pas de mal.",
+        "enVeinte": [
+          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona pour promouvoir la commune en dehors des Asturies.",
+          "L'objectif est de faire connaître les ressources naturelles et les possibilités résidentielles de Villaviciosa auprès du public barcelonais et de la diaspora asturienne.",
+          "L'accord prévoit des actions conjointes, mais aucune initiative ni aucune date n'ont encore été arrêtées."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Si l'accord débouche sur de vraies campagnes, il pourrait attirer de nouveaux résidents et visiteurs dans la commune — ce qui se ferait sentir dans le commerce, les services et la vie du village.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano in der katalanischen Hauptstadt, um Menschen anzuziehen, die in der Gemeinde leben und sie genießen möchten.",
+        "cuerpo": [
+          "Villaviciosa hat den Schritt gewagt, sich außerhalb Asturiens zu vermarkten. Bürgermeister Alejandro Vega reiste nach Barcelona und schloss dort ein Kooperationsabkommen mit dem Centro Asturiano, um bekannt zu machen, was die Gemeinde zu bieten hat: Natur und Wohnmöglichkeiten.",
+          "Das Abkommen öffnet die Tür für gemeinsame Aktionen zwischen dem Rathaus und der Barceloneser Organisation, obwohl aus den vorliegenden Unterlagen noch nicht hervorgeht, welche konkreten Maßnahmen wann umgesetzt werden sollen."
+        ],
+        "apunte": "Wenn das Dorf für sich selbst spricht, schadet ein Büro in Barcelona nicht.",
+        "enVeinte": [
+          "Der Bürgermeister von Villaviciosa, Alejandro Vega, unterzeichnete ein Abkommen mit dem Centro Asturiano de Barcelona, um die Gemeinde außerhalb Asturiens zu bewerben.",
+          "Ziel ist es, die natürlichen Ressourcen und die Wohnmöglichkeiten Villaviciosas beim Barceloneser Publikum und der asturischen Diaspora bekannt zu machen.",
+          "Das Abkommen sieht gemeinsame Aktionen vor, doch wurden bislang weder konkrete Initiativen noch Termine festgelegt."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Wenn das Abkommen zu echten Kampagnen führt, könnten neue Einwohner und Besucher in die Gemeinde kommen — was sich im Handel, bei den Dienstleistungen und im Dorfleben bemerkbar machen würde.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "un acuerdo con el centro asturiano de la",
+      "acuerdo con el centro asturiano de la ciudad",
+      "con el centro asturiano de la ciudad condal",
+      "el centro asturiano de la ciudad condal para"
     ]
   },
   {

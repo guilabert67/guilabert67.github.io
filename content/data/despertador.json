@@ -1,10 +1,20 @@
 {
-  "fecha": "2026-12-18T08:31:23.287Z",
+  "fecha": "2026-12-18T15:21:23.337Z",
   "puntos": [
     {
+      "concejo": "Cabranes",
+      "frase": "Cabranes tendrá por fin un lugar donde dejar muebles, escombros y chatarra.",
+      "enlace": "/cabranes/cabranes-contara-con-un-nuevo-area-de-voluminosos-cogersa-licita-las-o/"
+    },
+    {
       "concejo": "Piloña",
-      "frase": "Diez hormigoneras refuerzan el puente de Ribadesella por la pilastra más comprometida.",
-      "enlace": "/pilona/cubas-y-cubas-de-hormigon-para-reforzar-una-pilastra-del-puente-de-rib/"
+      "frase": "Protección Civil de Piloña recoge juguetes hasta el 4 de enero.",
+      "enlace": "/pilona/pilona-arranca-la-27-campana-de-recogida-de-juguetes-de-proteccion-civ/"
+    },
+    {
+      "concejo": "Villaviciosa",
+      "frase": "La Danza del Portal de Villaviciosa podría convertirse pronto en Bien de Interés Cultural.",
+      "enlace": "/villaviciosa/la-danza-del-portal-de-los-franciscanos-del-siglo-xviii-a-sena-de-iden/"
     }
   ]
 }
