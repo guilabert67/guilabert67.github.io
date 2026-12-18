@@ -1,5 +1,230 @@
 [
   {
+    "id": "la-feria-del-regalo-abre-sus-puertas-en-villaviciosa",
+    "url": "/villaviciosa/la-feria-del-regalo-abre-sus-puertas-en-villaviciosa/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "agenda",
+    "titular": "La Feria del Regalo llega a Villaviciosa este fin de semana",
+    "entradilla": "Tres días de compras y propuestas gastronómicas en la capital del concejo, con cierre el domingo 20.",
+    "cuerpo": [
+      "La Feria del Regalo abre hoy sus puertas en Villaviciosa y estará en marcha hasta el domingo 20 de diciembre, con tiempo justo para resolver los últimos encargos navideños.",
+      "Además de los puestos de compra, la cita incluye opciones gastronómicas para quien quiera combinar recados con algo que llevarse a la boca."
+    ],
+    "apunte": "Tres días para lo que se lleva dejando para mañana desde el uno de diciembre.",
+    "enVeinte": [
+      "La Feria del Regalo abre en Villaviciosa y cierra el domingo 20 de diciembre.",
+      "El evento combina puestos de compra con propuestas gastronómicas.",
+      "Es la última oportunidad del año para resolver los regalos navideños sin salir del concejo."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Quien viva en el concejo tiene hasta el domingo para cerrar la lista de regalos sin desplazarse lejos.",
+    "etiquetas": [
+      "Villaviciosa",
+      "feria",
+      "Navidad",
+      "gastronomía"
+    ],
+    "fechaEvento": "2026-12-20",
+    "tipoEvento": "feria",
+    "lugar": "Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/18/feria-regalo-gente-Ryzv4Jc2e7YSOzdIhZzdDAO-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-18T18:16:02.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/feria-regalo-abre-puertas-villaviciosa-20261218191602-nt.html",
+      "titularOriginal": "La Feria del Regalo abre sus puertas en Villaviciosa"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "La Feria del Regalo comes to Villaviciosa this weekend",
+        "entradilla": "Three days of shopping and food in the municipality's capital, closing on Sunday the 20th.",
+        "cuerpo": [
+          "La Feria del Regalo opens its doors today in Villaviciosa and runs until Sunday, 20 December — just in time to sort out those last Christmas gifts.",
+          "As well as shopping stalls, the event includes food options for anyone who wants to combine errands with something to eat."
+        ],
+        "apunte": "Three days to deal with what has been put off since the first of December.",
+        "enVeinte": [
+          "La Feria del Regalo opens in Villaviciosa and closes on Sunday, 20 December.",
+          "The event combines shopping stalls with food options.",
+          "It is the last chance of the year to sort out Christmas gifts without leaving the municipality."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Anyone living in the municipality has until Sunday to finish their gift list without travelling far.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La Feria del Regalo arrive à Villaviciosa ce week-end",
+        "entradilla": "Trois jours de shopping et de propositions gastronomiques dans la capitale de la commune, avec une clôture le dimanche 20.",
+        "cuerpo": [
+          "La Feria del Regalo ouvre ses portes aujourd'hui à Villaviciosa et se tient jusqu'au dimanche 20 décembre, juste à temps pour régler les dernières emplettes de Noël.",
+          "En plus des stands d'achat, l'événement propose des options gastronomiques pour ceux qui souhaitent mêler courses et plaisirs de bouche."
+        ],
+        "apunte": "Trois jours pour s'occuper de ce que l'on remet à demain depuis le premier décembre.",
+        "enVeinte": [
+          "La Feria del Regalo ouvre à Villaviciosa et ferme le dimanche 20 décembre.",
+          "L'événement associe stands d'achat et propositions gastronomiques.",
+          "C'est la dernière occasion de l'année pour régler les cadeaux de Noël sans quitter la commune."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Les habitants de la commune ont jusqu'au dimanche pour boucler leur liste de cadeaux sans aller bien loin.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "La Feria del Regalo kommt dieses Wochenende nach Villaviciosa",
+        "entradilla": "Drei Tage Einkaufen und kulinarische Angebote in der Hauptstadt der Gemeinde, mit Abschluss am Sonntag, dem 20.",
+        "cuerpo": [
+          "La Feria del Regalo öffnet heute ihre Pforten in Villaviciosa und läuft bis Sonntag, den 20. Dezember — gerade noch rechtzeitig, um die letzten Weihnachtsbesorgungen zu erledigen.",
+          "Neben den Einkaufsständen bietet die Veranstaltung auch gastronomische Optionen für alle, die Besorgungen mit einem kleinen Genuss verbinden möchten."
+        ],
+        "apunte": "Drei Tage, um das nachzuholen, was seit dem ersten Dezember aufgeschoben wurde.",
+        "enVeinte": [
+          "La Feria del Regalo öffnet in Villaviciosa und schließt am Sonntag, dem 20. Dezember.",
+          "Die Veranstaltung verbindet Einkaufsstände mit gastronomischen Angeboten.",
+          "Es ist die letzte Gelegenheit des Jahres, Weihnachtsgeschenke zu besorgen, ohne die Gemeinde zu verlassen."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Wer in der Gemeinde lebt, hat bis Sonntag Zeit, seine Geschenkeliste abzuhaken, ohne weit fahren zu müssen.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "ribadesella-rinde-homenaje-a-tres-de-sus-trabajadores-municipales",
+    "url": "/villaviciosa/ribadesella-rinde-homenaje-a-tres-de-sus-trabajadores-municipales/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "Ribadesella homenajea a tres trabajadores veteranos",
+    "entradilla": "El alcalde Paulo García entregó placas en la comida de Navidad a dos empleados en activo y a un jubilado con más de treinta años de trayectoria.",
+    "cuerpo": [
+      "El Ayuntamiento de Ribadesella reconoció esta semana a Covadonga de Diego, Javier Castaño y Anxelo Estévez en la comida navideña del consistorio. Cada uno recibió una placa de manos del alcalde en reconocimiento a su paso por el ayuntamiento riosellano.",
+      "Covadonga de Diego lleva 35 años en el departamento de Servicios Sociales y sigue en su puesto. Javier Castaño se jubiló en 2026 después de más de tres décadas como arquitecto municipal. Anxelo Estévez fue secretario municipal durante quince años en Ribadesella; ahora ocupa ese mismo cargo en el Ayuntamiento de Villaviciosa.",
+      "Los tres tuvieron palabras de agradecimiento para sus compañeros y para las corporaciones con las que trabajaron. La sala les dedicó una larga ovación."
+    ],
+    "apunte": "Treinta y cinco años de Servicios Sociales, más de treinta de arquitectura y quince de secretaría: entre los tres suman casi un siglo de concejo.",
+    "enVeinte": [
+      "El Ayuntamiento de Ribadesella entregó placas en su comida de Navidad a tres empleados con largas trayectorias en el consistorio.",
+      "Covadonga de Diego suma 35 años como trabajadora social; Javier Castaño se jubiló tras más de tres décadas como arquitecto; Anxelo Estévez, exsecretario en Ribadesella, trabaja ahora en Villaviciosa.",
+      "El alcalde Paulo García agradeció su labor y los presentes les brindaron una ovación."
+    ],
+    "cifra": {
+      "numero": "35",
+      "unidad": "años",
+      "glosa": "Los que lleva Covadonga de Diego en el departamento de Servicios Sociales de Ribadesella, la trayectoria más larga de los tres homenajeados. Sigue en activo."
+    },
+    "palabra": null,
+    "porQue": "Anxelo Estévez, que fue quince años secretario municipal en Ribadesella, lleva ya unos meses ejerciendo ese mismo cargo en Villaviciosa, así que es una cara conocida para los vecinos del concejo.",
+    "etiquetas": [
+      "Ribadesella",
+      "homenaje",
+      "trabajadores municipales",
+      "Navidad"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/Homenajeados-1.jpeg",
+    "fecha": "2026-12-18T17:20:55.000Z",
+    "fuente": {
+      "nombre": "COPE Ribadesella",
+      "url": "https://coperibadesella.com/18/12/2026/ribadesella-rinde-homenaje-a-tres-de-sus-trabajadores-municipales/",
+      "titularOriginal": "Ribadesella rinde homenaje a tres de sus trabajadores municipales"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Ribadesella pays tribute to three long-serving employees",
+        "entradilla": "Mayor Paulo García presented plaques at the Christmas lunch to two serving employees and one retiree, each with more than thirty years of service.",
+        "cuerpo": [
+          "Ribadesella council recognised Covadonga de Diego, Javier Castaño and Anxelo Estévez this week at the council's Christmas lunch. Each received a plaque from the mayor in recognition of their time at the Ribadesella council.",
+          "Covadonga de Diego has worked in the Social Services department for 35 years and remains in post. Javier Castaño retired in 2026 after more than three decades as municipal architect. Anxelo Estévez served as municipal secretary in Ribadesella for fifteen years; he now holds that same position at Villaviciosa council.",
+          "All three expressed their gratitude to colleagues and to the administrations they had worked with. The room gave them a long round of applause."
+        ],
+        "apunte": "Thirty-five years in Social Services, more than thirty in architecture and fifteen as secretary: between the three of them they add up to almost a century of service to the municipality.",
+        "enVeinte": [
+          "Ribadesella council presented plaques at its Christmas lunch to three employees with long careers at the council.",
+          "Covadonga de Diego has 35 years as a social worker; Javier Castaño retired after more than three decades as architect; Anxelo Estévez, former secretary in Ribadesella, now works in Villaviciosa.",
+          "Mayor Paulo García thanked them for their work and those present gave them a round of applause."
+        ],
+        "cifra": {
+          "numero": "35",
+          "unidad": "years",
+          "glosa": "The number of years Covadonga de Diego has spent in the Social Services department of Ribadesella council — the longest career of the three honourees. She is still in post."
+        },
+        "palabra": null,
+        "porQue": "Anxelo Estévez, who spent fifteen years as municipal secretary in Ribadesella, has been holding that same position in Villaviciosa for some months now, so he is a familiar face to residents of the municipality.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Ribadesella rend hommage à trois agents municipaux de longue date",
+        "entradilla": "Le maire Paulo García a remis des plaques lors du repas de Noël à deux agents en activité et à un retraité comptant chacun plus de trente ans de carrière.",
+        "cuerpo": [
+          "La mairie de Ribadesella a mis à l'honneur cette semaine Covadonga de Diego, Javier Castaño et Anxelo Estévez lors du repas de Noël du conseil municipal. Chacun a reçu une plaque des mains du maire en reconnaissance de son parcours au sein de la mairie de Ribadesella.",
+          "Covadonga de Diego travaille depuis 35 ans au département des services sociaux et occupe toujours son poste. Javier Castaño a pris sa retraite en 2026 après plus de trois décennies comme architecte municipal. Anxelo Estévez a été secrétaire municipal pendant quinze ans à Ribadesella ; il occupe aujourd'hui ce même poste à la mairie de Villaviciosa.",
+          "Les trois honorés ont exprimé leur gratitude envers leurs collègues et envers les équipes municipales avec lesquelles ils ont travaillé. La salle leur a réservé une longue ovation."
+        ],
+        "apunte": "Trente-cinq ans aux services sociaux, plus de trente ans à l'architecture et quinze ans au secrétariat : à eux trois, ils totalisent près d'un siècle au service de la commune.",
+        "enVeinte": [
+          "La mairie de Ribadesella a remis des plaques lors de son repas de Noël à trois agents aux longues carrières au sein du conseil municipal.",
+          "Covadonga de Diego totalise 35 ans comme assistante sociale ; Javier Castaño a pris sa retraite après plus de trois décennies comme architecte ; Anxelo Estévez, ancien secrétaire à Ribadesella, travaille désormais à Villaviciosa.",
+          "Le maire Paulo García a salué leur engagement et les personnes présentes leur ont offert une ovation."
+        ],
+        "cifra": {
+          "numero": "35",
+          "unidad": "ans",
+          "glosa": "Le nombre d'années que Covadonga de Diego a passées au département des services sociaux de la mairie de Ribadesella — la carrière la plus longue des trois honorés. Elle est toujours en poste."
+        },
+        "palabra": null,
+        "porQue": "Anxelo Estévez, qui a été secrétaire municipal à Ribadesella pendant quinze ans, occupe depuis quelques mois ce même poste à Villaviciosa : c'est donc un visage connu des habitants de la commune.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Ribadesella ehrt drei langjährige Mitarbeiter",
+        "entradilla": "Bürgermeister Paulo García überreichte beim Weihnachtsessen Ehrenurkunden an zwei aktive Beschäftigte und einen Rentner, die jeweils auf mehr als dreißig Jahre Berufserfahrung zurückblicken.",
+        "cuerpo": [
+          "Das Rathaus von Ribadesella ehrte diese Woche Covadonga de Diego, Javier Castaño und Anxelo Estévez beim Weihnachtsessen der Gemeindeverwaltung. Jede der drei Personen erhielt aus den Händen des Bürgermeisters eine Urkunde als Anerkennung für ihre Zeit im Rathaus von Ribadesella.",
+          "Covadonga de Diego arbeitet seit 35 Jahren im Fachbereich Soziale Dienste und ist weiterhin in ihrer Stelle tätig. Javier Castaño trat 2026 nach mehr als drei Jahrzehnten als Stadtarchitekt in den Ruhestand. Anxelo Estévez war fünfzehn Jahre lang Gemeindeschriftführer in Ribadesella; heute bekleidet er dieselbe Stelle im Rathaus von Villaviciosa.",
+          "Alle drei richteten Dankesworte an ihre Kolleginnen und Kollegen sowie an die Verwaltungen, mit denen sie zusammengearbeitet hatten. Der Saal spendete ihnen lang anhaltenden Applaus."
+        ],
+        "apunte": "Fünfunddreißig Jahre bei den Sozialen Diensten, mehr als dreißig Jahre in der Architektur und fünfzehn Jahre als Schriftführer: zusammen kommen die drei auf fast ein Jahrhundert im Dienst der Gemeinde.",
+        "enVeinte": [
+          "Das Rathaus von Ribadesella überreichte beim Weihnachtsessen Ehrenurkunden an drei Beschäftigte mit langer Berufslaufbahn in der Gemeindeverwaltung.",
+          "Covadonga de Diego bringt es auf 35 Jahre als Sozialarbeiterin; Javier Castaño ging nach mehr als drei Jahrzehnten als Architekt in Rente; Anxelo Estévez, ehemaliger Schriftführer in Ribadesella, arbeitet jetzt in Villaviciosa.",
+          "Bürgermeister Paulo García dankte ihnen für ihre Arbeit, und die Anwesenden ehrten sie mit Applaus."
+        ],
+        "cifra": {
+          "numero": "35",
+          "unidad": "Jahre",
+          "glosa": "So viele Jahre hat Covadonga de Diego im Fachbereich Soziale Dienste des Rathauses von Ribadesella verbracht — die längste Laufbahn der drei Geehrten. Sie ist nach wie vor im Amt."
+        },
+        "palabra": null,
+        "porQue": "Anxelo Estévez, der fünfzehn Jahre lang Gemeindeschriftführer in Ribadesella war, übt dieselbe Stelle seit einigen Monaten in Villaviciosa aus — er ist den Bewohnern der Gemeinde daher ein bekanntes Gesicht.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "covadonga de diego javier castano y anxelo estevez"
+    ]
+  },
+  {
     "id": "villaviciosa-estrena-su-primer-parque-de-calistenia-urbano-en-el-riano",
     "url": "/villaviciosa/villaviciosa-estrena-su-primer-parque-de-calistenia-urbano-en-el-riano/",
     "concejo": "Villaviciosa",
@@ -5154,25 +5379,29 @@
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para atraer personas interesadas en vivir y disfrutar el concejo.",
+    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para atraer residentes.",
     "cuerpo": [
-      "Villaviciosa ha dado el paso de promocionarse fuera de Asturias. El alcalde Alejandro Vega viajó a Barcelona y cerró un acuerdo de colaboración con el Centro Asturiano de allí para difundir lo que ofrece el concejo: naturaleza y opciones residenciales.",
-      "El trato abre la puerta a acciones conjuntas entre el ayuntamiento y la entidad barcelonesa, aunque el material disponible no detalla todavía qué actividades concretas se pondrán en marcha ni en qué plazos."
+      "Villaviciosa sale a vender sus recursos naturales y sus posibilidades residenciales fuera de Asturias. El alcalde Alejandro Vega viajó a Barcelona y cerró un acuerdo de colaboración con el Centro Asturiano de allí para promover el concejo entre quienes podrían plantearse instalarse.",
+      "El convenio abre la puerta a acciones conjuntas entre el Ayuntamiento y la entidad barcelonesa, aunque el material disponible no detalla cuáles serán ni en qué plazos."
     ],
-    "apunte": "Cuando el pueblo se vende solo, ayuda tener oficina en Barcelona.",
+    "apunte": "Cuando el prau no llena, uno se va a buscarlo a la Ciudad Condal.",
     "enVeinte": [
       "El alcalde de Villaviciosa, Alejandro Vega, firmó un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo fuera de Asturias.",
-      "El objetivo es dar a conocer los recursos naturales y las posibilidades residenciales de Villaviciosa entre el público barcelonés y la diáspora asturiana.",
-      "El acuerdo prevé acciones conjuntas, aunque aún no se han concretado qué iniciativas ni en qué fechas."
+      "El objetivo es atraer nuevos residentes presentando los recursos naturales y residenciales del municipio.",
+      "No hay detalle público aún sobre qué acciones concretas se pondrán en marcha ni cuándo."
     ],
     "cifra": null,
-    "palabra": null,
-    "porQue": "Si el acuerdo cuaja en campañas reales, puede traer nuevos residentes y visitantes al concejo, algo que se nota en el comercio, los servicios y la vida del pueblo.",
+    "palabra": {
+      "termino": "prau",
+      "como": "prau (como suena, sin diptongar)",
+      "definicion": "Prado en asturiano: una finca de hierba, casi siempre cercada, que se siega para el ganado o se pasta. Es una de las estampas más reconocibles del paisaje rural asturiano."
+    },
+    "porQue": "Si el acuerdo cuaja, Villaviciosa podría atraer nuevos vecinos y contrarrestar la sangría de población que afecta a toda la comarca.",
     "etiquetas": [
       "Villaviciosa",
-      "promoción",
-      "Barcelona",
-      "Alejandro Vega"
+      "despoblación",
+      "Alejandro Vega",
+      "Barcelona"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -5191,58 +5420,70 @@
     "trad": {
       "en": {
         "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to attract people interested in living in and enjoying the municipality.",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to attract new residents.",
         "cuerpo": [
-          "Villaviciosa has taken the step of promoting itself outside Asturias. Mayor Alejandro Vega travelled to Barcelona and reached a cooperation agreement with the Centro Asturiano there to spread the word about what the municipality has to offer: nature and residential options.",
-          "The deal opens the door to joint actions between the council and the Barcelona-based organisation, although the available material does not yet detail what specific activities will be launched or on what timescale."
+          "Villaviciosa is taking its natural resources and residential potential beyond Asturias. Mayor Alejandro Vega travelled to Barcelona and reached a cooperation agreement with the Centro Asturiano there to promote the municipality among people who might consider settling in the area.",
+          "The agreement opens the door to joint actions between the council and the Barcelona-based organisation, although the available material gives no details of what those actions will be or when they will take place."
         ],
-        "apunte": "When the village sells itself, it helps to have an office in Barcelona.",
+        "apunte": "When the prau (a meadow) no longer fills the larder, you go looking in the City of Counts.",
         "enVeinte": [
-          "Villaviciosa's mayor, Alejandro Vega, signed an agreement with the Centro Asturiano de Barcelona to promote the municipality outside Asturias.",
-          "The aim is to raise awareness of Villaviciosa's natural resources and residential possibilities among Barcelona audiences and the Asturian diaspora.",
-          "The agreement provides for joint actions, though no specific initiatives or dates have yet been confirmed."
+          "Villaviciosa's mayor, Alejandro Vega, signed an agreement with the Centro Asturiano of Barcelona to promote the municipality outside Asturias.",
+          "The aim is to attract new residents by showcasing the area's natural and residential resources.",
+          "No public details have yet been given about what specific actions will be launched or when."
         ],
         "cifra": null,
-        "palabra": null,
-        "porQue": "If the agreement leads to real campaigns, it could bring new residents and visitors to the municipality — something that makes a difference to local shops, services and village life.",
+        "palabra": {
+          "termino": "prau",
+          "como": "prau (as it looks — no diphthong, one syllable)",
+          "definicion": "Meadow in Asturian: a plot of grassland, almost always fenced, that is mown for fodder or used for grazing. It is one of the most recognisable features of the Asturian rural landscape."
+        },
+        "porQue": "If the agreement bears fruit, Villaviciosa could attract new residents and help reverse the population decline affecting the entire county.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
-        "titular": "Villaviciosa part à la recherche de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour attirer des personnes souhaitant vivre et profiter de la commune.",
+        "titular": "Villaviciosa cherche de nouveaux habitants à Barcelone",
+        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour attirer de nouveaux résidents.",
         "cuerpo": [
-          "Villaviciosa a franchi le pas de se promouvoir en dehors des Asturies. Le maire Alejandro Vega s'est rendu à Barcelone et a conclu un accord de coopération avec le Centro Asturiano local pour faire connaître ce que la commune a à offrir : nature et possibilités résidentielles.",
-          "Cet accord ouvre la porte à des actions conjointes entre la mairie et l'entité barcelonaise, même si les documents disponibles ne précisent pas encore quelles activités concrètes seront lancées ni dans quels délais."
+          "Villaviciosa part promouvoir ses ressources naturelles et ses atouts résidentiels hors des frontières des Asturies. Le maire Alejandro Vega s'est rendu à Barcelone et a conclu un accord de coopération avec le Centro Asturiano de la ville afin de faire connaître la commune auprès des personnes susceptibles d'envisager de s'y installer.",
+          "La convention ouvre la voie à des actions communes entre la mairie et l'entité barcelonaise, mais les documents disponibles ne précisent ni leur nature ni leur calendrier."
         ],
-        "apunte": "Quand le village se vend tout seul, avoir un bureau à Barcelone ne fait pas de mal.",
+        "apunte": "Quand le prau (un pré) ne suffit plus à faire vivre son homme, on va le chercher en Ville des Comtes.",
         "enVeinte": [
-          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona pour promouvoir la commune en dehors des Asturies.",
-          "L'objectif est de faire connaître les ressources naturelles et les possibilités résidentielles de Villaviciosa auprès du public barcelonais et de la diaspora asturienne.",
-          "L'accord prévoit des actions conjointes, mais aucune initiative ni aucune date n'ont encore été arrêtées."
+          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelone pour promouvoir la commune en dehors des Asturies.",
+          "L'objectif est d'attirer de nouveaux résidents en mettant en avant les ressources naturelles et résidentielles du territoire.",
+          "Aucun détail public n'a encore été communiqué sur les actions concrètes qui seront menées ni sur leur calendrier."
         ],
         "cifra": null,
-        "palabra": null,
-        "porQue": "Si l'accord débouche sur de vraies campagnes, il pourrait attirer de nouveaux résidents et visiteurs dans la commune — ce qui se ferait sentir dans le commerce, les services et la vie du village.",
+        "palabra": {
+          "termino": "prau",
+          "como": "prau (se prononce comme il s'écrit, sans diphtongue)",
+          "definicion": "Pré en asturien : une parcelle herbeuse, presque toujours clôturée, que l'on fauche pour le bétail ou que l'on fait paître. C'est l'un des éléments les plus caractéristiques du paysage rural asturien."
+        },
+        "porQue": "Si l'accord porte ses fruits, Villaviciosa pourrait attirer de nouveaux habitants et contrebalancer l'hémorragie démographique qui touche toute la zone.",
         "lugar": "",
         "precio": ""
       },
       "de": {
         "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano in der katalanischen Hauptstadt, um Menschen anzuziehen, die in der Gemeinde leben und sie genießen möchten.",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano in der katalanischen Hauptstadt, um neue Bewohner anzuziehen.",
         "cuerpo": [
-          "Villaviciosa hat den Schritt gewagt, sich außerhalb Asturiens zu vermarkten. Bürgermeister Alejandro Vega reiste nach Barcelona und schloss dort ein Kooperationsabkommen mit dem Centro Asturiano, um bekannt zu machen, was die Gemeinde zu bieten hat: Natur und Wohnmöglichkeiten.",
-          "Das Abkommen öffnet die Tür für gemeinsame Aktionen zwischen dem Rathaus und der Barceloneser Organisation, obwohl aus den vorliegenden Unterlagen noch nicht hervorgeht, welche konkreten Maßnahmen wann umgesetzt werden sollen."
+          "Villaviciosa wirbt außerhalb Asturiens für seine natürlichen Ressourcen und seine Vorzüge als Wohnort. Bürgermeister Alejandro Vega reiste nach Barcelona und schloss dort ein Kooperationsabkommen mit dem Centro Asturiano, um die Gemeinde bei Menschen bekannt zu machen, die einen Umzug in Betracht ziehen könnten.",
+          "Der Vertrag öffnet die Tür für gemeinsame Maßnahmen zwischen dem Rathaus und der Barceloneser Organisation, obwohl die verfügbaren Unterlagen weder konkrete Vorhaben noch Zeitrahmen nennen."
         ],
-        "apunte": "Wenn das Dorf für sich selbst spricht, schadet ein Büro in Barcelona nicht.",
+        "apunte": "Wenn der prau (eine Wiese) nicht mehr genug hergibt, geht man ihn eben in der Stadt der Grafen suchen.",
         "enVeinte": [
-          "Der Bürgermeister von Villaviciosa, Alejandro Vega, unterzeichnete ein Abkommen mit dem Centro Asturiano de Barcelona, um die Gemeinde außerhalb Asturiens zu bewerben.",
-          "Ziel ist es, die natürlichen Ressourcen und die Wohnmöglichkeiten Villaviciosas beim Barceloneser Publikum und der asturischen Diaspora bekannt zu machen.",
-          "Das Abkommen sieht gemeinsame Aktionen vor, doch wurden bislang weder konkrete Initiativen noch Termine festgelegt."
+          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat mit dem Centro Asturiano in Barcelona ein Abkommen unterzeichnet, um die Gemeinde außerhalb Asturiens zu bewerben.",
+          "Ziel ist es, neue Einwohner zu gewinnen, indem die natürlichen und wohnungsbezogenen Ressourcen des Gebiets vorgestellt werden.",
+          "Über konkrete Maßnahmen oder deren Zeitplan sind bisher keine öffentlichen Angaben gemacht worden."
         ],
         "cifra": null,
-        "palabra": null,
-        "porQue": "Wenn das Abkommen zu echten Kampagnen führt, könnten neue Einwohner und Besucher in die Gemeinde kommen — was sich im Handel, bei den Dienstleistungen und im Dorfleben bemerkbar machen würde.",
+        "palabra": {
+          "termino": "prau",
+          "como": "prau (wie geschrieben, kein Diphthong, einsilbig)",
+          "definicion": "Wiese auf Asturianisch: ein Grasstück, fast immer eingezäunt, das für Viehfutter gemäht oder beweidet wird. Es ist eines der markantesten Elemente der ländlichen Landschaft Asturiens."
+        },
+        "porQue": "Sollte das Abkommen Früchte tragen, könnte Villaviciosa neue Einwohner gewinnen und dem Bevölkerungsschwund entgegenwirken, der das gesamte Gebiet betrifft.",
         "lugar": "",
         "precio": ""
       }
@@ -54175,243 +54416,6 @@
         },
         "porQue": "Wer diesen Herbst zu den Hochpässen von Cabrales aufbricht oder sich dem Turbina nähert, sollte wissen, dass die Rettungsdienste sehr anspruchsvolle Sonntage erlebt haben: Die Route gut zu planen und mitzuteilen, wo man unterwegs ist, ist keine Vorsichtsmaßnahme nur für Anfänger.",
         "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "muere-una-senderista-noruega-tras-despenarse-en-la-ruta-del-cares-al-p",
-    "url": "/cabrales/muere-una-senderista-noruega-tras-despenarse-en-la-ruta-del-cares-al-p/",
-    "concejo": "Cabrales",
-    "concejoSlug": "cabrales",
-    "seccion": "actualidad",
-    "titular": "Muere senderista noruega al caer en el Cares",
-    "entradilla": "La mujer, de 71 años, perdió el equilibrio cuando se ajustaba la mochila cerca de Culiembro.",
-    "cuerpo": [
-      "Una senderista noruega de 71 años murió este viernes tras despeñarse en la Ruta del Cares, en Cabrales. El accidente ocurrió a la altura de la majada de Culiembro, cuando la mujer se desestabilizó al colocarse la mochila.",
-      "La Ruta del Cares es uno de los itinerarios más transitados del Parque Nacional de los Picos de Europa y recibe cada año miles de visitantes de toda Europa."
-    ],
-    "apunte": "",
-    "enVeinte": [
-      "Una senderista noruega de 71 años murió al despeñarse en la Ruta del Cares, en Cabrales.",
-      "El accidente ocurrió cerca de la majada de Culiembro cuando la mujer perdió el equilibrio al ajustarse la mochila.",
-      "La víctima es la última de las personas que han perdido la vida en uno de los senderos más populares de los Picos de Europa."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "majada",
-      "como": "majada, igual que en castellano, pero muy viva en el habla de los concejos del Oriente",
-      "definicion": "Lugar en la montaña donde el ganado descansa y se ordeña durante el verano. En Cabrales y en todo el Oriente asturiano las majadas salpican los puertos y sirven de referencia para orientarse en la ruta."
-    },
-    "porQue": "El Cares pasa por casa: miles de personas de Cabrales y los concejos vecinos frecuentan este sendero o conviven con el turismo que genera, y un accidente así recuerda los riesgos de una ruta que puede parecer sencilla pero no siempre lo es.",
-    "etiquetas": [
-      "Cabrales",
-      "Ruta del Cares",
-      "accidente",
-      "senderismo"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/19/ruta-cares-kw0H-U301798731089N4E-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-09-19T16:33:44.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Oriente",
-      "url": "https://www.elcomercio.es/asturias/oriente/muere-senderista-ruta-cares-mochila-accidente-20260919170949-nt.html",
-      "titularOriginal": "Muere una senderista noruega tras despeñarse en la Ruta del Cares al perder el equilibrio con su mochila"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Norwegian hiker dies after falling into the Cares gorge",
-        "entradilla": "The woman, aged 71, lost her balance while adjusting her backpack near Culiembro.",
-        "cuerpo": [
-          "A 71-year-old Norwegian hiker died this Friday after falling from the Ruta del Cares, in the municipality of Cabrales. The accident happened near the majada (mountain grazing and milking station) of Culiembro, when the woman lost her balance while putting on her backpack.",
-          "The Ruta del Cares is one of the most heavily used trails in the Parque Nacional de los Picos de Europa and receives thousands of visitors from across Europe every year."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "A 71-year-old Norwegian hiker died after falling from the Ruta del Cares, in the municipality of Cabrales.",
-          "The accident happened near the majada of Culiembro when the woman lost her balance while adjusting her backpack.",
-          "The victim is the latest person to have lost their life on one of the most popular trails in the Picos de Europa."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "majada",
-          "como": "majada, the same as in Spanish, but still very much alive in everyday speech across the municipalities of eastern Asturias. Pronounced mah-HAH-dah.",
-          "definicion": "A place in the mountains where livestock rests and is milked during the summer. In Cabrales and across eastern Asturias, majadas are scattered throughout the high pastures and serve as landmarks for orientating yourself on a route."
-        },
-        "porQue": "The Cares runs through our own backyard: thousands of people from Cabrales and the neighbouring municipalities walk this trail or live alongside the tourism it brings, and an accident like this is a reminder of the risks of a route that can seem straightforward but is not always so.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Une randonneuse norvégienne meurt après une chute dans le Cares",
-        "entradilla": "La femme, âgée de 71 ans, a perdu l'équilibre alors qu'elle ajustait son sac à dos près de Culiembro.",
-        "cuerpo": [
-          "Une randonneuse norvégienne de 71 ans est morte ce vendredi après être tombée sur la Ruta del Cares, dans la commune de Cabrales. L'accident s'est produit à hauteur de la majada (estive où le bétail se repose et est trait en été) de Culiembro, lorsque la femme a perdu l'équilibre en remettant son sac à dos.",
-          "La Ruta del Cares est l'un des itinéraires les plus fréquentés du Parque Nacional de los Picos de Europa et accueille chaque année des milliers de visiteurs venus de toute l'Europe."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Une randonneuse norvégienne de 71 ans est morte après être tombée sur la Ruta del Cares, dans la commune de Cabrales.",
-          "L'accident s'est produit près de la majada de Culiembro lorsque la femme a perdu l'équilibre en ajustant son sac à dos.",
-          "La victime est la dernière en date des personnes qui ont perdu la vie sur l'un des sentiers les plus fréquentés des Picos de Europa."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "majada",
-          "como": "majada, identique à l'espagnol, mais encore très vivant dans le parler des communes de l'est des Asturies. On prononce ma-HA-da.",
-          "definicion": "Lieu en montagne où le bétail se repose et est trait pendant l'été. Dans la commune de Cabrales et dans tout l'est des Asturies, les majadas parsèment les alpages et servent de repères pour s'orienter sur les sentiers."
-        },
-        "porQue": "Le Cares passe chez nous : des milliers de personnes de Cabrales et des communes voisines fréquentent ce sentier ou côtoient le tourisme qu'il génère, et un accident comme celui-ci rappelle les risques d'un parcours qui peut sembler facile, mais ne l'est pas toujours.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Norwegische Wanderin stirbt nach Sturz in der Cares-Schlucht",
-        "entradilla": "Die 71-jährige Frau verlor das Gleichgewicht, als sie ihren Rucksack in der Nähe von Culiembro zurechtrückte.",
-        "cuerpo": [
-          "Eine 71-jährige norwegische Wanderin starb am Freitag, nachdem sie auf der Ruta del Cares in der Gemeinde Cabrales abgestürzt war. Der Unfall ereignete sich in der Nähe der Majada (Almweide, auf der das Vieh im Sommer rastet und gemolken wird) von Culiembro, als die Frau das Gleichgewicht verlor, während sie ihren Rucksack aufsetzte.",
-          "Die Ruta del Cares ist einer der meistbegangenen Wanderwege im Parque Nacional de los Picos de Europa und empfängt jedes Jahr Tausende von Besuchern aus ganz Europa."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Eine 71-jährige norwegische Wanderin starb nach einem Absturz auf der Ruta del Cares in der Gemeinde Cabrales.",
-          "Der Unfall ereignete sich in der Nähe der Majada von Culiembro, als die Frau beim Zurechtrücken ihres Rucksacks das Gleichgewicht verlor.",
-          "Das Opfer ist die jüngste Person, die auf einem der beliebtesten Wanderwege der Picos de Europa ums Leben gekommen ist."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "majada",
-          "como": "majada, wie im Spanischen, aber im alltäglichen Sprachgebrauch der Gemeinden Ostasturiens noch sehr lebendig. Ausgesprochen: ma-HA-da.",
-          "definicion": "Ein Ort im Gebirge, an dem das Vieh im Sommer rastet und gemolken wird. In der Gemeinde Cabrales und im gesamten östlichen Asturien sind die Majadas über die Hochweiden verstreut und dienen als Orientierungspunkte auf dem Weg."
-        },
-        "porQue": "Der Cares führt durch unsere eigene Nachbarschaft: Tausende Menschen aus Cabrales und den umliegenden Gemeinden begehen diesen Weg oder leben täglich mit dem Tourismus, den er anzieht. Ein Unfall wie dieser erinnert daran, welche Risiken eine Route birgt, die einfach wirken kann, es aber nicht immer ist.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "a la altura de la majada de culiembro"
-    ]
-  },
-  {
-    "id": "el-primer-ciclo-internacional-de-organo-de-asturias-se-estrena-en-vald",
-    "url": "/villaviciosa/el-primer-ciclo-internacional-de-organo-de-asturias-se-estrena-en-vald/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "Valdediós acoge el primer ciclo de órgano de Asturias",
-    "entradilla": "El 26 de septiembre arranca en el monasterio un ciclo internacional que luego viaja a Puerto de Vega y Pravia.",
-    "cuerpo": [
-      "Asturias estrena su primer Ciclo Internacional de Órgano el día 26 en Valdediós, con un recital del organista italiano Donato Cuzzato.",
-      "Después de esa primera cita, el ciclo sale del concejo de Villaviciosa y tiene paradas previstas en Puerto de Vega y Pravia."
-    ],
-    "apunte": "El órgano de Valdediós lleva siglos esperando su propio ciclo.",
-    "enVeinte": [
-      "El 26 de septiembre se celebra en Valdediós el primer concierto del primer Ciclo Internacional de Órgano de Asturias.",
-      "El encargado de inaugurarlo es el organista italiano Donato Cuzzato.",
-      "Tras Valdediós, el ciclo continúa en Puerto de Vega y Pravia."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "Valdediós",
-      "como": "Val-de-Diós, con acento en la última sílaba",
-      "definicion": "Conjunto monumental del concejo de Villaviciosa formado por un monasterio cisterciense y una iglesia prerrománica del siglo IX. Es uno de los grandes referentes del patrimonio asturiano y sede habitual de actos culturales."
-    },
-    "porQue": "El ciclo convierte Valdediós en punto de referencia musical más allá de Asturias y da a los vecinos del concejo la oportunidad de escuchar música de órgano de nivel internacional a pocos kilómetros de casa.",
-    "etiquetas": [
-      "música",
-      "órgano",
-      "Valdediós",
-      "Villaviciosa"
-    ],
-    "fechaEvento": "2026-09-26",
-    "tipoEvento": "concierto",
-    "lugar": "Valdediós",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/19/lastra-RZuo9PGCdf4LnzIC0YcK8xH-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-09-19T16:07:15.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/primer-ciclo-internacional-organo-asturias-estrena-valdedios-20260919180715-nt.html",
-      "titularOriginal": "El primer Ciclo Internacional de Órgano de Asturias se estrena en Valdediós"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Valdediós hosts Asturias's first organ cycle",
-        "entradilla": "On 26 September, an international cycle launches at the monastery before travelling to Puerto de Vega and Pravia.",
-        "cuerpo": [
-          "Asturias launches its first International Organ Cycle on the 26th at Valdediós, with a recital by Italian organist Donato Cuzzato.",
-          "After that opening date, the cycle leaves the municipality of Villaviciosa and has scheduled stops in Puerto de Vega and Pravia."
-        ],
-        "apunte": "The organ at Valdediós has been waiting centuries for its own cycle.",
-        "enVeinte": [
-          "On 26 September, the first concert of Asturias's first International Organ Cycle takes place at Valdediós.",
-          "Italian organist Donato Cuzzato will inaugurate it.",
-          "After Valdediós, the cycle continues in Puerto de Vega and Pravia."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Valdediós",
-          "como": "Val-de-Diós, with the stress on the last syllable",
-          "definicion": "A monumental complex in the municipality of Villaviciosa made up of a Cistercian monastery and a pre-Romanesque church dating from the ninth century. It is one of the great landmarks of Asturian heritage and a regular venue for cultural events."
-        },
-        "porQue": "The cycle turns Valdediós into a musical reference point beyond Asturias and gives residents of the municipality the chance to hear international-level organ music just a few kilometres from home.",
-        "lugar": "Valdediós",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Valdediós accueille le premier cycle d'orgue des Asturies",
-        "entradilla": "Le 26 septembre, un cycle international débute au monastère avant de se poursuivre à Puerto de Vega et Pravia.",
-        "cuerpo": [
-          "Les Asturies inaugurent leur premier Cycle International d'Orgue le 26 à Valdediós, avec un récital de l'organiste italien Donato Cuzzato.",
-          "Après cette première date, le cycle quitte la commune de Villaviciosa et prévoit des étapes à Puerto de Vega et Pravia."
-        ],
-        "apunte": "L'orgue de Valdediós attendait son propre cycle depuis des siècles.",
-        "enVeinte": [
-          "Le 26 septembre se tient à Valdediós le premier concert du premier Cycle International d'Orgue des Asturies.",
-          "C'est l'organiste italien Donato Cuzzato qui l'inaugurera.",
-          "Après Valdediós, le cycle se poursuit à Puerto de Vega et Pravia."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Valdediós",
-          "como": "Val-de-Diós, avec l'accent sur la dernière syllabe",
-          "definicion": "Ensemble monumental de la commune de Villaviciosa composé d'un monastère cistercien et d'une église prérromane du IXe siècle. C'est l'un des grands repères du patrimoine asturien et un lieu habituel d'événements culturels."
-        },
-        "porQue": "Le cycle fait de Valdediós une référence musicale au-delà des Asturies et offre aux habitants de la commune la possibilité d'entendre de la musique d'orgue de niveau international à quelques kilomètres de chez eux.",
-        "lugar": "Valdediós",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Valdediós beherbergt Asturiens ersten Orgelzyklus",
-        "entradilla": "Am 26. September startet im Kloster ein internationaler Zyklus, der anschließend nach Puerto de Vega und Pravia weiterreist.",
-        "cuerpo": [
-          "Asturien eröffnet am 26. in Valdediós seinen ersten Internationalen Orgelzyklus mit einem Rezital des italienischen Organisten Donato Cuzzato.",
-          "Nach diesem ersten Termin verlässt der Zyklus die Gemeinde Villaviciosa und macht geplante Halt in Puerto de Vega und Pravia."
-        ],
-        "apunte": "Die Orgel von Valdediós wartet seit Jahrhunderten auf ihren eigenen Zyklus.",
-        "enVeinte": [
-          "Am 26. September findet in Valdediós das erste Konzert von Asturiens erstem Internationalen Orgelzyklus statt.",
-          "Die Eröffnung übernimmt der italienische Organist Donato Cuzzato.",
-          "Nach Valdediós setzt sich der Zyklus in Puerto de Vega und Pravia fort."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Valdediós",
-          "como": "Val-de-Diós, mit der Betonung auf der letzten Silbe",
-          "definicion": "Ein monumentales Ensemble in der Gemeinde Villaviciosa, das aus einem Zisterzienserkloster und einer vorromanischen Kirche aus dem neunten Jahrhundert besteht. Es gilt als eines der bedeutendsten Denkmäler des asturischen Kulturerbes und ist ein fester Veranstaltungsort für kulturelle Ereignisse."
-        },
-        "porQue": "Der Zyklus macht Valdediós zu einem musikalischen Bezugspunkt weit über Asturien hinaus und bietet den Bewohnern der Gemeinde die Möglichkeit, internationale Orgelmusik auf höchstem Niveau nur wenige Kilometer von zu Hause zu erleben.",
-        "lugar": "Valdediós",
         "precio": ""
       }
     }
