@@ -1,5 +1,154 @@
 [
   {
+    "id": "cubas-y-cubas-de-hormigon-para-reforzar-una-pilastra-del-puente-de-rib",
+    "url": "/pilona/cubas-y-cubas-de-hormigon-para-reforzar-una-pilastra-del-puente-de-rib/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "avisos",
+    "titular": "Más de diez hormigoneras apuntalan el puente de Ribadesella",
+    "entradilla": "La pilastra 4, sobre uno de los tramos más hondos del Sella, recibió durante toda la jornada del jueves una descarga masiva de hormigón.",
+    "cuerpo": [
+      "Las obras de refuerzo del puente de Ribadesella vivieron el jueves una jornada de máxima actividad: más de diez camiones hormigonera se sucedieron desde la mañana hasta la noche para volcar su mezcla en la pilastra 4, situada sobre uno de los puntos más profundos del río Sella.",
+      "Los trabajos de micropilotaje arrancaron el 29 de septiembre de 2025 y llevan más de un año actuando sobre las 13 pilas del puente. La número 4 es la que más hormigón acumula, aunque la fuente consultada no ofrece cifras exactas sobre el volumen vertido ni explica los motivos técnicos que justifican ese refuerzo adicional; apunta que la respuesta debería buscarse en el Ministerio de Transportes.",
+      "Los camiones entraron por el nuevo tramo de tablero tendido sobre el vano 1, el mismo por donde en breve se instalará una grúa para demoler el vano 2. En el extremo contrario del puente, sobre el vano 12, continúan los trabajos de encofrado a la espera de una descarga de hormigón de menor envergadura."
+    ],
+    "apunte": "Trece pilas, más de un año de obras y la número 4 todavía pidiendo más.",
+    "enVeinte": [
+      "El jueves más de diez hormigoneras trabajaron sin parar para reforzar la pilastra 4 del puente de Ribadesella, sobre uno de los puntos más hondos del Sella.",
+      "El micropilotaje del puente comenzó en septiembre de 2025 y ya supera el año de obras actuando sobre las 13 pilas de la estructura.",
+      "Los camiones accedieron por el vano 1 y, en paralelo, avanzan los encofrados del vano 12 para una nueva descarga de hormigón."
+    ],
+    "cifra": {
+      "numero": "13",
+      "unidad": "pilas",
+      "glosa": "El puente de Ribadesella tiene 13 pilas en total. Desde septiembre de 2025 se están reforzando una a una mediante micropilotaje, y la número 4 es la que más atención está recibiendo."
+    },
+    "palabra": {
+      "termino": "micropilotaje",
+      "como": "micro-pi-lo-ta-je",
+      "definicion": "Técnica de cimentación que consiste en introducir en el terreno pilotes de pequeño diámetro para consolidar o reforzar estructuras existentes. En el caso del puente de Ribadesella se usa para afianzar las pilas que soportan el tablero sobre el lecho del Sella."
+    },
+    "porQue": "El puente de Ribadesella conecta ambas márgenes del Sella y es paso habitual para vecinos de la zona: saber en qué punto están las obras ayuda a entender los cortes y el trasiego de maquinaria pesada que se lleva viendo más de un año.",
+    "etiquetas": [
+      "puente de Ribadesella",
+      "obras",
+      "río Sella",
+      "Ministerio de Transportes"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "Puente de Ribadesella",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/PUENTE-RIBADESELLA-17.12.2026-Demolicion-4-scaled.jpg",
+    "fecha": "2026-12-17T21:39:15.000Z",
+    "fuente": {
+      "nombre": "COPE Ribadesella",
+      "url": "https://coperibadesella.com/17/12/2026/cubas-y-cubas-de-hormigon-para-reforzar-una-pilastra-del-puente-de-ribadesella/",
+      "titularOriginal": "Cubas y cubas de hormigón para reforzar una pilastra del puente de Ribadesella"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "More than ten concrete mixers shore up Ribadesella bridge",
+        "entradilla": "Pillar 4, above one of the deepest stretches of the Sella, received a massive concrete pour throughout Thursday.",
+        "cuerpo": [
+          "The reinforcement works on Ribadesella bridge reached peak activity on Thursday: more than ten concrete mixer lorries followed one another from morning to night to discharge their mix into pillar 4, located above one of the deepest points of the river Sella.",
+          "The micro-piling works began on 29 September 2025 and have been working on the bridge's 13 piers for over a year. Pillar 4 is the one that has received the most concrete, although the source consulted gives no exact figures on the volume poured and does not explain the technical reasons behind the additional reinforcement; they suggest the answer should be sought from the Ministry of Transport.",
+          "The lorries entered via the new deck section laid over span 1, the same route through which a crane will shortly be installed to demolish span 2. At the opposite end of the bridge, over span 12, shuttering work continues in anticipation of a smaller concrete pour."
+        ],
+        "apunte": "Thirteen piers, more than a year of works, and pillar 4 still asking for more.",
+        "enVeinte": [
+          "On Thursday, more than ten concrete mixer lorries worked non-stop to reinforce pillar 4 of Ribadesella bridge, above one of the deepest points of the Sella.",
+          "The bridge's micro-piling began in September 2025 and has already passed the one-year mark, working on the structure's 13 piers.",
+          "The lorries entered via span 1 and, in parallel, shuttering is advancing on span 12 ahead of a new concrete pour."
+        ],
+        "cifra": {
+          "numero": "13",
+          "unidad": "piers",
+          "glosa": "Ribadesella bridge has 13 piers in total. Since September 2025 they have been reinforced one by one through micro-piling, with pillar 4 receiving the most attention."
+        },
+        "palabra": {
+          "termino": "micropilotaje",
+          "como": "micro-pi-lo-ta-je",
+          "definicion": "A foundation technique that involves driving small-diameter piles into the ground to consolidate or reinforce existing structures. In the case of Ribadesella bridge it is used to strengthen the piers that support the deck over the bed of the Sella."
+        },
+        "porQue": "Ribadesella bridge connects both banks of the Sella and is a regular crossing for local residents: knowing where the works stand helps make sense of the closures and the heavy machinery traffic that has been a fixture for more than a year.",
+        "lugar": "Puente de Ribadesella",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Plus de dix camions toupies consolident le pont de Ribadesella",
+        "entradilla": "La pile 4, au-dessus de l'un des tronçons les plus profonds du Sella, a reçu tout au long de la journée de jeudi un coulage massif de béton.",
+        "cuerpo": [
+          "Les travaux de renforcement du pont de Ribadesella ont connu jeudi une journée d'activité maximale : plus de dix camions toupies se sont succédé du matin jusqu'au soir pour déverser leur mélange dans la pile 4, située au-dessus de l'un des points les plus profonds du Sella.",
+          "Les travaux de micropilotage ont débuté le 29 septembre 2025 et interviennent depuis plus d'un an sur les 13 piles du pont. La numéro 4 est celle qui a reçu le plus de béton, bien que la source consultée ne fournisse pas de chiffres précis sur le volume coulé ni n'explique les raisons techniques justifiant ce renforcement supplémentaire ; elle indique que la réponse devrait être cherchée auprès du ministère des Transports.",
+          "Les camions sont entrés par le nouveau tronçon de tablier posé sur la travée 1, la même voie par laquelle une grue sera bientôt installée pour démolir la travée 2. À l'autre extrémité du pont, au-dessus de la travée 12, les travaux de coffrage se poursuivent dans l'attente d'un coulage de béton de moindre ampleur."
+        ],
+        "apunte": "Treize piles, plus d'un an de travaux, et la numéro 4 qui en réclame encore.",
+        "enVeinte": [
+          "Jeudi, plus de dix camions toupies ont travaillé sans relâche pour renforcer la pile 4 du pont de Ribadesella, au-dessus de l'un des points les plus profonds du Sella.",
+          "Le micropilotage du pont a commencé en septembre 2025 et dépasse déjà un an de travaux sur les 13 piles de l'ouvrage.",
+          "Les camions sont entrés par la travée 1 et, en parallèle, le coffrage avance sur la travée 12 en vue d'un nouveau coulage de béton."
+        ],
+        "cifra": {
+          "numero": "13",
+          "unidad": "piles",
+          "glosa": "Le pont de Ribadesella compte 13 piles au total. Depuis septembre 2025, elles sont renforcées une par une par micropilotage, et la numéro 4 est celle qui reçoit le plus d'attention."
+        },
+        "palabra": {
+          "termino": "micropilotaje",
+          "como": "micro-pi-lo-ta-je",
+          "definicion": "Technique de fondation consistant à enfoncer dans le sol des pieux de petit diamètre pour consolider ou renforcer des structures existantes. Dans le cas du pont de Ribadesella, elle est utilisée pour affermir les piles qui soutiennent le tablier sur le lit du Sella."
+        },
+        "porQue": "Le pont de Ribadesella relie les deux rives du Sella et constitue un passage courant pour les habitants de la zone : savoir où en sont les travaux aide à comprendre les coupures de circulation et le va-et-vient de machines lourdes que l'on observe depuis plus d'un an.",
+        "lugar": "Puente de Ribadesella",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Mehr als zehn Betonmischer stützen die Brücke von Ribadesella",
+        "entradilla": "Pfeiler 4, über einer der tiefsten Stellen des Sella, wurde am gesamten Donnerstag mit einer massiven Betonmenge befüllt.",
+        "cuerpo": [
+          "Die Verstärkungsarbeiten an der Brücke von Ribadesella erlebten am Donnerstag einen Tag mit Höchstaktivität: Mehr als zehn Betonmischer-Lkw folgten von morgens bis abends aufeinander, um ihre Mischung in Pfeiler 4 zu kippen, der über einem der tiefsten Punkte des Flusses Sella liegt.",
+          "Die Mikroverpresspfahl-Arbeiten begannen am 29. September 2025 und laufen seit mehr als einem Jahr an den 13 Pfeilern der Brücke. Pfeiler Nummer 4 hat den meisten Beton erhalten, obwohl die befragte Quelle keine genauen Angaben zur eingefüllten Menge macht und die technischen Gründe für diese zusätzliche Verstärkung nicht erläutert; sie deutet an, dass die Antwort beim Ministerium für Verkehr zu suchen sei.",
+          "Die Lkw fuhren über den neuen Fahrbahnabschnitt ein, der über Feld 1 verlegt wurde — denselben Weg, über den in Kürze ein Kran eingesetzt wird, um Feld 2 abzureißen. Am gegenüberliegenden Ende der Brücke, über Feld 12, laufen die Schalungsarbeiten weiter, in Erwartung eines kleineren Betongusses."
+        ],
+        "apunte": "Dreizehn Pfeiler, mehr als ein Jahr Bauarbeiten — und Nummer 4 verlangt immer noch mehr.",
+        "enVeinte": [
+          "Am Donnerstag arbeiteten mehr als zehn Betonmischer-Lkw ohne Pause, um Pfeiler 4 der Brücke von Ribadesella zu verstärken, der über einem der tiefsten Punkte des Sella liegt.",
+          "Die Mikroverpresspfahl-Arbeiten an der Brücke begannen im September 2025 und überschreiten bereits ein Jahr Bauzeit an den 13 Pfeilern des Bauwerks.",
+          "Die Lkw fuhren über Feld 1 ein, und parallel dazu schreiten die Schalungsarbeiten an Feld 12 für einen neuen Betonguss voran."
+        ],
+        "cifra": {
+          "numero": "13",
+          "unidad": "Pfeiler",
+          "glosa": "Die Brücke von Ribadesella hat insgesamt 13 Pfeiler. Seit September 2025 werden sie mithilfe von Mikroverpresspfählen einen nach dem anderen verstärkt, wobei Pfeiler Nummer 4 die meiste Aufmerksamkeit erhält."
+        },
+        "palabra": {
+          "termino": "micropilotaje",
+          "como": "micro-pi-lo-ta-je",
+          "definicion": "Eine Gründungstechnik, bei der dünnwandige Pfähle in den Untergrund eingebracht werden, um bestehende Bauwerke zu konsolidieren oder zu verstärken. Bei der Brücke von Ribadesella wird sie eingesetzt, um die Pfeiler zu sichern, die den Fahrbahnbelag über dem Flussbett des Sella tragen."
+        },
+        "porQue": "Die Brücke von Ribadesella verbindet beide Ufer des Sella und ist ein alltäglicher Übergang für die Bewohner der Gegend: Zu wissen, wie weit die Arbeiten fortgeschritten sind, hilft, die Sperrungen und den schweren Fahrzeugverkehr einzuordnen, der seit mehr als einem Jahr zu beobachten ist.",
+        "lugar": "Puente de Ribadesella",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "su mezcla en la pilastra 4 situada sobre",
+      "mezcla en la pilastra 4 situada sobre uno",
+      "en la pilastra 4 situada sobre uno de",
+      "la pilastra 4 situada sobre uno de los",
+      "pilastra 4 situada sobre uno de los puntos",
+      "4 situada sobre uno de los puntos mas",
+      "situada sobre uno de los puntos mas profundos",
+      "sobre uno de los puntos mas profundos del",
+      "uno de los puntos mas profundos del rio",
+      "de los puntos mas profundos del rio sella"
+    ]
+  },
+  {
     "id": "villaviciosa-plantea-una-concesion-a-diez-anos-para-la-piscina-con-una",
     "url": "/villaviciosa/villaviciosa-plantea-una-concesion-a-diez-anos-para-la-piscina-con-una/",
     "concejo": "Villaviciosa",
@@ -4269,129 +4418,6 @@
       "este domingo en el pabellon de exposiciones de",
       "domingo en el pabellon de exposiciones de la",
       "en el pabellon de exposiciones de la magdalena"
-    ]
-  },
-  {
-    "id": "villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali",
-    "url": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "actualidad",
-    "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para difundir allí los atractivos naturales y residenciales del concejo.",
-    "cuerpo": [
-      "Villaviciosa ha dado el salto a Barcelona para captarse residentes. El alcalde Alejandro Vega cerró un acuerdo con el Centro Asturiano de la ciudad condal con el que ambas instituciones impulsarán acciones conjuntas de promoción.",
-      "El objetivo es dar a conocer entre los asturianos emigrados —y entre quien quiera escuchar— lo que ofrece el concejo: entorno natural y vivienda de calidad como argumentos principales para volver o instalarse."
-    ],
-    "apunte": "Vender Villaviciosa en Barcelona: hay que ir donde está la gente.",
-    "enVeinte": [
-      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo de colaboración con el Centro Asturiano de Barcelona.",
-      "El pacto busca promover los recursos naturales y las posibilidades residenciales del concejo entre el público catalán y la emigración asturiana.",
-      "No se han dado detalles sobre las acciones concretas ni el calendario previsto."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "concejo",
-      "como": "con-CE-jo",
-      "definicion": "En Asturias, el concejo es la división administrativa equivalente al municipio en el resto de España. Villaviciosa, como Piloña o Cabrales, es un concejo con su propio ayuntamiento y territorio."
-    },
-    "porQue": "Si el acuerdo da frutos, Villaviciosa podría atraer nuevos vecinos y familias que revitalicen el concejo, con lo que eso supone para el comercio, los servicios y el padrón municipal.",
-    "etiquetas": [
-      "Villaviciosa",
-      "promoción",
-      "Barcelona",
-      "Centro Asturiano"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/13/villavicisoa-RXYw3GX1sVlme9XRObEsKYJ-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-12-13T15:22:37.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-promociona-recursos-naturales-residenciales-calidad-barcelona-20261213162237-nt.html",
-      "titularOriginal": "Villaviciosa promociona sus recursos naturales y residenciales «de calidad» en Barcelona"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to promote the municipality's natural and residential attractions there.",
-        "cuerpo": [
-          "Villaviciosa has taken the leap to Barcelona to attract new residents. Mayor Alejandro Vega sealed an agreement with the Centro Asturiano in the Catalan capital, through which both institutions will drive joint promotional activities.",
-          "The aim is to show Asturian emigrants — and anyone willing to listen — what the municipality has to offer: natural surroundings and quality housing as the main arguments for returning or settling here."
-        ],
-        "apunte": "Selling Villaviciosa in Barcelona: you have to go where the people are.",
-        "enVeinte": [
-          "Villaviciosa mayor Alejandro Vega has signed a cooperation agreement with the Centro Asturiano de Barcelona.",
-          "The agreement seeks to promote the municipality's natural assets and residential possibilities among the Catalan public and the Asturian diaspora.",
-          "No details have been given about specific actions or the planned timetable."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "concejo",
-          "como": "con-CE-jo",
-          "definicion": "In Asturias, a concejo is the administrative division equivalent to a municipality elsewhere in Spain. Villaviciosa, like Piloña or Cabrales, is a concejo with its own council and territory."
-        },
-        "porQue": "If the agreement bears fruit, Villaviciosa could attract new residents and families who would revitalise the municipality — with all that means for local commerce, services and the official population register.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Villaviciosa part à la recherche de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour y diffuser les atouts naturels et résidentiels de la commune.",
-        "cuerpo": [
-          "Villaviciosa a fait le grand saut jusqu'à Barcelone pour attirer de nouveaux habitants. Le maire Alejandro Vega a conclu un accord avec le Centro Asturiano de la capitale catalane, grâce auquel les deux institutions mèneront des actions de promotion communes.",
-          "L'objectif est de faire connaître aux Asturiens émigrés — et à quiconque voudra bien l'entendre — ce que la commune a à offrir : un environnement naturel et un logement de qualité comme principaux arguments pour y revenir ou s'y installer."
-        ],
-        "apunte": "Vendre Villaviciosa à Barcelone : il faut aller là où se trouvent les gens.",
-        "enVeinte": [
-          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord de coopération avec le Centro Asturiano de Barcelona.",
-          "Le pacte vise à promouvoir les ressources naturelles et les possibilités résidentielles de la commune auprès du public catalan et de la diaspora asturienne.",
-          "Aucun détail n'a été communiqué sur les actions concrètes ni sur le calendrier prévu."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "concejo",
-          "como": "con-CE-jo",
-          "definicion": "En Asturies, le concejo est la division administrative équivalente à la commune dans le reste de l'Espagne. Villaviciosa, comme Piloña ou Cabrales, est un concejo doté de sa propre mairie et de son propre territoire."
-        },
-        "porQue": "Si l'accord porte ses fruits, Villaviciosa pourrait attirer de nouveaux habitants et de nouvelles familles qui revitaliseraient la commune — avec tout ce que cela implique pour le commerce, les services et le registre municipal de population.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano in der katalanischen Hauptstadt, um dort die Natur- und Wohnvorzüge der Gemeinde bekannt zu machen.",
-        "cuerpo": [
-          "Villaviciosa hat den Sprung nach Barcelona gewagt, um neue Einwohner zu gewinnen. Bürgermeister Alejandro Vega schloss ein Abkommen mit dem Centro Asturiano in der katalanischen Hauptstadt, durch das beide Institutionen gemeinsame Promocionaktivitäten vorantreiben werden.",
-          "Ziel ist es, ausgewanderten Asturiern — und allen, die zuhören möchten — zu zeigen, was die Gemeinde zu bieten hat: natürliche Umgebung und hochwertige Wohnmöglichkeiten als Hauptargumente, um zurückzukehren oder sich hier niederzulassen."
-        ],
-        "apunte": "Villaviciosa in Barcelona verkaufen: Man muss dorthin gehen, wo die Menschen sind.",
-        "enVeinte": [
-          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Kooperationsabkommen mit dem Centro Asturiano de Barcelona unterzeichnet.",
-          "Der Pakt soll die Naturressourcen und Wohnmöglichkeiten der Gemeinde beim katalanischen Publikum und bei der asturischen Diaspora bekannt machen.",
-          "Über konkrete Maßnahmen oder einen geplanten Zeitplan wurden keine Einzelheiten mitgeteilt."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "concejo",
-          "como": "con-CE-jo",
-          "definicion": "In Asturien ist ein concejo die Verwaltungseinheit, die dem Municipio im übrigen Spanien entspricht. Villaviciosa ist, wie Piloña oder Cabrales, ein concejo mit eigenem Rathaus und eigenem Gebiet."
-        },
-        "porQue": "Trägt das Abkommen Früchte, könnte Villaviciosa neue Einwohner und Familien anziehen, die die Gemeinde beleben würden — mit allem, was das für Handel, Dienstleistungen und das kommunale Einwohnermelderegister bedeutet.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "un acuerdo con el centro asturiano de la",
-      "acuerdo con el centro asturiano de la ciudad",
-      "con el centro asturiano de la ciudad condal",
-      "el centro asturiano de la ciudad condal para"
     ]
   },
   {
@@ -53552,104 +53578,6 @@
         },
         "porQue": "Der Zyklus macht Valdediós zu einem musikalischen Bezugspunkt weit über Asturien hinaus und bietet den Bewohnern der Gemeinde die Möglichkeit, internationale Orgelmusik auf höchstem Niveau nur wenige Kilometer von zu Hause zu erleben.",
         "lugar": "Valdediós",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "cremela-chocolate-de-origen-en-cabranes",
-    "url": "/cabranes/cremela-chocolate-de-origen-en-cabranes/",
-    "concejo": "Cabranes",
-    "concejoSlug": "cabranes",
-    "seccion": "actualidad",
-    "titular": "Un obrador de Cabranes se pone a hacer chocolate desde el grano",
-    "entradilla": "Cremela da el salto al «bean to bar»: controlar el proceso entero, desde el cacao de origen hasta la tableta.",
-    "cuerpo": [
-      "Cremela, que tiene su obrador en Cabranes, ha dado el salto al chocolate llamado «bean to bar». La etiqueta suena a inglés de catálogo, pero lo que hay detrás es concreto: en vez de comprar cobertura ya hecha y fundirla, se parte del grano de cacao y se hace todo aquí, con el origen del grano puesto por delante.",
-      "Es un movimiento que se ve poco en un concejo de mil habitantes y que dice algo del momento: los obradores pequeños compiten explicando de dónde viene cada cosa, no bajando el precio."
-    ],
-    "apunte": "",
-    "enVeinte": [],
-    "cifra": null,
-    "palabra": {
-      "termino": "Bean to bar",
-      "como": "del grano a la tableta",
-      "definicion": "Hacer el chocolate entero en el mismo obrador, empezando por el grano de cacao: tostado, descascarillado, molienda y conchado. Lo habitual en el oficio es comprar cobertura industrial ya hecha y solo darle forma; aquí se hace lo otro, que da más trabajo y permite decir de qué finca viene el cacao."
-    },
-    "porQue": "En un concejo pequeño, cada empresa que fabrica en vez de revender es empleo que se queda y una razón más para que alguien no se marche.",
-    "etiquetas": [
-      "Cabranes"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "",
-    "fecha": "2026-09-19T08:00:57.000Z",
-    "fuente": {
-      "nombre": "El Fielato",
-      "url": "https://www.elfielato.es/articulo/cabranes/cremela-da-salto-chocolate-bean-to-bar-pone-origen-centro/20260919080057103663.html",
-      "titularOriginal": "Cremela da el salto al chocolate 'bean to bar' y pone el origen en el centro"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "A workshop in Cabranes starts making chocolate from the bean",
-        "entradilla": "Cremela takes the leap into bean to bar: controlling the whole process, from the source cacao to the finished bar.",
-        "cuerpo": [
-          "Cremela, whose workshop is in Cabranes, has made the leap into what is known as bean-to-bar chocolate. The label sounds like catalogue English, but what lies behind it is concrete: instead of buying ready-made couverture and melting it down, they start from the cacao bean and do everything here, with the origin of the bean front and centre.",
-          "It is a move you rarely see in a municipality of a thousand inhabitants, and it says something about the moment: small workshops compete by explaining where every ingredient comes from, not by cutting prices."
-        ],
-        "apunte": "",
-        "enVeinte": [],
-        "cifra": null,
-        "palabra": {
-          "termino": "Bean to bar",
-          "como": "from bean to bar",
-          "definicion": "Making chocolate from scratch in the same workshop, starting with the cacao bean: roasting, hulling, grinding and conching. The usual practice in the trade is to buy ready-made industrial couverture and simply shape it; here they do the opposite, which takes more work but makes it possible to state which farm the cacao comes from."
-        },
-        "porQue": "In a small municipality, every business that manufactures rather than resells is a job that stays local and one more reason for someone not to leave.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Un atelier de Cabranes se lance dans la fabrication de chocolat à partir de la fève",
-        "entradilla": "Cremela franchit le pas vers le « bean to bar » : maîtriser l'ensemble du processus, de la fève de cacao d'origine à la tablette.",
-        "cuerpo": [
-          "Cremela, dont l'atelier est situé à Cabranes, a franchi le pas vers le chocolat dit « bean to bar ». L'étiquette sonne comme de l'anglais de catalogue, mais ce qu'elle recouvre est concret : au lieu d'acheter une couverture déjà prête et de la faire fondre, on part de la fève de cacao et l'on fait tout ici, en mettant l'origine de la fève en avant.",
-          "C'est une démarche rare dans une commune de mille habitants, et elle dit quelque chose du moment : les petits ateliers rivalisent en expliquant d'où vient chaque chose, non en baissant les prix."
-        ],
-        "apunte": "",
-        "enVeinte": [],
-        "cifra": null,
-        "palabra": {
-          "termino": "Bean to bar",
-          "como": "de la fève à la tablette",
-          "definicion": "Fabriquer le chocolat en entier dans le même atelier, en partant de la fève de cacao : torréfaction, décorticage, broyage et conchage. La pratique habituelle dans le métier consiste à acheter une couverture industrielle déjà prête et à lui donner simplement une forme ; ici on fait l'inverse, ce qui demande plus de travail mais permet d'indiquer de quelle exploitation provient le cacao."
-        },
-        "porQue": "Dans une petite commune, chaque entreprise qui fabrique plutôt que de revendre représente un emploi qui reste sur place et une raison de plus pour que quelqu'un ne parte pas.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Eine Manufaktur in Cabranes beginnt, Schokolade aus der Bohne herzustellen",
-        "entradilla": "Cremela wagt den Schritt zum Bean-to-bar: den gesamten Prozess kontrollieren, von der Kakaobohne aus dem Ursprungsland bis zur fertigen Tafel.",
-        "cuerpo": [
-          "Cremela, deren Manufaktur in Cabranes ansässig ist, hat den Schritt zur sogenannten Bean-to-bar-Schokolade gewagt. Das Label klingt nach Katalog-Englisch, doch dahinter steckt etwas Konkretes: Statt fertige Kuvertüre zu kaufen und einzuschmelzen, fängt man mit der Kakaobohne an und macht hier alles selbst – mit dem Ursprung der Bohne ganz vorn.",
-          "Ein solcher Schritt ist in einer Gemeinde mit tausend Einwohnern selten, und er sagt etwas über den Zeitgeist: Kleine Manufakturen konkurrieren, indem sie erklären, woher jede Zutat stammt – nicht, indem sie die Preise senken."
-        ],
-        "apunte": "",
-        "enVeinte": [],
-        "cifra": null,
-        "palabra": {
-          "termino": "Bean to bar",
-          "como": "von der Bohne zur Tafel",
-          "definicion": "Schokolade vollständig in derselben Manufaktur herstellen, angefangen bei der Kakaobohne: Rösten, Schälen, Mahlen und Conchieren. In der Branche ist es üblich, fertige industrielle Kuvertüre zu kaufen und ihr lediglich eine Form zu geben; hier macht man das Gegenteil, was mehr Arbeit bedeutet, aber erlaubt anzugeben, von welcher Plantage der Kakao stammt."
-        },
-        "porQue": "In einer kleinen Gemeinde ist jedes Unternehmen, das produziert statt weiterzuverkaufen, ein Arbeitsplatz, der vor Ort bleibt – und ein weiterer Grund, nicht wegzuziehen.",
-        "lugar": "",
         "precio": ""
       }
     }
