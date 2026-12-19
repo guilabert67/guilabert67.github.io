@@ -1,5 +1,132 @@
 [
   {
+    "id": "comienza-la-demolicion-del-quinto-tramo-de-tablero-en-el-puente-de-rib",
+    "url": "/pilona/comienza-la-demolicion-del-quinto-tramo-de-tablero-en-el-puente-de-rib/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "avisos",
+    "titular": "El puente de Ribadesella ya va por el quinto tramo",
+    "entradilla": "FCC Construcciones trabaja a buen ritmo en ambas orillas del Sella y apunta a la Semana Santa de 2027 como fecha clave.",
+    "cuerpo": [
+      "El viernes arrancó la demolición del quinto tramo del tablero, el que cuelga sobre el vano 2, en la margen derecha del puente de Ribadesella, en la carretera N-632. El plan es terminar ese derribo el lunes y dedicar el martes y el miércoles a reconstruirlo y encofrarlo.",
+      "Al otro lado de la ría, ese mismo viernes se hormigonó el cuarto tramo ya reconstruido. El lunes toca empezar con el sexto. Las obras avanzan a la vez en las dos orillas, lo que acelera el ritmo de los trabajos.",
+      "FCC Construcciones tiene previsto trabajar seis días antes de que acabe 2026: el 21, 22, 23, 28, 29 y 30 de diciembre, siempre que el tiempo lo permita. Este fin de semana ya hubo que cerrar el puente a los peatones durante 24 horas —de las 18:00 del sábado a las 18:00 del domingo— por culpa del viento. En enero el ritmo continuará, con descanso solo en fines de semana y festivos, para tener el puente abierto al tráfico provisional de vehículos antes de la Semana Santa de 2027, entre el 20 y el 28 de marzo."
+    ],
+    "apunte": "Seis tramos por delante y una Semana Santa como línea de meta: el Sella lleva prisa.",
+    "enVeinte": [
+      "Las obras del puente de Ribadesella sobre la ría del Sella avanzan simultáneamente en ambas orillas, con el quinto tramo en demolición desde el viernes.",
+      "FCC Construcciones trabajará seis días antes de fin de año y seguirá en enero para cumplir el objetivo de abrir el puente al tráfico provisional antes de la Semana Santa de 2027.",
+      "El viento obligó a cerrar el paso peatonal del puente este fin de semana durante 24 horas, entre las 18:00 del sábado y las 18:00 del domingo."
+    ],
+    "cifra": {
+      "numero": "6",
+      "unidad": "días de obra antes de fin de año",
+      "glosa": "FCC Construcciones tiene programados seis jornadas laborales en lo que queda de 2026: el 21, 22, 23, 28, 29 y 30 de diciembre. Es el margen que les queda para seguir avanzando antes del cambio de año, siempre que el tiempo acompañe."
+    },
+    "palabra": null,
+    "porQue": "Quien cruza a diario el puente de Ribadesella —o lo evita porque lleva meses en obras— tiene ya una fecha concreta a la vista: si todo va bien, el tráfico de vehículos podría circular de nuevo por Semana Santa.",
+    "etiquetas": [
+      "obras",
+      "puente de Ribadesella",
+      "N-632",
+      "Sella"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/PUENTE-RIBADESELLA-18.12.2026-Demolicion-4-scaled.jpg",
+    "fecha": "2026-12-19T14:57:02.000Z",
+    "fuente": {
+      "nombre": "COPE Ribadesella",
+      "url": "https://coperibadesella.com/19/12/2026/comienza-la-demolicion-del-quinto-tramo-de-tablero-en-el-puente-de-ribadesella/",
+      "titularOriginal": "Comienza la demolición del quinto tramo de tablero en el puente de Ribadesella"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The Ribadesella bridge is already on its fifth section",
+        "entradilla": "FCC Construcciones is working at a good pace on both banks of the Sella and is targeting Easter 2027 as the key date.",
+        "cuerpo": [
+          "On Friday, demolition began on the fifth section of the deck — the one hanging over span 2 on the right bank of the Ribadesella bridge, on the N-632 road. The plan is to finish the demolition on Monday and spend Tuesday and Wednesday rebuilding and formworking it.",
+          "On the other side of the estuary, that same Friday saw the fourth already-rebuilt section concreted. Monday will see work begin on the sixth. Works are advancing simultaneously on both banks, which is speeding up the pace.",
+          "FCC Construcciones plans to work six days before the end of 2026: 21, 22, 23, 28, 29 and 30 December, weather permitting. This weekend the bridge already had to be closed to pedestrians for 24 hours — from 18:00 on Saturday to 18:00 on Sunday — due to wind. In January the pace will continue, with rest only at weekends and on public holidays, so as to have the bridge open to provisional vehicle traffic before Easter 2027, between 20 and 28 March."
+        ],
+        "apunte": "Six sections still to go and an Easter deadline: the Sella is in a hurry.",
+        "enVeinte": [
+          "Works on the Ribadesella bridge over the Sella estuary are advancing simultaneously on both banks, with the fifth section under demolition since Friday.",
+          "FCC Construcciones will work six days before the end of the year and will continue in January to meet the target of opening the bridge to provisional traffic before Easter 2027.",
+          "Wind forced the closure of the bridge's pedestrian crossing this weekend for 24 hours, between 18:00 on Saturday and 18:00 on Sunday."
+        ],
+        "cifra": {
+          "numero": "6",
+          "unidad": "working days before the end of the year",
+          "glosa": "FCC Construcciones has six working days scheduled for what remains of 2026: 21, 22, 23, 28, 29 and 30 December. That is the margin they have left to keep making progress before the year turns, always subject to the weather."
+        },
+        "palabra": null,
+        "porQue": "Anyone who crosses the Ribadesella bridge every day — or avoids it because it has been under works for months — now has a concrete date in sight: if all goes well, vehicle traffic could flow again by Easter.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Le pont de Ribadesella en est déjà à son cinquième tronçon",
+        "entradilla": "FCC Construcciones avance à bon rythme sur les deux rives du Sella et vise Pâques 2027 comme date clé.",
+        "cuerpo": [
+          "Vendredi, la démolition du cinquième tronçon du tablier a commencé — celui qui surplombe la travée 2, sur la rive droite du pont de Ribadesella, sur la route N-632. L'objectif est de terminer cette démolition lundi et de consacrer mardi et mercredi à la reconstruction et au coffrage.",
+          "De l'autre côté de la ría, ce même vendredi, le quatrième tronçon déjà reconstruit a été bétonné. Lundi, les travaux démarreront sur le sixième. Les chantiers avancent simultanément sur les deux rives, ce qui accélère le rythme.",
+          "FCC Construcciones prévoit de travailler six jours avant la fin de 2026 : les 21, 22, 23, 28, 29 et 30 décembre, selon la météo. Ce week-end, le pont a déjà dû être fermé aux piétons pendant 24 heures — de 18 h le samedi à 18 h le dimanche — en raison du vent. En janvier, le rythme se poursuivra, avec repos uniquement les week-ends et jours fériés, afin d'ouvrir le pont à la circulation provisoire de véhicules avant Pâques 2027, entre le 20 et le 28 mars."
+        ],
+        "apunte": "Six tronçons encore à franchir et Pâques comme ligne d'arrivée : le Sella est pressé.",
+        "enVeinte": [
+          "Les travaux du pont de Ribadesella sur la ría du Sella avancent simultanément sur les deux rives, le cinquième tronçon étant en démolition depuis vendredi.",
+          "FCC Construcciones travaillera six jours avant la fin de l'année et continuera en janvier pour tenir l'objectif d'ouvrir le pont à la circulation provisoire avant Pâques 2027.",
+          "Le vent a contraint à fermer le passage piéton du pont ce week-end pendant 24 heures, entre 18 h le samedi et 18 h le dimanche."
+        ],
+        "cifra": {
+          "numero": "6",
+          "unidad": "jours de travaux avant la fin de l'année",
+          "glosa": "FCC Construcciones a programmé six journées de travail pour ce qui reste de 2026 : les 21, 22, 23, 28, 29 et 30 décembre. C'est la marge dont l'entreprise dispose pour continuer à avancer avant le changement d'année, sous réserve des conditions météorologiques."
+        },
+        "palabra": null,
+        "porQue": "Ceux qui franchissent le pont de Ribadesella chaque jour — ou qui l'évitent parce qu'il est en travaux depuis des mois — ont désormais une date précise en vue : si tout se passe bien, les véhicules pourraient à nouveau circuler à Pâques.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Die Brücke von Ribadesella ist bereits beim fünften Abschnitt",
+        "entradilla": "FCC Construcciones arbeitet auf beiden Ufern des Sella in gutem Tempo und hat Ostern 2027 als entscheidendes Datum im Blick.",
+        "cuerpo": [
+          "Am Freitag begann der Abriss des fünften Abschnitts des Brückendecks — jenes, das über Feld 2 am rechten Ufer der Brücke von Ribadesella auf der Straße N-632 hängt. Der Plan sieht vor, den Abriss am Montag abzuschließen und Dienstag sowie Mittwoch für den Wiederaufbau und die Schalung zu nutzen.",
+          "Auf der anderen Seite der Ría wurde noch am selben Freitag der vierte bereits wiederaufgebaute Abschnitt betoniert. Am Montag beginnt die Arbeit am sechsten. Die Arbeiten schreiten gleichzeitig auf beiden Ufern voran, was das Tempo beschleunigt.",
+          "FCC Construcciones plant, noch vor Ende 2026 an sechs Tagen zu arbeiten: am 21., 22., 23., 28., 29. und 30. Dezember, sofern das Wetter es erlaubt. Dieses Wochenende musste die Brücke bereits für 24 Stunden für Fußgänger gesperrt werden — von 18:00 Uhr am Samstag bis 18:00 Uhr am Sonntag — wegen des Winds. Im Januar wird das Tempo beibehalten, mit Ruhetagen nur an Wochenenden und Feiertagen, um die Brücke vor Ostern 2027 — zwischen dem 20. und 28. März — für den vorläufigen Fahrzeugverkehr zu öffnen."
+        ],
+        "apunte": "Noch sechs Abschnitte vor sich und Ostern als Ziellinie: der Sella hat es eilig.",
+        "enVeinte": [
+          "Die Arbeiten an der Brücke von Ribadesella über die Ría des Sella schreiten gleichzeitig auf beiden Ufern voran; der fünfte Abschnitt wird seit Freitag abgerissen.",
+          "FCC Construcciones wird noch vor Jahresende an sechs Tagen arbeiten und im Januar weitermachen, um das Ziel zu erreichen, die Brücke vor Ostern 2027 für den vorläufigen Fahrzeugverkehr zu öffnen.",
+          "Der Wind zwang dazu, den Fußgängerübergang der Brücke dieses Wochenende 24 Stunden lang zu sperren, zwischen 18:00 Uhr am Samstag und 18:00 Uhr am Sonntag."
+        ],
+        "cifra": {
+          "numero": "6",
+          "unidad": "Arbeitstage bis zum Jahresende",
+          "glosa": "FCC Construcciones hat für den Rest des Jahres 2026 sechs Arbeitstage eingeplant: den 21., 22., 23., 28., 29. und 30. Dezember. Das ist die verbleibende Zeitspanne, um vor dem Jahreswechsel weiterzukommen — stets abhängig von den Wetterbedingungen."
+        },
+        "palabra": null,
+        "porQue": "Wer täglich die Brücke von Ribadesella überquert — oder sie meidet, weil sie seit Monaten in Baustelle ist — hat nun ein konkretes Datum vor Augen: Wenn alles gut geht, könnte der Fahrzeugverkehr zu Ostern wieder rollen.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "la demolicion del quinto tramo del tablero el",
+      "demolicion del quinto tramo del tablero el que",
+      "la semana santa de 2027 entre el 20",
+      "semana santa de 2027 entre el 20 y"
+    ]
+  },
+  {
     "id": "la-sidra-publica-el-numero-272-de-diciembre",
     "url": "/nava/la-sidra-publica-el-numero-272-de-diciembre/",
     "concejo": "Nava",
@@ -5413,113 +5540,6 @@
       "este domingo en el pabellon de exposiciones de",
       "domingo en el pabellon de exposiciones de la",
       "en el pabellon de exposiciones de la magdalena"
-    ]
-  },
-  {
-    "id": "villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali",
-    "url": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "actualidad",
-    "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para atraer residentes.",
-    "cuerpo": [
-      "El municipio de Villaviciosa sale a presentarse fuera de Asturias. Su alcalde, Alejandro Vega, ha cerrado un acuerdo con el Centro Asturiano de Barcelona para promover conjuntamente los atractivos naturales y residenciales del concejo entre quienes viven en Cataluña.",
-      "La iniciativa apunta a quienes buscan calidad de vida fuera de la gran ciudad, ya sea para instalarse definitivamente o para conocer el territorio."
-    ],
-    "apunte": "Cuando Asturias hace publicidad de sí misma en Barcelona, suele funcionar mejor el queso que el PowerPoint.",
-    "enVeinte": [
-      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona.",
-      "El objetivo es promocionar los recursos naturales y residenciales del concejo entre la comunidad asturiana y el público catalán.",
-      "El convenio prevé acciones conjuntas, aunque no se han concretado aún fechas ni actividades específicas."
-    ],
-    "cifra": null,
-    "palabra": null,
-    "porQue": "Si la campaña funciona, Villaviciosa puede atraer nuevos vecinos y actividad económica, algo que beneficia a toda la comarca.",
-    "etiquetas": [
-      "Villaviciosa",
-      "promoción",
-      "Barcelona",
-      "residentes"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/13/villavicisoa-RXYw3GX1sVlme9XRObEsKYJ-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-12-13T15:22:37.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-promociona-recursos-naturales-residenciales-calidad-barcelona-20261213162237-nt.html",
-      "titularOriginal": "Villaviciosa promociona sus recursos naturales y residenciales «de calidad» en Barcelona"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to attract new residents.",
-        "cuerpo": [
-          "The municipality of Villaviciosa is taking its case beyond Asturias. Its mayor, Alejandro Vega, has reached an agreement with the Centro Asturiano de Barcelona to jointly promote the natural and residential attractions of the municipality among people living in Catalonia.",
-          "The initiative targets those looking for a better quality of life outside the big city, whether to settle permanently or simply to get to know the area."
-        ],
-        "apunte": "When Asturias promotes itself in Barcelona, cheese tends to work better than a PowerPoint.",
-        "enVeinte": [
-          "Villaviciosa's mayor, Alejandro Vega, has signed an agreement with the Centro Asturiano de Barcelona.",
-          "The aim is to promote the municipality's natural and residential assets among the Asturian community and the Catalan public.",
-          "The agreement provides for joint actions, though no dates or specific activities have been confirmed yet."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "If the campaign succeeds, Villaviciosa could attract new residents and economic activity — something that benefits the whole county.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Villaviciosa part à la recherche de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour attirer de nouveaux résidents.",
-        "cuerpo": [
-          "La commune de Villaviciosa sort des frontières des Asturies pour se faire connaître. Son maire, Alejandro Vega, a conclu un accord avec le Centro Asturiano de Barcelona pour promouvoir ensemble les atouts naturels et résidentiels de la commune auprès des personnes vivant en Catalogne.",
-          "L'initiative vise ceux qui cherchent une meilleure qualité de vie loin de la grande ville, que ce soit pour s'y installer définitivement ou pour découvrir le territoire."
-        ],
-        "apunte": "Quand les Asturies font leur publicité à Barcelone, le fromage fonctionne généralement mieux que le PowerPoint.",
-        "enVeinte": [
-          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona.",
-          "L'objectif est de promouvoir les ressources naturelles et résidentielles de la commune auprès de la communauté asturienne et du public catalan.",
-          "La convention prévoit des actions communes, même si aucune date ni activité spécifique n'ont encore été arrêtées."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Si la campagne porte ses fruits, Villaviciosa pourrait attirer de nouveaux habitants et une activité économique accrue — ce qui profiterait à toute la région.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Villaviciosa sucht in Barcelona nach neuen Einwohnern",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um neue Bewohner anzuziehen.",
-        "cuerpo": [
-          "Die Gemeinde Villaviciosa wirbt nun auch außerhalb Asturiens für sich. Ihr Bürgermeister, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano de Barcelona geschlossen, um die natürlichen und wohnlichen Vorzüge der Gemeinde gemeinsam bei Menschen in Katalonien bekannt zu machen.",
-          "Die Initiative richtet sich an alle, die außerhalb der Großstadt nach Lebensqualität suchen — sei es, um dauerhaft umzuziehen oder um die Gegend erst einmal kennenzulernen."
-        ],
-        "apunte": "Wenn Asturien in Barcelona für sich wirbt, funktioniert Käse in der Regel besser als eine PowerPoint-Präsentation.",
-        "enVeinte": [
-          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet.",
-          "Ziel ist es, die natürlichen und wohnlichen Ressourcen der Gemeinde bei der asturischen Gemeinschaft und dem katalanischen Publikum zu bewerben.",
-          "Das Abkommen sieht gemeinsame Maßnahmen vor, auch wenn weder Termine noch konkrete Aktivitäten bisher festgelegt wurden."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Wenn die Kampagne Erfolg hat, könnte Villaviciosa neue Einwohner und wirtschaftliche Aktivität gewinnen — etwas, das der gesamten Region zugutekäme.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "un acuerdo con el centro asturiano de la",
-      "acuerdo con el centro asturiano de la ciudad",
-      "con el centro asturiano de la ciudad condal",
-      "el centro asturiano de la ciudad condal para"
     ]
   },
   {

@@ -1231,6 +1231,16 @@
       "motivo": "el material no da para una noticia",
       "fecha": "2026-12-19T14:37:51.313Z",
       "titulo": "Recetas de una abuela asturiana: Pimientos rellenos de picadillo y Cabrales (¡pa mojar pan y callar!)"
+    },
+    "coperibadesella.com/19/12/2026/sotres-exige-una-solucion-urgente-a-la-falta-de-cobertura-movil": {
+      "motivo": "mismo hecho que /cabrales/sotres-lleva-varios-dias-incomunicada-sin-telefonia-movil/",
+      "fecha": "2026-12-19T18:50:07.917Z",
+      "titulo": "Sotres exige una solución urgente a la falta de cobertura móvil"
+    },
+    "cabrales.es/detalle-rss?articleid=20941432": {
+      "motivo": "el material no da para una noticia",
+      "fecha": "2026-12-19T18:51:02.687Z",
+      "titulo": "AVISO IMPORTANTE"
     }
   },
   "juicios": {
@@ -1457,6 +1467,10 @@
     "elfielato.es/comarca-de-la-sidra/villaviciosa/feria-regalo-villaviciosa/20261219110001106610.html|la-feria-del-regalo-en-villaviciosa-busca-reforzar-su-apuesta-por-el-c": {
       "r": "mismo",
       "fecha": "2026-12-19T14:36:32.907Z"
+    },
+    "coperibadesella.com/19/12/2026/sotres-exige-una-solucion-urgente-a-la-falta-de-cobertura-movil|sotres-lleva-varios-dias-incomunicada-sin-telefonia-movil": {
+      "r": "mismo",
+      "fecha": "2026-12-19T18:50:07.917Z"
     }
   }
 }
