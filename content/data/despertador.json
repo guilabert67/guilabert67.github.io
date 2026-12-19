@@ -1,20 +1,15 @@
 {
-  "fecha": "2026-12-19T08:31:54.648Z",
+  "fecha": "2026-12-19T14:37:53.104Z",
   "puntos": [
     {
       "concejo": "Piloña",
-      "frase": "Villaviciosa busca nuevos vecinos entre los asturianos de Barcelona.",
+      "frase": "Villaviciosa va a Barcelona a buscar vecinos nuevos.",
       "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     },
     {
-      "concejo": "Piloña",
-      "frase": "El alcalde Vega firma un acuerdo con el Centro Asturiano de la ciudad condal.",
-      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
-    },
-    {
-      "concejo": "Piloña",
-      "frase": "El objetivo es atraer residentes a un concejo que pierde población.",
-      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
+      "concejo": "Nava",
+      "frase": "La revista LA SIDRA trae en diciembre sidras de fiesta y un llagar en los Apeninos.",
+      "enlace": "/nava/la-sidra-publica-el-numero-272-de-diciembre/"
     }
   ]
 }

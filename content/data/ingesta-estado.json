@@ -1216,6 +1216,21 @@
       "motivo": "mismo hecho que /villaviciosa/la-feria-del-regalo-en-villaviciosa-busca-reforzar-su-apuesta-por-el-c/",
       "fecha": "2026-12-19T08:31:27.285Z",
       "titulo": "La Feria del Regalo llega a Villaviciosa este fin de semana"
+    },
+    "elbuscolu.com/noticias-villaviciosa/villaviciosa-estrena-su-primer-parque-de-calistenia-en-el-rianu-11277685.html": {
+      "motivo": "duplicado de /villaviciosa/villaviciosa-estrena-su-primer-parque-de-calistenia-urbano-en-el-riano/",
+      "fecha": "2026-12-19T14:36:32.262Z",
+      "titulo": "Villaviciosa estrena su primer parque de calistenia en El Riañu"
+    },
+    "elfielato.es/comarca-de-la-sidra/villaviciosa/feria-regalo-villaviciosa/20261219110001106610.html": {
+      "motivo": "mismo hecho que /villaviciosa/la-feria-del-regalo-en-villaviciosa-busca-reforzar-su-apuesta-por-el-c/",
+      "fecha": "2026-12-19T14:36:32.907Z",
+      "titulo": "Este fin de semana, Feria del Regalo en Villaviciosa"
+    },
+    "asturiasmundial.com/noticia/145550/recetas-una-abuela-asturiana-pimientos-rellenos-picadillo-cabrales-pa-mojar-pan-callar": {
+      "motivo": "el material no da para una noticia",
+      "fecha": "2026-12-19T14:37:51.313Z",
+      "titulo": "Recetas de una abuela asturiana: Pimientos rellenos de picadillo y Cabrales (¡pa mojar pan y callar!)"
     }
   },
   "juicios": {
@@ -1438,6 +1453,10 @@
     "elcomercio.es/area-metropolitana-asturias/villaviciosa/feria-regalo-abre-puertas-villaviciosa-20261218191602-nt.html|la-feria-del-regalo-en-villaviciosa-busca-reforzar-su-apuesta-por-el-c": {
       "r": "mismo",
       "fecha": "2026-12-19T08:31:27.285Z"
+    },
+    "elfielato.es/comarca-de-la-sidra/villaviciosa/feria-regalo-villaviciosa/20261219110001106610.html|la-feria-del-regalo-en-villaviciosa-busca-reforzar-su-apuesta-por-el-c": {
+      "r": "mismo",
+      "fecha": "2026-12-19T14:36:32.907Z"
     }
   }
 }
