@@ -1211,6 +1211,11 @@
       "motivo": "duplicado de /villaviciosa/villaviciosa-estrena-su-primer-parque-de-calistenia-urbano-en-el-riano/",
       "fecha": "2026-12-18T19:52:17.224Z",
       "titulo": "Villaviciosa estrena su primer parque de calistenia en El Riañu"
+    },
+    "elcomercio.es/area-metropolitana-asturias/villaviciosa/feria-regalo-abre-puertas-villaviciosa-20261218191602-nt.html": {
+      "motivo": "mismo hecho que /villaviciosa/la-feria-del-regalo-en-villaviciosa-busca-reforzar-su-apuesta-por-el-c/",
+      "fecha": "2026-12-19T08:31:27.285Z",
+      "titulo": "La Feria del Regalo llega a Villaviciosa este fin de semana"
     }
   },
   "juicios": {
@@ -1429,6 +1434,10 @@
     "elbuscolu.com/noticias-villaviciosa/la-danza-del-portal-de-villaviciosa-un-paso-mas-cerca-de-ser-bien-de-interes-cultural-11277679.html|cultura-inicia-el-expediente-para-declarar-la-danza-prima-como-bien-de": {
       "r": "mismo",
       "fecha": "2026-12-18T15:17:33.727Z"
+    },
+    "elcomercio.es/area-metropolitana-asturias/villaviciosa/feria-regalo-abre-puertas-villaviciosa-20261218191602-nt.html|la-feria-del-regalo-en-villaviciosa-busca-reforzar-su-apuesta-por-el-c": {
+      "r": "mismo",
+      "fecha": "2026-12-19T08:31:27.285Z"
     }
   }
 }

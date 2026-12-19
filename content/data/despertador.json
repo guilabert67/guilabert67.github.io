@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-18T19:54:03.608Z",
+  "fecha": "2026-12-19T08:31:54.648Z",
   "puntos": [
-    {
-      "concejo": "Villaviciosa",
-      "frase": "La Feria del Regalo llena Villaviciosa hasta el domingo 20.",
-      "enlace": "/villaviciosa/la-feria-del-regalo-abre-sus-puertas-en-villaviciosa/"
-    },
     {
       "concejo": "Piloña",
       "frase": "Villaviciosa busca nuevos vecinos entre los asturianos de Barcelona.",
       "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     },
     {
-      "concejo": "Villaviciosa",
-      "frase": "Ribadesella reconoce a tres trabajadores con más de treinta años de servicio.",
-      "enlace": "/villaviciosa/ribadesella-rinde-homenaje-a-tres-de-sus-trabajadores-municipales/"
+      "concejo": "Piloña",
+      "frase": "El alcalde Vega firma un acuerdo con el Centro Asturiano de la ciudad condal.",
+      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
+    },
+    {
+      "concejo": "Piloña",
+      "frase": "El objetivo es atraer residentes a un concejo que pierde población.",
+      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     }
   ]
 }

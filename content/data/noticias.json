@@ -1,106 +1,5 @@
 [
   {
-    "id": "la-feria-del-regalo-abre-sus-puertas-en-villaviciosa",
-    "url": "/villaviciosa/la-feria-del-regalo-abre-sus-puertas-en-villaviciosa/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "agenda",
-    "titular": "La Feria del Regalo llega a Villaviciosa este fin de semana",
-    "entradilla": "Tres días de compras y propuestas gastronómicas en la capital del concejo, con cierre el domingo 20.",
-    "cuerpo": [
-      "La Feria del Regalo abre hoy sus puertas en Villaviciosa y estará en marcha hasta el domingo 20 de diciembre, con tiempo justo para resolver los últimos encargos navideños.",
-      "Además de los puestos de compra, la cita incluye opciones gastronómicas para quien quiera combinar recados con algo que llevarse a la boca."
-    ],
-    "apunte": "Tres días para lo que se lleva dejando para mañana desde el uno de diciembre.",
-    "enVeinte": [
-      "La Feria del Regalo abre en Villaviciosa y cierra el domingo 20 de diciembre.",
-      "El evento combina puestos de compra con propuestas gastronómicas.",
-      "Es la última oportunidad del año para resolver los regalos navideños sin salir del concejo."
-    ],
-    "cifra": null,
-    "palabra": null,
-    "porQue": "Quien viva en el concejo tiene hasta el domingo para cerrar la lista de regalos sin desplazarse lejos.",
-    "etiquetas": [
-      "Villaviciosa",
-      "feria",
-      "Navidad",
-      "gastronomía"
-    ],
-    "fechaEvento": "2026-12-20",
-    "tipoEvento": "feria",
-    "lugar": "Villaviciosa",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/18/feria-regalo-gente-Ryzv4Jc2e7YSOzdIhZzdDAO-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-12-18T18:16:02.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/feria-regalo-abre-puertas-villaviciosa-20261218191602-nt.html",
-      "titularOriginal": "La Feria del Regalo abre sus puertas en Villaviciosa"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "La Feria del Regalo comes to Villaviciosa this weekend",
-        "entradilla": "Three days of shopping and food in the municipality's capital, closing on Sunday the 20th.",
-        "cuerpo": [
-          "La Feria del Regalo opens its doors today in Villaviciosa and runs until Sunday, 20 December — just in time to sort out those last Christmas gifts.",
-          "As well as shopping stalls, the event includes food options for anyone who wants to combine errands with something to eat."
-        ],
-        "apunte": "Three days to deal with what has been put off since the first of December.",
-        "enVeinte": [
-          "La Feria del Regalo opens in Villaviciosa and closes on Sunday, 20 December.",
-          "The event combines shopping stalls with food options.",
-          "It is the last chance of the year to sort out Christmas gifts without leaving the municipality."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Anyone living in the municipality has until Sunday to finish their gift list without travelling far.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "La Feria del Regalo arrive à Villaviciosa ce week-end",
-        "entradilla": "Trois jours de shopping et de propositions gastronomiques dans la capitale de la commune, avec une clôture le dimanche 20.",
-        "cuerpo": [
-          "La Feria del Regalo ouvre ses portes aujourd'hui à Villaviciosa et se tient jusqu'au dimanche 20 décembre, juste à temps pour régler les dernières emplettes de Noël.",
-          "En plus des stands d'achat, l'événement propose des options gastronomiques pour ceux qui souhaitent mêler courses et plaisirs de bouche."
-        ],
-        "apunte": "Trois jours pour s'occuper de ce que l'on remet à demain depuis le premier décembre.",
-        "enVeinte": [
-          "La Feria del Regalo ouvre à Villaviciosa et ferme le dimanche 20 décembre.",
-          "L'événement associe stands d'achat et propositions gastronomiques.",
-          "C'est la dernière occasion de l'année pour régler les cadeaux de Noël sans quitter la commune."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Les habitants de la commune ont jusqu'au dimanche pour boucler leur liste de cadeaux sans aller bien loin.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      },
-      "de": {
-        "titular": "La Feria del Regalo kommt dieses Wochenende nach Villaviciosa",
-        "entradilla": "Drei Tage Einkaufen und kulinarische Angebote in der Hauptstadt der Gemeinde, mit Abschluss am Sonntag, dem 20.",
-        "cuerpo": [
-          "La Feria del Regalo öffnet heute ihre Pforten in Villaviciosa und läuft bis Sonntag, den 20. Dezember — gerade noch rechtzeitig, um die letzten Weihnachtsbesorgungen zu erledigen.",
-          "Neben den Einkaufsständen bietet die Veranstaltung auch gastronomische Optionen für alle, die Besorgungen mit einem kleinen Genuss verbinden möchten."
-        ],
-        "apunte": "Drei Tage, um das nachzuholen, was seit dem ersten Dezember aufgeschoben wurde.",
-        "enVeinte": [
-          "La Feria del Regalo öffnet in Villaviciosa und schließt am Sonntag, dem 20. Dezember.",
-          "Die Veranstaltung verbindet Einkaufsstände mit gastronomischen Angeboten.",
-          "Es ist die letzte Gelegenheit des Jahres, Weihnachtsgeschenke zu besorgen, ohne die Gemeinde zu verlassen."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Wer in der Gemeinde lebt, hat bis Sonntag Zeit, seine Geschenkeliste abzuhaken, ohne weit fahren zu müssen.",
-        "lugar": "Villaviciosa",
-        "precio": ""
-      }
-    }
-  },
-  {
     "id": "ribadesella-rinde-homenaje-a-tres-de-sus-trabajadores-municipales",
     "url": "/villaviciosa/ribadesella-rinde-homenaje-a-tres-de-sus-trabajadores-municipales/",
     "concejo": "Villaviciosa",
@@ -5381,27 +5280,23 @@
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
     "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para atraer residentes.",
     "cuerpo": [
-      "Villaviciosa sale a vender sus recursos naturales y sus posibilidades residenciales fuera de Asturias. El alcalde Alejandro Vega viajó a Barcelona y cerró un acuerdo de colaboración con el Centro Asturiano de allí para promover el concejo entre quienes podrían plantearse instalarse.",
-      "El convenio abre la puerta a acciones conjuntas entre el Ayuntamiento y la entidad barcelonesa, aunque el material disponible no detalla cuáles serán ni en qué plazos."
+      "Villaviciosa ha dado un paso concreto para captar población: su alcalde, Alejandro Vega, ha cerrado un acuerdo de colaboración con el Centro Asturiano de Barcelona para promocionar allí los recursos naturales y las posibilidades residenciales del concejo.",
+      "El Centro Asturiano actuará como puerta de entrada para llegar a quienes ya tienen un vínculo con Asturias —emigrantes, descendientes, afines— y podrían plantearse instalarse aquí."
     ],
-    "apunte": "Cuando el prau no llena, uno se va a buscarlo a la Ciudad Condal.",
+    "apunte": "La montaña va a Mahoma, o el concejo va a Cataluña.",
     "enVeinte": [
-      "El alcalde de Villaviciosa, Alejandro Vega, firmó un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo fuera de Asturias.",
-      "El objetivo es atraer nuevos residentes presentando los recursos naturales y residenciales del municipio.",
-      "No hay detalle público aún sobre qué acciones concretas se pondrán en marcha ni cuándo."
+      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona.",
+      "El objetivo es promocionar los recursos naturales y las opciones residenciales del concejo entre el público de aquella ciudad.",
+      "La colaboración busca atraer nuevos vecinos aprovechando la red de asturianos y simpatizantes asentados en Barcelona."
     ],
     "cifra": null,
-    "palabra": {
-      "termino": "prau",
-      "como": "prau (como suena, sin diptongar)",
-      "definicion": "Prado en asturiano: una finca de hierba, casi siempre cercada, que se siega para el ganado o se pasta. Es una de las estampas más reconocibles del paisaje rural asturiano."
-    },
-    "porQue": "Si el acuerdo cuaja, Villaviciosa podría atraer nuevos vecinos y contrarrestar la sangría de población que afecta a toda la comarca.",
+    "palabra": null,
+    "porQue": "Si el acuerdo da fruto, Villaviciosa podría ganar nuevos residentes que frenen la pérdida de población que afecta a toda la comarca.",
     "etiquetas": [
       "Villaviciosa",
-      "despoblación",
       "Alejandro Vega",
-      "Barcelona"
+      "Barcelona",
+      "despoblación"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -5420,24 +5315,20 @@
     "trad": {
       "en": {
         "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to attract new residents.",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to attract new residents.",
         "cuerpo": [
-          "Villaviciosa is taking its natural resources and residential potential beyond Asturias. Mayor Alejandro Vega travelled to Barcelona and reached a cooperation agreement with the Centro Asturiano there to promote the municipality among people who might consider settling in the area.",
-          "The agreement opens the door to joint actions between the council and the Barcelona-based organisation, although the available material gives no details of what those actions will be or when they will take place."
+          "Villaviciosa has taken a concrete step to attract population: its mayor, Alejandro Vega, has closed a cooperation agreement with the Centro Asturiano de Barcelona to promote there the natural resources and residential possibilities of the municipality.",
+          "The Centro Asturiano will act as a gateway to reach those who already have a connection with Asturias — emigrants, descendants, sympathisers — and might consider settling here."
         ],
-        "apunte": "When the prau (a meadow) no longer fills the larder, you go looking in the City of Counts.",
+        "apunte": "If the mountain won't come to Mohammed, the municipality goes to Catalonia.",
         "enVeinte": [
-          "Villaviciosa's mayor, Alejandro Vega, signed an agreement with the Centro Asturiano of Barcelona to promote the municipality outside Asturias.",
-          "The aim is to attract new residents by showcasing the area's natural and residential resources.",
-          "No public details have yet been given about what specific actions will be launched or when."
+          "The mayor of Villaviciosa, Alejandro Vega, has signed an agreement with the Centro Asturiano de Barcelona.",
+          "The aim is to promote the natural resources and residential options of the municipality to audiences in that city.",
+          "The partnership seeks to attract new residents by drawing on the network of Asturians and sympathisers based in Barcelona."
         ],
         "cifra": null,
-        "palabra": {
-          "termino": "prau",
-          "como": "prau (as it looks — no diphthong, one syllable)",
-          "definicion": "Meadow in Asturian: a plot of grassland, almost always fenced, that is mown for fodder or used for grazing. It is one of the most recognisable features of the Asturian rural landscape."
-        },
-        "porQue": "If the agreement bears fruit, Villaviciosa could attract new residents and help reverse the population decline affecting the entire county.",
+        "palabra": null,
+        "porQue": "If the agreement bears fruit, Villaviciosa could gain new residents who help slow the population loss affecting the entire county.",
         "lugar": "",
         "precio": ""
       },
@@ -5445,45 +5336,37 @@
         "titular": "Villaviciosa cherche de nouveaux habitants à Barcelone",
         "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour attirer de nouveaux résidents.",
         "cuerpo": [
-          "Villaviciosa part promouvoir ses ressources naturelles et ses atouts résidentiels hors des frontières des Asturies. Le maire Alejandro Vega s'est rendu à Barcelone et a conclu un accord de coopération avec le Centro Asturiano de la ville afin de faire connaître la commune auprès des personnes susceptibles d'envisager de s'y installer.",
-          "La convention ouvre la voie à des actions communes entre la mairie et l'entité barcelonaise, mais les documents disponibles ne précisent ni leur nature ni leur calendrier."
+          "Villaviciosa a franchi une étape concrète pour attirer de la population : son maire, Alejandro Vega, a conclu un accord de coopération avec le Centro Asturiano de Barcelona pour y promouvoir les ressources naturelles et les possibilités résidentielles de la commune.",
+          "Le Centro Asturiano servira de porte d'entrée pour atteindre ceux qui entretiennent déjà un lien avec les Asturies — émigrés, descendants, sympathisants — et qui pourraient envisager de s'y installer."
         ],
-        "apunte": "Quand le prau (un pré) ne suffit plus à faire vivre son homme, on va le chercher en Ville des Comtes.",
+        "apunte": "Si la montagne ne vient pas à Mahomet, la commune va en Catalogne.",
         "enVeinte": [
-          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelone pour promouvoir la commune en dehors des Asturies.",
-          "L'objectif est d'attirer de nouveaux résidents en mettant en avant les ressources naturelles et résidentielles du territoire.",
-          "Aucun détail public n'a encore été communiqué sur les actions concrètes qui seront menées ni sur leur calendrier."
+          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona.",
+          "L'objectif est de promouvoir les ressources naturelles et les options résidentielles de la commune auprès du public de cette ville.",
+          "Le partenariat cherche à attirer de nouveaux habitants en s'appuyant sur le réseau d'Asturiens et de sympathisants établis à Barcelone."
         ],
         "cifra": null,
-        "palabra": {
-          "termino": "prau",
-          "como": "prau (se prononce comme il s'écrit, sans diphtongue)",
-          "definicion": "Pré en asturien : une parcelle herbeuse, presque toujours clôturée, que l'on fauche pour le bétail ou que l'on fait paître. C'est l'un des éléments les plus caractéristiques du paysage rural asturien."
-        },
-        "porQue": "Si l'accord porte ses fruits, Villaviciosa pourrait attirer de nouveaux habitants et contrebalancer l'hémorragie démographique qui touche toute la zone.",
+        "palabra": null,
+        "porQue": "Si l'accord porte ses fruits, Villaviciosa pourrait gagner de nouveaux résidents capables de freiner la perte de population qui touche toute la zone.",
         "lugar": "",
         "precio": ""
       },
       "de": {
         "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano in der katalanischen Hauptstadt, um neue Bewohner anzuziehen.",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um neue Bewohner anzuziehen.",
         "cuerpo": [
-          "Villaviciosa wirbt außerhalb Asturiens für seine natürlichen Ressourcen und seine Vorzüge als Wohnort. Bürgermeister Alejandro Vega reiste nach Barcelona und schloss dort ein Kooperationsabkommen mit dem Centro Asturiano, um die Gemeinde bei Menschen bekannt zu machen, die einen Umzug in Betracht ziehen könnten.",
-          "Der Vertrag öffnet die Tür für gemeinsame Maßnahmen zwischen dem Rathaus und der Barceloneser Organisation, obwohl die verfügbaren Unterlagen weder konkrete Vorhaben noch Zeitrahmen nennen."
+          "Villaviciosa hat einen konkreten Schritt unternommen, um Bevölkerung zu gewinnen: Bürgermeister Alejandro Vega hat ein Kooperationsabkommen mit dem Centro Asturiano de Barcelona abgeschlossen, um dort die natürlichen Ressourcen und die Wohnmöglichkeiten der Gemeinde zu bewerben.",
+          "Das Centro Asturiano soll als Eingangstor dienen, um Menschen zu erreichen, die bereits eine Verbindung zu Asturien haben — Auswanderer, Nachkommen, Sympathisanten — und die erwägen könnten, sich hier niederzulassen."
         ],
-        "apunte": "Wenn der prau (eine Wiese) nicht mehr genug hergibt, geht man ihn eben in der Stadt der Grafen suchen.",
+        "apunte": "Wenn der Berg nicht zum Propheten kommt, geht die Gemeinde nach Katalonien.",
         "enVeinte": [
-          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat mit dem Centro Asturiano in Barcelona ein Abkommen unterzeichnet, um die Gemeinde außerhalb Asturiens zu bewerben.",
-          "Ziel ist es, neue Einwohner zu gewinnen, indem die natürlichen und wohnungsbezogenen Ressourcen des Gebiets vorgestellt werden.",
-          "Über konkrete Maßnahmen oder deren Zeitplan sind bisher keine öffentlichen Angaben gemacht worden."
+          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet.",
+          "Ziel ist es, die natürlichen Ressourcen und Wohnmöglichkeiten der Gemeinde beim Publikum jener Stadt zu bewerben.",
+          "Die Zusammenarbeit soll neue Einwohner anziehen, indem das Netzwerk der in Barcelona ansässigen Asturier und Sympathisanten genutzt wird."
         ],
         "cifra": null,
-        "palabra": {
-          "termino": "prau",
-          "como": "prau (wie geschrieben, kein Diphthong, einsilbig)",
-          "definicion": "Wiese auf Asturianisch: ein Grasstück, fast immer eingezäunt, das für Viehfutter gemäht oder beweidet wird. Es ist eines der markantesten Elemente der ländlichen Landschaft Asturiens."
-        },
-        "porQue": "Sollte das Abkommen Früchte tragen, könnte Villaviciosa neue Einwohner gewinnen und dem Bevölkerungsschwund entgegenwirken, der das gesamte Gebiet betrifft.",
+        "palabra": null,
+        "porQue": "Wenn das Abkommen Früchte trägt, könnte Villaviciosa neue Einwohner gewinnen, die den Bevölkerungsverlust bremsen, von dem die gesamte Gegend betroffen ist.",
         "lugar": "",
         "precio": ""
       }
