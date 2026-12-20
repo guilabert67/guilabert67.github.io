@@ -1,5 +1,223 @@
 [
   {
+    "id": "la-cocteleria-que-esperarias-encontrar-en-el-barrio-de-salamanca-en-ma",
+    "url": "/villaviciosa/la-cocteleria-que-esperarias-encontrar-en-el-barrio-de-salamanca-en-ma/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "La coctelería de Villaviciosa que enamora a chefs famosos",
+    "entradilla": "Kike Rojo montó en una casona de piedra de Villaviciosa un bar de cócteles que ya conocen hasta José Andrés y Rodrigo Cuevas.",
+    "cuerpo": [
+      "En un cruce de carreteras de Villaviciosa, dentro de una antigua casa de piedra, Kike Rojo ha puesto en marcha una coctelería que no pasa desapercibida: el lugar ha llamado la atención de figuras como el cocinero José Andrés y el artista asturiano Rodrigo Cuevas.",
+      "El local no está en ninguna gran avenida ni en zona de ocio habitual, pero eso no ha frenado su proyección fuera de Asturias."
+    ],
+    "apunte": "Barrio de Salamanca en precio, prau asturiano en paisaje.",
+    "enVeinte": [
+      "Kike Rojo ha abierto una coctelería de alto nivel en una casona de piedra de Villaviciosa.",
+      "El local, alejado de cualquier zona de ocio convencional, ha atraído la atención de José Andrés y Rodrigo Cuevas.",
+      "El sitio demuestra que la sofisticación no necesita grandes ciudades para arraigar."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Villaviciosa suma un local que ya aparece en conversaciones fuera de Asturias, y eso pone el concejo en el mapa gastronómico sin que nadie tenga que coger el AVE.",
+    "etiquetas": [
+      "Villaviciosa",
+      "gastronomía",
+      "hostelería",
+      "cócteles"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-20T09:56:16.000Z",
+    "fuente": {
+      "nombre": "AsturiasMundial",
+      "url": "https://www.asturiasmundial.com/noticia/145560/cocteleria-esperarias-encontrar-barrio-salamanca-madrid-esta-cruce-carreteras-asturias/",
+      "titularOriginal": "La coctelería que esperarías encontrar en el barrio de Salamanca en Madrid, pero que está en un cruce de carreteras de Asturias"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The cocktail bar in Villaviciosa that famous chefs are falling for",
+        "entradilla": "Kike Rojo opened a cocktail bar in a stone manor house in Villaviciosa, and even José Andrés and Rodrigo Cuevas have taken notice.",
+        "cuerpo": [
+          "At a road junction in Villaviciosa, inside an old stone house, Kike Rojo has launched a cocktail bar that is hard to ignore: the venue has caught the attention of figures such as chef José Andrés and Asturian artist Rodrigo Cuevas.",
+          "The bar is not on any main boulevard or in a conventional nightlife area, yet that has done nothing to slow its reach beyond Asturias."
+        ],
+        "apunte": "Barrio de Salamanca prices, Asturian prau (meadow) scenery.",
+        "enVeinte": [
+          "Kike Rojo has opened a high-end cocktail bar in a stone manor house in Villaviciosa.",
+          "The venue, far from any conventional nightlife district, has drawn the attention of José Andrés and Rodrigo Cuevas.",
+          "The place proves that sophistication does not need a big city to take root."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Villaviciosa now has a bar that is already coming up in conversations outside Asturias, and that puts the municipality on the gastronomic map without anyone having to catch a high-speed train.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Le bar à cocktails de Villaviciosa qui fait craquer les chefs célèbres",
+        "entradilla": "Kike Rojo a ouvert un bar à cocktails dans une maison de pierre de Villaviciosa, et même José Andrés et Rodrigo Cuevas en parlent déjà.",
+        "cuerpo": [
+          "À un carrefour de Villaviciosa, dans une ancienne maison de pierre, Kike Rojo a lancé un bar à cocktails qui ne passe pas inaperçu : l'endroit a attiré l'attention de personnalités comme le cuisinier José Andrés et l'artiste asturien Rodrigo Cuevas.",
+          "Le lieu n'est ni sur une grande avenue ni dans un quartier de sortie habituel, mais cela n'a pas freiné son rayonnement hors des Asturies."
+        ],
+        "apunte": "Prix de Barrio de Salamanca, paysage de prau (prairie) asturien.",
+        "enVeinte": [
+          "Kike Rojo a ouvert un bar à cocktails haut de gamme dans une maison de pierre de Villaviciosa.",
+          "L'établissement, loin de tout quartier de sortie conventionnel, a attiré l'attention de José Andrés et de Rodrigo Cuevas.",
+          "L'endroit prouve que la sophistication n'a pas besoin des grandes villes pour s'enraciner."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Villaviciosa dispose désormais d'un établissement dont on parle déjà hors des Asturies, ce qui place la commune sur la carte gastronomique sans que personne n'ait à prendre un TGV.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Die Cocktailbar in Villaviciosa, in die sich berühmte Köche verlieben",
+        "entradilla": "Kike Rojo hat in einem Steinhaus in Villaviciosa eine Cocktailbar eröffnet, die bereits José Andrés und Rodrigo Cuevas kennen.",
+        "cuerpo": [
+          "An einer Straßenkreuzung in Villaviciosa, in einem alten Steinhaus, hat Kike Rojo eine Cocktailbar eröffnet, die kaum zu übersehen ist: Das Lokal hat Persönlichkeiten wie den Koch José Andrés und den asturischen Künstler Rodrigo Cuevas auf sich aufmerksam gemacht.",
+          "Das Lokal liegt weder an einer großen Allee noch in einem üblichen Ausgehviertel – das hat seiner Ausstrahlung jenseits von Asturien jedoch keinen Abbruch getan."
+        ],
+        "apunte": "Preise wie im Barrio de Salamanca, Landschaft wie auf einem asturischen prau (Wiese).",
+        "enVeinte": [
+          "Kike Rojo hat in einem Steinhaus in Villaviciosa eine hochkarätige Cocktailbar eröffnet.",
+          "Das Lokal, weit entfernt von jedem gewöhnlichen Ausgehviertel, hat die Aufmerksamkeit von José Andrés und Rodrigo Cuevas auf sich gezogen.",
+          "Der Ort beweist, dass Raffinesse keine Großstadt braucht, um Wurzeln zu schlagen."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Villaviciosa hat nun ein Lokal, über das bereits außerhalb von Asturien gesprochen wird – das bringt die Gemeinde auf die gastronomische Landkarte, ohne dass jemand einen Hochgeschwindigkeitszug nehmen müsste.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "cuando-asturias-fue-la-puerta-de-entrada-de-un-futuro-emperador-el-via",
+    "url": "/villaviciosa/cuando-asturias-fue-la-puerta-de-entrada-de-un-futuro-emperador-el-via/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "Madrid expone el desembarco de Carlos V en Villaviciosa",
+    "entradilla": "El Museo Naval recuerda que fue esta costa asturiana la primera tierra española que pisó el futuro emperador, con apenas 17 años.",
+    "cuerpo": [
+      "En 1517 un adolescente llamado Carlos de Habsburgo llegó a las costas de Villaviciosa sin saber aún todo lo que iba a gobernar. Hoy, el Museo Naval de Madrid le dedica una exposición a ese viaje fundacional.",
+      "La muestra rescata la travesía que convirtió a Villaviciosa en puerta de entrada de uno de los imperios más grandes de la historia."
+    ],
+    "apunte": "El primer suelo español que pisó un emperador fue el nuestro, aunque haya que ir a Madrid para verlo contado.",
+    "enVeinte": [
+      "El Museo Naval de Madrid abre una exposición sobre el viaje que trajo al joven Carlos de Habsburgo hasta Villaviciosa en 1517.",
+      "Carlos tenía 17 años cuando desembarcó en la costa de Villaviciosa, el primer punto de España que tocó antes de convertirse en emperador.",
+      "La muestra recupera ese episodio histórico en el que Asturias fue literalmente la puerta de entrada al poder de uno de los mayores imperios conocidos."
+    ],
+    "cifra": {
+      "numero": "17",
+      "unidad": "años",
+      "glosa": "Carlos de Habsburgo tenía esa edad cuando desembarcó en Villaviciosa en 1517. Con apenas esa edad, ya estaba destinado a gobernar un territorio que abarcaba desde España hasta las Américas y buena parte de Europa."
+    },
+    "palabra": null,
+    "porQue": "Villaviciosa fue el primer rincón de España que vio a Carlos V, un dato de peso que esta exposición devuelve a la memoria colectiva y que conviene que no se olvide aquí.",
+    "etiquetas": [
+      "Carlos V",
+      "Villaviciosa",
+      "historia",
+      "Museo Naval"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "expo",
+    "lugar": "Museo Naval, Madrid",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-20T09:34:09.000Z",
+    "fuente": {
+      "nombre": "AsturiasMundial",
+      "url": "https://www.asturiasmundial.com/noticia/145557/cuando-asturias-fue-puerta-entrada-futuro-emperador-viaje-carlos-v-ahora-recupera-madrid/",
+      "titularOriginal": "Cuando Asturias fue la puerta de entrada de un futuro emperador: el viaje de Carlos V que ahora recupera Madrid"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Madrid exhibits Charles V's landing at Villaviciosa",
+        "entradilla": "The Naval Museum recalls that this Asturian coast was the first Spanish soil trodden by the future emperor, at barely 17 years old.",
+        "cuerpo": [
+          "In 1517 a teenager named Charles of Habsburg arrived on the shores of Villaviciosa not yet knowing everything he would come to rule. Today, the Naval Museum in Madrid devotes an exhibition to that founding journey.",
+          "The show recovers the voyage that made Villaviciosa the gateway of one of the greatest empires in history."
+        ],
+        "apunte": "The first Spanish soil an emperor ever walked was ours — even if you have to go to Madrid to see it told.",
+        "enVeinte": [
+          "The Naval Museum in Madrid opens an exhibition on the journey that brought the young Charles of Habsburg to Villaviciosa in 1517.",
+          "Charles was 17 when he landed on the coast of Villaviciosa, the first point of Spain he touched before becoming emperor.",
+          "The show recovers that historical episode in which Asturias was literally the gateway to the power of one of the greatest empires ever known."
+        ],
+        "cifra": {
+          "numero": "17",
+          "unidad": "years old",
+          "glosa": "Charles of Habsburg was that age when he landed at Villaviciosa in 1517. At barely that age, he was already destined to rule a territory stretching from Spain to the Americas and much of Europe."
+        },
+        "palabra": null,
+        "porQue": "Villaviciosa was the first corner of Spain to see Charles V — a significant fact that this exhibition returns to collective memory, and one that should not be forgotten here.",
+        "lugar": "Museo Naval, Madrid",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Madrid expose le débarquement de Charles Quint à Villaviciosa",
+        "entradilla": "Le Musée Naval rappelle que cette côte des Asturies fut la première terre espagnole foulée par le futur empereur, à tout juste 17 ans.",
+        "cuerpo": [
+          "En 1517, un adolescent nommé Charles de Habsbourg arriva sur les côtes de Villaviciosa sans savoir encore tout ce qu'il allait gouverner. Aujourd'hui, le Musée Naval de Madrid lui consacre une exposition sur ce voyage fondateur.",
+          "La manifestation retrace la traversée qui fit de Villaviciosa la porte d'entrée de l'un des plus grands empires de l'histoire."
+        ],
+        "apunte": "Le premier sol espagnol qu'un empereur ait jamais foulé, c'est le nôtre — même s'il faut aller à Madrid pour en entendre le récit.",
+        "enVeinte": [
+          "Le Musée Naval de Madrid ouvre une exposition sur le voyage qui amena le jeune Charles de Habsbourg jusqu'à Villaviciosa en 1517.",
+          "Charles avait 17 ans lorsqu'il débarqua sur la côte de Villaviciosa, premier point d'Espagne qu'il toucha avant de devenir empereur.",
+          "La manifestation ressuscite cet épisode historique où les Asturies furent littéralement la porte d'entrée vers la puissance de l'un des plus grands empires connus."
+        ],
+        "cifra": {
+          "numero": "17",
+          "unidad": "ans",
+          "glosa": "Charles de Habsbourg avait cet âge lorsqu'il débarqua à Villaviciosa en 1517. À peine à cet âge, il était déjà destiné à gouverner un territoire allant de l'Espagne aux Amériques et à une grande partie de l'Europe."
+        },
+        "palabra": null,
+        "porQue": "Villaviciosa fut le premier recoin d'Espagne à voir Charles Quint — un fait de poids que cette exposition rend à la mémoire collective et qu'il convient de ne pas oublier ici.",
+        "lugar": "Museo Naval, Madrid",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Madrid zeigt die Landung Karls V. in Villaviciosa",
+        "entradilla": "Das Marinemuseum erinnert daran, dass diese asturische Küste der erste spanische Boden war, den der künftige Kaiser betrat — mit kaum 17 Jahren.",
+        "cuerpo": [
+          "Im Jahr 1517 kam ein Jugendlicher namens Karl von Habsburg an die Küste von Villaviciosa, ohne noch zu wissen, über wie viel er eines Tages herrschen würde. Heute widmet das Marinemuseum in Madrid dieser gründenden Reise eine Ausstellung.",
+          "Die Schau zeichnet die Überfahrt nach, die Villaviciosa zum Eingangstor eines der größten Imperien der Geschichte machte."
+        ],
+        "apunte": "Der erste spanische Boden, den ein Kaiser je betrat, war unserer — auch wenn man nach Madrid fahren muss, um die Geschichte erzählt zu bekommen.",
+        "enVeinte": [
+          "Das Marinemuseum in Madrid eröffnet eine Ausstellung über die Reise, die den jungen Karl von Habsburg 1517 nach Villaviciosa brachte.",
+          "Karl war 17 Jahre alt, als er an der Küste von Villaviciosa landete — dem ersten Punkt Spaniens, den er betrat, bevor er Kaiser wurde.",
+          "Die Schau belebt jene historische Episode neu, in der Asturien buchstäblich das Eingangstor zur Macht eines der größten je bekannten Imperien war."
+        ],
+        "cifra": {
+          "numero": "17",
+          "unidad": "Jahre",
+          "glosa": "Karl von Habsburg war in diesem Alter, als er 1517 in Villaviciosa landete. Mit kaum diesem Alter war er bereits dazu bestimmt, ein Territorium zu regieren, das von Spanien bis zu den Amerikas und über weite Teile Europas reichte."
+        },
+        "palabra": null,
+        "porQue": "Villaviciosa war der erste Winkel Spaniens, der Karl V. zu Gesicht bekam — eine gewichtige Tatsache, die diese Ausstellung dem kollektiven Gedächtnis zurückgibt und die hier nicht in Vergessenheit geraten sollte.",
+        "lugar": "Museo Naval, Madrid",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "en-villaviciosa-puedes-encontrar-de-todo-no-hace-falta-ir-a-grandes-ce",
     "url": "/villaviciosa/en-villaviciosa-puedes-encontrar-de-todo-no-hace-falta-ir-a-grandes-ce/",
     "concejo": "Villaviciosa",
@@ -5650,29 +5868,25 @@
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para difundir allí los atractivos naturales y residenciales del municipio.",
+    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para atraer residentes.",
     "cuerpo": [
-      "Villaviciosa ha dado un paso para atraer población desde Cataluña. El alcalde Alejandro Vega cerró un acuerdo de colaboración con el Centro Asturiano de Barcelona para promover el concejo entre quienes viven allí y podrían plantearse instalarse en Asturias.",
-      "El convenio apunta a acciones conjuntas que pongan en valor los recursos naturales del municipio y su oferta residencial, presentada como de calidad."
+      "Villaviciosa ha decidido ir a buscar a quienes podrían volver —o venir por primera vez— al concejo. Su alcalde, Alejandro Vega, selló un acuerdo con el Centro Asturiano de Barcelona para hacer acciones conjuntas de promoción de los recursos naturales y residenciales del municipio.",
+      "El convenio apunta a quienes desde Cataluña buscan un lugar donde vivir bien: la idea es presentar Villaviciosa como una opción de calidad, no solo como destino de veraneo."
     ],
-    "apunte": "Cuando la sidrina no llega a Barcelona, va el alcalde.",
+    "apunte": "Captar vecinos lejos de casa: la política de población sale de gira.",
     "enVeinte": [
-      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona para promocionar el municipio entre los residentes en esa ciudad.",
-      "El objetivo es atraer personas que busquen un lugar donde vivir, poniendo en valor la naturaleza y la oferta residencial del concejo.",
-      "No se han dado fechas ni detalles de las acciones concretas que se desarrollarán en el marco de este convenio."
+      "El alcalde de Villaviciosa firma en Barcelona un acuerdo con el Centro Asturiano para promocionar el concejo como lugar de residencia.",
+      "La iniciativa busca atraer nuevos habitantes presentando los recursos naturales y la calidad de vida del municipio.",
+      "No hay todavía fecha ni detalle de las acciones concretas que se pondrán en marcha."
     ],
     "cifra": null,
-    "palabra": {
-      "termino": "concejo",
-      "como": "con-CE-xo",
-      "definicion": "En Asturias, el concejo es la división administrativa equivalente al municipio en el resto de España. Villaviciosa, como Piloña o Cabrales, es un concejo con su propio ayuntamiento y capital."
-    },
-    "porQue": "Si el acuerdo cuaja, Villaviciosa podría ganar nuevos vecinos venidos de fuera, lo que tiene efecto directo en servicios, comercio y en el peso del municipio a la hora de reclamar inversiones.",
+    "palabra": null,
+    "porQue": "Si el acuerdo cuaja y llegan nuevas familias al concejo, el impacto se nota en el comercio local, los servicios y la vida diaria de quienes ya viven allí.",
     "etiquetas": [
       "Villaviciosa",
+      "promoción",
       "Barcelona",
-      "Centro Asturiano",
-      "población"
+      "residentes"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -5691,70 +5905,58 @@
     "trad": {
       "en": {
         "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to promote the municipality's natural attractions and residential offer there.",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to attract residents.",
         "cuerpo": [
-          "Villaviciosa has taken a step to attract population from Catalonia. Mayor Alejandro Vega signed a collaboration agreement with the Centro Asturiano de Barcelona to promote the municipality among people living there who might consider settling in Asturias.",
-          "The agreement points to joint actions that highlight the municipality's natural resources and its residential offer, presented as high quality."
+          "Villaviciosa has decided to go looking for those who might return — or come for the first time — to the municipality. Its mayor, Alejandro Vega, signed an agreement with the Centro Asturiano de Barcelona to carry out joint actions promoting the area's natural and residential assets.",
+          "The agreement targets people in Catalonia who are looking for a place to live well: the idea is to present Villaviciosa as a quality option, not just as a holiday destination."
         ],
-        "apunte": "When the sidrina (cider) can't make it to Barcelona, the mayor goes instead.",
+        "apunte": "Winning residents from afar: population policy goes on the road.",
         "enVeinte": [
-          "Villaviciosa's mayor, Alejandro Vega, has signed an agreement with the Centro Asturiano de Barcelona to promote the municipality among residents of that city.",
-          "The aim is to attract people looking for a place to live, by highlighting the natural environment and the residential offer of the municipality.",
-          "No dates or details have been given about the specific actions to be carried out under this agreement."
+          "The mayor of Villaviciosa signs an agreement in Barcelona with the Centro Asturiano to promote the municipality as a place of residence.",
+          "The initiative seeks to attract new inhabitants by showcasing the area's natural assets and quality of life.",
+          "There is no date yet, nor any detail of the specific actions that will be put in place."
         ],
         "cifra": null,
-        "palabra": {
-          "termino": "concejo",
-          "como": "con-CE-xo",
-          "definicion": "In Asturias, a concejo is the administrative division equivalent to a municipality in the rest of Spain. Villaviciosa, like Piloña or Cabrales, is a concejo with its own council and main town."
-        },
-        "porQue": "If the agreement bears fruit, Villaviciosa could gain new residents from outside, which has a direct effect on services, local commerce, and the municipality's weight when pressing for investment.",
+        "palabra": null,
+        "porQue": "If the agreement takes hold and new families arrive in the municipality, the impact will be felt in local commerce, services, and the daily life of those who already live there.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
-        "titular": "Villaviciosa part chercher de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la ville catalane pour y diffuser les atouts naturels et résidentiels de la commune.",
+        "titular": "Villaviciosa part à la recherche de nouveaux habitants à Barcelone",
+        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour attirer des résidents.",
         "cuerpo": [
-          "Villaviciosa a fait un pas pour attirer de la population depuis la Catalogne. Le maire Alejandro Vega a conclu un accord de collaboration avec le Centro Asturiano de Barcelona pour promouvoir la commune auprès des personnes qui y vivent et pourraient envisager de s'installer en Asturias.",
-          "La convention vise des actions communes mettant en valeur les ressources naturelles de la commune et son offre résidentielle, présentée comme de qualité."
+          "Villaviciosa a décidé d'aller chercher ceux qui pourraient revenir — ou venir pour la première fois — dans la commune. Son maire, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona pour mener des actions communes de promotion des ressources naturelles et résidentielles de la commune.",
+          "L'accord cible les personnes qui, depuis la Catalogne, cherchent un endroit où bien vivre : l'idée est de présenter Villaviciosa comme une option de qualité, et pas seulement comme une destination de villégiature."
         ],
-        "apunte": "Quand la sidrina (le cidre) n'arrive pas jusqu'à Barcelone, c'est le maire qui fait le voyage.",
+        "apunte": "Recruter des habitants loin de chez soi : la politique de peuplement part en tournée.",
         "enVeinte": [
-          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona pour promouvoir la commune auprès des habitants de cette ville.",
-          "L'objectif est d'attirer des personnes en quête d'un lieu de vie, en mettant en avant la nature et l'offre résidentielle de la commune.",
-          "Aucune date ni aucun détail sur les actions concrètes à mener dans le cadre de cet accord n'ont été communiqués."
+          "Le maire de Villaviciosa signe à Barcelone un accord avec le Centro Asturiano pour promouvoir la commune comme lieu de résidence.",
+          "L'initiative cherche à attirer de nouveaux habitants en mettant en avant les ressources naturelles et la qualité de vie de la commune.",
+          "Il n'y a pas encore de date ni de détail sur les actions concrètes qui seront mises en œuvre."
         ],
         "cifra": null,
-        "palabra": {
-          "termino": "concejo",
-          "como": "con-CE-xo",
-          "definicion": "En Asturias, le concejo est la division administrative équivalente à la commune dans le reste de l'Espagne. Villaviciosa, comme Piloña ou Cabrales, est un concejo doté de sa propre mairie et de son chef-lieu."
-        },
-        "porQue": "Si l'accord porte ses fruits, Villaviciosa pourrait gagner de nouveaux habitants venus d'ailleurs, ce qui aurait un effet direct sur les services, le commerce et le poids de la commune au moment de réclamer des investissements.",
+        "palabra": null,
+        "porQue": "Si l'accord porte ses fruits et que de nouvelles familles s'installent dans la commune, l'impact se fera sentir sur le commerce local, les services et la vie quotidienne de ceux qui y vivent déjà.",
         "lugar": "",
         "precio": ""
       },
       "de": {
-        "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um dort für die natürlichen und wohnlichen Vorzüge der Gemeinde zu werben.",
+        "titular": "Villaviciosa sucht in Barcelona nach neuen Einwohnern",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um neue Bewohner anzuziehen.",
         "cuerpo": [
-          "Villaviciosa hat einen Schritt unternommen, um Bevölkerung aus Katalonien anzuziehen. Bürgermeister Alejandro Vega schloss ein Kooperationsabkommen mit dem Centro Asturiano de Barcelona, um die Gemeinde bei Menschen bekannt zu machen, die dort leben und einen Umzug nach Asturias in Betracht ziehen könnten.",
-          "Der Vertrag zielt auf gemeinsame Maßnahmen ab, die die natürlichen Ressourcen der Gemeinde und ihr Wohnangebot, das als hochwertig präsentiert wird, in den Vordergrund stellen."
+          "Villaviciosa hat beschlossen, aktiv nach denen zu suchen, die zurückkehren könnten — oder zum ersten Mal kommen. Bürgermeister Alejandro Vega unterzeichnete ein Abkommen mit dem Centro Asturiano de Barcelona, um gemeinsame Aktionen zur Förderung der natürlichen und wohnlichen Vorzüge der Gemeinde durchzuführen.",
+          "Das Abkommen richtet sich an Menschen in Katalonien, die einen Ort suchen, an dem sie gut leben können: Villaviciosa soll als erstklassige Option präsentiert werden, nicht nur als Urlaubsziel."
         ],
-        "apunte": "Wenn die sidrina (der Apfelwein) nicht bis Barcelona kommt, fährt eben der Bürgermeister hin.",
+        "apunte": "Einwohner von weit her gewinnen: die Bevölkerungspolitik geht auf Tournee.",
         "enVeinte": [
-          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet, um die Gemeinde bei den Einwohnern dieser Stadt zu bewerben.",
-          "Ziel ist es, Menschen anzuziehen, die einen Wohnort suchen, indem die Natur und das Wohnangebot der Gemeinde hervorgehoben werden.",
-          "Weder Termine noch Einzelheiten zu den konkreten Maßnahmen, die im Rahmen dieses Abkommens durchgeführt werden sollen, wurden bisher genannt."
+          "Der Bürgermeister von Villaviciosa unterzeichnet in Barcelona ein Abkommen mit dem Centro Asturiano, um die Gemeinde als Wohnort zu bewerben.",
+          "Die Initiative soll neue Bewohner anziehen, indem die natürlichen Ressourcen und die Lebensqualität der Gemeinde in den Vordergrund gestellt werden.",
+          "Es gibt noch keinen Termin und keine Einzelheiten zu den konkreten Maßnahmen, die umgesetzt werden sollen."
         ],
         "cifra": null,
-        "palabra": {
-          "termino": "concejo",
-          "como": "con-CE-xo",
-          "definicion": "In Asturias ist ein concejo die Verwaltungseinheit, die der Gemeinde (Gemeinde im deutschen Sinne) im übrigen Spanien entspricht. Villaviciosa ist, wie Piloña oder Cabrales, ein concejo mit eigenem Rathaus und Hauptort."
-        },
-        "porQue": "Wenn das Abkommen Früchte trägt, könnte Villaviciosa neue Einwohner von auswärts gewinnen, was sich unmittelbar auf Dienstleistungen, den Handel und das Gewicht der Gemeinde bei der Forderung nach Investitionen auswirkt.",
+        "palabra": null,
+        "porQue": "Wenn das Abkommen Früchte trägt und neue Familien in die Gemeinde ziehen, wird sich das auf den lokalen Handel, die Dienstleistungen und den Alltag der Menschen auswirken, die bereits dort leben.",
         "lugar": "",
         "precio": ""
       }
@@ -7836,68 +8038,6 @@
       "en el mazo hidraulico de mazonovo en santalla",
       "el mazo hidraulico de mazonovo en santalla d",
       "mazo hidraulico de mazonovo en santalla d ozcos"
-    ]
-  },
-  {
-    "id": "noticia-concurso-navidad-26",
-    "url": "/villaviciosa/noticia-concurso-navidad-26/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "agenda",
-    "titular": "Villaviciosa busca el escaparate navideño más bonito",
-    "entradilla": "El Ayuntamiento y ACOSEVI convocan la séptima edición del concurso de decoración navideña, con cinco categorías distintas.",
-    "cuerpo": [
-      "El Ayuntamiento de Villaviciosa y la Asociación de Autónomos, Comerciantes y Servicios de Villaviciosa (ACOSEVI) organizan juntos el VII Concurso de Decoración Navideña del Concejo de Villaviciosa 2026. Pueden participar tanto negocios del centro urbano como establecimientos de hostelería, escaparates, rincones con encanto y zonas rurales del concejo.",
-      "Para apuntarse hay plazo hasta el 14 de diciembre. Basta con rellenar el boletín de inscripción y adjuntar una foto o un vídeo de la decoración. Se puede enviar todo por correo a info@ayto-villaviciosa.org o, si se prefiere, hacer la inscripción por internet a través de los formularios habilitados para cada categoría, aunque estos últimos requieren cuenta de Google.",
-      "Cinco categorías compiten por separado: Zona Urbana, Escaparates, Rincones, Zona Rural y Hostelería. Las bases completas y el boletín de inscripción están disponibles en el Ayuntamiento."
-    ],
-    "apunte": "Siete ediciones lleva ya este concurso, que demuestra que en Villaviciosa el belén lo montan hasta los bares.",
-    "enVeinte": [
-      "El Ayuntamiento de Villaviciosa y ACOSEVI convocan el VII Concurso de Decoración Navideña del concejo.",
-      "Hay cinco categorías: Zona Urbana, Escaparates, Rincones, Zona Rural y Hostelería.",
-      "El plazo de inscripción acaba el 14 de diciembre; se participa enviando una foto o vídeo de la decoración."
-    ],
-    "cifra": {
-      "numero": "7",
-      "unidad": "ediciones",
-      "glosa": "Este año se celebra la séptima edición del concurso, lo que lo convierte en una cita ya consolidada en el calendario navideño del concejo. Siete años premiando la decoración de comercios, bares y rincones del municipio."
-    },
-    "palabra": {
-      "termino": "concejo",
-      "como": "con-ce-jo, igual que en castellano estándar",
-      "definicion": "En Asturias, 'concejo' es la división administrativa equivalente al municipio. Villaviciosa es el concejo, y Villaviciosa es también el nombre de su capital, lo que a veces desconcierta a quien llega de fuera."
-    },
-    "porQue": "Si tienes un comercio, un bar o una casa bien adornada en el concejo, tienes hasta el 14 de diciembre para entrar en el concurso: solo hace falta una foto y rellenar un formulario.",
-    "etiquetas": [
-      "Villaviciosa",
-      "Navidad",
-      "concurso",
-      "ACOSEVI"
-    ],
-    "fechaEvento": "2026-12-14",
-    "tipoEvento": "feria",
-    "lugar": "Villaviciosa",
-    "hora": "",
-    "precio": "gratis",
-    "imagen": "",
-    "imagenFuente": "",
-    "fecha": "2026-12-10T09:41:17.000Z",
-    "fuente": {
-      "nombre": "Ayuntamiento de Villaviciosa",
-      "url": "https://www.villaviciosa.es/-/noticia-concurso-navidad-26",
-      "titularOriginal": "noticia: concurso navidad 26",
-      "oficial": true
-    },
-    "reescrito": true,
-    "trad": {},
-    "revisar": [
-      "la asociacion de autonomos comerciantes y servicios de",
-      "asociacion de autonomos comerciantes y servicios de villaviciosa",
-      "de autonomos comerciantes y servicios de villaviciosa acosevi",
-      "el vii concurso de decoracion navidena del concejo",
-      "vii concurso de decoracion navidena del concejo de",
-      "concurso de decoracion navidena del concejo de villaviciosa",
-      "de decoracion navidena del concejo de villaviciosa 2026"
     ]
   },
   {
@@ -54276,145 +54416,5 @@
         "precio": ""
       }
     }
-  },
-  {
-    "id": "cursos-de-baile-y-teatro-26-27",
-    "url": "/pilona/cursos-de-baile-y-teatro-26-27/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "agenda",
-    "titular": "Baile, pandereta y teatro vuelven en octubre",
-    "entradilla": "La Benéfica de Piloña abre el curso con clases para todas las edades, desde los peques hasta quienes quieren subirse al escenario por primera vez.",
-    "cuerpo": [
-      "En octubre arrancan de nuevo las actividades en La Benéfica de Infiesto. Santi Galguera y Marco Zarabozo vuelven a ponerse al frente de las clases de baile y pandereta los lunes por la tarde, con niveles para niños, adultos iniciados y quienes ya llevan recorrido. Los peques empiezan a las 16.30 h en La Benéfica; la pandereta de iniciación, a las 17.30 h; y el baile de iniciación, a las 18.30 h. Los niveles intermedios y avanzados, a cargo de Santi, se dan en la Sala Polivalente desde las 18.30 h hasta las 20.30 h.",
-      "Para quien quiera probar el teatro, L'Estame regresa a Infiesto a partir de noviembre. El director Sergio Martínez Vila guiará a los participantes, los miércoles de 18.00 h a 20.00 h, hacia la creación de una obra colectiva que se mostrará al final del proceso. No hace falta experiencia previa. El coste es de 25 € al mes y la actividad está abierta a mayores de 16 años.",
-      "Para apuntarse al baile y la pandereta o preguntar precios, hay que escribir a Marco por WhatsApp al 610 061 074. Las inscripciones para L'Estame se gestionan también por WhatsApp en el 687 485 043."
-    ],
-    "apunte": "La pandereta no se toma vacaciones: ni en octubre ni con resaca de verano.",
-    "enVeinte": [
-      "La Benéfica de Infiesto retoma en octubre las clases de baile y pandereta los lunes, con horarios escalonados para niños y adultos de todos los niveles.",
-      "El taller de creación teatral L'Estame vuelve a Infiesto los miércoles de noviembre a mayo, a 25 € al mes y sin exigir experiencia previa.",
-      "Las inscripciones para ambas actividades se hacen por WhatsApp: baile y pandereta al 610 061 074, teatro al 687 485 043."
-    ],
-    "cifra": {
-      "numero": "25",
-      "unidad": "€/mes",
-      "glosa": "Es lo que cuesta apuntarse a L'Estame, el taller de teatro que se reúne dos horas cada miércoles de noviembre a mayo. Dividido entre las sesiones del mes, sale a unos seis euros por tarde de escenario."
-    },
-    "palabra": {
-      "termino": "pandereta",
-      "como": "pandereta, igual que en castellano, aunque aquí va de la mano del baile tradicional asturiano",
-      "definicion": "Instrumento de percusión de parche circular con sonajas metálicas en el aro. En Asturias es pieza central de la música folclórica: marca el ritmo del baile y acompaña las cantadas en romerías y foliadas. Aprenderla aquí no es folclore de museo, sino tradición que se sigue practicando."
-    },
-    "porQue": "Quien vive en Piloña tiene a diez minutos dos maneras concretas de pasar el invierno haciendo algo: moverse con la pandereta los lunes o crear una obra de teatro los miércoles, sin necesidad de desplazarse a la capital ni de tener carné de artista.",
-    "etiquetas": [
-      "cultura",
-      "baile",
-      "teatro",
-      "Infiesto"
-    ],
-    "fechaEvento": "2026-10-05",
-    "tipoEvento": "taller",
-    "lugar": "La Benéfica de Piloña y Sala Polivalente, Infiesto",
-    "hora": "16:30",
-    "precio": "25 €/mes (L'Estame)",
-    "imagen": "",
-    "imagenFuente": "https://labenefica.org/wp-content/uploads/2026/09/Baille-Pandereta-IG.jpg",
-    "fecha": "2026-09-21T07:30:18.000Z",
-    "fuente": {
-      "nombre": "Piloña · feed propio",
-      "url": "https://labenefica.org/cursos-de-baile-y-teatro-26-27/?utm_source=rss&utm_medium=rss&utm_campaign=cursos-de-baile-y-teatro-26-27",
-      "titularOriginal": "Cursos de baile y teatro 26-27"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Dance, tambourine and theatre return in October",
-        "entradilla": "La Benéfica de Piloña opens the season with classes for all ages, from the little ones to those stepping on stage for the very first time.",
-        "cuerpo": [
-          "In October, activities at La Benéfica de Infiesto start up again. Santi Galguera and Marco Zarabozo return to lead the dance and pandereta (traditional frame drum) classes on Monday afternoons, with levels for children, beginner adults and those who already have some experience. The little ones start at 16.30 at La Benéfica; the beginner pandereta class at 17.30; and the beginner dance class at 18.30. The intermediate and advanced levels, led by Santi, take place at the Sala Polivalente from 18.30 to 20.30.",
-          "For anyone who wants to try theatre, L'Estame returns to Infiesto from November. Director Sergio Martínez Vila will guide participants, on Wednesdays from 18.00 to 20.00, through the creation of a collective piece to be performed at the end of the process. No previous experience is needed. The cost is 25 € per month and the activity is open to anyone over 16.",
-          "To sign up for dance and pandereta, or to ask about prices, contact Marco by WhatsApp on 610 061 074. Enrolment for L'Estame is also handled by WhatsApp on 687 485 043."
-        ],
-        "apunte": "The pandereta never takes a holiday — not even in October, not even with a summer hangover.",
-        "enVeinte": [
-          "La Benéfica de Infiesto resumes dance and pandereta classes in October, on Mondays, with staggered timetables for children and adults of all levels.",
-          "The theatre creation workshop L'Estame returns to Infiesto on Wednesdays from November to May, at 25 € a month and with no experience required.",
-          "Enrolment for both activities is by WhatsApp: dance and pandereta on 610 061 074, theatre on 687 485 043."
-        ],
-        "cifra": {
-          "numero": "25",
-          "unidad": "€/month",
-          "glosa": "That is the cost of joining L'Estame, the theatre workshop that meets for two hours every Wednesday from November to May. Spread across the sessions in a month, it works out at around six euros per afternoon on stage."
-        },
-        "palabra": {
-          "termino": "pandereta",
-          "como": "pandereta — pronounced pahn-deh-REH-tah, the same as in Spanish; here it goes hand in hand with traditional Asturian dance",
-          "definicion": "A circular-headed percussion instrument with metal jingles set into the frame. In Asturias it is central to folk music: it keeps the rhythm for dancing and accompanies singing at romerías (village pilgrimages) and foliadas (traditional communal gatherings with music and dance). Learning it here is not museum folklore — it is a living tradition still actively practised."
-        },
-        "porQue": "If you live in Piloña, you have two concrete ways to spend the winter doing something, just ten minutes away: moving to the pandereta on Mondays or creating a theatre piece on Wednesdays — no need to travel to the capital or to have any artistic credentials.",
-        "lugar": "La Benéfica de Piloña and Sala Polivalente, Infiesto",
-        "precio": "25 €/month (L'Estame)"
-      },
-      "fr": {
-        "titular": "Danse, tambourin et théâtre de retour en octobre",
-        "entradilla": "La Benéfica de Piloña ouvre la saison avec des cours pour tous les âges, des plus petits à ceux qui veulent monter sur scène pour la première fois.",
-        "cuerpo": [
-          "En octobre, les activités reprennent à La Benéfica de Infiesto. Santi Galguera et Marco Zarabozo reprennent la direction des cours de danse et de pandereta (tambourin traditionnel) le lundi après-midi, avec des niveaux pour les enfants, les adultes débutants et ceux qui ont déjà de l'expérience. Les petits commencent à 16 h 30 à La Benéfica ; le cours de pandereta débutant à 17 h 30 ; et le cours de danse débutant à 18 h 30. Les niveaux intermédiaire et avancé, assurés par Santi, se déroulent à la Sala Polivalente de 18 h 30 à 20 h 30.",
-          "Pour ceux qui souhaitent essayer le théâtre, L'Estame revient à Infiesto à partir de novembre. Le metteur en scène Sergio Martínez Vila guidera les participants, le mercredi de 18 h à 20 h, vers la création d'une œuvre collective présentée à l'issue du processus. Aucune expérience préalable n'est requise. Le coût est de 25 € par mois et l'activité est ouverte aux personnes de plus de 16 ans.",
-          "Pour s'inscrire à la danse et à la pandereta ou se renseigner sur les tarifs, il faut écrire à Marco par WhatsApp au 610 061 074. Les inscriptions pour L'Estame se font également par WhatsApp au 687 485 043."
-        ],
-        "apunte": "La pandereta ne prend jamais de vacances : ni en octobre, ni avec la gueule de bois de l'été.",
-        "enVeinte": [
-          "La Benéfica de Infiesto reprend en octobre les cours de danse et de pandereta le lundi, avec des horaires échelonnés pour les enfants et les adultes de tous niveaux.",
-          "L'atelier de création théâtrale L'Estame revient à Infiesto le mercredi de novembre à mai, à 25 € par mois et sans expérience préalable requise.",
-          "Les inscriptions pour les deux activités se font par WhatsApp : danse et pandereta au 610 061 074, théâtre au 687 485 043."
-        ],
-        "cifra": {
-          "numero": "25",
-          "unidad": "€/mois",
-          "glosa": "C'est le prix pour rejoindre L'Estame, l'atelier de théâtre qui se réunit deux heures chaque mercredi de novembre à mai. Réparti sur les séances du mois, cela revient à environ six euros par après-midi de plateau."
-        },
-        "palabra": {
-          "termino": "pandereta",
-          "como": "pandereta — se prononce pahn-deh-RÉ-ta, comme en espagnol ; ici, elle va de pair avec la danse traditionnelle asturienne",
-          "definicion": "Instrument de percussion à membrane circulaire avec des grelots métalliques encastrés dans le cadre. En Asturies, il est au cœur de la musique folklorique : il marque le rythme de la danse et accompagne le chant lors des romerías (pèlerinages de village) et des foliadas (rassemblements traditionnels avec musique et danse). L'apprendre ici n'est pas du folklore de musée, mais une tradition vivante encore pleinement pratiquée."
-        },
-        "porQue": "Qui vit à Piloña a à dix minutes deux façons concrètes de passer l'hiver en faisant quelque chose : bouger au rythme de la pandereta le lundi ou créer une pièce de théâtre le mercredi, sans avoir à rejoindre la capitale ni à posséder un quelconque bagage artistique.",
-        "lugar": "La Benéfica de Piloña et Sala Polivalente, Infiesto",
-        "precio": "25 €/mois (L'Estame)"
-      },
-      "de": {
-        "titular": "Tanz, Tamburin und Theater kehren im Oktober zurück",
-        "entradilla": "La Benéfica de Piloña startet in die Saison mit Kursen für alle Altersgruppen — von den Kleinen bis zu denen, die zum ersten Mal auf die Bühne wollen.",
-        "cuerpo": [
-          "Im Oktober beginnen bei La Benéfica de Infiesto wieder die Aktivitäten. Santi Galguera und Marco Zarabozo übernehmen erneut die Leitung der Tanz- und Pandereta-Kurse (traditionelles Rahmentrommelinstrument) montagnachmittags, mit Niveaustufen für Kinder, Anfänger und Fortgeschrittene. Die Kleinen beginnen um 16.30 Uhr bei La Benéfica; der Pandereta-Einsteigerkurs um 17.30 Uhr; und der Tanzeinsteigerkurs um 18.30 Uhr. Die Mittel- und Fortgeschrittenenstufen, geleitet von Santi, finden in der Sala Polivalente von 18.30 bis 20.30 Uhr statt.",
-          "Wer Theater ausprobieren möchte, für den kehrt L'Estame ab November nach Infiesto zurück. Regisseur Sergio Martínez Vila begleitet die Teilnehmenden mittwochs von 18.00 bis 20.00 Uhr bei der Entwicklung eines gemeinsamen Stücks, das am Ende des Prozesses aufgeführt wird. Vorkenntnisse sind nicht erforderlich. Die Kosten betragen 25 € pro Monat; die Aktivität steht allen ab 16 Jahren offen.",
-          "Wer sich für Tanz und Pandereta anmelden oder nach den Preisen fragen möchte, schreibt Marco per WhatsApp unter 610 061 074. Die Anmeldungen für L'Estame werden ebenfalls per WhatsApp unter 687 485 043 abgewickelt."
-        ],
-        "apunte": "Die Pandereta macht keinen Urlaub — weder im Oktober noch mit dem Kater vom Sommer.",
-        "enVeinte": [
-          "La Benéfica de Infiesto nimmt im Oktober die Tanz- und Pandereta-Kurse montags wieder auf, mit gestaffelten Zeiten für Kinder und Erwachsene aller Niveaustufen.",
-          "Der Theaterschöpfungs-Workshop L'Estame kehrt mittwochs von November bis Mai nach Infiesto zurück — für 25 € im Monat und ohne Vorkenntnisse.",
-          "Anmeldungen für beide Aktivitäten laufen über WhatsApp: Tanz und Pandereta unter 610 061 074, Theater unter 687 485 043."
-        ],
-        "cifra": {
-          "numero": "25",
-          "unidad": "€/Monat",
-          "glosa": "So viel kostet die Teilnahme an L'Estame, dem Theaterworkshop, der von November bis Mai jeden Mittwoch zwei Stunden zusammenkommt. Auf die Einheiten des Monats aufgeteilt, ergibt das etwa sechs Euro pro Nachmittag auf der Bühne."
-        },
-        "palabra": {
-          "termino": "pandereta",
-          "como": "pandereta — ausgesprochen pahn-deh-REH-ta, wie im Spanischen; hier gehört sie zum traditionellen asturischen Tanz",
-          "definicion": ""
-        },
-        "porQue": "",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "colectiva que se mostrara al final del proceso"
-    ]
   }
 ]
