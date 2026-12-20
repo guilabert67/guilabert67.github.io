@@ -1,20 +1,10 @@
 {
-  "fecha": "2026-12-20T16:06:40.519Z",
+  "fecha": "2026-12-20T20:00:07.417Z",
   "puntos": [
     {
-      "concejo": "Villaviciosa",
-      "frase": "Un bar de cócteles en Villaviciosa ya aparece en la agenda de José Andrés.",
-      "enlace": "/villaviciosa/la-cocteleria-que-esperarias-encontrar-en-el-barrio-de-salamanca-en-ma/"
-    },
-    {
       "concejo": "Piloña",
-      "frase": "Villaviciosa busca nuevos vecinos en Barcelona con un acuerdo oficial.",
+      "frase": "Villaviciosa sale a buscar nuevos vecinos: firma un acuerdo con el Centro Asturiano de Barcelona.",
       "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
-    },
-    {
-      "concejo": "Villaviciosa",
-      "frase": "Madrid recuerda que Carlos V llegó a España por primera vez en Villaviciosa.",
-      "enlace": "/villaviciosa/cuando-asturias-fue-la-puerta-de-entrada-de-un-futuro-emperador-el-via/"
     }
   ]
 }

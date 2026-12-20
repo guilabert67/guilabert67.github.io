@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T16:06:40.607Z",
+  "actualizado": "2026-12-20T20:00:11.697Z",
   "fuente": "Open-Meteo",
   "concejos": {
     "pilona": {
@@ -16,7 +16,7 @@
     },
     "cabranes": {
       "max": 11,
-      "min": 8,
+      "min": 7,
       "estado": "Lluvia",
       "lluvia": 100
     },
