@@ -1,10 +1,15 @@
 {
-  "fecha": "2026-12-19T18:51:04.172Z",
+  "fecha": "2026-12-20T05:23:09.436Z",
   "puntos": [
     {
       "concejo": "Piloña",
-      "frase": "El puente de Ribadesella avanza: FCC completa el quinto tramo con la vista puesta en 2027.",
-      "enlace": "/pilona/comienza-la-demolicion-del-quinto-tramo-de-tablero-en-el-puente-de-rib/"
+      "frase": "Villaviciosa busca nuevos vecinos: el alcalde firma un acuerdo con el Centro Asturiano de Barcelona.",
+      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
+    },
+    {
+      "concejo": "Villaviciosa",
+      "frase": "Hoy cierra la Feria del Regalo en Villaviciosa: última oportunidad para comprar artesanía y productos personalizados.",
+      "enlace": "/villaviciosa/en-villaviciosa-puedes-encontrar-de-todo-no-hace-falta-ir-a-grandes-ce/"
     }
   ]
 }

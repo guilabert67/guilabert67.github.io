@@ -1,5 +1,106 @@
 [
   {
+    "id": "en-villaviciosa-puedes-encontrar-de-todo-no-hace-falta-ir-a-grandes-ce",
+    "url": "/villaviciosa/en-villaviciosa-puedes-encontrar-de-todo-no-hace-falta-ir-a-grandes-ce/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "La Feria del Regalo cierra hoy en Villaviciosa",
+    "entradilla": "Artesanía y productos personalizados han sido los protagonistas de una cita que termina este viernes.",
+    "cuerpo": [
+      "La Feria del Regalo de Villaviciosa cierra sus puertas hoy, 19 de diciembre, con una oferta centrada en artesanía y artículos personalizados pensados para las compras navideñas.",
+      "La propuesta apunta directamente a quienes quieren encontrar el regalo sin salir del concejo: todo lo necesario, sin necesidad de acercarse a grandes superficies."
+    ],
+    "apunte": "Último día para ojear sin prisas antes de que lleguen las del 24.",
+    "enVeinte": [
+      "La Feria del Regalo de Villaviciosa cierra este 19 de diciembre.",
+      "La oferta ha girado en torno a artesanía y productos personalizados para regalar en Navidad.",
+      "Los organizadores destacan que el concejo tiene suficiente para no tener que buscar fuera."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Si aún no tienes todos los regalos, hoy es el último día de aprovechar la feria sin salir de Villaviciosa.",
+    "etiquetas": [
+      "Villaviciosa",
+      "Feria del Regalo",
+      "Navidad",
+      "artesanía"
+    ],
+    "fechaEvento": "2025-12-19",
+    "tipoEvento": "feria",
+    "lugar": "Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/19/feria-regalo-villaviciosa%20(3)-RMTkGkT6562ZVrXbi4tJJFK-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-19T17:11:11.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-puedes-encontrar-falta-grandes-centros-comerciales-20261219181111-nt.html",
+      "titularOriginal": "«En Villaviciosa puedes encontrar de todo, no hace falta ir a grandes centros comerciales para comprar regalos»"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "La Feria del Regalo closes today in Villaviciosa",
+        "entradilla": "Crafts and personalised products have been the stars of an event that wraps up this Friday.",
+        "cuerpo": [
+          "La Feria del Regalo in Villaviciosa closes its doors today, 19 December, with an offer focused on crafts and personalised items aimed at Christmas shoppers.",
+          "The event is pitched squarely at those who want to find their gifts without leaving the municipality: everything you need, no trip to a large shopping centre required."
+        ],
+        "apunte": "Last chance to browse without rushing before the 24th arrives.",
+        "enVeinte": [
+          "La Feria del Regalo in Villaviciosa closes this 19 December.",
+          "The offer has revolved around crafts and personalised products to give as Christmas gifts.",
+          "The organisers point out that the municipality has enough to offer without having to look elsewhere."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "If you still haven't got all your gifts, today is the last day to make the most of the fair without leaving Villaviciosa.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La Feria del Regalo ferme ses portes aujourd'hui à Villaviciosa",
+        "entradilla": "L'artisanat et les produits personnalisés ont été les vedettes d'un rendez-vous qui s'achève ce vendredi.",
+        "cuerpo": [
+          "La Feria del Regalo de Villaviciosa ferme ses portes aujourd'hui, 19 décembre, avec une offre centrée sur l'artisanat et les articles personnalisés pensés pour les achats de Noël.",
+          "L'événement s'adresse directement à ceux qui veulent trouver leurs cadeaux sans quitter la commune : tout le nécessaire, sans avoir à se rendre dans une grande surface."
+        ],
+        "apunte": "Dernier jour pour flâner sans se presser avant l'arrivée du 24.",
+        "enVeinte": [
+          "La Feria del Regalo de Villaviciosa ferme ce 19 décembre.",
+          "L'offre a tourné autour de l'artisanat et des produits personnalisés à offrir pour Noël.",
+          "Les organisateurs soulignent que la commune dispose de tout le nécessaire sans avoir à chercher ailleurs."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Si vous n'avez pas encore tous vos cadeaux, c'est aujourd'hui le dernier jour pour profiter de la foire sans quitter Villaviciosa.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "La Feria del Regalo schließt heute in Villaviciosa",
+        "entradilla": "Kunsthandwerk und personalisierte Produkte standen im Mittelpunkt einer Veranstaltung, die diesen Freitag endet.",
+        "cuerpo": [
+          "La Feria del Regalo in Villaviciosa schließt heute, am 19. Dezember, mit einem Angebot rund um Kunsthandwerk und personalisierte Artikel für Weihnachtseinkäufe.",
+          "Die Veranstaltung richtet sich gezielt an alle, die ihre Geschenke finden möchten, ohne die Gemeinde zu verlassen: alles Nötige, ganz ohne Ausflug in ein großes Einkaufszentrum."
+        ],
+        "apunte": "Letzter Tag zum Stöbern ohne Eile, bevor der 24. kommt.",
+        "enVeinte": [
+          "La Feria del Regalo in Villaviciosa schließt am 19. Dezember.",
+          "Das Angebot drehte sich um Kunsthandwerk und personalisierte Produkte zum Verschenken zu Weihnachten.",
+          "Die Veranstalter betonen, dass die Gemeinde genug zu bieten hat, ohne anderswo suchen zu müssen."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Wer noch nicht alle Geschenke beisammen hat: Heute ist der letzte Tag, um den Markt zu nutzen, ohne Villaviciosa zu verlassen.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "comienza-la-demolicion-del-quinto-tramo-de-tablero-en-el-puente-de-rib",
     "url": "/pilona/comienza-la-demolicion-del-quinto-tramo-de-tablero-en-el-puente-de-rib/",
     "concejo": "Piloña",
@@ -5540,6 +5641,129 @@
       "este domingo en el pabellon de exposiciones de",
       "domingo en el pabellon de exposiciones de la",
       "en el pabellon de exposiciones de la magdalena"
+    ]
+  },
+  {
+    "id": "villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali",
+    "url": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "actualidad",
+    "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
+    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para difundir allí los atractivos naturales y residenciales del municipio.",
+    "cuerpo": [
+      "Villaviciosa ha dado un paso para atraer población desde Cataluña. El alcalde Alejandro Vega cerró un acuerdo de colaboración con el Centro Asturiano de Barcelona para promover el concejo entre quienes viven allí y podrían plantearse instalarse en Asturias.",
+      "El convenio apunta a acciones conjuntas que pongan en valor los recursos naturales del municipio y su oferta residencial, presentada como de calidad."
+    ],
+    "apunte": "Cuando la sidrina no llega a Barcelona, va el alcalde.",
+    "enVeinte": [
+      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona para promocionar el municipio entre los residentes en esa ciudad.",
+      "El objetivo es atraer personas que busquen un lugar donde vivir, poniendo en valor la naturaleza y la oferta residencial del concejo.",
+      "No se han dado fechas ni detalles de las acciones concretas que se desarrollarán en el marco de este convenio."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "concejo",
+      "como": "con-CE-xo",
+      "definicion": "En Asturias, el concejo es la división administrativa equivalente al municipio en el resto de España. Villaviciosa, como Piloña o Cabrales, es un concejo con su propio ayuntamiento y capital."
+    },
+    "porQue": "Si el acuerdo cuaja, Villaviciosa podría ganar nuevos vecinos venidos de fuera, lo que tiene efecto directo en servicios, comercio y en el peso del municipio a la hora de reclamar inversiones.",
+    "etiquetas": [
+      "Villaviciosa",
+      "Barcelona",
+      "Centro Asturiano",
+      "población"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/13/villavicisoa-RXYw3GX1sVlme9XRObEsKYJ-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-13T15:22:37.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-promociona-recursos-naturales-residenciales-calidad-barcelona-20261213162237-nt.html",
+      "titularOriginal": "Villaviciosa promociona sus recursos naturales y residenciales «de calidad» en Barcelona"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa looks for new residents in Barcelona",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to promote the municipality's natural attractions and residential offer there.",
+        "cuerpo": [
+          "Villaviciosa has taken a step to attract population from Catalonia. Mayor Alejandro Vega signed a collaboration agreement with the Centro Asturiano de Barcelona to promote the municipality among people living there who might consider settling in Asturias.",
+          "The agreement points to joint actions that highlight the municipality's natural resources and its residential offer, presented as high quality."
+        ],
+        "apunte": "When the sidrina (cider) can't make it to Barcelona, the mayor goes instead.",
+        "enVeinte": [
+          "Villaviciosa's mayor, Alejandro Vega, has signed an agreement with the Centro Asturiano de Barcelona to promote the municipality among residents of that city.",
+          "The aim is to attract people looking for a place to live, by highlighting the natural environment and the residential offer of the municipality.",
+          "No dates or details have been given about the specific actions to be carried out under this agreement."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "concejo",
+          "como": "con-CE-xo",
+          "definicion": "In Asturias, a concejo is the administrative division equivalent to a municipality in the rest of Spain. Villaviciosa, like Piloña or Cabrales, is a concejo with its own council and main town."
+        },
+        "porQue": "If the agreement bears fruit, Villaviciosa could gain new residents from outside, which has a direct effect on services, local commerce, and the municipality's weight when pressing for investment.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa part chercher de nouveaux habitants à Barcelone",
+        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la ville catalane pour y diffuser les atouts naturels et résidentiels de la commune.",
+        "cuerpo": [
+          "Villaviciosa a fait un pas pour attirer de la population depuis la Catalogne. Le maire Alejandro Vega a conclu un accord de collaboration avec le Centro Asturiano de Barcelona pour promouvoir la commune auprès des personnes qui y vivent et pourraient envisager de s'installer en Asturias.",
+          "La convention vise des actions communes mettant en valeur les ressources naturelles de la commune et son offre résidentielle, présentée comme de qualité."
+        ],
+        "apunte": "Quand la sidrina (le cidre) n'arrive pas jusqu'à Barcelone, c'est le maire qui fait le voyage.",
+        "enVeinte": [
+          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona pour promouvoir la commune auprès des habitants de cette ville.",
+          "L'objectif est d'attirer des personnes en quête d'un lieu de vie, en mettant en avant la nature et l'offre résidentielle de la commune.",
+          "Aucune date ni aucun détail sur les actions concrètes à mener dans le cadre de cet accord n'ont été communiqués."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "concejo",
+          "como": "con-CE-xo",
+          "definicion": "En Asturias, le concejo est la division administrative équivalente à la commune dans le reste de l'Espagne. Villaviciosa, comme Piloña ou Cabrales, est un concejo doté de sa propre mairie et de son chef-lieu."
+        },
+        "porQue": "Si l'accord porte ses fruits, Villaviciosa pourrait gagner de nouveaux habitants venus d'ailleurs, ce qui aurait un effet direct sur les services, le commerce et le poids de la commune au moment de réclamer des investissements.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um dort für die natürlichen und wohnlichen Vorzüge der Gemeinde zu werben.",
+        "cuerpo": [
+          "Villaviciosa hat einen Schritt unternommen, um Bevölkerung aus Katalonien anzuziehen. Bürgermeister Alejandro Vega schloss ein Kooperationsabkommen mit dem Centro Asturiano de Barcelona, um die Gemeinde bei Menschen bekannt zu machen, die dort leben und einen Umzug nach Asturias in Betracht ziehen könnten.",
+          "Der Vertrag zielt auf gemeinsame Maßnahmen ab, die die natürlichen Ressourcen der Gemeinde und ihr Wohnangebot, das als hochwertig präsentiert wird, in den Vordergrund stellen."
+        ],
+        "apunte": "Wenn die sidrina (der Apfelwein) nicht bis Barcelona kommt, fährt eben der Bürgermeister hin.",
+        "enVeinte": [
+          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet, um die Gemeinde bei den Einwohnern dieser Stadt zu bewerben.",
+          "Ziel ist es, Menschen anzuziehen, die einen Wohnort suchen, indem die Natur und das Wohnangebot der Gemeinde hervorgehoben werden.",
+          "Weder Termine noch Einzelheiten zu den konkreten Maßnahmen, die im Rahmen dieses Abkommens durchgeführt werden sollen, wurden bisher genannt."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "concejo",
+          "como": "con-CE-xo",
+          "definicion": "In Asturias ist ein concejo die Verwaltungseinheit, die der Gemeinde (Gemeinde im deutschen Sinne) im übrigen Spanien entspricht. Villaviciosa ist, wie Piloña oder Cabrales, ein concejo mit eigenem Rathaus und Hauptort."
+        },
+        "porQue": "Wenn das Abkommen Früchte trägt, könnte Villaviciosa neue Einwohner von auswärts gewinnen, was sich unmittelbar auf Dienstleistungen, den Handel und das Gewicht der Gemeinde bei der Forderung nach Investitionen auswirkt.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "un acuerdo con el centro asturiano de la",
+      "acuerdo con el centro asturiano de la ciudad",
+      "con el centro asturiano de la ciudad condal",
+      "el centro asturiano de la ciudad condal para"
     ]
   },
   {
@@ -54192,279 +54416,5 @@
     "revisar": [
       "colectiva que se mostrara al final del proceso"
     ]
-  },
-  {
-    "id": "evacuado-al-hospital-de-arriondas-un-escalador-herido-en-el-picu-urrie",
-    "url": "/cabrales/evacuado-al-hospital-de-arriondas-un-escalador-herido-en-el-picu-urrie/",
-    "concejo": "Cabrales",
-    "concejoSlug": "cabrales",
-    "seccion": "actualidad",
-    "titular": "Helicóptero rescata a escalador herido en el Urriellu",
-    "entradilla": "El tobillo le falló en la Laja España, cara oeste; el SEPA lo sacó en dos horas.",
-    "cuerpo": [
-      "Un escalador se lesionó el tobillo este domingo en la cara oeste del picu Urriellu, concretamente en la Laja España. Los bomberos del SEPA recibieron el aviso a las 16.44 horas y lo evacuaron en helicóptero hasta el Hospital de Arriondas.",
-      "El operativo cerró a las 18.44, cuando los bomberos regresaron a la base. A lo largo del mismo domingo, otras tres personas heridas en dos rutas de senderismo por Cabrales llegaron también al mismo hospital.",
-      "En total, cuatro heridos en un solo día en el concejo: una jornada de montaña que acabó siendo larga para los equipos de emergencias."
-    ],
-    "apunte": "Cuatro heridos en un día en Cabrales: el Urriellu y dos rutas de senderismo pusieron a prueba al SEPA.",
-    "enVeinte": [
-      "Un escalador se hirió el tobillo en la Laja España, cara oeste del picu Urriellu, este domingo por la tarde.",
-      "El helicóptero del SEPA lo trasladó al Hospital de Arriondas; el aviso llegó a las 16.44 y el operativo terminó a las 18.44.",
-      "Ese mismo día otras tres personas heridas en rutas de senderismo por Cabrales acabaron en el mismo hospital."
-    ],
-    "cifra": {
-      "numero": "4",
-      "unidad": "heridos en un día",
-      "glosa": "El domingo 20 de septiembre llegaron al Hospital de Arriondas cuatro personas lesionadas en el concejo de Cabrales: el escalador del Urriellu y otras tres procedentes de dos rutas de senderismo. Todos en la misma jornada."
-    },
-    "palabra": {
-      "termino": "picu Urriellu",
-      "como": "picu Urriellu (el Naranjo de Bulnes para quien llega de fuera)",
-      "definicion": "Torre de roca caliza de 2.519 metros en el macizo central de los Picos de Europa, dentro del concejo de Cabrales. Es una de las paredes más exigentes del alpinismo español y atrae escaladores de toda Europa, lo que convierte sus rescates en operativos habituales del SEPA."
-    },
-    "porQue": "Cuatro rescates en un día recuerdan a los vecinos de Cabrales que el monte en septiembre sigue lleno de visitantes y que los equipos de emergencias cargan con una temporada que aún no ha cerrado.",
-    "etiquetas": [
-      "rescate",
-      "Urriellu",
-      "SEPA",
-      "Cabrales"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/09/RESCATE-PICU-URRIELLU-3.jpeg",
-    "fecha": "2026-09-20T20:57:31.000Z",
-    "fuente": {
-      "nombre": "Cabrales · feed propio",
-      "url": "https://coperibadesella.com/20/09/2026/evacuado-al-hospital-de-arriondas-un-escalador-herido-en-el-picu-urriellu/",
-      "titularOriginal": "Evacuado al Hospital de Arriondas un escalador herido en el picu Urriellu"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Helicopter rescues injured climber on the Urriellu",
-        "entradilla": "His ankle gave way on the Laja España, west face; the SEPA got him out in two hours.",
-        "cuerpo": [
-          "A climber injured his ankle this Sunday on the west face of the picu Urriellu, specifically on the Laja España. SEPA firefighters received the call at 16:44 and evacuated him by helicopter to the Hospital de Arriondas.",
-          "The operation closed at 18:44, when the firefighters returned to base. During that same Sunday, three other people injured on two hiking routes through Cabrales also reached the same hospital.",
-          "Four injured in a single day in the municipality: a mountain day that turned out to be a long one for the emergency teams."
-        ],
-        "apunte": "Four injured in one day in Cabrales: the Urriellu and two hiking routes put the SEPA to the test.",
-        "enVeinte": [
-          "A climber injured his ankle on the Laja España, west face of the picu Urriellu, this Sunday afternoon.",
-          "The SEPA helicopter transferred him to the Hospital de Arriondas; the call came in at 16:44 and the operation ended at 18:44.",
-          "That same day, three other people injured on hiking routes through Cabrales ended up at the same hospital."
-        ],
-        "cifra": {
-          "numero": "4",
-          "unidad": "injured in one day",
-          "glosa": "On Sunday 20 September, four people injured in the municipality of Cabrales arrived at the Hospital de Arriondas: the Urriellu climber and three others from two hiking routes. All on the same day."
-        },
-        "palabra": {
-          "termino": "picu Urriellu",
-          "como": "picu Urriellu (el Naranjo de Bulnes para quien llega de fuera)",
-          "definicion": "A limestone tower 2,519 metres high in the central massif of the Picos de Europa, within the municipality of Cabrales. It is one of the most demanding rock faces in Spanish alpinism and attracts climbers from across Europe, which makes rescues there a regular operation for the SEPA."
-        },
-        "porQue": "Four rescues in one day remind Cabrales residents that the mountain in September is still full of visitors and that the emergency teams are carrying a season that has not yet closed.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Un hélicoptère secourt un grimpeur blessé sur l'Urriellu",
-        "entradilla": "Sa cheville a lâché sur la Laja España, face ouest ; le SEPA l'a évacué en deux heures.",
-        "cuerpo": [
-          "Un grimpeur s'est blessé à la cheville ce dimanche sur la face ouest du picu Urriellu, précisément sur la Laja España. Les pompiers du SEPA ont reçu l'alerte à 16 h 44 et l'ont évacué en hélicoptère jusqu'à l'Hospital de Arriondas.",
-          "L'opération s'est terminée à 18 h 44, au retour des pompiers à leur base. Ce même dimanche, trois autres personnes blessées sur deux sentiers de randonnée en Cabrales sont arrivées au même hôpital.",
-          "Quatre blessés en une seule journée dans la commune : une journée en montagne qui s'est révélée longue pour les équipes de secours."
-        ],
-        "apunte": "Quatre blessés en un jour en Cabrales : l'Urriellu et deux sentiers de randonnée ont mis le SEPA à l'épreuve.",
-        "enVeinte": [
-          "Un grimpeur s'est blessé à la cheville sur la Laja España, face ouest du picu Urriellu, ce dimanche après-midi.",
-          "L'hélicoptère du SEPA l'a transporté à l'Hospital de Arriondas ; l'alerte est arrivée à 16 h 44 et l'opération s'est terminée à 18 h 44.",
-          "Ce même jour, trois autres personnes blessées sur des sentiers de randonnée en Cabrales ont également été conduites au même hôpital."
-        ],
-        "cifra": {
-          "numero": "4",
-          "unidad": "blessés en un jour",
-          "glosa": "Le dimanche 20 septembre, quatre personnes blessées dans la commune de Cabrales sont arrivées à l'Hospital de Arriondas : le grimpeur de l'Urriellu et trois autres issues de deux sentiers de randonnée. Toutes le même jour."
-        },
-        "palabra": {
-          "termino": "picu Urriellu",
-          "como": "picu Urriellu (el Naranjo de Bulnes para quien llega de fuera)",
-          "definicion": "Tour de calcaire de 2 519 mètres dans le massif central des Picos de Europa, dans la commune de Cabrales. C'est l'une des parois les plus exigeantes de l'alpinisme espagnol et elle attire des grimpeurs de toute l'Europe, ce qui fait des secours sur ce sommet des opérations habituelles pour le SEPA."
-        },
-        "porQue": "Quatre secours en un jour rappellent aux habitants de Cabrales que la montagne en septembre est encore pleine de visiteurs et que les équipes de secours assurent une saison qui n'est pas encore terminée.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Hubschrauber rettet verletzten Kletterer am Urriellu",
-        "entradilla": "Sein Knöchel versagte an der Laja España, Westwand; der SEPA brachte ihn in zwei Stunden heraus.",
-        "cuerpo": [
-          "Ein Kletterer verletzte sich an diesem Sonntag den Knöchel an der Westwand des picu Urriellu, genauer gesagt an der Laja España. Die Feuerwehr des SEPA erhielt den Notruf um 16:44 Uhr und evakuierte ihn per Hubschrauber ins Hospital de Arriondas.",
-          "Der Einsatz endete um 18:44 Uhr, als die Feuerwehrleute zur Basis zurückkehrten. Noch am selben Sonntag wurden drei weitere Personen, die auf zwei Wanderwegen in Cabrales verunglückt waren, ebenfalls in dasselbe Krankenhaus gebracht.",
-          "Vier Verletzte an einem einzigen Tag in der Gemeinde: ein Bergtag, der für die Rettungsteams lang werden sollte."
-        ],
-        "apunte": "Vier Verletzte an einem Tag in Cabrales: der Urriellu und zwei Wanderwege stellten den SEPA auf die Probe.",
-        "enVeinte": [
-          "Ein Kletterer verletzte sich an diesem Sonntagnachmittag den Knöchel an der Laja España, Westwand des picu Urriellu.",
-          "Der Hubschrauber des SEPA brachte ihn ins Hospital de Arriondas; der Notruf ging um 16:44 Uhr ein, der Einsatz endete um 18:44 Uhr.",
-          "Noch am selben Tag kamen drei weitere Personen, die auf Wanderwegen in Cabrales verunglückt waren, in dasselbe Krankenhaus."
-        ],
-        "cifra": {
-          "numero": "4",
-          "unidad": "Verletzte an einem Tag",
-          "glosa": "Am Sonntag, dem 20. September, wurden vier in der Gemeinde Cabrales verunglückte Personen ins Hospital de Arriondas gebracht: der Kletterer vom Urriellu und drei weitere von zwei Wanderwegen. Alle am selben Tag."
-        },
-        "palabra": {
-          "termino": "picu Urriellu",
-          "como": "picu Urriellu (el Naranjo de Bulnes para quien llega de fuera)",
-          "definicion": "Ein Kalksteinturm mit 2.519 Metern Höhe im zentralen Massiv der Picos de Europa, in der Gemeinde Cabrales. Er gilt als eine der anspruchsvollsten Wände des spanischen Alpinismus und zieht Kletterer aus ganz Europa an, weshalb Rettungseinsätze dort zum Alltag des SEPA gehören."
-        },
-        "porQue": "Vier Rettungseinsätze an einem Tag erinnern die Bewohner von Cabrales daran, dass das Gebirge im September noch voller Besucher ist und dass die Rettungsteams eine Saison bewältigen, die noch nicht zu Ende ist.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "otras tres personas heridas en dos rutas de",
-      "tres personas heridas en dos rutas de senderismo"
-    ]
-  },
-  {
-    "id": "domingo-intenso-de-rescates-en-la-montana-asturiana-con-ocho-evacuados",
-    "url": "/cabrales/domingo-intenso-de-rescates-en-la-montana-asturiana-con-ocho-evacuados/",
-    "concejo": "Cabrales",
-    "concejoSlug": "cabrales",
-    "seccion": "actualidad",
-    "titular": "Ocho rescatados en Cabrales y el Turbina",
-    "entradilla": "La Guardia Civil sacó a cuatro montañeros del monte mientras el SEPA completaba otros cuatro traslados al hospital en el mismo día.",
-    "cuerpo": [
-      "El domingo fue una jornada larga para los equipos de emergencia en la montaña asturiana. En Cabrales y en el pico Turbina se acumularon ocho evacuaciones: la Guardia Civil auxilió a cuatro montañeros que se habían desorientado, y el SEPA sumó otros cuatro traslados hospitalarios a lo largo del día.",
-      "La acumulación de incidentes dibuja una jornada de goteo sin pausa en plena temporada de montaña, cuando los macizos de la zona concentran buena parte del tráfico senderista y alpino de Asturias."
-    ],
-    "apunte": "Ocho en un día: la montaña no perdona los domingos de septiembre.",
-    "enVeinte": [
-      "El domingo hubo ocho evacuaciones en la montaña asturiana, repartidas entre Cabrales y el pico Turbina.",
-      "La Guardia Civil sacó a cuatro montañeros desorientados y el SEPA gestionó otros cuatro traslados al hospital.",
-      "La jornada fue un goteo constante de incidentes en plena temporada alta de senderismo y montaña."
-    ],
-    "cifra": {
-      "numero": "8",
-      "unidad": "evacuados en un solo día",
-      "glosa": "Cuatro rescatados por la Guardia Civil y cuatro más trasladados por el SEPA. Ocho personas atendidas en una sola jornada da idea de la presión que soportan los equipos de emergencia en domingo de septiembre."
-    },
-    "palabra": {
-      "termino": "SEPA",
-      "como": "se-PA, por sus siglas",
-      "definicion": "El Servicio de Emergencias del Principado de Asturias. Es quien coordina las ambulancias y los traslados urgentes fuera de los grandes hospitales; en la montaña asturiana trabaja codo con codo con la Guardia Civil en los rescates."
-    },
-    "porQue": "Quien salga este otoño a los puertos de Cabrales o se acerque al Turbina conviene que sepa que los servicios de emergencia han pasado domingos muy exigentes: planificar bien la ruta y avisar de por dónde se va no es precaución de novato.",
-    "etiquetas": [
-      "rescates",
-      "montaña",
-      "Cabrales",
-      "SEPA"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/20/rescate-guardia-civil-montana-kPKB-U301812678373kvF-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-09-20T19:49:44.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Oriente",
-      "url": "https://www.elcomercio.es/asturias/oriente/domingo-rescates-montana-asturiana-ocho-evacuados-cabrales-pico-turbina-20260920213435-nt.html",
-      "titularOriginal": "Domingo intenso de rescates en la montaña asturiana con ocho evacuados entre Cabrales y el pico Turbina"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Eight rescued in Cabrales and on Turbina",
-        "entradilla": "The Guardia Civil brought four hikers off the mountain while SEPA completed four more hospital transfers on the same day.",
-        "cuerpo": [
-          "Sunday was a long day for emergency teams in the Asturian mountains. In Cabrales and on Pico Turbina, eight evacuations piled up: the Guardia Civil assisted four hikers who had become disoriented, and SEPA added four more hospital transfers throughout the day.",
-          "The accumulation of incidents made for a relentless, drip-by-drip day in the middle of the mountain season, when the massifs in the area concentrate much of Asturias's hiking and alpine traffic."
-        ],
-        "apunte": "Eight in one day: the mountain shows no mercy on September Sundays.",
-        "enVeinte": [
-          "On Sunday there were eight evacuations in the Asturian mountains, split between Cabrales and Pico Turbina.",
-          "The Guardia Civil brought out four disoriented hikers and SEPA handled four more hospital transfers.",
-          "The day was a constant stream of incidents in the middle of the peak hiking and mountain season."
-        ],
-        "cifra": {
-          "numero": "8",
-          "unidad": "evacuated in a single day",
-          "glosa": "Four rescued by the Guardia Civil and four more transferred by SEPA. Eight people attended to in a single day gives a sense of the pressure emergency teams bear on a September Sunday."
-        },
-        "palabra": {
-          "termino": "SEPA",
-          "como": "se-PA, by its initials",
-          "definicion": "The Principado de Asturias Emergency Service. It coordinates ambulances and urgent transfers outside major hospitals; in the Asturian mountains it works side by side with the Guardia Civil on rescues."
-        },
-        "porQue": "Anyone heading out this autumn to the high passes of Cabrales or making their way to Turbina should know that emergency services have faced very demanding Sundays: planning your route carefully and letting someone know where you are going is not just a beginner's precaution.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Huit personnes secourues à Cabrales et sur le Turbina",
-        "entradilla": "La Guardia Civil a sorti quatre randonneurs de la montagne tandis que le SEPA effectuait quatre autres transferts à l'hôpital dans la même journée.",
-        "cuerpo": [
-          "Le dimanche a été une longue journée pour les équipes de secours dans les montagnes asturiennes. À Cabrales et sur le pico Turbina, huit évacuations se sont accumulées : la Guardia Civil est venue en aide à quatre randonneurs qui s'étaient perdus, et le SEPA a assuré quatre transferts hospitaliers supplémentaires tout au long de la journée.",
-          "L'accumulation d'incidents a dessiné une journée en pointillés, sans répit, en pleine saison de montagne, quand les massifs de la zone concentrent une grande partie du trafic de randonnée et d'alpinisme des Asturies."
-        ],
-        "apunte": "Huit en un jour : la montagne ne pardonne pas les dimanches de septembre.",
-        "enVeinte": [
-          "Le dimanche, huit évacuations ont eu lieu dans les montagnes asturiennes, réparties entre Cabrales et le pico Turbina.",
-          "La Guardia Civil a sorti quatre randonneurs désorientés et le SEPA a géré quatre autres transferts à l'hôpital.",
-          "La journée a été un flot continu d'incidents en pleine haute saison de randonnée et de montagne."
-        ],
-        "cifra": {
-          "numero": "8",
-          "unidad": "évacués en une seule journée",
-          "glosa": "Quatre secourus par la Guardia Civil et quatre autres transférés par le SEPA. Huit personnes prises en charge en une seule journée donne une idée de la pression que supportent les équipes de secours un dimanche de septembre."
-        },
-        "palabra": {
-          "termino": "SEPA",
-          "como": "se-PA, selon ses initiales",
-          "definicion": "Le service d'urgences de la Principauté des Asturies. C'est lui qui coordonne les ambulances et les transferts urgents en dehors des grands hôpitaux ; dans les montagnes asturiennes, il travaille côte à côte avec la Guardia Civil lors des opérations de secours."
-        },
-        "porQue": "Quiconque part cet automne vers les cols de Cabrales ou s'approche du Turbina a intérêt à savoir que les services d'urgence ont vécu des dimanches très éprouvants : bien planifier son itinéraire et prévenir de son parcours n'est pas une précaution réservée aux débutants.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Acht Gerettete in Cabrales und am Turbina",
-        "entradilla": "Die Guardia Civil holte vier Wanderer vom Berg, während der SEPA am selben Tag vier weitere Krankenhausverlegungen abwickelte.",
-        "cuerpo": [
-          "Der Sonntag war ein langer Tag für die Rettungsteams in den asturischen Bergen. In Cabrales und am Pico Turbina häuften sich acht Evakuierungen: Die Guardia Civil half vier Wanderern, die sich verirrt hatten, und der SEPA führte im Laufe des Tages vier weitere Krankenhausverlegungen durch.",
-          "Die Häufung der Zwischenfälle ergab einen Tag im ständigen Tropf-für-Tropf-Rhythmus mitten in der Bergsaison, wenn die Massive der Region einen Großteil des Wander- und Alpinverkehrs Asturiens auf sich vereinen."
-        ],
-        "apunte": "Acht an einem Tag: Der Berg verzeiht keine Septembersonntage.",
-        "enVeinte": [
-          "Am Sonntag gab es acht Evakuierungen in den asturischen Bergen, verteilt auf Cabrales und den Pico Turbina.",
-          "Die Guardia Civil holte vier desorientierte Wanderer heraus, und der SEPA bewältigte vier weitere Krankenhausverlegungen.",
-          "Der Tag war ein ununterbrochener Strom von Zwischenfällen mitten in der Hochsaison für Wandern und Bergsteigen."
-        ],
-        "cifra": {
-          "numero": "8",
-          "unidad": "Evakuierte an einem einzigen Tag",
-          "glosa": "Vier von der Guardia Civil Gerettete und vier weitere vom SEPA Verlegte. Acht an einem einzigen Tag versorgte Personen vermitteln eine Vorstellung davon, welchem Druck die Rettungsteams an einem Septembersonntag ausgesetzt sind."
-        },
-        "palabra": {
-          "termino": "SEPA",
-          "como": "se-PA, nach seinen Anfangsbuchstaben",
-          "definicion": "Der Rettungsdienst des Fürstentums Asturien. Er koordiniert Krankenwagen und Notfalltransporte außerhalb der großen Krankenhäuser; in den asturischen Bergen arbeitet er bei Rettungseinsätzen Seite an Seite mit der Guardia Civil."
-        },
-        "porQue": "Wer diesen Herbst zu den Hochpässen von Cabrales aufbricht oder sich dem Turbina nähert, sollte wissen, dass die Rettungsdienste sehr anspruchsvolle Sonntage erlebt haben: Die Route gut zu planen und mitzuteilen, wo man unterwegs ist, ist keine Vorsichtsmaßnahme nur für Anfänger.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
   }
 ]
