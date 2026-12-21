@@ -1,5 +1,295 @@
 [
   {
+    "id": "la-dop-destina-367-867-euros-a-promocionar-la-sidra-en-asturias",
+    "url": "/villaviciosa/la-dop-destina-367-867-euros-a-promocionar-la-sidra-en-asturias/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "La DOP sidra lanza campaña de 460.000 euros",
+    "entradilla": "Televisión, radio, autobuses y cuatro miniseries para que los asturianos reconozcan la sidra natural con contraetiqueta.",
+    "cuerpo": [
+      "El Consejo Regulador de la DOP Sidra de Asturias pone en marcha una campaña publicitaria con un presupuesto total de 460.964 euros, de los cuales 367.867 se destinarán directamente a medios. El dinero cubre televisión, radio, prensa, digital y soportes exteriores como marquesinas y lonas. El 70 % viene de fondos públicos, con aportaciones del FEADER, el Ministerio de Agricultura y el Principado.",
+      "La campaña incluye cuatro miniseries que pondrán cara a cosecheros, llagares, chigreros y consumidores. El objetivo es que quien coja una botella sepa relacionarla con las manzanas cultivadas en Asturias y aprenda a identificar la contraetiqueta DOP. El Consejo estima que el mensaje puede alcanzar al 88,7 % de la población adulta asturiana con unos 57 millones de impactos.",
+      "La iniciativa se presentó en Villaviciosa el 27 de noviembre. En paralelo, el Consejo llevó la sidra espumosa a una cata con distribuidores y profesionales en Verema Madrid, buscando que esta variedad aparezca en más cartas fuera de Asturias. La financiación se enmarca en el Plan Estratégico de la PAC 2023–2027."
+    ],
+    "apunte": "57 millones de impactos para convencer a los asturianos de algo que ya saben hacer: escanciar.",
+    "enVeinte": [
+      "El Consejo Regulador de la DOP Sidra de Asturias gastará casi 461.000 euros en una campaña para promocionar la sidra natural tradicional y la espumosa.",
+      "La publicidad llegará por televisión, radio, prensa, digital y soportes exteriores, y se acompañará de cuatro miniseries con personas del sector.",
+      "El 70 % del presupuesto es dinero público: fondos europeos FEADER, Ministerio de Agricultura y Principado de Asturias."
+    ],
+    "cifra": {
+      "numero": "322.675",
+      "unidad": "euros de subvención pública",
+      "glosa": "De cada 10 euros que cuesta la campaña, 7 los ponen las administraciones. El mayor trozo, 193.605 euros, viene de fondos europeos FEADER; el Principado aporta 90.349 y el Ministerio de Agricultura, 38.721."
+    },
+    "palabra": {
+      "termino": "llagar",
+      "como": "llagar (la ll asturiana, como la ll de «llave»)",
+      "definicion": "Lugar donde se elabora la sidra: se pisan las manzanas, se obtiene el mosto y fermenta hasta convertirse en sidra natural. Es el equivalente a una bodega, pero para la manzana y no para la uva."
+    },
+    "porQue": "Más sidra DOP visible en televisión y en las cartas de fuera de Asturias puede abrir mercado a los llagares del concejo y sostener un sector que da trabajo en el campo y en los chigres de toda la comarca.",
+    "etiquetas": [
+      "sidra",
+      "DOP",
+      "Villaviciosa",
+      "Asturias"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-21T09:37:36.000Z",
+    "fuente": {
+      "nombre": "La Sidra",
+      "url": "https://www.lasidra.net/es/la-dop-destina-367-867-euros-a-promocionar-la-sidra-en-asturias/",
+      "titularOriginal": "La DOP destina 367.867 euros a promocionar la sidra en Asturias"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The DOP sidra launches a €460,000 campaign",
+        "entradilla": "Television, radio, buses and four mini-series to help Asturians recognise natural cider by its back label.",
+        "cuerpo": [
+          "The Consejo Regulador de la DOP Sidra de Asturias is launching an advertising campaign with a total budget of €460,964, of which €367,867 will go directly to media. The money covers television, radio, press, digital and outdoor formats such as bus shelters and banners. 70% comes from public funds, with contributions from FEADER, the Ministry of Agriculture and the Principado.",
+          "The campaign includes four mini-series that will put a face to growers, llagares (cider mills), chigreros (cider-bar keepers) and consumers. The aim is for anyone who picks up a bottle to connect it with apples grown in Asturias and learn to identify the DOP back label. The Consejo estimates the message could reach 88.7% of the adult population of Asturias with around 57 million impressions.",
+          "The initiative was presented in Villaviciosa on 27 November. At the same time, the Consejo took the sparkling cider to a tasting with distributors and professionals at Verema Madrid, aiming to get this variety onto more menus outside Asturias. The funding falls within the PAC Strategic Plan 2023–2027."
+        ],
+        "apunte": "57 million impressions to convince Asturians of something they already know how to do: escanciar (pour cider from height).",
+        "enVeinte": [
+          "The Consejo Regulador de la DOP Sidra de Asturias will spend nearly €461,000 on a campaign to promote traditional natural cider and sparkling cider.",
+          "The advertising will reach audiences through television, radio, press, digital and outdoor formats, alongside four mini-series featuring people from the sector.",
+          "70% of the budget is public money: European FEADER funds, the Ministry of Agriculture and the Principado de Asturias."
+        ],
+        "cifra": {
+          "numero": "322,675",
+          "unidad": "euros in public subsidy",
+          "glosa": "For every €10 the campaign costs, €7 come from public bodies. The largest share, €193,605, comes from European FEADER funds; the Principado contributes €90,349 and the Ministry of Agriculture €38,721."
+        },
+        "palabra": {
+          "termino": "llagar",
+          "como": "llagar (the Asturian ll, like the ll in «llave»)",
+          "definicion": "The place where cider is made: apples are pressed, juice is extracted and it ferments into natural cider. It is the equivalent of a winery, but for apples rather than grapes."
+        },
+        "porQue": "More DOP sidra on television and on menus outside Asturias could open up new markets for the llagares of the municipality and sustain a sector that provides jobs in the countryside and in the chigres (cider bars) throughout the county.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La DOP sidra lance une campagne de 460 000 euros",
+        "entradilla": "Télévision, radio, bus et quatre miniséries pour que les Asturiens reconnaissent le cidre naturel à sa contre-étiquette.",
+        "cuerpo": [
+          "Le Consejo Regulador de la DOP Sidra de Asturias lance une campagne publicitaire avec un budget total de 460 964 euros, dont 367 867 seront consacrés directement aux médias. L'argent couvre la télévision, la radio, la presse, le numérique et les supports extérieurs comme les abribus et les bâches. 70 % provient de fonds publics, avec des contributions du FEADER, du ministère de l'Agriculture et de la Principauté.",
+          "La campagne comprend quatre miniséries qui donneront un visage aux cultivateurs, aux llagares (cidreries), aux chigreros (tenanciers de bars à cidre) et aux consommateurs. L'objectif est que toute personne qui prend une bouteille sache l'associer aux pommes cultivées en Asturias et apprenne à identifier la contre-étiquette DOP. Le Consejo estime que le message pourrait toucher 88,7 % de la population adulte asturienne avec environ 57 millions d'impressions.",
+          "L'initiative a été présentée à Villaviciosa le 27 novembre. En parallèle, le Consejo a emmené le cidre pétillant à une dégustation avec des distributeurs et des professionnels à Verema Madrid, dans le but de faire apparaître cette variété sur davantage de cartes hors d'Asturias. Le financement s'inscrit dans le Plan stratégique de la PAC 2023–2027."
+        ],
+        "apunte": "57 millions d'impressions pour convaincre les Asturiens de quelque chose qu'ils savent déjà faire : escanciar (verser le cidre en hauteur).",
+        "enVeinte": [
+          "Le Consejo Regulador de la DOP Sidra de Asturias dépensera près de 461 000 euros dans une campagne pour promouvoir le cidre naturel traditionnel et le cidre pétillant.",
+          "La publicité sera diffusée à la télévision, à la radio, dans la presse, en numérique et sur des supports extérieurs, accompagnée de quatre miniséries mettant en scène des acteurs du secteur.",
+          "70 % du budget est de l'argent public : fonds européens FEADER, ministère de l'Agriculture et Principauté des Asturies."
+        ],
+        "cifra": {
+          "numero": "322 675",
+          "unidad": "euros de subvention publique",
+          "glosa": "Pour chaque tranche de 10 euros que coûte la campagne, 7 sont apportés par les administrations. La plus grande part, 193 605 euros, provient des fonds européens FEADER ; la Principauté apporte 90 349 euros et le ministère de l'Agriculture 38 721 euros."
+        },
+        "palabra": {
+          "termino": "llagar",
+          "como": "llagar (le ll asturien, comme le ll de «llave»)",
+          "definicion": "L'endroit où le cidre est élaboré : on presse les pommes, on obtient le moût qui fermente jusqu'à devenir du cidre naturel. C'est l'équivalent d'une cave, mais pour la pomme et non pour le raisin."
+        },
+        "porQue": "Une plus grande visibilité de la DOP sidra à la télévision et sur les cartes hors d'Asturias pourrait ouvrir de nouveaux marchés aux llagares de la commune et soutenir un secteur qui crée des emplois dans les campagnes et dans les chigres (bars à cidre) de toute la région.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Die DOP sidra startet eine Kampagne über 460.000 Euro",
+        "entradilla": "Fernsehen, Radio, Busse und vier Miniserien, damit die Asturier den Naturapfelwein an seinem Rücketikett erkennen.",
+        "cuerpo": [
+          "Der Consejo Regulador de la DOP Sidra de Asturias startet eine Werbekampagne mit einem Gesamtbudget von 460.964 Euro, von denen 367.867 direkt in Medien fließen. Das Geld deckt Fernsehen, Radio, Presse, Digital und Außenwerbung wie Bushaltestellen und Planen ab. 70 % stammen aus öffentlichen Mitteln, mit Beiträgen von FEADER, dem Landwirtschaftsministerium und dem Principado.",
+          "Die Kampagne umfasst vier Miniserien, die Anbauern, llagares (Apfelweinereien), chigreros (Apfelwein-Barbesitzern) und Verbrauchern ein Gesicht geben. Ziel ist es, dass jeder, der eine Flasche in die Hand nimmt, diese mit in Asturias angebauten Äpfeln verbindet und lernt, das DOP-Rücketikett zu erkennen. Der Consejo schätzt, dass die Botschaft 88,7 % der erwachsenen asturischen Bevölkerung mit rund 57 Millionen Kontakten erreichen könnte.",
+          "Die Initiative wurde am 27. November in Villaviciosa vorgestellt. Gleichzeitig brachte der Consejo den Schaumapfelwein zu einer Verkostung mit Händlern und Fachleuten bei Verema Madrid, mit dem Ziel, diese Sorte auf mehr Karten außerhalb Asturias zu bringen. Die Finanzierung ist im Strategischen Plan der GAP 2023–2027 eingebettet."
+        ],
+        "apunte": "57 Millionen Kontakte, um die Asturier von etwas zu überzeugen, das sie längst beherrschen: escanciar (Apfelwein aus der Höhe einschenken).",
+        "enVeinte": [
+          "Der Consejo Regulador de la DOP Sidra de Asturias gibt fast 461.000 Euro für eine Kampagne aus, um den traditionellen Naturapfelwein und den Schaumapfelwein zu bewerben.",
+          "Die Werbung wird über Fernsehen, Radio, Presse, Digital und Außenwerbung verbreitet und von vier Miniserien mit Akteuren aus dem Sektor begleitet.",
+          "70 % des Budgets sind öffentliche Gelder: europäische FEADER-Mittel, das Landwirtschaftsministerium und das Principado de Asturias."
+        ],
+        "cifra": {
+          "numero": "322.675",
+          "unidad": "Euro öffentliche Förderung",
+          "glosa": "Von jedem Euro, den die Kampagne kostet, werden 70 Cent von der öffentlichen Hand getragen. Der größte Anteil, 193.605 Euro, stammt aus europäischen FEADER-Mitteln; das Principado steuert 90.349 Euro bei und das Landwirtschaftsministerium 38.721 Euro."
+        },
+        "palabra": {
+          "termino": "llagar",
+          "como": "llagar (das asturische ll, wie das ll in «llave»)",
+          "definicion": "Der Ort, an dem der Apfelwein hergestellt wird: Die Äpfel werden gepresst, der Most gewonnen und gärt, bis er zum Naturapfelwein wird. Das Äquivalent eines Weinkellers, aber für den Apfel statt für die Traube."
+        },
+        "porQue": "Mehr DOP-sidra im Fernsehen und auf Speisekarten außerhalb Asturias könnte den llagares der Gemeinde neue Märkte erschließen und einen Sektor stützen, der Arbeitsplätze auf dem Land und in den chigres (Apfelwein-Bars) der gesamten Gegend sichert.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "el consejo regulador de la dop sidra de",
+      "consejo regulador de la dop sidra de asturias",
+      "al 88 7 de la poblacion adulta asturiana",
+      "en el plan estrategico de la pac 2023",
+      "el plan estrategico de la pac 2023 2027"
+    ]
+  },
+  {
+    "id": "la-nieve-obliga-a-usar-cadenas-en-ocho-puertos-de-montana-de-asturias",
+    "url": "/cabrales/la-nieve-obliga-a-usar-cadenas-en-ocho-puertos-de-montana-de-asturias/",
+    "concejo": "Cabrales",
+    "concejoSlug": "cabrales",
+    "seccion": "avisos",
+    "titular": "Cadenas obligatorias en ocho puertos asturianos",
+    "entradilla": "La nieve complica el tráfico en la montaña este lunes, con una carretera cortada y precaución en los accesos principales.",
+    "cuerpo": [
+      "La red secundaria del Principado exige cadenas este 21 de diciembre en ocho puertos: San Isidro (La Raya), Tarna, San Lorenzo, Ventana, Somiedo, Brañas/Leitariegos, Connio y Valdeprado.",
+      "En Cabrales, el tramo de Sotres hasta el límite con Cantabria también requiere cadenas. Además, el 112 Asturias ha cerrado la carretera que va desde Tuiza hasta el puerto de La Cubilla.",
+      "Quien use la autopista del Huerna o el puerto de Payares puede circular, pero con precaución. Conviene consultar el 112 antes de salir si el camino pasa por zona de montaña."
+    ],
+    "apunte": "Día corto, carretera larga y cadenas en el maletero: orden de prioridades para hoy.",
+    "enVeinte": [
+      "La nieve obliga a llevar cadenas en ocho puertos de la red secundaria del Principado este 21 de diciembre.",
+      "En Cabrales, el tramo de Sotres al límite con Cantabria requiere cadenas y la carretera de Tuiza a La Cubilla está cortada.",
+      "La autopista del Huerna y el puerto de Payares están abiertos, pero piden circular con precaución."
+    ],
+    "cifra": {
+      "numero": "8",
+      "unidad": "puertos con cadenas obligatorias",
+      "glosa": "Son ocho los puntos de la red secundaria donde hoy no se puede circular sin cadenas o sin neumáticos de invierno homologados. Es una cifra alta para una sola jornada y cubre casi toda la montaña asturiana de este a oeste."
+    },
+    "palabra": {
+      "termino": "puerto",
+      "como": "puértu (en asturiano)",
+      "definicion": "En Asturias, el puerto es el paso de montaña que cruza una sierra o collada. Muchos llevan nombre propio —Tarna, Ventana, Somiedo— y son la única vía para comunicar valles en invierno, así que cuando se cortan o exigen cadenas el impacto en los vecinos es inmediato."
+    },
+    "porQue": "Quien tenga que moverse hoy por los concejos del interior o subir hacia Cabrales desde la costa debe revisar el estado de la AS-114 y el tramo de Sotres antes de arrancar el coche.",
+    "etiquetas": [
+      "nieve",
+      "carreteras",
+      "Cabrales",
+      "montaña"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.rtpa.es//23/11//20231110174131_RTPA4211654.jpg",
+    "fecha": "2026-12-21T08:23:00.000Z",
+    "fuente": {
+      "nombre": "RTPA",
+      "url": "https://www.rtpa.es/noticias-asturias/2026-12-21/La-nieve-obliga-a-usar-cadenas-en-ocho-puertos-de-montaña-de-Asturias_111797841231.html",
+      "titularOriginal": "La nieve obliga a usar cadenas en ocho puertos de montaña de Asturias"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Chains required on eight Asturian mountain passes",
+        "entradilla": "Snow is making driving difficult in the mountains this Monday, with one road closed and caution advised on the main access routes.",
+        "cuerpo": [
+          "The Principality's secondary road network requires chains this 21 December on eight passes: San Isidro (La Raya), Tarna, San Lorenzo, Ventana, Somiedo, Brañas/Leitariegos, Connio and Valdeprado.",
+          "In the Cabrales municipality, the stretch from Sotres to the border with Cantabria also requires chains. In addition, 112 Asturias has closed the road running from Tuiza to the La Cubilla pass.",
+          "Drivers using the Huerna motorway or the Payares pass may travel, but with caution. It is worth checking with 112 before setting off if the route passes through mountain terrain."
+        ],
+        "apunte": "Short day, long road and chains in the boot: today's order of priorities.",
+        "enVeinte": [
+          "Snow makes chains compulsory on eight passes of the Principality's secondary network this 21 December.",
+          "In the Cabrales municipality, the stretch from Sotres to the border with Cantabria requires chains and the road from Tuiza to La Cubilla is closed.",
+          "The Huerna motorway and the Payares pass are open, but drivers are asked to proceed with caution."
+        ],
+        "cifra": {
+          "numero": "8",
+          "unidad": "passes with compulsory chains",
+          "glosa": "Eight points on the secondary network where today it is not possible to travel without chains or approved winter tyres. That is a high number for a single day and covers almost the entire Asturian mountain range from east to west."
+        },
+        "palabra": {
+          "termino": "puerto",
+          "como": "puértu (en asturiano)",
+          "definicion": "In Asturias, a puerto is a mountain pass that crosses a ridge or col. Many have their own names — Tarna, Ventana, Somiedo — and are the only route connecting valleys in winter, so when they are closed or require chains the impact on local residents is immediate."
+        },
+        "porQue": "Anyone who needs to travel today through the inland municipalities or head up towards Cabrales from the coast should check the state of the AS-114 and the Sotres stretch before starting the car.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Chaînes obligatoires sur huit cols asturiens",
+        "entradilla": "La neige complique la circulation en montagne ce lundi, avec une route coupée et la prudence de mise sur les principaux accès.",
+        "cuerpo": [
+          "Le réseau secondaire de la Principauté impose le port de chaînes ce 21 décembre sur huit cols : San Isidro (La Raya), Tarna, San Lorenzo, Ventana, Somiedo, Brañas/Leitariegos, Connio et Valdeprado.",
+          "Dans la commune de Cabrales, le tronçon de Sotres jusqu'à la limite avec la Cantabrie exige également des chaînes. Par ailleurs, le 112 Asturias a fermé la route allant de Tuiza au col de La Cubilla.",
+          "Les conducteurs empruntant l'autoroute du Huerna ou le col de Payares peuvent circuler, mais avec prudence. Il est conseillé de contacter le 112 avant de partir si le trajet passe par une zone de montagne."
+        ],
+        "apunte": "Jour court, longue route et chaînes dans le coffre : ordre des priorités pour aujourd'hui.",
+        "enVeinte": [
+          "La neige oblige à avoir des chaînes sur huit cols du réseau secondaire de la Principauté ce 21 décembre.",
+          "Dans la commune de Cabrales, le tronçon de Sotres à la limite avec la Cantabrie nécessite des chaînes et la route de Tuiza à La Cubilla est coupée.",
+          "L'autoroute du Huerna et le col de Payares sont ouverts, mais la prudence est demandée aux conducteurs."
+        ],
+        "cifra": {
+          "numero": "8",
+          "unidad": "cols avec chaînes obligatoires",
+          "glosa": "Huit points du réseau secondaire où il est impossible de circuler aujourd'hui sans chaînes ni pneus hiver homologués. C'est un chiffre élevé pour une seule journée et il couvre presque toute la montagne asturienne d'est en ouest."
+        },
+        "palabra": {
+          "termino": "puerto",
+          "como": "puértu (en asturiano)",
+          "definicion": "En Asturies, un puerto est un col de montagne qui franchit une crête ou une selle. Beaucoup portent un nom propre — Tarna, Ventana, Somiedo — et constituent le seul passage entre les vallées en hiver ; leur fermeture ou l'obligation d'y mettre des chaînes a donc un impact immédiat sur les habitants."
+        },
+        "porQue": "Quiconque doit se déplacer aujourd'hui à travers les communes de l'intérieur ou monter vers Cabrales depuis la côte devrait vérifier l'état de l'AS-114 et du tronçon de Sotres avant de prendre le volant.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Kettenpflicht auf acht asturischen Gebirgspässen",
+        "entradilla": "Schnee erschwert den Verkehr im Gebirge an diesem Montag: eine Straße ist gesperrt, auf den wichtigsten Zufahrten ist Vorsicht geboten.",
+        "cuerpo": [
+          "Das Sekundärstraßennetz des Fürstentums schreibt an diesem 21. Dezember auf acht Pässen Schneeketten vor: San Isidro (La Raya), Tarna, San Lorenzo, Ventana, Somiedo, Brañas/Leitariegos, Connio und Valdeprado.",
+          "In der Gemeinde Cabrales ist auch der Abschnitt von Sotres bis zur Grenze mit Kantabrien kettenpflichtig. Darüber hinaus hat der 112 Asturias die Straße von Tuiza zum Pass La Cubilla gesperrt.",
+          "Wer die Autobahn des Huerna oder den Pass Payares nutzt, darf fahren, jedoch mit Vorsicht. Es empfiehlt sich, vor der Abfahrt beim 112 nachzufragen, wenn die Strecke durch Gebirgsgebiet führt."
+        ],
+        "apunte": "Kurzer Tag, lange Straße und Ketten im Kofferraum: die Prioritätenliste für heute.",
+        "enVeinte": [
+          "Schnee macht Schneeketten auf acht Pässen des Sekundärnetzes des Fürstentums an diesem 21. Dezember zur Pflicht.",
+          "In der Gemeinde Cabrales ist der Abschnitt von Sotres bis zur Grenze mit Kantabrien kettenpflichtig, und die Straße von Tuiza nach La Cubilla ist gesperrt.",
+          "Die Autobahn des Huerna und der Pass Payares sind geöffnet, Autofahrer werden jedoch zur Vorsicht aufgefordert."
+        ],
+        "cifra": {
+          "numero": "8",
+          "unidad": "Pässe mit Kettenpflicht",
+          "glosa": "Acht Punkte im Sekundärnetz, an denen heute ohne Schneeketten oder zugelassene Winterreifen keine Durchfahrt möglich ist. Das ist eine hohe Zahl für einen einzigen Tag und deckt nahezu das gesamte asturische Gebirge von Ost nach West ab."
+        },
+        "palabra": {
+          "termino": "puerto",
+          "como": "puértu (en asturiano)",
+          "definicion": "In Asturien bezeichnet puerto einen Gebirgspass, der einen Kamm oder Sattel überquert. Viele tragen Eigennamen — Tarna, Ventana, Somiedo — und sind im Winter die einzige Verbindung zwischen den Tälern. Wenn sie gesperrt werden oder Kettenpflicht gilt, spüren die Anwohner das sofort."
+        },
+        "porQue": "Wer heute durch die Gemeinden des Landesinneren fahren oder von der Küste nach Cabrales hinauffahren muss, sollte vor dem Start den Zustand der AS-114 und des Abschnitts bei Sotres prüfen.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "san isidro la raya tarna san lorenzo ventana",
+      "isidro la raya tarna san lorenzo ventana somiedo",
+      "la raya tarna san lorenzo ventana somiedo branas",
+      "raya tarna san lorenzo ventana somiedo branas leitariegos",
+      "tarna san lorenzo ventana somiedo branas leitariegos connio",
+      "san lorenzo ventana somiedo branas leitariegos connio y",
+      "lorenzo ventana somiedo branas leitariegos connio y valdeprado"
+    ]
+  },
+  {
     "id": "la-cocteleria-que-esperarias-encontrar-en-el-barrio-de-salamanca-en-ma",
     "url": "/villaviciosa/la-cocteleria-que-esperarias-encontrar-en-el-barrio-de-salamanca-en-ma/",
     "concejo": "Villaviciosa",
@@ -5868,25 +6158,25 @@
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un convenio con el Centro Asturiano de la ciudad condal para atraer personas que quieran vivir en el concejo.",
+    "entradilla": "El alcalde Alejandro Vega firma un convenio con el Centro Asturiano de la ciudad condal para atraer personas interesadas en vivir o instalarse en el concejo.",
     "cuerpo": [
-      "Villaviciosa ha dado un paso para venderse fuera de Asturias. Su alcalde, Alejandro Vega, ha cerrado un acuerdo con el Centro Asturiano de Barcelona para trabajar juntos en la promoción del concejo: sus espacios naturales y sus posibilidades como lugar de residencia.",
-      "El Centro Asturiano barcelonés actúa aquí como puerta de entrada a una comunidad de asturianos y descendientes que ya viven en Cataluña y que podrían considerar el regreso o el traslado."
+      "El Ayuntamiento de Villaviciosa ha sellado un acuerdo de colaboración con el Centro Asturiano de Barcelona. El objetivo es dar a conocer allí los recursos naturales y las posibilidades residenciales del concejo.",
+      "La iniciativa parte del alcalde Alejandro Vega, que viajó hasta la ciudad condal para cerrar el trato. Las dos entidades trabajarán juntas en acciones concretas de promoción, aunque el material disponible no detalla cuáles ni en qué plazos."
     ],
-    "apunte": "Cuando el mejor anuncio de Villaviciosa hay que ponerlo en catalán.",
+    "apunte": "Vender Villaviciosa en Barcelona: misión complicada, pero alguien tiene que intentarlo.",
     "enVeinte": [
-      "El alcalde de Villaviciosa ha firmado un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo fuera de Asturias.",
-      "El objetivo es atraer personas interesadas en vivir en Villaviciosa, destacando sus recursos naturales y su oferta residencial.",
-      "El Centro Asturiano barcelonés servirá de enlace con la comunidad asturiana en Cataluña."
+      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo.",
+      "El convenio busca atraer personas interesadas en sus recursos naturales y en instalarse a vivir allí.",
+      "Por ahora no se conocen las acciones concretas ni los plazos previstos."
     ],
     "cifra": null,
     "palabra": null,
-    "porQue": "Si el acuerdo funciona, Villaviciosa podría ganar nuevos vecinos y frenar así la sangría de población que afecta a todo el oriente asturiano.",
+    "porQue": "Si el plan funciona, Villaviciosa podría ganar nuevos residentes venidos de fuera, lo que se traduciría en más actividad económica y más servicios para todos los vecinos del concejo.",
     "etiquetas": [
       "Villaviciosa",
-      "despoblación",
-      "Alejandro Vega",
-      "Barcelona"
+      "promoción",
+      "Barcelona",
+      "Alejandro Vega"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -5905,58 +6195,58 @@
     "trad": {
       "en": {
         "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to attract people who want to live in the municipality.",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in Barcelona to attract people interested in living or settling in the municipality.",
         "cuerpo": [
-          "Villaviciosa has taken a step to market itself outside Asturias. Its mayor, Alejandro Vega, has reached an agreement with the Centro Asturiano de Barcelona to work together on promoting the municipality: its natural spaces and its potential as a place to live.",
-          "The Barcelona-based Centro Asturiano acts here as a gateway to a community of Asturians and their descendants already living in Catalonia who might consider returning or relocating."
+          "The council of Villaviciosa has sealed a collaboration agreement with the Centro Asturiano de Barcelona. The aim is to raise awareness there of the municipality's natural resources and residential possibilities.",
+          "The initiative comes from Mayor Alejandro Vega, who travelled to Barcelona to close the deal. The two organisations will work together on specific promotional activities, although the available material does not detail what these will be or on what timeline."
         ],
-        "apunte": "When Villaviciosa's best advertisement has to be written in Catalan.",
+        "apunte": "Selling Villaviciosa in Barcelona: a tall order, but someone has to try.",
         "enVeinte": [
-          "The mayor of Villaviciosa has signed an agreement with the Centro Asturiano de Barcelona to promote the municipality outside Asturias.",
-          "The aim is to attract people interested in living in Villaviciosa, highlighting its natural resources and its residential offer.",
-          "The Barcelona-based Centro Asturiano will serve as a link with the Asturian community in Catalonia."
+          "Villaviciosa's mayor, Alejandro Vega, has signed an agreement with the Centro Asturiano de Barcelona to promote the municipality.",
+          "The agreement aims to attract people interested in its natural resources and in settling there.",
+          "The specific activities and timelines are not yet known."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "If the agreement works, Villaviciosa could gain new residents and thereby slow the population drain affecting the whole of eastern Asturias.",
+        "porQue": "If the plan works, Villaviciosa could gain new residents from outside the area, which would translate into greater economic activity and better services for all residents of the municipality.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
         "titular": "Villaviciosa cherche de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe une convention avec le Centro Asturiano de la capitale catalane pour attirer des personnes souhaitant s'installer dans la commune.",
+        "entradilla": "Le maire Alejandro Vega signe une convention avec le Centro Asturiano de la ville catalane pour attirer des personnes souhaitant vivre ou s'installer dans la commune.",
         "cuerpo": [
-          "Villaviciosa a franchi un pas pour se faire connaître hors des Asturies. Son maire, Alejandro Vega, a conclu un accord avec le Centro Asturiano de Barcelona afin de travailler ensemble à la promotion de la commune : ses espaces naturels et ses atouts en tant que lieu de résidence.",
-          "Le Centro Asturiano barcelonais joue ici le rôle de porte d'entrée vers une communauté d'Asturiens et de leurs descendants déjà installés en Catalogne, qui pourraient envisager un retour ou un déménagement."
+          "La mairie de Villaviciosa a conclu un accord de collaboration avec le Centro Asturiano de Barcelona. L'objectif est d'y faire connaître les ressources naturelles et les possibilités résidentielles de la commune.",
+          "L'initiative vient du maire Alejandro Vega, qui s'est rendu à Barcelone pour conclure l'accord. Les deux entités travailleront ensemble sur des actions concrètes de promotion, même si les documents disponibles n'en précisent ni la nature ni le calendrier."
         ],
-        "apunte": "Quand la meilleure publicité de Villaviciosa doit être rédigée en catalan.",
+        "apunte": "Vendre Villaviciosa à Barcelone : mission difficile, mais il faut bien que quelqu'un s'y colle.",
         "enVeinte": [
-          "Le maire de Villaviciosa a signé un accord avec le Centro Asturiano de Barcelona pour promouvoir la commune en dehors des Asturies.",
-          "L'objectif est d'attirer des personnes souhaitant vivre à Villaviciosa, en mettant en avant ses ressources naturelles et son offre résidentielle.",
-          "Le Centro Asturiano barcelonais servira de lien avec la communauté asturienne en Catalogne."
+          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona pour promouvoir la commune.",
+          "La convention vise à attirer des personnes intéressées par ses ressources naturelles et par l'idée de s'y installer.",
+          "Les actions concrètes et les délais prévus ne sont pas encore connus."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Si l'accord porte ses fruits, Villaviciosa pourrait accueillir de nouveaux habitants et freiner ainsi la saignée démographique qui touche l'ensemble de l'est des Asturies.",
+        "porQue": "Si le plan fonctionne, Villaviciosa pourrait accueillir de nouveaux habitants venus d'ailleurs, ce qui se traduirait par une activité économique accrue et de meilleurs services pour tous les résidents de la commune.",
         "lugar": "",
         "precio": ""
       },
       "de": {
         "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um Menschen anzuziehen, die in der Gemeinde leben möchten.",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano in Barcelona, um Menschen anzuziehen, die in der Gemeinde leben oder sich niederlassen möchten.",
         "cuerpo": [
-          "Villaviciosa hat einen Schritt unternommen, um sich außerhalb Asturiens zu vermarkten. Bürgermeister Alejandro Vega hat eine Vereinbarung mit dem Centro Asturiano de Barcelona geschlossen, um gemeinsam für die Gemeinde zu werben: für ihre Naturräume und ihre Möglichkeiten als Wohnort.",
-          "Das Barceloneser Centro Asturiano fungiert dabei als Tor zu einer Gemeinschaft von Asturiern und ihren Nachkommen, die bereits in Katalonien leben und eine Rückkehr oder einen Umzug in Betracht ziehen könnten."
+          "Das Rathaus von Villaviciosa hat ein Kooperationsabkommen mit dem Centro Asturiano de Barcelona geschlossen. Ziel ist es, dort die natürlichen Ressourcen und die Wohnmöglichkeiten der Gemeinde bekannt zu machen.",
+          "Die Initiative geht auf Bürgermeister Alejandro Vega zurück, der nach Barcelona gereist war, um die Vereinbarung zu besiegeln. Die beiden Einrichtungen werden gemeinsam an konkreten Fördermaßnahmen arbeiten, obwohl das vorliegende Material weder deren Inhalt noch den Zeitrahmen nennt."
         ],
-        "apunte": "Wenn die beste Werbung für Villaviciosa auf Katalanisch verfasst werden muss.",
+        "apunte": "Villaviciosa in Barcelona vermarkten: keine leichte Aufgabe, aber jemand muss es versuchen.",
         "enVeinte": [
-          "Der Bürgermeister von Villaviciosa hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet, um die Gemeinde außerhalb Asturiens zu bewerben.",
-          "Ziel ist es, Menschen anzuziehen, die in Villaviciosa leben möchten, indem die natürlichen Ressourcen und das Wohnangebot hervorgehoben werden.",
-          "Das Barceloneser Centro Asturiano wird als Bindeglied zur asturischen Gemeinschaft in Katalonien dienen."
+          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet, um die Gemeinde zu fördern.",
+          "Das Abkommen soll Menschen anziehen, die an den natürlichen Ressourcen interessiert sind und sich dort niederlassen möchten.",
+          "Die konkreten Maßnahmen und geplanten Zeiträume sind noch nicht bekannt."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Wenn das Abkommen Früchte trägt, könnte Villaviciosa neue Einwohner gewinnen und so dem Bevölkerungsschwund entgegenwirken, der den gesamten Osten Asturiens betrifft.",
+        "porQue": "Wenn der Plan aufgeht, könnte Villaviciosa neue Einwohner von außerhalb gewinnen, was zu mehr wirtschaftlicher Aktivität und besseren Dienstleistungen für alle Bewohner der Gemeinde führen würde.",
         "lugar": "",
         "precio": ""
       }
@@ -54176,123 +54466,6 @@
         "cifra": null,
         "palabra": null,
         "porQue": "Wer Padel oder Tennis spielen möchte, kann sich einen Platz sichern, ohne hinzufahren oder am Telefon zu warten.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "pilona-incorpora-dos-nuevas-baterias-de-reciclaje-en-infiesto-y-la-cue",
-    "url": "/pilona/pilona-incorpora-dos-nuevas-baterias-de-reciclaje-en-infiesto-y-la-cue/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "avisos",
-    "titular": "Infiesto y La Cueva estrenan contenedores de reciclaje",
-    "entradilla": "El concejo de Piloña amplía su red de puntos de recogida selectiva con dos nuevas baterías.",
-    "cuerpo": [
-      "Piloña ha puesto en marcha dos nuevas instalaciones de contenedores de reciclaje, una en Infiesto y otra en La Cueva, con una inversión que roza los 70.000 euros.",
-      "La medida amplía la red de puntos de recogida selectiva del concejo y acerca las papeleras de separación de residuos a más vecinos."
-    ],
-    "apunte": "Casi 70.000 euros para que tirar el cartón no sea una odisea.",
-    "enVeinte": [
-      "Piloña instala dos nuevas baterías de contenedores de reciclaje, una en Infiesto y otra en La Cueva.",
-      "La inversión asciende a casi 70.000 euros.",
-      "La iniciativa amplía la red de recogida selectiva en el concejo."
-    ],
-    "cifra": {
-      "numero": "70.000",
-      "unidad": "euros",
-      "glosa": "Es lo que ha costado incorporar estas dos nuevas baterías de reciclaje. El gasto lo asume el concejo de Piloña."
-    },
-    "palabra": null,
-    "porQue": "Más puntos de reciclaje cerca de casa significa menos desplazamiento para separar los residuos, algo que afecta al día a día de cualquier vecino de Infiesto o La Cueva.",
-    "etiquetas": [
-      "reciclaje",
-      "Infiesto",
-      "La Cueva",
-      "Piloña"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/09/22/2026092209452590331.jpg",
-    "fecha": "2026-09-22T07:47:20.000Z",
-    "fuente": {
-      "nombre": "Piloña · feed propio",
-      "url": "https://www.elfielato.es/articulo/pilona/pilona-nuevas-baterias-reciclaje-infiesto/20260922094720103872.html",
-      "titularOriginal": "Piloña incorpora dos nuevas baterías de reciclaje en Infiesto y La Cueva"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Infiesto and La Cueva get new recycling bins",
-        "entradilla": "The municipality of Piloña expands its selective collection network with two new sets of bins.",
-        "cuerpo": [
-          "Piloña has launched two new recycling bin installations, one in Infiesto and one in La Cueva, with an investment of nearly 70,000 euros.",
-          "The measure expands the selective collection network across the municipality and brings waste-sorting bins closer to more residents."
-        ],
-        "apunte": "Nearly 70,000 euros so that taking out the cardboard is no longer an ordeal.",
-        "enVeinte": [
-          "Piloña installs two new sets of recycling bins, one in Infiesto and one in La Cueva.",
-          "The investment amounts to nearly 70,000 euros.",
-          "The initiative expands the selective collection network across the municipality."
-        ],
-        "cifra": {
-          "numero": "70,000",
-          "unidad": "euros",
-          "glosa": "This is what it has cost to add these two new recycling installations. The expenditure is covered by the municipality of Piloña."
-        },
-        "palabra": null,
-        "porQue": "More recycling points close to home means less travel to sort waste — something that affects the daily life of any resident of Infiesto or La Cueva.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Infiesto et La Cueva inaugurent de nouveaux conteneurs de tri",
-        "entradilla": "La commune de Piloña agrandit son réseau de points de collecte sélective avec deux nouvelles batteries de conteneurs.",
-        "cuerpo": [
-          "Piloña a mis en service deux nouvelles installations de conteneurs de tri, l'une à Infiesto et l'autre à La Cueva, pour un investissement avoisinant les 70 000 euros.",
-          "Cette mesure étend le réseau de points de collecte sélective de la commune et rapproche les bacs de tri des déchets d'un plus grand nombre d'habitants."
-        ],
-        "apunte": "Près de 70 000 euros pour que descendre le carton ne soit plus une expédition.",
-        "enVeinte": [
-          "Piloña installe deux nouvelles batteries de conteneurs de tri, l'une à Infiesto et l'autre à La Cueva.",
-          "L'investissement s'élève à près de 70 000 euros.",
-          "L'initiative étend le réseau de collecte sélective dans la commune."
-        ],
-        "cifra": {
-          "numero": "70 000",
-          "unidad": "euros",
-          "glosa": "C'est ce qu'a coûté l'installation de ces deux nouvelles batteries de tri. La dépense est prise en charge par la commune de Piloña."
-        },
-        "palabra": null,
-        "porQue": "Davantage de points de recyclage à proximité, c'est moins de déplacements pour trier ses déchets — ce qui change le quotidien de n'importe quel habitant d'Infiesto ou de La Cueva.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Infiesto und La Cueva bekommen neue Recyclingcontainer",
-        "entradilla": "Die Gemeinde Piloña erweitert ihr Netz an Wertstoffsammelstellen um zwei neue Containergruppen.",
-        "cuerpo": [
-          "Piloña hat zwei neue Recyclingcontainer-Anlagen in Betrieb genommen, eine in Infiesto und eine in La Cueva, mit einer Investition von knapp 70.000 Euro.",
-          "Die Maßnahme erweitert das Netz der Wertstoffsammelstellen in der Gemeinde und bringt die Mülltrennung mehr Einwohnern näher."
-        ],
-        "apunte": "Knapp 70.000 Euro, damit das Wegbringen des Kartons kein Abenteuer mehr ist.",
-        "enVeinte": [
-          "Piloña stellt zwei neue Containergruppen für das Recycling auf, eine in Infiesto und eine in La Cueva.",
-          "Die Investition beläuft sich auf knapp 70.000 Euro.",
-          "Die Initiative erweitert das Netz der Wertstoffsammlung in der Gemeinde."
-        ],
-        "cifra": {
-          "numero": "70.000",
-          "unidad": "Euro",
-          "glosa": "So viel hat die Einrichtung dieser beiden neuen Recyclinganlagen gekostet. Die Ausgabe trägt die Gemeinde Piloña."
-        },
-        "palabra": null,
-        "porQue": "Mehr Recyclingpunkte in der Nähe bedeuten weniger Wege zum Mülltrennen — etwas, das den Alltag jedes Einwohners von Infiesto oder La Cueva betrifft.",
         "lugar": "",
         "precio": ""
       }
