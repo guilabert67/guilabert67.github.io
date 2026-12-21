@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-21T09:43:17.465Z",
+  "fecha": "2026-12-21T19:38:07.064Z",
   "puntos": [
     {
+      "concejo": "Villaviciosa",
+      "frase": "Villaviciosa tendrá su primer centro de día: las obras arrancan en enero.",
+      "enlace": "/villaviciosa/las-obras-del-que-sera-el-primer-centro-de-dia-de-villaviciosa-empezar/"
+    },
+    {
       "concejo": "Cabrales",
-      "frase": "Cadenas obligatorias en ocho puertos: consulta tu ruta antes de salir.",
-      "enlace": "/cabrales/la-nieve-obliga-a-usar-cadenas-en-ocho-puertos-de-montana-de-asturias/"
+      "frase": "Sotres lleva a operadoras y administraciones su exigencia de cobertura móvil.",
+      "enlace": "/cabrales/los-vecinos-de-sotres-reclaman-una-solucion-a-los-problemas-de-cobertu/"
     },
     {
       "concejo": "Villaviciosa",
-      "frase": "La DOP sidra invierte 460.000 euros para que reconozcas la contraetiqueta.",
-      "enlace": "/villaviciosa/la-dop-destina-367-867-euros-a-promocionar-la-sidra-en-asturias/"
-    },
-    {
-      "concejo": "Piloña",
-      "frase": "Villaviciosa busca vecinos nuevos y tantea Barcelona para traerlos.",
-      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
+      "frase": "La borrasca Diane dejó 46 incidencias entre Villaviciosa y Llanes el fin de semana.",
+      "enlace": "/villaviciosa/la-borrasca-diane-deja-454-incidencias-en-asturias-46-de-ellas-en-vill/"
     }
   ]
 }

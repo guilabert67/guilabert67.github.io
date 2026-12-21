@@ -1241,6 +1241,16 @@
       "motivo": "el material no da para una noticia",
       "fecha": "2026-12-19T18:51:02.687Z",
       "titulo": "AVISO IMPORTANTE"
+    },
+    "elfielato.es/comarca-de-la-sidra/villaviciosa/villaviciosa-tendra-primer-centro-dia-15-plazas-residencia-portal/20261221163000106644.html": {
+      "motivo": "duplicado de /villaviciosa/las-obras-del-que-sera-el-primer-centro-de-dia-de-villaviciosa-empezar/",
+      "fecha": "2026-12-21T19:35:53.120Z",
+      "titulo": "Villaviciosa tendrá su primer centro de día, con 15 plazas, en la residencia del Portal"
+    },
+    "elbuscolu.com/noticias-villaviciosa/villaviciosa-da-luz-verde-a-las-obras-de-su-primer-centro-de-dia-para-personas-mayores-11277700.html": {
+      "motivo": "duplicado de /villaviciosa/las-obras-del-que-sera-el-primer-centro-de-dia-de-villaviciosa-empezar/",
+      "fecha": "2026-12-21T19:36:02.406Z",
+      "titulo": "Villaviciosa da luz verde a las obras de su primer centro de día para personas mayores"
     }
   },
   "juicios": {
@@ -1471,6 +1481,10 @@
     "coperibadesella.com/19/12/2026/sotres-exige-una-solucion-urgente-a-la-falta-de-cobertura-movil|sotres-lleva-varios-dias-incomunicada-sin-telefonia-movil": {
       "r": "mismo",
       "fecha": "2026-12-19T18:50:07.917Z"
+    },
+    "elbuscolu.com/noticias-de-cabrales/los-vecinos-de-sotres-reclaman-una-solucion-a-los-problemas-de-cobertura-movil-11277698.html|sotres-lleva-varios-dias-incomunicada-sin-telefonia-movil": {
+      "r": "distinto",
+      "fecha": "2026-12-21T19:33:22.684Z"
     }
   }
 }

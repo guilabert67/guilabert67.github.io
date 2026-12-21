@@ -1,5 +1,845 @@
 [
   {
+    "id": "las-obras-del-que-sera-el-primer-centro-de-dia-de-villaviciosa-empezar",
+    "url": "/villaviciosa/las-obras-del-que-sera-el-primer-centro-de-dia-de-villaviciosa-empezar/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "avisos",
+    "titular": "Villaviciosa tendrá su primer centro de día",
+    "entradilla": "Las obras arrancan en enero y el contrato ya está firmado con Grupo Conde.",
+    "cuerpo": [
+      "El concejo de Villaviciosa va a estrenar su primer centro de día. El Ayuntamiento ha cerrado el contrato con la empresa Grupo Conde para ejecutar las obras, que comenzarán en enero.",
+      "El plazo previsto para terminar los trabajos es de cinco meses, lo que situaría la entrega del edificio en torno al verano de 2026."
+    ],
+    "apunte": "Solo cinco meses para ponerse al día con un servicio que ya tardaba.",
+    "enVeinte": [
+      "Villaviciosa contará con su primer centro de día tras firmarse el contrato de obras con Grupo Conde.",
+      "Los trabajos empezarán en enero y tienen un plazo de ejecución de cinco meses.",
+      "Es la primera vez que el concejo dispondrá de este tipo de equipamiento de atención a mayores."
+    ],
+    "cifra": {
+      "numero": "5",
+      "unidad": "meses",
+      "glosa": "Es el plazo que tiene Grupo Conde para terminar las obras. Si los plazos se cumplen, el centro podría estar listo antes de que acabe el verano de 2026."
+    },
+    "palabra": null,
+    "porQue": "Hasta ahora Villaviciosa era el único concejo del entorno sin un centro de día propio; cuando abra, las familias con mayores dependientes tendrán una opción de atención diurna sin salir del concejo.",
+    "etiquetas": [
+      "Villaviciosa",
+      "centro de día",
+      "obras",
+      "servicios sociales"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/21/villaviciosa-mayores-RFi7vbkuNslrueumq3u1rKI-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-21T16:16:17.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/obras-primer-centro-dia-villaviciosa-empezaran-enero-20261221171617-nt.html",
+      "titularOriginal": "Las obras del que será el primer centro de día de Villaviciosa empezarán en enero"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa to open its first day centre",
+        "entradilla": "Work starts in January and the contract with Grupo Conde has already been signed.",
+        "cuerpo": [
+          "The municipality of Villaviciosa is to open its first day centre. The council has signed the contract with Grupo Conde to carry out the works, which will begin in January.",
+          "The scheduled completion time is five months, which would put the handover of the building around the summer of 2026."
+        ],
+        "apunte": "Just five months to catch up on a service that was long overdue.",
+        "enVeinte": [
+          "Villaviciosa will have its first day centre after the construction contract was signed with Grupo Conde.",
+          "Work will begin in January and the completion deadline is five months.",
+          "It is the first time the municipality will have this type of care facility for older people."
+        ],
+        "cifra": {
+          "numero": "5",
+          "unidad": "months",
+          "glosa": "That is the deadline Grupo Conde has to finish the works. If the schedule is met, the centre could be ready before the end of summer 2026."
+        },
+        "palabra": null,
+        "porQue": "Until now Villaviciosa was the only municipality in the area without its own day centre; once it opens, families with dependent elderly relatives will have a daytime care option without leaving the municipality.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa va ouvrir son premier centre de jour",
+        "entradilla": "Les travaux débutent en janvier et le contrat avec Grupo Conde est déjà signé.",
+        "cuerpo": [
+          "La commune de Villaviciosa va inaugurer son premier centre de jour. La mairie a signé le contrat avec l'entreprise Grupo Conde pour réaliser les travaux, qui commenceront en janvier.",
+          "Le délai prévu pour achever les travaux est de cinq mois, ce qui situerait la livraison du bâtiment aux alentours de l'été 2026."
+        ],
+        "apunte": "Cinq mois seulement pour rattraper un service qui se faisait attendre depuis longtemps.",
+        "enVeinte": [
+          "Villaviciosa disposera de son premier centre de jour après la signature du contrat de travaux avec Grupo Conde.",
+          "Les travaux débuteront en janvier et le délai d'exécution est de cinq mois.",
+          "C'est la première fois que la commune sera dotée de ce type d'équipement de prise en charge des personnes âgées."
+        ],
+        "cifra": {
+          "numero": "5",
+          "unidad": "mois",
+          "glosa": "C'est le délai dont dispose Grupo Conde pour achever les travaux. Si les délais sont respectés, le centre pourrait être prêt avant la fin de l'été 2026."
+        },
+        "palabra": null,
+        "porQue": "Jusqu'à présent, Villaviciosa était la seule commune des environs à ne pas disposer de son propre centre de jour ; à son ouverture, les familles ayant des proches âgés dépendants auront une solution de prise en charge de jour sans quitter la commune.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa bekommt sein erstes Tageszentrum",
+        "entradilla": "Die Bauarbeiten beginnen im Januar, der Vertrag mit Grupo Conde ist bereits unterzeichnet.",
+        "cuerpo": [
+          "Die Gemeinde Villaviciosa wird ihr erstes Tageszentrum eröffnen. Das Rathaus hat den Vertrag mit dem Unternehmen Grupo Conde über die Durchführung der Bauarbeiten unterzeichnet, die im Januar beginnen werden.",
+          "Die vorgesehene Bauzeit beträgt fünf Monate, sodass die Übergabe des Gebäudes voraussichtlich im Sommer 2026 erfolgen würde."
+        ],
+        "apunte": "Nur fünf Monate, um bei einem Angebot aufzuholen, das längst überfällig war.",
+        "enVeinte": [
+          "Villaviciosa wird nach der Unterzeichnung des Bauvertrags mit Grupo Conde sein erstes Tageszentrum erhalten.",
+          "Die Arbeiten beginnen im Januar und haben eine Ausführungsfrist von fünf Monaten.",
+          "Es ist das erste Mal, dass die Gemeinde über eine solche Einrichtung zur Betreuung älterer Menschen verfügen wird."
+        ],
+        "cifra": {
+          "numero": "5",
+          "unidad": "Monate",
+          "glosa": "Das ist die Frist, die Grupo Conde für den Abschluss der Bauarbeiten hat. Wenn die Termine eingehalten werden, könnte das Zentrum vor Ende des Sommers 2026 fertig sein."
+        },
+        "palabra": null,
+        "porQue": "Bis jetzt war Villaviciosa die einzige Gemeinde der Umgebung ohne eigenes Tageszentrum; nach der Eröffnung werden Familien mit pflegebedürftigen älteren Angehörigen eine Möglichkeit zur Tagesbetreuung haben, ohne die Gemeinde verlassen zu müssen.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "la-borrasca-diane-deja-454-incidencias-en-asturias-46-de-ellas-en-vill",
+    "url": "/villaviciosa/la-borrasca-diane-deja-454-incidencias-en-asturias-46-de-ellas-en-vill/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "Diane deja 46 incidencias en Villaviciosa y Llanes",
+    "entradilla": "Un fin de semana de cortes, árboles caídos y desprendimientos que el 112 gestionó con miles de llamadas.",
+    "cuerpo": [
+      "La borrasca Diane sacudió Asturias con fuerza: el 112 registró 454 incidencias en toda la región, 46 de ellas repartidas entre Villaviciosa y Llanes.",
+      "Durante esos días el teléfono de emergencias no paró: 9.340 llamadas atendidas, con carreteras cortadas, árboles tirados en la calzada y desprendimientos como protagonistas."
+    ],
+    "apunte": "46 incidencias en dos concejos: la Diane no vino de visita.",
+    "enVeinte": [
+      "La borrasca Diane provocó 454 incidencias en Asturias, 46 de ellas en Villaviciosa y Llanes.",
+      "El 112 atendió 9.340 llamadas durante el fin de semana de la borrasca.",
+      "Cortes de carretera, árboles caídos y desprendimientos fueron los principales problemas."
+    ],
+    "cifra": {
+      "numero": "9.340",
+      "unidad": "llamadas al 112",
+      "glosa": "Eso es el volumen que gestionó el servicio de emergencias asturiano en un solo fin de semana de borrasca. Para hacerse una idea: en condiciones normales ese número se reparte en bastantes más días."
+    },
+    "palabra": null,
+    "porQue": "Villaviciosa acumuló una parte significativa de las incidencias regionales, lo que da idea de lo que aguantaron carreteras y montes del concejo ese fin de semana.",
+    "etiquetas": [
+      "borrasca Diane",
+      "emergencias",
+      "Villaviciosa",
+      "112"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/la-borrasca-diane-deja-454-incidencias-en-asturias-11277699.jpg",
+    "fecha": "2026-12-21T14:52:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-asturias/la-borrasca-diane-deja-454-incidencias-en-asturias-46-de-ellas-en-villaviciosa-y-llanes-11277699.html",
+      "titularOriginal": "La borrasca Diane deja 454 incidencias en Asturias, 46 de ellas en Villaviciosa y Llanes"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Diane leaves 46 incidents in Villaviciosa and Llanes",
+        "entradilla": "A weekend of road closures, fallen trees and landslides that the 112 emergency service handled with thousands of calls.",
+        "cuerpo": [
+          "Storm Diane hit Asturias hard: the 112 emergency service recorded 454 incidents across the region, 46 of them spread between Villaviciosa and Llanes.",
+          "Throughout those days the emergency line never stopped: 9,340 calls answered, with blocked roads, trees down on the carriageway and landslides as the main features."
+        ],
+        "apunte": "46 incidents across two municipalities: Diane was no casual visitor.",
+        "enVeinte": [
+          "Storm Diane caused 454 incidents in Asturias, 46 of them in Villaviciosa and Llanes.",
+          "The 112 service handled 9,340 calls over the storm weekend.",
+          "Road closures, fallen trees and landslides were the main problems."
+        ],
+        "cifra": {
+          "numero": "9,340",
+          "unidad": "calls to 112",
+          "glosa": "That is the volume handled by the Asturian emergency service in a single storm weekend. To put it in context: in normal conditions that number is spread over many more days."
+        },
+        "palabra": null,
+        "porQue": "Villaviciosa accounted for a significant share of the regional incidents, which gives a sense of what the roads and hillsides of the municipality had to withstand that weekend.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Diane laisse 46 incidents à Villaviciosa et Llanes",
+        "entradilla": "Un week-end de coupures de route, d'arbres tombés et d'éboulements que le 112 a géré avec des milliers d'appels.",
+        "cuerpo": [
+          "La tempête Diane a frappé les Asturies avec violence : le 112 a enregistré 454 incidents dans toute la région, dont 46 répartis entre Villaviciosa et Llanes.",
+          "Pendant ces journées, la ligne d'urgence n'a pas cessé de sonner : 9 340 appels traités, avec des routes coupées, des arbres couchés sur la chaussée et des éboulements en tête de liste."
+        ],
+        "apunte": "46 incidents dans deux communes : Diane n'est pas passée en touriste.",
+        "enVeinte": [
+          "La tempête Diane a provoqué 454 incidents aux Asturies, dont 46 à Villaviciosa et Llanes.",
+          "Le 112 a traité 9 340 appels durant le week-end de la tempête.",
+          "Coupures de route, arbres tombés et éboulements ont été les principaux problèmes."
+        ],
+        "cifra": {
+          "numero": "9 340",
+          "unidad": "appels au 112",
+          "glosa": "C'est le volume traité par les services d'urgence asturiens en un seul week-end de tempête. Pour se faire une idée : en temps normal, ce chiffre se répartit sur bien plus de jours."
+        },
+        "palabra": null,
+        "porQue": "Villaviciosa a concentré une part significative des incidents régionaux, ce qui donne une idée de ce qu'ont subi les routes et les versants de la commune ce week-end.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Diane hinterlässt 46 Vorfälle in Villaviciosa und Llanes",
+        "entradilla": "Ein Wochenende mit Straßensperrungen, umgestürzten Bäumen und Erdrutschen, das den Notruf 112 mit tausenden Anrufen beschäftigte.",
+        "cuerpo": [
+          "Das Sturmtief Diane traf Asturien mit voller Wucht: Der Notruf 112 verzeichnete 454 Vorfälle in der gesamten Region, davon 46 verteilt auf Villaviciosa und Llanes.",
+          "An diesen Tagen stand das Notruftelefon nicht still: 9.340 entgegengenommene Anrufe, mit gesperrten Straßen, umgestürzten Bäumen auf der Fahrbahn und Erdrutschen als Hauptproblemen."
+        ],
+        "apunte": "46 Vorfälle in zwei Gemeinden: Diane kam nicht auf Besuch.",
+        "enVeinte": [
+          "Das Sturmtief Diane verursachte 454 Vorfälle in Asturien, davon 46 in Villaviciosa und Llanes.",
+          "Der Notruf 112 nahm am Sturmwochenende 9.340 Anrufe entgegen.",
+          "Straßensperrungen, umgestürzte Bäume und Erdrutsche waren die Hauptprobleme."
+        ],
+        "cifra": {
+          "numero": "9.340",
+          "unidad": "Anrufe beim Notruf 112",
+          "glosa": "Das ist das Volumen, das der asturische Notruf an einem einzigen Sturmwochenende bewältigte. Zum Vergleich: Unter normalen Bedingungen verteilt sich diese Zahl auf deutlich mehr Tage."
+        },
+        "palabra": null,
+        "porQue": "Villaviciosa trug einen erheblichen Anteil der regionalen Vorfälle, was zeigt, was die Straßen und Hänge der Gemeinde an jenem Wochenende aushalten mussten.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "los-vecinos-de-sotres-reclaman-una-solucion-a-los-problemas-de-cobertu",
+    "url": "/cabrales/los-vecinos-de-sotres-reclaman-una-solucion-a-los-problemas-de-cobertu/",
+    "concejo": "Cabrales",
+    "concejoSlug": "cabrales",
+    "seccion": "actualidad",
+    "titular": "Sotres exige cobertura móvil a operadoras y administraciones",
+    "entradilla": "La Asociación Vecinal lleva la queja ante quienes tienen la mano para resolverla.",
+    "cuerpo": [
+      "Los vecinos de Sotres, en el concejo de Cabrales, están hartos de vivir sin señal móvil. Su asociación vecinal ha pedido formalmente a las administraciones y a las compañías de telecomunicaciones que pongan remedio.",
+      "El material disponible no detalla qué solución concreta se pide ni qué respuesta han dado las partes implicadas hasta el momento."
+    ],
+    "apunte": "En Sotres se sube a ver los Picos; bajar una foto al grupo de WhatsApp, ya es otro asunto.",
+    "enVeinte": [
+      "La Asociación Vecinal de Sotres ha pedido a administraciones y operadoras que solucionen la falta de cobertura móvil en la localidad.",
+      "Sotres es un pueblo del concejo de Cabrales, en la montaña asturiana, y la mala señal lleva tiempo siendo un problema para sus residentes.",
+      "Por ahora no hay respuesta pública ni plazos conocidos por parte de las instituciones o las compañías."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "majada",
+      "como": "ma-já-da",
+      "definicion": "Lugar de la montaña donde los pastores recogen el ganado y se instalan temporalmente durante el verano. Sotres es uno de los pueblos de Cabrales conocidos por sus majadas y su tradición quesera."
+    },
+    "porQue": "Sin cobertura móvil, llamar a urgencias, gestionar cualquier trámite o simplemente comunicarse desde Sotres depende del azar; que alguien lo exija oficialmente es el primer paso para que cambie.",
+    "etiquetas": [
+      "Sotres",
+      "Cabrales",
+      "cobertura móvil",
+      "vecinos"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/los-vecinos-de-sotres-reclaman-una-solucion-a-los-958e61a7.jpg",
+    "fecha": "2026-12-21T14:40:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-de-cabrales/los-vecinos-de-sotres-reclaman-una-solucion-a-los-problemas-de-cobertura-movil-11277698.html",
+      "titularOriginal": "Los vecinos de Sotres reclaman una solución a los problemas de cobertura móvil"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Sotres demands mobile coverage from operators and authorities",
+        "entradilla": "The residents' association takes the complaint to those with the power to fix it.",
+        "cuerpo": [
+          "The residents of Sotres, in the municipality of Cabrales, are fed up with living without a mobile signal. Their residents' association has formally asked the authorities and telecommunications companies to find a solution.",
+          "The available material does not detail what specific solution is being requested, nor what response the parties involved have given so far."
+        ],
+        "apunte": "People come up to Sotres to see the Picos; getting a photo down to the WhatsApp group is quite another matter.",
+        "enVeinte": [
+          "The Asociación Vecinal de Sotres has asked authorities and operators to solve the lack of mobile coverage in the village.",
+          "Sotres is a village in the municipality of Cabrales, in the Asturian mountains, and poor signal has long been a problem for its residents.",
+          "So far there is no public response or known timeline from the institutions or the companies."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "majada",
+          "como": "ma-HÁ-da",
+          "definicion": "A mountain shelter where shepherds gather their livestock and stay temporarily during summer. Sotres is one of the villages in Cabrales known for its majadas and its cheesemaking tradition."
+        },
+        "porQue": "Without mobile coverage, calling emergency services, handling any official paperwork or simply staying in touch from Sotres is left to chance; someone demanding it officially is the first step towards change.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Sotres exige une couverture mobile des opérateurs et des administrations",
+        "entradilla": "L'association de quartier porte la plainte devant ceux qui ont le pouvoir d'y remédier.",
+        "cuerpo": [
+          "Les habitants de Sotres, dans la commune de Cabrales, en ont assez de vivre sans réseau mobile. Leur association de quartier a demandé formellement aux administrations et aux opérateurs de télécommunications de trouver une solution.",
+          "Les éléments disponibles ne précisent pas quelle solution concrète est demandée ni quelle réponse les parties concernées ont apportée jusqu'à présent."
+        ],
+        "apunte": "On monte à Sotres pour voir les Picos ; envoyer une photo sur le groupe WhatsApp, c'est une autre histoire.",
+        "enVeinte": [
+          "L'Asociación Vecinal de Sotres a demandé aux administrations et aux opérateurs de résoudre le manque de couverture mobile dans le village.",
+          "Sotres est un village de la commune de Cabrales, dans la montagne asturienne, et le mauvais réseau est depuis longtemps un problème pour ses habitants.",
+          "Pour l'heure, il n'y a pas de réponse publique ni de calendrier connu de la part des institutions ou des opérateurs."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "majada",
+          "como": "ma-HÁ-da",
+          "definicion": "Lieu de montagne où les bergers rassemblent leur bétail et s'installent temporairement pendant l'été. Sotres est l'un des villages de Cabrales connus pour ses majadas et sa tradition fromagère."
+        },
+        "porQue": "Sans couverture mobile, appeler les secours, effectuer n'importe quelle démarche ou simplement communiquer depuis Sotres relève du hasard ; qu'un acteur l'exige officiellement est le premier pas vers un changement.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Sotres fordert Mobilfunkempfang von Betreibern und Behörden",
+        "entradilla": "Der Bewohnerverein trägt die Beschwerde an jene heran, die das Problem lösen können.",
+        "cuerpo": [
+          "Die Einwohner von Sotres, in der Gemeinde Cabrales, haben es satt, ohne Mobilfunknetz zu leben. Ihr Bewohnerverein hat die Behörden und Telekommunikationsunternehmen formell aufgefordert, Abhilfe zu schaffen.",
+          "Das verfügbare Material gibt weder an, welche konkrete Lösung gefordert wird, noch welche Antwort die beteiligten Parteien bisher gegeben haben."
+        ],
+        "apunte": "Man fährt nach Sotres, um die Picos zu sehen; ein Foto in die WhatsApp-Gruppe zu schicken ist hingegen eine ganz andere Sache.",
+        "enVeinte": [
+          "Die Asociación Vecinal de Sotres hat Behörden und Mobilfunkanbieter aufgefordert, den fehlenden Netzempfang im Ort zu beheben.",
+          "Sotres ist ein Dorf in der Gemeinde Cabrales im asturischen Gebirge, und schlechter Empfang ist seit Langem ein Problem für die Bewohner.",
+          "Bisher gibt es weder eine öffentliche Reaktion noch bekannte Fristen seitens der Institutionen oder der Unternehmen."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "majada",
+          "como": "ma-HÁ-da",
+          "definicion": "Ein Ort in den Bergen, an dem Hirten ihr Vieh zusammentreiben und während des Sommers vorübergehend leben. Sotres ist eines der Dörfer in Cabrales, die für ihre Majadas und ihre Käsetradition bekannt sind."
+        },
+        "porQue": "Ohne Mobilfunkempfang hängt es in Sotres vom Zufall ab, ob man den Notruf erreicht, Behördengänge erledigt oder schlicht erreichbar ist; dass jemand dies offiziell einfordert, ist der erste Schritt zur Veränderung.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "acuerdo-de-desistimiento-del-procedimiento-selectivo-para-el-acceso-a-",
+    "url": "/villaviciosa/acuerdo-de-desistimiento-del-procedimiento-selectivo-para-el-acceso-a-/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "trabajo",
+    "titular": "Villaviciosa cancela la oposición de cuatro auxiliares",
+    "entradilla": "Quienes pagaron la tasa de examen recuperarán el dinero cuando el ayuntamiento habilite el trámite.",
+    "cuerpo": [
+      "La Junta de Gobierno Local de Villaviciosa decidió el 14 de diciembre de 2026 retirar el proceso selectivo que debía cubrir cuatro plazas de Auxiliar Administrativo en régimen de funcionario de carrera. La convocatoria, que arrancó en primavera de 2025, quedó sin efecto.",
+      "El ayuntamiento devolverá a todos los aspirantes presentados el importe que abonaron en concepto de derechos de examen. Todavía no hay plazo ni formulario disponible: el consistorio anuncia que próximamente abrirá un trámite específico para pedirla.",
+      "Quien se hubiera presentado a estas oposiciones debe estar pendiente de ese aviso para solicitar la devolución en cuanto se habilite la vía."
+    ],
+    "apunte": "Cuatro plazas que no llegaron a examinarse, y ahora toca recuperar lo que se pagó.",
+    "enVeinte": [
+      "El ayuntamiento de Villaviciosa ha cancelado la oposición para cubrir cuatro plazas de Auxiliar Administrativo convocadas en 2025.",
+      "Los aspirantes que pagaron la tasa de examen tienen derecho a que se les devuelva el importe.",
+      "El trámite para pedir esa devolución aún no está disponible; el consistorio lo anunciará próximamente."
+    ],
+    "cifra": {
+      "numero": "4",
+      "unidad": "plazas canceladas",
+      "glosa": "Eran cuatro puestos de Auxiliar Administrativo que el ayuntamiento debía cubrir con personal funcionario de carrera. Las ofertas de empleo público de 2022 y 2024 las recogían, pero el proceso se cierra ahora sin que nadie llegara a examinarse."
+    },
+    "palabra": {
+      "termino": "OPE",
+      "como": "o-pe-e",
+      "definicion": "Oferta de Empleo Público: el documento anual en que un ayuntamiento declara qué puestos tiene vacantes y piensa cubrir. Publicarla obliga a convocar las plazas en un plazo determinado; si el proceso se abandona, como aquí, hay que dejar constancia oficial del desistimiento."
+    },
+    "porQue": "Quien se apuntó a estas oposiciones y pagó la tasa debe esperar el aviso del ayuntamiento para recuperar su dinero; sin ese trámite, no llega solo.",
+    "etiquetas": [
+      "Villaviciosa",
+      "empleo público",
+      "oposiciones",
+      "devolución tasa"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-21T14:22:41.000Z",
+    "fuente": {
+      "nombre": "Ayuntamiento de Villaviciosa",
+      "url": "https://www.villaviciosa.es/-/acuerdo-de-desistimiento-del-procedimiento-selectivo-para-el-acceso-a-cuatro-plazas-de-auxiliar-administrativo-del-ayuntamiento-de-villaviciosa-ope-2022-y-2024-",
+      "titularOriginal": "Acuerdo de desistimiento del procedimiento selectivo para el acceso a cuatro plazas de Auxiliar Administrativo del Ayuntamiento de Villaviciosa (OPE 2022 Y 2024)",
+      "oficial": true
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa cancels the recruitment process for four administrative posts",
+        "entradilla": "Those who paid the exam fee will get their money back once the council sets up the refund procedure.",
+        "cuerpo": [
+          "The Junta de Gobierno Local of Villaviciosa decided on 14 December 2026 to withdraw the selection process that was due to fill four posts of Administrative Assistant as career civil servants. The call, which had opened in spring 2025, was declared void.",
+          "The council will refund all applicants the amount they paid in examination fees. No deadline or form is yet available: the council announces that it will shortly open a specific procedure to request the refund.",
+          "Anyone who applied for these posts should watch out for that announcement so they can request their refund as soon as the procedure is open."
+        ],
+        "apunte": "Four posts that never reached the exam stage, and now it is time to recover what was paid.",
+        "enVeinte": [
+          "The council of Villaviciosa has cancelled the recruitment process for four Administrative Assistant posts advertised in 2025.",
+          "Applicants who paid the exam fee are entitled to a refund.",
+          "The procedure to request that refund is not yet available; the council will announce it shortly."
+        ],
+        "cifra": {
+          "numero": "4",
+          "unidad": "cancelled posts",
+          "glosa": "These were four Administrative Assistant posts that the council was required to fill with career civil servants. They were included in the public employment offers of 2022 and 2024, but the process is now closed without anyone having sat an exam."
+        },
+        "palabra": {
+          "termino": "OPE",
+          "como": "o-pe-e",
+          "definicion": "Oferta de Empleo Público: the annual document in which a council declares which posts are vacant and it intends to fill. Publishing it creates a legal obligation to open a recruitment process within a set period; if the process is abandoned, as here, the withdrawal must be formally recorded."
+        },
+        "porQue": "Anyone who applied for these posts and paid the fee must wait for the council's announcement to get their money back; without that procedure, the refund does not happen automatically.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa annule le concours pour quatre postes d'agents administratifs",
+        "entradilla": "Ceux qui ont payé les droits d'inscription seront remboursés une fois que la mairie aura mis en place la procédure.",
+        "cuerpo": [
+          "La Junta de Gobierno Local de Villaviciosa a décidé le 14 décembre 2026 de retirer la procédure de sélection destinée à pourvoir quatre postes d'agent administratif en qualité de fonctionnaires titulaires. L'appel à candidatures, lancé au printemps 2025, a été annulé.",
+          "La mairie remboursera à tous les candidats inscrits le montant qu'ils ont versé au titre des droits d'inscription. Aucun délai ni formulaire n'est encore disponible : la mairie annonce qu'elle ouvrira prochainement une procédure spécifique pour en faire la demande.",
+          "Toute personne ayant candidaté à ce concours doit rester attentive à cet avis afin de demander le remboursement dès que la voie sera ouverte."
+        ],
+        "apunte": "Quatre postes qui n'ont jamais atteint l'étape des épreuves, et il s'agit maintenant de récupérer ce qui a été payé.",
+        "enVeinte": [
+          "La mairie de Villaviciosa a annulé le concours pour quatre postes d'agent administratif ouverts en 2025.",
+          "Les candidats qui ont payé les droits d'inscription ont droit à un remboursement.",
+          "La procédure pour demander ce remboursement n'est pas encore disponible ; la mairie l'annoncera prochainement."
+        ],
+        "cifra": {
+          "numero": "4",
+          "unidad": "postes annulés",
+          "glosa": "Il s'agissait de quatre postes d'agent administratif que la mairie devait pourvoir avec des fonctionnaires titulaires. Ils figuraient dans les offres d'emploi public de 2022 et de 2024, mais la procédure se clôt aujourd'hui sans qu'aucun candidat n'ait passé d'épreuve."
+        },
+        "palabra": {
+          "termino": "OPE",
+          "como": "o-pe-e",
+          "definicion": "Oferta de Empleo Público : le document annuel par lequel une mairie déclare quels postes sont vacants et qu'elle entend pourvoir. Sa publication crée l'obligation d'ouvrir un concours dans un délai déterminé ; si la procédure est abandonnée, comme ici, le désistement doit être officiellement constaté."
+        },
+        "porQue": "Toute personne inscrite à ce concours et ayant payé les droits doit attendre l'avis de la mairie pour récupérer son argent ; sans cette procédure, le remboursement ne se fait pas automatiquement.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa bricht das Auswahlverfahren für vier Verwaltungsstellen ab",
+        "entradilla": "Wer die Prüfungsgebühr bezahlt hat, bekommt sein Geld zurück, sobald das Rathaus das entsprechende Verfahren eingerichtet hat.",
+        "cuerpo": [
+          "Die Junta de Gobierno Local von Villaviciosa beschloss am 14. Dezember 2026, das Auswahlverfahren zur Besetzung von vier Stellen als Verwaltungsassistent im Beamtenverhältnis auf Lebenszeit zurückzuziehen. Die Ausschreibung, die im Frühjahr 2025 begonnen hatte, wurde für nichtig erklärt.",
+          "Das Rathaus wird allen Bewerbern den Betrag erstatten, den sie als Prüfungsgebühr entrichtet haben. Eine Frist oder ein Formular sind noch nicht verfügbar: Das Rathaus kündigt an, dass es in Kürze ein eigenes Verfahren für die Rückerstattung öffnen wird.",
+          "Wer sich für dieses Auswahlverfahren beworben hat, sollte diese Ankündigung aufmerksam verfolgen, um die Rückerstattung zu beantragen, sobald der Weg dafür freigegeben ist."
+        ],
+        "apunte": "Vier Stellen, die nie die Prüfungsphase erreichten, und nun gilt es, das gezahlte Geld zurückzubekommen.",
+        "enVeinte": [
+          "Das Rathaus von Villaviciosa hat das Auswahlverfahren für vier im Jahr 2025 ausgeschriebene Stellen als Verwaltungsassistent abgebrochen.",
+          "Bewerber, die die Prüfungsgebühr bezahlt haben, haben Anspruch auf Rückerstattung.",
+          "Das Verfahren zur Beantragung dieser Rückerstattung ist noch nicht verfügbar; das Rathaus wird es in Kürze bekanntgeben."
+        ],
+        "cifra": {
+          "numero": "4",
+          "unidad": "abgebrochene Stellen",
+          "glosa": "Es handelte sich um vier Stellen als Verwaltungsassistent, die das Rathaus mit Beamten auf Lebenszeit besetzen musste. Sie waren in den öffentlichen Stellenangeboten von 2022 und 2024 enthalten, doch das Verfahren wird nun abgeschlossen, ohne dass jemand eine Prüfung abgelegt hätte."
+        },
+        "palabra": {
+          "termino": "OPE",
+          "como": "o-pe-e",
+          "definicion": "Oferta de Empleo Público: das jährliche Dokument, in dem ein Rathaus erklärt, welche Stellen vakant sind und besetzt werden sollen. Seine Veröffentlichung verpflichtet dazu, innerhalb einer bestimmten Frist ein Auswahlverfahren einzuleiten; wird das Verfahren aufgegeben, wie hier, muss der Rückzug offiziell festgehalten werden."
+        },
+        "porQue": "Wer sich für dieses Auswahlverfahren angemeldet und die Gebühr bezahlt hat, muss auf die Ankündigung des Rathauses warten, um sein Geld zurückzubekommen; ohne dieses Verfahren geschieht die Rückerstattung nicht von selbst.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "l-ablanera-regresa-a-la-navidad-con-un-nuevo-libro-alguien-pica-en-la-",
+    "url": "/pilona/l-ablanera-regresa-a-la-navidad-con-un-nuevo-libro-alguien-pica-en-la-/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "deporte-y-cultura",
+    "titular": "L'Ablanera estrena libro por Navidad",
+    "entradilla": "Enrique Carballeira recoge la leyenda que él mismo creó y añade cuentos inéditos de este personaje navideño asturiano.",
+    "cuerpo": [
+      "El autor piloñés Enrique Carballeira publica 'Alguien pica en la ventana', un libro que reúne la leyenda original de L'Ablanera —el personaje mitológico navideño asturiano que él mismo imaginó— junto a varios relatos nuevos que amplían su mundo y dan más presencia a sus personajes.",
+      "Las ilustraciones también son de Carballeira. El libro busca, según explica él mismo, mantener viva una tradición propia y llevarla a quienes aún no la conocen, especialmente a los más pequeños.",
+      "L'Ablanera ya tiene presencia en Piloña estas fechas con encuentros en vivo que protagoniza Rosa, el personaje, en el concejo."
+    ],
+    "apunte": "Alguien pica en la ventana. En Navidad, uno nunca sabe.",
+    "enVeinte": [
+      "Enrique Carballeira publica un nuevo libro de L'Ablanera, el personaje navideño asturiano que él mismo creó.",
+      "El volumen recoge la leyenda original y añade cuentos inéditos con nuevos personajes de ese universo.",
+      "El personaje ya está presente en Piloña estas fechas con apariciones en vivo."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "L'Ablanera",
+      "como": "l'abla-NÉ-ra",
+      "definicion": "Personaje mitológico navideño asturiano creado por Enrique Carballeira. No viene de la tradición antigua: es una leyenda de autor, nacida en Piloña, que busca llenar el hueco de una figura navideña propia de Asturias."
+    },
+    "porQue": "Piloña tiene un personaje navideño propio que ya forma parte de las fiestas del concejo; este libro es la forma de que la historia no se quede solo en los encuentros en vivo y pase también a las casas.",
+    "etiquetas": [
+      "L'Ablanera",
+      "Navidad asturiana",
+      "Piloña",
+      "mitología"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "letras",
+    "lugar": "Piloña",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://lacronicadepilona.com/wp-content/uploads/la-ablanera-1.webp",
+    "fecha": "2026-12-21T11:43:05.000Z",
+    "fuente": {
+      "nombre": "Piloña · feed propio",
+      "url": "https://lacronicadepilona.com/lablanera-regresa-a-la-navidad-con-un-nuevo-libro-alguien-pica-en-la-ventana/",
+      "titularOriginal": "L’Ablanera regresa a la Navidad con un nuevo libro: «Alguien pica en la ventana»"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "L'Ablanera launches a book for Christmas",
+        "entradilla": "Enrique Carballeira brings together the legend he himself created and adds new, previously unpublished stories featuring this Asturian Christmas character.",
+        "cuerpo": [
+          "Piloña author Enrique Carballeira publishes 'Alguien pica en la ventana', a book that gathers the original legend of L'Ablanera — the Asturian mythological Christmas character he himself imagined — alongside several new stories that expand her world and give greater presence to her characters.",
+          "The illustrations are also by Carballeira. The book aims, as he explains himself, to keep an original tradition alive and bring it to those who do not yet know it, especially the youngest readers.",
+          "L'Ablanera already has a presence in Piloña at this time of year, with live encounters featuring Rosa, the character, across the municipality."
+        ],
+        "apunte": "Alguien pica en la ventana. At Christmas, one never knows.",
+        "enVeinte": [
+          "Enrique Carballeira publishes a new book about L'Ablanera, the Asturian Christmas character he himself created.",
+          "The volume brings together the original legend and adds previously unpublished stories with new characters from that world.",
+          "The character is already present in Piloña at this time of year with live appearances."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "L'Ablanera",
+          "como": "l'abla-NÉ-ra",
+          "definicion": "An Asturian mythological Christmas character created by Enrique Carballeira. She does not come from ancient tradition: she is an authored legend, born in Piloña, that seeks to fill the gap left by the absence of a Christmas figure of Asturias's own."
+        },
+        "porQue": "Piloña has its own Christmas character who is already part of the municipality's festivities; this book is the way to ensure the story does not remain confined to live encounters and reaches people's homes as well.",
+        "lugar": "Piloña",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "L'Ablanera sort un livre pour Noël",
+        "entradilla": "Enrique Carballeira rassemble la légende qu'il a lui-même créée et ajoute des contes inédits mettant en scène ce personnage de Noël asturien.",
+        "cuerpo": [
+          "L'auteur piloñés Enrique Carballeira publie 'Alguien pica en la ventana', un livre qui réunit la légende originale de L'Ablanera — le personnage mythologique de Noël asturien qu'il a lui-même imaginé — ainsi que plusieurs récits nouveaux qui élargissent son univers et donnent plus de place à ses personnages.",
+          "Les illustrations sont également de Carballeira. Le livre cherche, selon ses propres mots, à maintenir vivante une tradition propre et à la faire connaître à ceux qui ne la connaissent pas encore, en particulier aux plus jeunes.",
+          "L'Ablanera est déjà présente à Piloña en cette période de l'année avec des rencontres en direct mettant en scène Rosa, le personnage, dans la commune."
+        ],
+        "apunte": "Alguien pica en la ventana. À Noël, on ne sait jamais.",
+        "enVeinte": [
+          "Enrique Carballeira publie un nouveau livre sur L'Ablanera, le personnage de Noël asturien qu'il a lui-même créé.",
+          "Le volume rassemble la légende originale et ajoute des contes inédits avec de nouveaux personnages de cet univers.",
+          "Le personnage est déjà présent à Piloña en cette période de l'année avec des apparitions en direct."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "L'Ablanera",
+          "como": "l'abla-NÉ-ra",
+          "definicion": "Personnage mythologique de Noël asturien créé par Enrique Carballeira. Elle ne vient pas d'une tradition ancienne : c'est une légende d'auteur, née à Piloña, qui cherche à combler l'absence d'une figure de Noël propre aux Asturies."
+        },
+        "porQue": "Piloña possède son propre personnage de Noël qui fait déjà partie des fêtes de la commune ; ce livre est la façon de faire en sorte que l'histoire ne reste pas cantonnée aux rencontres en direct et entre aussi dans les foyers.",
+        "lugar": "Piloña",
+        "precio": ""
+      },
+      "de": {
+        "titular": "L'Ablanera bringt zu Weihnachten ein Buch heraus",
+        "entradilla": "Enrique Carballeira versammelt die Legende, die er selbst geschaffen hat, und fügt unveröffentlichte Geschichten über diese asturische Weihnachtsfigur hinzu.",
+        "cuerpo": [
+          "Der Autor aus Piloña, Enrique Carballeira, veröffentlicht 'Alguien pica en la ventana', ein Buch, das die ursprüngliche Legende von L'Ablanera — der asturischen mythologischen Weihnachtsfigur, die er selbst erdacht hat — zusammen mit mehreren neuen Erzählungen vereint, die ihre Welt erweitern und ihren Figuren mehr Raum geben.",
+          "Die Illustrationen stammen ebenfalls von Carballeira. Das Buch soll nach seinen eigenen Worten eine eigene Tradition lebendig halten und sie denen näherbringen, die sie noch nicht kennen — vor allem den Jüngsten.",
+          "L'Ablanera ist in dieser Zeit des Jahres bereits in Piloña präsent, mit Live-Begegnungen, bei denen Rosa, die Figur, in der Gemeinde auftritt."
+        ],
+        "apunte": "Alguien pica en la ventana. Zu Weihnachten weiß man nie.",
+        "enVeinte": [
+          "Enrique Carballeira veröffentlicht ein neues Buch über L'Ablanera, die asturische Weihnachtsfigur, die er selbst geschaffen hat.",
+          "Der Band vereint die ursprüngliche Legende und fügt unveröffentlichte Geschichten mit neuen Figuren aus diesem Universum hinzu.",
+          "Die Figur ist in dieser Zeit des Jahres bereits in Piloña mit Live-Auftritten präsent."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "L'Ablanera",
+          "como": "l'abla-NÉ-ra",
+          "definicion": "Eine asturische mythologische Weihnachtsfigur, geschaffen von Enrique Carballeira. Sie entstammt keiner alten Überlieferung: Es handelt sich um eine Autorlegende, geboren in Piloña, die die Lücke einer eigenen asturischen Weihnachtsfigur schließen möchte."
+        },
+        "porQue": "Piloña hat eine eigene Weihnachtsfigur, die bereits Teil der Feste der Gemeinde ist; dieses Buch sorgt dafür, dass die Geschichte nicht nur bei den Live-Begegnungen bleibt, sondern auch in die Häuser einzieht.",
+        "lugar": "Piloña",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "pilona-invita-a-sus-mayores-a-compartir-mesa-estas-fiestas-para-combat",
+    "url": "/pilona/pilona-invita-a-sus-mayores-a-compartir-mesa-estas-fiestas-para-combat/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "avisos",
+    "titular": "Infiesto reúne a sus mayores en la mesa estas fiestas",
+    "entradilla": "El Ayuntamiento de Piloña organiza una comida navideña para que nadie pase solo los días más familiares del año.",
+    "cuerpo": [
+      "Piloña pone en marcha una iniciativa para que las personas mayores del concejo compartan mesa durante las fiestas navideñas, una manera de hacer frente a la soledad que se agudiza en estas fechas.",
+      "Hoy es el último día para apuntarse, así que quien quiera sumarse tiene que moverse antes de que acabe la jornada."
+    ],
+    "apunte": "El plazo cierra hoy: si conoces a alguien que debería apuntarse, es el momento de llamarle.",
+    "enVeinte": [
+      "Piloña organiza una comida navideña para que las personas mayores no estén solas durante las fiestas.",
+      "El Ayuntamiento impulsa la iniciativa para combatir la soledad en las fechas más familiares del año.",
+      "Hoy es el último día para inscribirse."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Si tienes un vecino o familiar mayor que vive solo en el concejo, hoy se cierra el plazo para que pueda sumarse a esta comida.",
+    "etiquetas": [
+      "mayores",
+      "Piloña",
+      "Navidad",
+      "soledad"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2023/12/14/2023121413044529009.jpg",
+    "fecha": "2026-12-21T11:00:00.000Z",
+    "fuente": {
+      "nombre": "Piloña · feed propio",
+      "url": "https://www.elfielato.es/comarca-picos-europa/pilona/pilona-invita-mayores-compartir-mesa-fiestas-combatir-soledad/20261221120000106636.html",
+      "titularOriginal": "Piloña invita a sus mayores a compartir mesa estas fiestas para combatir la soledad"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Infiesto gathers its elderly residents around the table this festive season",
+        "entradilla": "The Piloña council organises a Christmas meal so that no one spends the most family days of the year alone.",
+        "cuerpo": [
+          "Piloña is launching an initiative so that elderly people in the municipality can share a meal during the Christmas holidays — a way of tackling the loneliness that grows sharper at this time of year.",
+          "Today is the last day to sign up, so anyone who wants to join in must act before the day is out."
+        ],
+        "apunte": "The deadline closes today: if you know someone who should sign up, now is the time to give them a call.",
+        "enVeinte": [
+          "Piloña is organising a Christmas meal so that elderly people are not alone during the holidays.",
+          "The council is driving the initiative to combat loneliness during the most family-centred time of year.",
+          "Today is the last day to register."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "If you have an elderly neighbour or relative living alone in the municipality, today is the deadline for them to join this meal.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Infiesto réunit ses aînés à table pour les fêtes",
+        "entradilla": "La mairie de Piloña organise un repas de Noël pour que personne ne passe seul les jours les plus familiaux de l'année.",
+        "cuerpo": [
+          "Piloña lance une initiative pour que les personnes âgées de la commune partagent un repas pendant les fêtes de Noël — une façon de lutter contre la solitude qui s'accentue à cette période de l'année.",
+          "Aujourd'hui est le dernier jour pour s'inscrire, aussi ceux qui souhaitent participer doivent agir avant la fin de la journée."
+        ],
+        "apunte": "Le délai se clôt aujourd'hui : si vous connaissez quelqu'un qui devrait s'inscrire, c'est le moment de lui passer un coup de fil.",
+        "enVeinte": [
+          "Piloña organise un repas de Noël pour que les personnes âgées ne soient pas seules pendant les fêtes.",
+          "La mairie porte cette initiative pour combattre la solitude durant les jours les plus familiaux de l'année.",
+          "Aujourd'hui est le dernier jour pour s'inscrire."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Si vous avez un voisin ou un proche âgé vivant seul dans la commune, le délai pour qu'il puisse rejoindre ce repas se clôt aujourd'hui.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Infiesto vereint seine älteren Bewohner in der Weihnachtszeit am Tisch",
+        "entradilla": "Das Rathaus von Piloña organisiert ein Weihnachtsessen, damit niemand die familiärsten Tage des Jahres allein verbringt.",
+        "cuerpo": [
+          "Piloña startet eine Initiative, damit ältere Menschen in der Gemeinde während der Weihnachtsfeiertage gemeinsam an einem Tisch sitzen — ein Weg, um der Einsamkeit entgegenzuwirken, die sich in dieser Zeit oft verstärkt.",
+          "Heute ist der letzte Tag zur Anmeldung, wer also mitmachen möchte, muss sich noch vor Ende des Tages melden."
+        ],
+        "apunte": "Die Frist endet heute: Wenn Sie jemanden kennen, der sich anmelden sollte, ist jetzt der richtige Moment, ihn anzurufen.",
+        "enVeinte": [
+          "Piloña organisiert ein Weihnachtsessen, damit ältere Menschen die Feiertage nicht allein verbringen.",
+          "Das Rathaus treibt die Initiative voran, um der Einsamkeit in der familiärsten Zeit des Jahres entgegenzuwirken.",
+          "Heute ist der letzte Tag zur Anmeldung."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Wenn Sie einen älteren Nachbarn oder Angehörigen haben, der allein in der Gemeinde lebt, endet heute die Frist, damit er an diesem Essen teilnehmen kann.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "dos-paradas-para-ver-como-llega-la-manzana-del-arbol-al-llagar",
+    "url": "/villaviciosa/dos-paradas-para-ver-como-llega-la-manzana-del-arbol-al-llagar/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "Del árbol al llagar: la DOP lleva prensa",
+    "entradilla": "El Consejo Regulador organizó en octubre una jornada de campo con dos paradas para mostrar de dónde viene la manzana que acaba en la sidra.",
+    "cuerpo": [
+      "El 16 de octubre, el Consejo Regulador de la DOP Sidra de Asturias reunió a periodistas y divulgadores gastronómicos en dos fincas para recorrer el inicio de la cadena sidrera, desde la pomarada hasta la puerta del llagar.",
+      "La primera parada fue en Valverán, en Sariegu: cuarenta hectáreas con unas once variedades de manzana asturiana y actividad desde 1998. Allí se explicó todo lo que ocurre antes de que el llagar escoja qué fruta llevar a la prensa: el cultivo, el seguimiento de la maduración y la organización de la recogida.",
+      "La segunda parada, en El Enguilu, se centró en la recogida mecanizada y en las nuevas tecnologías aplicadas al cultivo. Durante esa misma jornada, el Consejo anunció que la sidra de hielo se incorpora al pliego de la DOP; la contraetiqueta se presentó el 5 de noviembre en Villaviciosa."
+    ],
+    "apunte": "Once variedades de manzana y al final lo que nos importa: que la sidra siga siendo de aquí.",
+    "enVeinte": [
+      "El Consejo Regulador de la DOP organizó en octubre una visita a dos fincas para enseñar cómo se recoge la manzana antes de llegar al llagar.",
+      "En Valverán (Sariegu) mostraron el cultivo tradicional; en El Enguilu, la recogida con maquinaria y nuevas tecnologías.",
+      "Además, el Consejo anunció que la sidra de hielo entra en la DOP y presentó su contraetiqueta el 5 de noviembre en Villaviciosa."
+    ],
+    "cifra": {
+      "numero": "40",
+      "unidad": "hectáreas",
+      "glosa": "Esa es la extensión de la finca Valverán, en Sariegu, primera parada de la jornada. Para hacerse una idea, cuarenta hectáreas equivalen a unos cuarenta campos de fútbol. En esa superficie crecen alrededor de once variedades de manzana asturiana."
+    },
+    "palabra": {
+      "termino": "llagar",
+      "como": "llagar (la ll asturiana, bien abierta)",
+      "definicion": "El llagar es el lugar donde se prensa la manzana para obtener el mosto que fermentará y se convertirá en sidra. Es el corazón de cualquier sidrería asturiana: sin llagar, no hay sidra."
+    },
+    "porQue": "La DOP Sidra de Asturias ampara el producto que da nombre y fama a estos concejos; saber cómo se controla el origen de la manzana y qué nuevas variedades como la sidra de hielo entran bajo ese paraguas afecta directamente a los productores locales y a la imagen del territorio.",
+    "etiquetas": [
+      "sidra",
+      "DOP",
+      "manzana",
+      "Villaviciosa"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-21T10:00:25.000Z",
+    "fuente": {
+      "nombre": "La Sidra",
+      "url": "https://www.lasidra.net/es/de-valveran-a-el-enguilu-dos-paradas-para-conocer-la-cosecha-de-manzana/",
+      "titularOriginal": "Dos paradas para ver cómo llega la manzana del árbol al llagar"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "From tree to llagar (cider press): the DOP brings the press to the field",
+        "entradilla": "In October, the Regulatory Council organised a field day with two stops to show where the apples that end up in cider actually come from.",
+        "cuerpo": [
+          "On 16 October, the Regulatory Council of the DOP Sidra de Asturias brought together journalists and food writers at two estates to cover the first stage of the cider chain, from the orchard to the door of the llagar (the cider press).",
+          "The first stop was at Valverán, in Sariegu: forty hectares with around eleven varieties of Asturian apple and in operation since 1998. Everything that happens before the llagar decides which fruit to press was explained there: the cultivation, monitoring ripeness, and organising the harvest.",
+          "The second stop, at El Enguilu, focused on mechanised harvesting and new technologies applied to cultivation. During that same day, the Council announced that ice cider would be added to the DOP specification; the back label was presented on 5 November in Villaviciosa."
+        ],
+        "apunte": "Eleven apple varieties, and in the end what matters most: that the cider stays local.",
+        "enVeinte": [
+          "The DOP Regulatory Council organised a visit in October to two estates to show how the apples are harvested before reaching the llagar.",
+          "At Valverán (Sariegu) they demonstrated traditional cultivation; at El Enguilu, harvesting with machinery and new technologies.",
+          "The Council also announced that ice cider is joining the DOP, and presented its back label on 5 November in Villaviciosa."
+        ],
+        "cifra": {
+          "numero": "40",
+          "unidad": "hectares",
+          "glosa": "That is the size of the Valverán estate in Sariegu, the first stop of the day. To put it in perspective, forty hectares is roughly the equivalent of forty football pitches. Around eleven varieties of Asturian apple grow across that area."
+        },
+        "palabra": null,
+        "porQue": "The DOP Sidra de Asturias protects the product that gives these municipalities their name and reputation; knowing how the origin of the apples is monitored, and which new varieties such as ice cider are coming under that umbrella, directly affects local producers and the image of the area.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "De l'arbre au llagar (pressoir) : la DOP apporte la presse sur le terrain",
+        "entradilla": "En octobre, le Conseil Régulateur a organisé une journée de terrain avec deux étapes pour montrer d'où vient la pomme qui finit dans le cidre.",
+        "cuerpo": [
+          "Le 16 octobre, le Conseil Régulateur de la DOP Sidra de Asturias a réuni journalistes et vulgarisateurs gastronomiques sur deux domaines pour parcourir le début de la filière cidricole, depuis le verger jusqu'à la porte du llagar (le pressoir à cidre).",
+          "Le premier arrêt s'est fait à Valverán, dans la commune de Sariegu : quarante hectares avec une onzaine de variétés de pommes asturiennes et une activité remontant à 1998. Tout ce qui se passe avant que le llagar choisisse quels fruits envoyer au pressoir y a été expliqué : la culture, le suivi de la maturation et l'organisation de la récolte.",
+          "Le second arrêt, à El Enguilu, était centré sur la récolte mécanisée et les nouvelles technologies appliquées à la culture. Au cours de cette même journée, le Conseil a annoncé que le cidre de glace intègre le cahier des charges de la DOP ; la contre-étiquette a été présentée le 5 novembre à Villaviciosa."
+        ],
+        "apunte": "Onze variétés de pommes, et au bout du compte ce qui compte vraiment : que le cidre reste d'ici.",
+        "enVeinte": [
+          "Le Conseil Régulateur de la DOP a organisé en octobre une visite sur deux domaines pour montrer comment les pommes sont récoltées avant d'arriver au llagar.",
+          "À Valverán (Sariegu), ils ont présenté la culture traditionnelle ; à El Enguilu, la récolte mécanisée et les nouvelles technologies.",
+          "Le Conseil a également annoncé que le cidre de glace entre dans la DOP et a présenté sa contre-étiquette le 5 novembre à Villaviciosa."
+        ],
+        "cifra": {
+          "numero": "40",
+          "unidad": "hectares",
+          "glosa": "C'est la superficie du domaine de Valverán, à Sariegu, premier arrêt de la journée. Pour se faire une idée, quarante hectares équivalent à environ quarante terrains de football. Sur cette surface poussent une onzaine de variétés de pommes asturiennes."
+        },
+        "palabra": null,
+        "porQue": "La DOP Sidra de Asturias protège le produit qui donne son nom et sa renommée à ces communes ; savoir comment l'origine des pommes est contrôlée et quelles nouvelles variétés comme le cidre de glace entrent sous ce label concerne directement les producteurs locaux et l'image du territoire.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Vom Baum zum llagar (Mostpresse): die DOP bringt die Presse ins Feld",
+        "entradilla": "Im Oktober veranstaltete der Regulierungsrat eine Feldtour mit zwei Stationen, um zu zeigen, woher die Äpfel kommen, die schließlich zu Cidre werden.",
+        "cuerpo": [
+          "Am 16. Oktober versammelte der Regulierungsrat der DOP Sidra de Asturias Journalisten und Gastronomiebotschafter auf zwei Gütern, um den Beginn der Cidre-Kette zu erkunden – vom Obstgarten bis zur Tür des llagar (der Cidre-Presse).",
+          "Die erste Station war Valverán, in der Gemeinde Sariegu: vierzig Hektar mit rund elf Sorten asturischer Äpfel, in Betrieb seit 1998. Dort wurde alles erklärt, was passiert, bevor der llagar entscheidet, welche Früchte zur Presse kommen: der Anbau, die Überwachung der Reife und die Organisation der Ernte.",
+          "Die zweite Station, El Enguilu, konzentrierte sich auf die maschinelle Ernte und neue Technologien im Anbau. Noch am selben Tag gab der Rat bekannt, dass Eisapfelwein in das Lastenheft der DOP aufgenommen wird; das Rücketikett wurde am 5. November in Villaviciosa vorgestellt."
+        ],
+        "apunte": "Elf Apfelsorten – und am Ende zählt vor allem eines: dass der Cidre von hier bleibt.",
+        "enVeinte": [
+          "Der Regulierungsrat der DOP organisierte im Oktober einen Besuch auf zwei Gütern, um zu zeigen, wie die Äpfel geerntet werden, bevor sie zum llagar gelangen.",
+          "In Valverán (Sariegu) wurde der traditionelle Anbau vorgestellt; in El Enguilu die maschinelle Ernte und neue Technologien.",
+          "Außerdem kündigte der Rat an, dass Eisapfelwein in die DOP aufgenommen wird, und präsentierte sein Rücketikett am 5. November in Villaviciosa."
+        ],
+        "cifra": {
+          "numero": "40",
+          "unidad": "Hektar",
+          "glosa": "Das ist die Fläche des Guts Valverán in Sariegu, der ersten Station des Tages. Zum Vergleich: Vierzig Hektar entsprechen ungefähr vierzig Fußballfeldern. Auf dieser Fläche wachsen rund elf Sorten asturischer Äpfel."
+        },
+        "palabra": null,
+        "porQue": "Die DOP Sidra de Asturias schützt das Produkt, das diesen Gemeinden Namen und Ruf verleiht; zu wissen, wie die Herkunft der Äpfel kontrolliert wird und welche neuen Sorten wie der Eisapfelwein unter dieses Schutzzeichen fallen, betrifft die lokalen Erzeuger und das Bild der Region unmittelbar.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "la recogida la segunda parada en el enguilu",
+      "y en las nuevas tecnologias aplicadas al cultivo"
+    ]
+  },
+  {
     "id": "la-dop-destina-367-867-euros-a-promocionar-la-sidra-en-asturias",
     "url": "/villaviciosa/la-dop-destina-367-867-euros-a-promocionar-la-sidra-en-asturias/",
     "concejo": "Villaviciosa",
@@ -6158,20 +6998,20 @@
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un convenio con el Centro Asturiano de la ciudad condal para atraer personas interesadas en vivir o instalarse en el concejo.",
+    "entradilla": "El alcalde Alejandro Vega firma un convenio con el Centro Asturiano de la Ciudad Condal para atraer población y turismo al concejo.",
     "cuerpo": [
-      "El Ayuntamiento de Villaviciosa ha sellado un acuerdo de colaboración con el Centro Asturiano de Barcelona. El objetivo es dar a conocer allí los recursos naturales y las posibilidades residenciales del concejo.",
-      "La iniciativa parte del alcalde Alejandro Vega, que viajó hasta la ciudad condal para cerrar el trato. Las dos entidades trabajarán juntas en acciones concretas de promoción, aunque el material disponible no detalla cuáles ni en qué plazos."
+      "Villaviciosa ha dado un paso para darse a conocer fuera de Asturias. El alcalde, Alejandro Vega, firmó un acuerdo con el Centro Asturiano de Barcelona para trabajar juntos en la promoción del municipio.",
+      "El objetivo es mostrar lo que ofrece el concejo: su entorno natural y sus posibilidades como lugar donde vivir, según recoge el acuerdo."
     ],
-    "apunte": "Vender Villaviciosa en Barcelona: misión complicada, pero alguien tiene que intentarlo.",
+    "apunte": "Cuando el turista de hoy se convierte en el vecino de mañana, el alcalde ya está en Barcelona.",
     "enVeinte": [
-      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo.",
-      "El convenio busca atraer personas interesadas en sus recursos naturales y en instalarse a vivir allí.",
-      "Por ahora no se conocen las acciones concretas ni los plazos previstos."
+      "El alcalde de Villaviciosa, Alejandro Vega, firmó un acuerdo con el Centro Asturiano de Barcelona.",
+      "El convenio busca promocionar el concejo como destino natural y lugar de residencia.",
+      "Las dos entidades realizarán acciones conjuntas para atraer interés hacia Villaviciosa."
     ],
     "cifra": null,
     "palabra": null,
-    "porQue": "Si el plan funciona, Villaviciosa podría ganar nuevos residentes venidos de fuera, lo que se traduciría en más actividad económica y más servicios para todos los vecinos del concejo.",
+    "porQue": "Si el acuerdo da frutos, Villaviciosa podría ganar nuevos residentes y visitantes, lo que repercutiría en la actividad económica y en los servicios del concejo.",
     "etiquetas": [
       "Villaviciosa",
       "promoción",
@@ -6195,58 +7035,58 @@
     "trad": {
       "en": {
         "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in Barcelona to attract people interested in living or settling in the municipality.",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano de la Ciudad Condal to attract population and tourism to the municipality.",
         "cuerpo": [
-          "The council of Villaviciosa has sealed a collaboration agreement with the Centro Asturiano de Barcelona. The aim is to raise awareness there of the municipality's natural resources and residential possibilities.",
-          "The initiative comes from Mayor Alejandro Vega, who travelled to Barcelona to close the deal. The two organisations will work together on specific promotional activities, although the available material does not detail what these will be or on what timeline."
+          "Villaviciosa has taken a step to raise its profile outside Asturias. Mayor Alejandro Vega signed an agreement with the Centro Asturiano de Barcelona to work together on promoting the municipality.",
+          "The aim is to showcase what the municipality has to offer: its natural surroundings and its potential as a place to live, as set out in the agreement."
         ],
-        "apunte": "Selling Villaviciosa in Barcelona: a tall order, but someone has to try.",
+        "apunte": "When today's tourist becomes tomorrow's neighbour, the mayor is already in Barcelona.",
         "enVeinte": [
-          "Villaviciosa's mayor, Alejandro Vega, has signed an agreement with the Centro Asturiano de Barcelona to promote the municipality.",
-          "The agreement aims to attract people interested in its natural resources and in settling there.",
-          "The specific activities and timelines are not yet known."
+          "Villaviciosa mayor Alejandro Vega signed an agreement with the Centro Asturiano de Barcelona.",
+          "The agreement seeks to promote the municipality as a natural destination and place of residence.",
+          "The two organisations will carry out joint actions to attract interest in Villaviciosa."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "If the plan works, Villaviciosa could gain new residents from outside the area, which would translate into greater economic activity and better services for all residents of the municipality.",
+        "porQue": "If the agreement bears fruit, Villaviciosa could gain new residents and visitors, which would have a positive impact on economic activity and services in the municipality.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
-        "titular": "Villaviciosa cherche de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe une convention avec le Centro Asturiano de la ville catalane pour attirer des personnes souhaitant vivre ou s'installer dans la commune.",
+        "titular": "Villaviciosa part à la recherche de nouveaux habitants à Barcelone",
+        "entradilla": "Le maire Alejandro Vega signe une convention avec le Centro Asturiano de la Ciudad Condal pour attirer population et tourisme dans la commune.",
         "cuerpo": [
-          "La mairie de Villaviciosa a conclu un accord de collaboration avec le Centro Asturiano de Barcelona. L'objectif est d'y faire connaître les ressources naturelles et les possibilités résidentielles de la commune.",
-          "L'initiative vient du maire Alejandro Vega, qui s'est rendu à Barcelone pour conclure l'accord. Les deux entités travailleront ensemble sur des actions concrètes de promotion, même si les documents disponibles n'en précisent ni la nature ni le calendrier."
+          "Villaviciosa a fait un pas pour se faire connaître hors des Asturies. Le maire, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona afin de travailler ensemble à la promotion de la commune.",
+          "L'objectif est de mettre en valeur ce qu'offre la commune : son environnement naturel et ses possibilités en tant que lieu de vie, selon les termes de l'accord."
         ],
-        "apunte": "Vendre Villaviciosa à Barcelone : mission difficile, mais il faut bien que quelqu'un s'y colle.",
+        "apunte": "Quand le touriste d'aujourd'hui devient le voisin de demain, le maire est déjà à Barcelone.",
         "enVeinte": [
-          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona pour promouvoir la commune.",
-          "La convention vise à attirer des personnes intéressées par ses ressources naturelles et par l'idée de s'y installer.",
-          "Les actions concrètes et les délais prévus ne sont pas encore connus."
+          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona.",
+          "La convention vise à promouvoir la commune comme destination naturelle et lieu de résidence.",
+          "Les deux entités mèneront des actions communes pour susciter l'intérêt pour Villaviciosa."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Si le plan fonctionne, Villaviciosa pourrait accueillir de nouveaux habitants venus d'ailleurs, ce qui se traduirait par une activité économique accrue et de meilleurs services pour tous les résidents de la commune.",
+        "porQue": "Si l'accord porte ses fruits, Villaviciosa pourrait gagner de nouveaux résidents et visiteurs, ce qui bénéficierait à l'activité économique et aux services de la commune.",
         "lugar": "",
         "precio": ""
       },
       "de": {
-        "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano in Barcelona, um Menschen anzuziehen, die in der Gemeinde leben oder sich niederlassen möchten.",
+        "titular": "Villaviciosa sucht in Barcelona neue Einwohner",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano de la Ciudad Condal, um Bevölkerung und Tourismus in die Gemeinde zu locken.",
         "cuerpo": [
-          "Das Rathaus von Villaviciosa hat ein Kooperationsabkommen mit dem Centro Asturiano de Barcelona geschlossen. Ziel ist es, dort die natürlichen Ressourcen und die Wohnmöglichkeiten der Gemeinde bekannt zu machen.",
-          "Die Initiative geht auf Bürgermeister Alejandro Vega zurück, der nach Barcelona gereist war, um die Vereinbarung zu besiegeln. Die beiden Einrichtungen werden gemeinsam an konkreten Fördermaßnahmen arbeiten, obwohl das vorliegende Material weder deren Inhalt noch den Zeitrahmen nennt."
+          "Villaviciosa hat einen Schritt unternommen, um sich außerhalb Asturiens bekannt zu machen. Bürgermeister Alejandro Vega unterzeichnete ein Abkommen mit dem Centro Asturiano de Barcelona, um gemeinsam für die Gemeinde zu werben.",
+          "Ziel ist es, zu zeigen, was die Gemeinde zu bieten hat: ihre natürliche Umgebung und ihre Möglichkeiten als Wohnort, wie im Abkommen festgehalten."
         ],
-        "apunte": "Villaviciosa in Barcelona vermarkten: keine leichte Aufgabe, aber jemand muss es versuchen.",
+        "apunte": "Wenn der Tourist von heute zum Nachbarn von morgen wird, ist der Bürgermeister schon in Barcelona.",
         "enVeinte": [
-          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet, um die Gemeinde zu fördern.",
-          "Das Abkommen soll Menschen anziehen, die an den natürlichen Ressourcen interessiert sind und sich dort niederlassen möchten.",
-          "Die konkreten Maßnahmen und geplanten Zeiträume sind noch nicht bekannt."
+          "Villaviciosas Bürgermeister Alejandro Vega unterzeichnete ein Abkommen mit dem Centro Asturiano de Barcelona.",
+          "Das Abkommen soll die Gemeinde als Naturziel und Wohnort bewerben.",
+          "Die beiden Einrichtungen werden gemeinsame Aktionen durchführen, um Interesse an Villaviciosa zu wecken."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Wenn der Plan aufgeht, könnte Villaviciosa neue Einwohner von außerhalb gewinnen, was zu mehr wirtschaftlicher Aktivität und besseren Dienstleistungen für alle Bewohner der Gemeinde führen würde.",
+        "porQue": "Trägt das Abkommen Früchte, könnte Villaviciosa neue Einwohner und Besucher gewinnen, was sich positiv auf das Wirtschaftsleben und die Dienstleistungen der Gemeinde auswirken würde.",
         "lugar": "",
         "precio": ""
       }
@@ -54369,106 +55209,5 @@
       "octubre de 2026 en el teatro riera de",
       "de 2026 en el teatro riera de villaviciosa"
     ]
-  },
-  {
-    "id": "villaviciosa-estrena-videomarcador-en-el-polideportivo",
-    "url": "/villaviciosa/villaviciosa-estrena-videomarcador-en-el-polideportivo/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "avisos",
-    "titular": "Villaviciosa estrena app para reservar pistas de pádel y tenis",
-    "entradilla": "El Ayuntamiento pone en marcha una herramienta digital para gestionar los turnos en las instalaciones deportivas municipales.",
-    "cuerpo": [
-      "El Ayuntamiento de Villaviciosa lanza una aplicación que permitirá reservar las pistas municipales de pádel y tenis, según ha anunciado el propio consistorio.",
-      "La novedad simplifica el proceso: en lugar de llamar o pasarse por las instalaciones, la reserva se podrá hacer desde el móvil o el ordenador."
-    ],
-    "apunte": "Ya era hora de que el pádel entrase en el siglo XXI.",
-    "enVeinte": [
-      "Villaviciosa estrena una app para reservar las pistas municipales de pádel y tenis.",
-      "La herramienta digital sustituye al sistema presencial o telefónico de siempre.",
-      "El Ayuntamiento no ha dado más detalles sobre fecha de lanzamiento ni cómo descargarse la aplicación."
-    ],
-    "cifra": null,
-    "palabra": null,
-    "porQue": "Cualquier vecino que quiera jugar al pádel o al tenis podrá asegurarse la pista sin desplazarse ni esperar al teléfono.",
-    "etiquetas": [
-      "Villaviciosa",
-      "deporte",
-      "polideportivo",
-      "app"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/22/la%20villa-RYcMSs1kbOUAJlwpnAMnK4M-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-09-22T15:23:12.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-estrena-videomarcador-polideportivo-20260922172312-nt.html",
-      "titularOriginal": "Villaviciosa estrena videomarcador en el polideportivo"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa launches an app to book padel and tennis courts",
-        "entradilla": "The council has rolled out a digital tool to manage bookings at the municipal sports facilities.",
-        "cuerpo": [
-          "The council of Villaviciosa has launched an app that will allow users to book the municipal padel and tennis courts, as announced by the local authority itself.",
-          "The new system simplifies the process: instead of calling or turning up in person, bookings can be made from a phone or computer."
-        ],
-        "apunte": "About time padel made it into the twenty-first century.",
-        "enVeinte": [
-          "Villaviciosa has launched an app to book the municipal padel and tennis courts.",
-          "The digital tool replaces the traditional in-person or phone booking system.",
-          "The council has given no further details about the launch date or how to download the app."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Anyone who wants to play padel or tennis will be able to secure a court without travelling or waiting on the phone.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Villaviciosa lance une appli pour réserver les courts de padel et de tennis",
-        "entradilla": "La mairie met en place un outil numérique pour gérer les réservations dans les installations sportives municipales.",
-        "cuerpo": [
-          "La mairie de Villaviciosa lance une application qui permettra de réserver les courts municipaux de padel et de tennis, selon l'annonce faite par la municipalité elle-même.",
-          "La nouveauté simplifie le processus : au lieu d'appeler ou de se déplacer sur place, la réservation pourra se faire depuis un téléphone ou un ordinateur."
-        ],
-        "apunte": "Il était temps que le padel entre dans le XXIe siècle.",
-        "enVeinte": [
-          "Villaviciosa lance une appli pour réserver les courts municipaux de padel et de tennis.",
-          "L'outil numérique remplace le système habituel en présentiel ou par téléphone.",
-          "La mairie n'a pas donné plus de détails sur la date de lancement ni sur la façon de télécharger l'application."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Tout habitant souhaitant jouer au padel ou au tennis pourra s'assurer un court sans se déplacer ni attendre au téléphone.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Villaviciosa führt eine App zum Buchen von Padel- und Tennisplätzen ein",
-        "entradilla": "Das Rathaus stellt ein digitales Tool zur Verwaltung der Buchungen in den städtischen Sportanlagen bereit.",
-        "cuerpo": [
-          "Das Rathaus von Villaviciosa hat eine App eingeführt, mit der die städtischen Padel- und Tennisplätze reserviert werden können, wie die Gemeinde selbst mitgeteilt hat.",
-          "Die Neuerung vereinfacht den Vorgang: Statt anzurufen oder persönlich vorbeizukommen, kann die Buchung künftig per Smartphone oder Computer erledigt werden."
-        ],
-        "apunte": "Es wurde auch Zeit, dass Padel im 21. Jahrhundert ankommt.",
-        "enVeinte": [
-          "Villaviciosa hat eine App zum Buchen der städtischen Padel- und Tennisplätze eingeführt.",
-          "Das digitale Tool ersetzt das bisherige System aus persönlicher Vorsprache oder Telefonanruf.",
-          "Das Rathaus hat keine weiteren Angaben zum Starttermin oder zum Download der App gemacht."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Wer Padel oder Tennis spielen möchte, kann sich einen Platz sichern, ohne hinzufahren oder am Telefon zu warten.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
   }
 ]
