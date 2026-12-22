@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-22T16:02:29.858Z",
+  "fecha": "2026-12-22T21:25:26.677Z",
   "puntos": [
     {
       "concejo": "Nava",
-      "frase": "El Berrón repartió 20 millones en el cuarto premio de la Lotería de Navidad.",
+      "frase": "El Berrón vuelve a tocar: Nava reparte 20 millones en el sorteo de Navidad.",
       "enlace": "/nava/una-administracion-de-nava-reparte-20-millones-de-euros-en-la-loteria-/"
     },
     {
       "concejo": "Villaviciosa",
-      "frase": "La Ruta de los Belenes de Villaviciosa sortea un hotel cinco estrellas el 5 de enero.",
-      "enlace": "/villaviciosa/un-fin-de-semana-en-un-hotel-de-cinco-estrellas-entre-los-premios-del-/"
+      "frase": "Villaviciosa firma el contrato: su primer centro de día arranca en enero.",
+      "enlace": "/villaviciosa/las-obras-del-que-sera-el-primer-centro-de-dia-de-villaviciosa-empezar/"
     },
     {
-      "concejo": "Piloña",
-      "frase": "Villaviciosa busca nuevos vecinos en Barcelona con un acuerdo firmado esta semana.",
-      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
+      "concejo": "Cabrales",
+      "frase": "Sotres exige cobertura móvil a operadoras y administraciones; el pueblo lleva la queja donde toca.",
+      "enlace": "/cabrales/los-vecinos-de-sotres-reclaman-una-solucion-a-los-problemas-de-cobertu/"
     }
   ]
 }

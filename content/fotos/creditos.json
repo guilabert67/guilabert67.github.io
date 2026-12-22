@@ -1,16 +1,4 @@
 {
-  "sotres-celebra-este-sabado-el-tardiu-su-mercado-tradicional-de-product": {
-    "archivo": "sotres-celebra-este-sabado-el-tardiu-su-mercado-tradicional-de-product.jpg",
-    "autor": "Tamorlan",
-    "licencia": "CC BY 3.0",
-    "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
-    "atribucion": true,
-    "redimensionada": true,
-    "origen": "https://commons.wikimedia.org/wiki/File:Queso_Azul-Asturias.jpg",
-    "fuente": "Wikimedia Commons",
-    "pie": "Queso Azul-Asturias",
-    "consulta": "queso cabrales asturias Cabrales"
-  },
   "corte-total-en-la-as-264-en-cabrales-por-obras-en-la-central-hidraulic": {
     "archivo": "corte-total-en-la-as-264-en-cabrales-por-obras-en-la-central-hidraulic.jpg",
     "autor": "No machine-readable author provided",
@@ -1006,5 +994,17 @@
     "fuente": "wikimedia",
     "pie": "Ayuntamiento de Infiesto, Asturias",
     "consulta": "casa consistorial asturias Piloña"
+  },
+  "el-castro-de-antrialgo-abre-ventana-al-pasado-de-pilona-con-una-visita": {
+    "archivo": "el-castro-de-antrialgo-abre-ventana-al-pasado-de-pilona-con-una-visita.jpg",
+    "autor": "McBodes",
+    "licencia": "CC BY 3.0",
+    "licenciaUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "atribucion": true,
+    "redimensionada": true,
+    "origen": "https://commons.wikimedia.org/w/index.php?curid=56755832",
+    "fuente": "wikimedia",
+    "pie": "File:Iglesia de Espinaréu , Piloña, Asturias- España. - panoramio.jpg",
+    "consulta": "iglesia asturias Piloña"
   }
 }
