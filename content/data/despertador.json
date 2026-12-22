@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-21T19:38:07.064Z",
+  "fecha": "2026-12-22T08:19:10.603Z",
   "puntos": [
     {
-      "concejo": "Villaviciosa",
-      "frase": "Villaviciosa tendrá su primer centro de día: las obras arrancan en enero.",
-      "enlace": "/villaviciosa/las-obras-del-que-sera-el-primer-centro-de-dia-de-villaviciosa-empezar/"
-    },
-    {
-      "concejo": "Cabrales",
-      "frase": "Sotres lleva a operadoras y administraciones su exigencia de cobertura móvil.",
-      "enlace": "/cabrales/los-vecinos-de-sotres-reclaman-una-solucion-a-los-problemas-de-cobertu/"
+      "concejo": "Piloña",
+      "frase": "Villaviciosa va a buscar nuevos vecinos al Centro Asturiano de Barcelona.",
+      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     },
     {
       "concejo": "Villaviciosa",
-      "frase": "La borrasca Diane dejó 46 incidencias entre Villaviciosa y Llanes el fin de semana.",
-      "enlace": "/villaviciosa/la-borrasca-diane-deja-454-incidencias-en-asturias-46-de-ellas-en-vill/"
+      "frase": "El periodista Manuel Capelo debuta como novelista con una intriga atlántica.",
+      "enlace": "/villaviciosa/el-periodista-manuel-capelo-afincado-en-villaviciosa-publica-su-primer/"
+    },
+    {
+      "concejo": "Cabranes",
+      "frase": "Torazo premia las fachadas y hórreos más navideños el 22 de diciembre.",
+      "enlace": "/cabranes/torazo-celebra-la-entrega-de-premios-del-concurso-de-decoracion-navide/"
     }
   ]
 }
