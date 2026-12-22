@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-22T08:19:10.603Z",
+  "fecha": "2026-12-22T16:02:29.858Z",
   "puntos": [
     {
-      "concejo": "Piloña",
-      "frase": "Villaviciosa va a buscar nuevos vecinos al Centro Asturiano de Barcelona.",
-      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
+      "concejo": "Nava",
+      "frase": "El Berrón repartió 20 millones en el cuarto premio de la Lotería de Navidad.",
+      "enlace": "/nava/una-administracion-de-nava-reparte-20-millones-de-euros-en-la-loteria-/"
     },
     {
       "concejo": "Villaviciosa",
-      "frase": "El periodista Manuel Capelo debuta como novelista con una intriga atlántica.",
-      "enlace": "/villaviciosa/el-periodista-manuel-capelo-afincado-en-villaviciosa-publica-su-primer/"
+      "frase": "La Ruta de los Belenes de Villaviciosa sortea un hotel cinco estrellas el 5 de enero.",
+      "enlace": "/villaviciosa/un-fin-de-semana-en-un-hotel-de-cinco-estrellas-entre-los-premios-del-/"
     },
     {
-      "concejo": "Cabranes",
-      "frase": "Torazo premia las fachadas y hórreos más navideños el 22 de diciembre.",
-      "enlace": "/cabranes/torazo-celebra-la-entrega-de-premios-del-concurso-de-decoracion-navide/"
+      "concejo": "Piloña",
+      "frase": "Villaviciosa busca nuevos vecinos en Barcelona con un acuerdo firmado esta semana.",
+      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     }
   ]
 }
