@@ -71,18 +71,6 @@
     "pie": "Santa María de Llugás - 06",
     "consulta": "iglesia asturias Villaviciosa"
   },
-  "julio-cesar-quintes-presenta-en-villaviciosa-su-primera-exposicion-car": {
-    "archivo": "julio-cesar-quintes-presenta-en-villaviciosa-su-primera-exposicion-car.jpg",
-    "autor": "Ramón",
-    "licencia": "CC BY-SA 2.0",
-    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "atribucion": true,
-    "redimensionada": true,
-    "origen": "https://commons.wikimedia.org/w/index.php?curid=3617987",
-    "fuente": "wikimedia",
-    "pie": "File:Iglesia de San Emeterio (Sietes) - 21b.jpg",
-    "consulta": "iglesia asturias Villaviciosa"
-  },
   "flor-rapera": {
     "archivo": "flor-rapera.jpg",
     "autor": "Ricardo Yagüe",
@@ -1006,5 +994,17 @@
     "fuente": "wikimedia",
     "pie": "File:Iglesia de Espinaréu , Piloña, Asturias- España. - panoramio.jpg",
     "consulta": "iglesia asturias Piloña"
+  },
+  "cuando-asturias-fue-la-puerta-de-entrada-de-un-futuro-emperador-el-via": {
+    "archivo": "cuando-asturias-fue-la-puerta-de-entrada-de-un-futuro-emperador-el-via.jpg",
+    "autor": "Ramón",
+    "licencia": "CC BY-SA 2.0",
+    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "atribucion": true,
+    "redimensionada": true,
+    "origen": "https://commons.wikimedia.org/w/index.php?curid=3617987",
+    "fuente": "wikimedia",
+    "pie": "File:Iglesia de San Emeterio (Sietes) - 21b.jpg",
+    "consulta": "iglesia asturias Villaviciosa"
   }
 }
