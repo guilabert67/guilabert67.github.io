@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-23T07:58:38.607Z",
+  "fecha": "2026-12-23T15:46:55.336Z",
   "puntos": [
     {
-      "concejo": "Piloña",
-      "frase": "Villaviciosa busca nuevos vecinos firmando un acuerdo con el Centro Asturiano de Barcelona.",
-      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
-    },
-    {
-      "concejo": "Nava",
-      "frase": "Nava celebra su Nochevieja infantil el 26 de diciembre en la Plaza Manuel Uría.",
-      "enlace": "/nava/nava-celebrara-una-pequenochevieja-infantil-en-la-plaza-manuel-uria-el/"
+      "concejo": "Villaviciosa",
+      "frase": "La Clarín de Quintes recibe la Medalla de Plata por décadas de cultura en La Mariña.",
+      "enlace": "/villaviciosa/la-sociedad-cultural-clarin-de-quintes-medalla-de-plata-de-la-villa-im/"
     },
     {
       "concejo": "Villaviciosa",
-      "frase": "Ocho mil personas ya han visto los belenes de Villaviciosa; el sorteo de premios está abierto.",
-      "enlace": "/villaviciosa/mas-de-8-000-personas-ya-han-visitado-este-ano-la-ruta-de-los-belenes-/"
+      "frase": "El PP bloquea un acuerdo con una promotora que, según denuncia, recortaba ingresos municipales.",
+      "enlace": "/villaviciosa/el-pp-de-villaviciosa-rechaza-la-modificacion-de-un-convenio-con-una-p/"
+    },
+    {
+      "concejo": "Piloña",
+      "frase": "Villaviciosa busca nuevos vecinos y lleva su oferta hasta Barcelona.",
+      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     }
   ]
 }
