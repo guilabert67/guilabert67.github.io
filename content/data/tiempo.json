@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T07:52:16.118Z",
+  "actualizado": "2026-12-24T15:20:14.894Z",
   "fuente": "Open-Meteo",
   "concejos": {
     "pilona": {
@@ -15,19 +15,19 @@
       "lluvia": 0
     },
     "cabranes": {
-      "max": 15,
+      "max": 16,
       "min": 5,
       "estado": "Nuboso",
       "lluvia": 0
     },
     "cabrales": {
-      "max": 14,
+      "max": 13,
       "min": 6,
       "estado": "Nuboso",
       "lluvia": 0
     },
     "villaviciosa": {
-      "max": 17,
+      "max": 16,
       "min": 4,
       "estado": "Nuboso",
       "lluvia": 0

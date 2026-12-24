@@ -1,5 +1,494 @@
 [
   {
+    "id": "pilona-canta-por-venezuela-y-recauda-876-45-euros",
+    "url": "/pilona/pilona-canta-por-venezuela-y-recauda-876-45-euros/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "deporte-y-cultura",
+    "titular": "Infiesto recauda 876 euros para Venezuela",
+    "entradilla": "Un concierto solidario en Piloña reunió fondos para las víctimas del terremoto.",
+    "cuerpo": [
+      "Piloña organizó un acto benéfico que terminó con 876,45 euros destinados a los damnificados del terremoto de Venezuela.",
+      "La música fue el hilo conductor de la velada, que logró movilizar a vecinos del concejo en torno a una causa de miles de kilómetros de distancia."
+    ],
+    "apunte": "876 euros y unas cuantas voces: no está mal para una tarde en Infiesto.",
+    "enVeinte": [
+      "Piloña celebró un concierto benéfico a favor de los afectados por el terremoto de Venezuela.",
+      "La recaudación total ascendió a 876,45 euros.",
+      "El acto reunió a vecinos del concejo en un gesto de solidaridad con las víctimas."
+    ],
+    "cifra": {
+      "numero": "876,45",
+      "unidad": "euros",
+      "glosa": "Es lo que reunió el concierto solidario de Piloña para las víctimas del terremoto de Venezuela. Cada euro salió del bolsillo de quienes se acercaron a apoyar la causa."
+    },
+    "palabra": null,
+    "porQue": "Demuestra que un concejo pequeño puede tender la mano lejos cuando se lo propone.",
+    "etiquetas": [
+      "solidaridad",
+      "Venezuela",
+      "Piloña",
+      "terremoto"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/12/24/2026122412144674334.jpg",
+    "fecha": "2026-12-24T11:15:30.000Z",
+    "fuente": {
+      "nombre": "Piloña · feed propio",
+      "url": "https://www.elfielato.es/comarca-picos-europa/pilona/pilona-canta-venezuela/20261224121530106708.html",
+      "titularOriginal": "Piloña canta por Venezuela y recauda 876,45 euros"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Infiesto raises 876 euros for Venezuela",
+        "entradilla": "A charity concert in Piloña gathered funds for earthquake victims.",
+        "cuerpo": [
+          "Piloña organised a charity event that ended with 876.45 euros earmarked for the victims of the Venezuela earthquake.",
+          "Music was the thread running through the evening, which managed to bring together residents of the municipality around a cause thousands of kilometres away."
+        ],
+        "apunte": "876 euros and a handful of voices: not bad for an afternoon in Infiesto.",
+        "enVeinte": [
+          "Piloña held a charity concert in support of those affected by the Venezuela earthquake.",
+          "The total amount raised came to 876.45 euros.",
+          "The event brought together residents of the municipality in a gesture of solidarity with the victims."
+        ],
+        "cifra": {
+          "numero": "876.45",
+          "unidad": "euros",
+          "glosa": "That is what the charity concert in Piloña raised for the victims of the Venezuela earthquake. Every euro came straight from the pockets of those who turned up to support the cause."
+        },
+        "palabra": null,
+        "porQue": "It shows that a small municipality can reach out a long way when it sets its mind to it.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Infiesto récolte 876 euros pour le Venezuela",
+        "entradilla": "Un concert solidaire à Piloña a permis de réunir des fonds pour les victimes du séisme.",
+        "cuerpo": [
+          "Piloña a organisé un événement caritatif qui s'est conclu avec 876,45 euros destinés aux sinistrés du tremblement de terre au Venezuela.",
+          "La musique a été le fil conducteur de la soirée, qui a réussi à mobiliser les habitants de la commune autour d'une cause distante de plusieurs milliers de kilomètres."
+        ],
+        "apunte": "876 euros et quelques voix : pas mal pour un après-midi à Infiesto.",
+        "enVeinte": [
+          "Piloña a organisé un concert caritatif en faveur des personnes touchées par le tremblement de terre au Venezuela.",
+          "La recette totale s'est élevée à 876,45 euros.",
+          "L'événement a rassemblé les habitants de la commune dans un geste de solidarité envers les victimes."
+        ],
+        "cifra": {
+          "numero": "876,45",
+          "unidad": "euros",
+          "glosa": "C'est ce qu'a récolté le concert solidaire de Piloña pour les victimes du tremblement de terre au Venezuela. Chaque euro est sorti de la poche de ceux qui sont venus soutenir la cause."
+        },
+        "palabra": null,
+        "porQue": "Cela montre qu'une petite commune peut tendre la main très loin quand elle s'en donne les moyens.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Infiesto sammelt 876 Euro für Venezuela",
+        "entradilla": "Ein Benefizkonzert in Piloña brachte Spendengelder für die Erdbebenopfer zusammen.",
+        "cuerpo": [
+          "Piloña veranstaltete ein Benefizevent, das mit 876,45 Euro für die Opfer des Erdbebens in Venezuela endete.",
+          "Musik war der rote Faden des Abends, dem es gelang, Bewohner der Gemeinde um eine Sache zu vereinen, die Tausende von Kilometern entfernt liegt."
+        ],
+        "apunte": "876 Euro und ein paar Stimmen: nicht schlecht für einen Nachmittag in Infiesto.",
+        "enVeinte": [
+          "Piloña veranstaltete ein Benefizkonzert zugunsten der vom Erdbeben in Venezuela Betroffenen.",
+          "Der Gesamterlös belief sich auf 876,45 Euro.",
+          "Die Veranstaltung brachte Bewohner der Gemeinde in einem Zeichen der Solidarität mit den Opfern zusammen."
+        ],
+        "cifra": {
+          "numero": "876,45",
+          "unidad": "Euro",
+          "glosa": "So viel hat das Benefizkonzert in Piloña für die Opfer des Erdbebens in Venezuela eingebracht. Jeder Euro stammte direkt aus den Taschen derer, die gekommen waren, um die Sache zu unterstützen."
+        },
+        "palabra": null,
+        "porQue": "Es zeigt, dass eine kleine Gemeinde weit die Hand ausstrecken kann, wenn sie es sich vornimmt.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "magia-gratis-en-villaviciosa-este-fin-de-semana-el-teatro-riera-recibe",
+    "url": "/villaviciosa/magia-gratis-en-villaviciosa-este-fin-de-semana-el-teatro-riera-recibe/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "agenda",
+    "titular": "Magia familiar gratis en el Riera este finde",
+    "entradilla": "Dos espectáculos para todos los públicos llenan el Teatro Riera de Villaviciosa el 26 y el 27 de diciembre.",
+    "cuerpo": [
+      "El Teatro Riera acoge este sábado y domingo dos funciones de magia de entrada gratuita. Mino & Arthur actúan el sábado 26 y Mad Martin lo hace el domingo 27, ambos a las 18:30 h.",
+      "Los espectáculos están pensados para público familiar, así que llevar a los críos es más que bienvenido."
+    ],
+    "apunte": "Dos tardes de magia gratis entre Nochebuena y Fin de Año: peor plan se puede tener.",
+    "enVeinte": [
+      "El Teatro Riera de Villaviciosa ofrece dos espectáculos de magia familiar gratuitos el 26 y el 27 de diciembre.",
+      "Mino & Arthur actúan el sábado 26 y Mad Martin el domingo 27, siempre a las 18:30 h.",
+      "La entrada es libre, así que no hace falta excusa para salir de casa después de las fiestas."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Dos tardes de ocio familiar gratuito en plenas fiestas: una opción concreta para quien busca plan en Villaviciosa sin rascarse el bolsillo.",
+    "etiquetas": [
+      "magia",
+      "Teatro Riera",
+      "Villaviciosa",
+      "familia"
+    ],
+    "fechaEvento": "2026-12-26",
+    "tipoEvento": "escena",
+    "lugar": "Teatro Riera, Villaviciosa",
+    "hora": "18:30",
+    "precio": "gratis",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/12/23/2026122319360333662.jpg",
+    "fecha": "2026-12-24T11:00:00.000Z",
+    "fuente": {
+      "nombre": "Villaviciosa · feed propio",
+      "url": "https://www.elfielato.es/comarca-de-la-sidra/villaviciosa/magia-gratis-villaviciosa-fin-semana-teatro-riera-recibe-mino-arthur-mad-martin/20261224120000106700.html",
+      "titularOriginal": "Magia gratis en Villaviciosa este fin de semana: el Teatro Riera recibe a Mino & Arthur y Mad Martin"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Free family magic at the Riera this weekend",
+        "entradilla": "Two shows for all ages fill the Teatro Riera in Villaviciosa on 26 and 27 December.",
+        "cuerpo": [
+          "The Teatro Riera hosts two free magic shows this Saturday and Sunday. Mino & Arthur perform on Saturday the 26th and Mad Martin on Sunday the 27th, both at 18:30.",
+          "The shows are designed for family audiences, so bringing the kids is more than welcome."
+        ],
+        "apunte": "Two free evenings of magic between Christmas Eve and New Year's Eve: there are worse plans.",
+        "enVeinte": [
+          "The Teatro Riera in Villaviciosa offers two free family magic shows on 26 and 27 December.",
+          "Mino & Arthur perform on Saturday the 26th and Mad Martin on Sunday the 27th, both at 18:30.",
+          "Entry is free, so no excuse needed to leave the house after the holidays."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Two free afternoons of family entertainment right in the middle of the festive season: a concrete option for anyone looking for something to do in Villaviciosa without spending a penny.",
+        "lugar": "Teatro Riera, Villaviciosa",
+        "precio": "free"
+      },
+      "fr": {
+        "titular": "Magie familiale gratuite au Riera ce week-end",
+        "entradilla": "Deux spectacles tout public envahissent le Teatro Riera de Villaviciosa les 26 et 27 décembre.",
+        "cuerpo": [
+          "Le Teatro Riera accueille ce samedi et ce dimanche deux représentations de magie à entrée gratuite. Mino & Arthur se produisent le samedi 26 et Mad Martin le dimanche 27, tous deux à 18 h 30.",
+          "Les spectacles sont conçus pour un public familial, alors amener les enfants est plus que bienvenu."
+        ],
+        "apunte": "Deux après-midi de magie gratuite entre Noël et le Nouvel An : on a vu pire comme programme.",
+        "enVeinte": [
+          "Le Teatro Riera de Villaviciosa propose deux spectacles de magie familiale gratuits les 26 et 27 décembre.",
+          "Mino & Arthur se produisent le samedi 26 et Mad Martin le dimanche 27, toujours à 18 h 30.",
+          "L'entrée est libre, alors pas besoin d'excuse pour sortir de chez soi après les fêtes."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Deux après-midi de loisirs familiaux gratuits en pleine période des fêtes : une option concrète pour ceux qui cherchent quelque chose à faire à Villaviciosa sans dépenser un centime.",
+        "lugar": "Teatro Riera, Villaviciosa",
+        "precio": "gratuit"
+      },
+      "de": {
+        "titular": "Kostenlose Familienmagie im Riera dieses Wochenende",
+        "entradilla": "Zwei Vorstellungen für alle Altersgruppen füllen das Teatro Riera in Villaviciosa am 26. und 27. Dezember.",
+        "cuerpo": [
+          "Das Teatro Riera empfängt diesen Samstag und Sonntag zwei kostenlose Zaubershow-Vorstellungen. Mino & Arthur treten am Samstag, dem 26., auf und Mad Martin am Sonntag, dem 27. — beide um 18:30 Uhr.",
+          "Die Vorstellungen sind für ein Familienpublikum gedacht, also sind Kinder herzlich willkommen."
+        ],
+        "apunte": "Zwei kostenlose Zaubernachmittage zwischen Heiligabend und Silvester: schlechtere Pläne gibt es durchaus.",
+        "enVeinte": [
+          "Das Teatro Riera in Villaviciosa bietet am 26. und 27. Dezember zwei kostenlose Familienzaubershows an.",
+          "Mino & Arthur treten am Samstag, dem 26., auf und Mad Martin am Sonntag, dem 27. — jeweils um 18:30 Uhr.",
+          "Der Eintritt ist frei, also braucht es keine Ausrede, um nach den Feiertagen das Haus zu verlassen."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Zwei kostenlose Familiennachmittage mitten in der Feiertagszeit: eine konkrete Option für alle, die in Villaviciosa etwas unternehmen möchten, ohne Geld auszugeben.",
+        "lugar": "Teatro Riera, Villaviciosa",
+        "precio": "kostenlos"
+      }
+    }
+  },
+  {
+    "id": "el-principado-mejora-el-drenaje-del-arroyo-de-la-ria-en-cabrales-y-res",
+    "url": "/cabrales/el-principado-mejora-el-drenaje-del-arroyo-de-la-ria-en-cabrales-y-res/",
+    "concejo": "Cabrales",
+    "concejoSlug": "cabrales",
+    "seccion": "avisos",
+    "titular": "Termina la restauración del arroyo de Carreña",
+    "entradilla": "Un millón de euros en obras europeas devuelve al cauce de La Ría capacidad para aguantar avenidas y deja sus orillas saneadas.",
+    "cuerpo": [
+      "El Principado ha concluido los trabajos en el arroyo de La Ría a su paso por Carreña, capital del concejo de Cabrales. La actuación ha costado algo más de un millón de euros, pagados con fondos europeos del plan de recuperación tras la pandemia.",
+      "Las obras cubrieron 610 metros de cauce, desde el puente medieval hasta el límite urbano. Se limpiaron obstáculos, se estabilizaron las orillas y se recuperaron más de 1.200 metros de márgenes. También se repararon las tuberías de saneamiento que corrían por debajo del arroyo y tenían fugas, y se engancharon a la red las bajantes que antes vertían directamente al agua.",
+      "Aguas abajo del puente Bau se instaló una rejilla nueva para drenar mejor la riega de Las Matas, un punto que solía desbordarse con las lluvias. Los puentes que cruzan La Ría en el casco de Carreña también recibieron mejoras."
+    ],
+    "apunte": "El arroyo llevaba años pidiendo turno; los fondos europeos le tocaron el hombro.",
+    "enVeinte": [
+      "El Principado ha terminado la restauración del arroyo de La Ría en Carreña, con una inversión de algo más de un millón de euros en fondos europeos.",
+      "Los trabajos limpian 610 metros de cauce, estabilizan las orillas, reparan el saneamiento y mejoran el drenaje en una zona propensa a inundaciones.",
+      "Con la obra finalizada, el arroyo reduce el riesgo de avenidas y deja de recibir vertidos directos de las bajantes del casco urbano."
+    ],
+    "cifra": {
+      "numero": "1.220",
+      "unidad": "metros de márgenes restaurados",
+      "glosa": "Las márgenes son las dos orillas del arroyo. Restaurar 1.220 metros significa estabilizar ese trecho para que las crecidas no se lo lleven por delante ni dañen las tuberías que discurren por debajo."
+    },
+    "palabra": {
+      "termino": "riega",
+      "como": "riega, con g suave, como se dice en Asturias",
+      "definicion": "Regato o pequeño cauce de agua, natural o aprovechado para riego. En Cabrales, la riega de Las Matas es uno de esos afluentes menores que, con lluvia fuerte, se desbordaba junto al puente Bau."
+    },
+    "porQue": "Carreña tenía un arroyo con tendencia a salirse de madre y tuberías con fugas bajo el lecho; ahora el cauce tiene más capacidad para las crecidas y el saneamiento queda reforzado.",
+    "etiquetas": [
+      "Cabrales",
+      "obras",
+      "arroyo",
+      "medio ambiente"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/ENCAUZAMIENTO-LA-RIA-Carrena-de-Cabrales-5.jpg",
+    "fecha": "2026-12-24T09:26:05.000Z",
+    "fuente": {
+      "nombre": "Cabrales · feed propio",
+      "url": "https://coperibadesella.com/24/12/2026/el-principado-mejora-el-drenaje-del-arroyo-de-la-ria-en-cabrales-y-restaura-mas-de-12-kilometros-de-sus-margenes/",
+      "titularOriginal": "El Principado mejora el drenaje del arroyo de La Ría, en Cabrales, y restaura más de 1,2 kilómetros de sus márgenes"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Restoration of the Carreña stream completed",
+        "entradilla": "One million euros in European-funded works restores the La Ría channel's capacity to handle flooding and leaves its banks in good condition.",
+        "cuerpo": [
+          "The Principality has completed works on the La Ría stream as it passes through Carreña, the main village of the Cabrales municipality. The project cost just over one million euros, funded through European post-pandemic recovery funds.",
+          "The works covered 610 metres of channel, from the medieval bridge to the urban boundary. Obstructions were cleared, the banks were stabilised, and more than 1,200 metres of margins were restored. The sewage pipes running beneath the stream, which had been leaking, were also repaired, and downpipes that had previously discharged directly into the water were connected to the network.",
+          "Downstream of the Bau bridge, a new grate was installed to improve drainage from the riega (a small natural watercourse) of Las Matas, a spot that used to overflow in heavy rain. The bridges crossing La Ría in the centre of Carreña also received improvements."
+        ],
+        "apunte": "The stream had been waiting its turn for years; European funds finally came knocking.",
+        "enVeinte": [
+          "The Principality has completed the restoration of the La Ría stream in Carreña, investing just over one million euros in European funds.",
+          "The works clear 610 metres of channel, stabilise the banks, repair the sewage system, and improve drainage in a flood-prone area.",
+          "With the project finished, the stream reduces its flood risk and no longer receives direct discharges from the urban area's downpipes."
+        ],
+        "cifra": {
+          "numero": "1,220",
+          "unidad": "metres of bank restored",
+          "glosa": "The banks are the two sides of the stream. Restoring 1,220 metres means stabilising that stretch so that high water does not sweep it away or damage the pipes running underneath."
+        },
+        "palabra": {
+          "termino": "riega",
+          "como": "riega, with a soft g, as it is said in Asturias",
+          "definicion": "A small watercourse or stream, natural or used for irrigation. In Cabrales, the riega of Las Matas is one of those minor tributaries that, in heavy rain, used to overflow beside the Bau bridge."
+        },
+        "porQue": "Carreña had a stream prone to bursting its banks and leaking pipes beneath the riverbed; the channel now has greater capacity for high water and the sewage system has been reinforced.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La restauration du ruisseau de Carreña est achevée",
+        "entradilla": "Un million d'euros de travaux financés par l'Europe rendent au lit de La Ría sa capacité à absorber les crues et assainissent ses berges.",
+        "cuerpo": [
+          "La Principauté a achevé les travaux sur le ruisseau de La Ría à son passage par Carreña, chef-lieu de la commune de Cabrales. L'opération a coûté un peu plus d'un million d'euros, financés par des fonds européens du plan de relance post-pandémie.",
+          "Les travaux ont porté sur 610 mètres de lit, du pont médiéval jusqu'à la limite urbaine. Les obstacles ont été retirés, les berges stabilisées et plus de 1 200 mètres de rives restaurés. Les canalisations d'assainissement qui couraient sous le ruisseau et présentaient des fuites ont également été réparées, et les descentes qui déversaient auparavant directement dans l'eau ont été raccordées au réseau.",
+          "En aval du pont Bau, une nouvelle grille a été posée pour mieux drainer la riega (petit cours d'eau naturel) de Las Matas, un point qui débordait souvent lors des fortes pluies. Les ponts qui enjambent La Ría dans le centre de Carreña ont également fait l'objet d'améliorations."
+        ],
+        "apunte": "Le ruisseau attendait son tour depuis des années ; les fonds européens lui ont enfin tapé sur l'épaule.",
+        "enVeinte": [
+          "La Principauté a terminé la restauration du ruisseau de La Ría à Carreña, avec un investissement d'un peu plus d'un million d'euros de fonds européens.",
+          "Les travaux assainissent 610 mètres de lit, stabilisent les berges, réparent le réseau d'assainissement et améliorent le drainage dans une zone sujette aux inondations.",
+          "Une fois les travaux achevés, le ruisseau présente un risque de crue réduit et ne reçoit plus les rejets directs des descentes d'eaux du centre urbain."
+        ],
+        "cifra": {
+          "numero": "1 220",
+          "unidad": "mètres de berges restaurés",
+          "glosa": "Les berges sont les deux rives du ruisseau. Restaurer 1 220 mètres signifie stabiliser ce tronçon pour que les crues ne l'emportent pas et n'endommagent pas les canalisations qui passent en dessous."
+        },
+        "palabra": {
+          "termino": "riega",
+          "como": "riega, avec un g doux, comme on le dit en Asturies",
+          "definicion": "Petit cours d'eau ou rigole, naturelle ou utilisée pour l'irrigation. Dans la commune de Cabrales, la riega de Las Matas est l'un de ces affluents mineurs qui, par temps de forte pluie, débordait près du pont Bau."
+        },
+        "porQue": "Carreña avait un ruisseau sujet aux débordements et des canalisations fuyantes sous son lit ; le cours d'eau dispose désormais d'une plus grande capacité pour les crues et le réseau d'assainissement a été renforcé.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Renaturierung des Baches von Carreña abgeschlossen",
+        "entradilla": "Europäische Fördermittel in Höhe von einer Million Euro geben dem Flussbett von La Ría seine Kapazität für Hochwasser zurück und hinterlassen sanierte Ufer.",
+        "cuerpo": [
+          "Das Principado hat die Arbeiten am Bach La Ría im Ortskern von Carreña, dem Hauptort der Gemeinde Cabrales, abgeschlossen. Die Maßnahme kostete etwas mehr als eine Million Euro, finanziert aus europäischen Mitteln des Aufbauplans nach der Pandemie.",
+          "Die Arbeiten umfassten 610 Meter Flussbett, von der mittelalterlichen Brücke bis zur Ortsgrenze. Hindernisse wurden beseitigt, die Ufer stabilisiert und mehr als 1.200 Meter Böschungen wiederhergestellt. Außerdem wurden die Abwasserleitungen unter dem Bach, die undicht waren, repariert, und Fallrohre, die bislang direkt ins Wasser entwässerten, wurden an das Kanalnetz angeschlossen.",
+          "Unterhalb der Brücke Bau wurde ein neuer Rechen eingebaut, um die riega (ein kleines natürliches Gerinne) von Las Matas besser zu entwässern – eine Stelle, die bei starkem Regen regelmäßig überlief. Auch die Brücken, die La Ría im Ortskern von Carreña queren, wurden instand gesetzt."
+        ],
+        "apunte": "Der Bach wartete jahrelang auf seine Sanierung; die europäischen Fördermittel haben ihm schließlich auf die Sprünge geholfen.",
+        "enVeinte": [
+          "Das Principado hat die Renaturierung des Baches La Ría in Carreña abgeschlossen und dabei etwas mehr als eine Million Euro an europäischen Fördermitteln investiert.",
+          "Die Arbeiten reinigen 610 Meter Flussbett, stabilisieren die Ufer, sanieren die Abwasserleitungen und verbessern die Entwässerung in einem hochwassergefährdeten Bereich.",
+          "Mit dem Abschluss der Baumaßnahme verringert der Bach sein Überschwemmungsrisiko und erhält keine Direkteinleitungen aus den Fallrohren des Ortskerns mehr."
+        ],
+        "cifra": {
+          "numero": "1.220",
+          "unidad": "Meter wiederhergestellte Uferböschungen",
+          "glosa": "Die Uferböschungen sind die beiden Seiten des Baches. 1.220 Meter wiederherzustellen bedeutet, diesen Abschnitt so zu stabilisieren, dass Hochwasser ihn nicht abreißt und die darunter verlaufenden Leitungen nicht beschädigt."
+        },
+        "palabra": {
+          "termino": "riega",
+          "como": "riega, mit weichem g, wie es in Asturien gesprochen wird",
+          "definicion": "Ein kleines Fließgewässer oder Rinnsal, natürlich entstanden oder zur Bewässerung genutzt. In der Gemeinde Cabrales ist die riega de Las Matas einer jener kleineren Zuflüsse, der bei starkem Regen neben der Brücke Bau über die Ufer trat."
+        },
+        "porQue": "Carreña hatte einen Bach, der zum Überlaufen neigte, und undichte Leitungen unter dem Flussbett; das Gerinne verfügt nun über mehr Kapazität für Hochwasser, und das Abwassersystem wurde verstärkt.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "610 metros de cauce desde el puente medieval",
+      "metros de cauce desde el puente medieval hasta",
+      "de cauce desde el puente medieval hasta el"
+    ]
+  },
+  {
+    "id": "villaviciosa-despedira-2026-con-una-san-silvestre-solidaria-a-favor-de",
+    "url": "/villaviciosa/villaviciosa-despedira-2026-con-una-san-silvestre-solidaria-a-favor-de/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "agenda",
+    "titular": "La San Silvestre de Villaviciosa ayuda a Raitana",
+    "entradilla": "La carrera de fin de año suma ya más de veinticinco ediciones y mantiene recorridos para todas las edades.",
+    "cuerpo": [
+      "Villaviciosa cerrará el año con su San Silvestre solidaria, cuya recaudación irá a beneficio de la asociación Raitana.",
+      "La prueba lleva más de un cuarto de siglo en pie y ofrece recorridos pensados tanto para los más pequeños como para corredores adultos, con un espíritu marcadamente popular."
+    ],
+    "apunte": "Veinticinco años corriendo para acabar el año bien y hacerlo por algo.",
+    "enVeinte": [
+      "Villaviciosa organiza su San Silvestre solidaria el 31 de diciembre, con los fondos destinados a la asociación Raitana.",
+      "La carrera supera el cuarto de siglo de historia y ofrece recorridos para participantes de todas las edades.",
+      "El espíritu de la prueba es popular: da igual si corres o si acabas caminando."
+    ],
+    "cifra": {
+      "numero": "+25",
+      "unidad": "ediciones",
+      "glosa": "La San Silvestre de Villaviciosa lleva más de veinticinco años celebrándose. No son muchas las carreras populares del oriente asturiano con ese recorrido a sus espaldas."
+    },
+    "palabra": {
+      "termino": "Raitana",
+      "como": "Rai-ta-na",
+      "definicion": "Nombre de la asociación beneficiaria de esta edición. El material no detalla su actividad, pero las carreras solidarias en Asturias suelen apoyar entidades locales de atención social o a personas con diversidad funcional."
+    },
+    "porQue": "Si vives en Villaviciosa o alrededores y quieres terminar el año moviéndote y aportando algo, esta carrera es la cita. Vale tanto para los que entrenan como para quien sale a pasear con los críos.",
+    "etiquetas": [
+      "San Silvestre",
+      "Villaviciosa",
+      "Raitana",
+      "solidaridad"
+    ],
+    "fechaEvento": "2026-12-31",
+    "tipoEvento": "fiesta",
+    "lugar": "Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/23/villavicioas-san-silvestre-RWs0EvXxtgkkpvxlzXLJlkK-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-24T09:09:43.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-despedira-2026-san-silvestre-solidaria-favor-20261223100832-nt.html",
+      "titularOriginal": "Villaviciosa despedirá 2026 con una San Silvestre solidaria a favor de la asociación Raitana"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa's San Silvestre raises funds for Raitana",
+        "entradilla": "The New Year's Eve race now counts more than twenty-five editions and offers routes for all ages.",
+        "cuerpo": [
+          "Villaviciosa will close the year with its solidarity San Silvestre, with all proceeds going to the association Raitana.",
+          "The race has been running for more than a quarter of a century and offers routes designed for young children and adult runners alike, with a distinctly community spirit."
+        ],
+        "apunte": "Twenty-five years running to end the year well and to do it for a reason.",
+        "enVeinte": [
+          "Villaviciosa holds its solidarity San Silvestre on 31 December, with funds going to the association Raitana.",
+          "The race has more than a quarter of a century of history and offers routes for participants of all ages.",
+          "The spirit of the event is open to everyone: it doesn't matter whether you run or finish walking."
+        ],
+        "cifra": {
+          "numero": "+25",
+          "unidad": "editions",
+          "glosa": "Villaviciosa's San Silvestre has been held for more than twenty-five years. Very few popular races in eastern Asturias can claim that kind of history."
+        },
+        "palabra": {
+          "termino": "Raitana",
+          "como": "Rai-ta-na",
+          "definicion": "Name of the association benefiting from this edition. The source material does not detail its activities, but solidarity races in Asturias typically support local organisations working in social care or with people with disabilities."
+        },
+        "porQue": "If you live in Villaviciosa or nearby and want to end the year moving and giving something back, this race is the event for you. It works just as well for people who train regularly as for those who just want to head out for a walk with the kids.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La San Silvestre de Villaviciosa au profit de Raitana",
+        "entradilla": "La course du réveillon dépasse désormais les vingt-cinq éditions et propose des parcours pour tous les âges.",
+        "cuerpo": [
+          "Villaviciosa clôturera l'année avec sa San Silvestre solidaire, dont les recettes iront à l'association Raitana.",
+          "L'épreuve existe depuis plus d'un quart de siècle et propose des parcours conçus aussi bien pour les plus jeunes que pour les coureurs adultes, dans un esprit résolument populaire."
+        ],
+        "apunte": "Vingt-cinq ans de course pour finir l'année du bon pied et pour une bonne cause.",
+        "enVeinte": [
+          "Villaviciosa organise sa San Silvestre solidaire le 31 décembre, avec les fonds reversés à l'association Raitana.",
+          "La course dépasse le quart de siècle d'existence et propose des parcours pour des participants de tous âges.",
+          "L'esprit de l'épreuve est populaire : peu importe que vous couriez ou que vous finissiez à pied."
+        ],
+        "cifra": {
+          "numero": "+25",
+          "unidad": "éditions",
+          "glosa": "La San Silvestre de Villaviciosa se tient depuis plus de vingt-cinq ans. Rares sont les courses populaires de l'est des Asturies à afficher un tel palmarès."
+        },
+        "palabra": {
+          "termino": "Raitana",
+          "como": "Rai-ta-na",
+          "definicion": "Nom de l'association bénéficiaire de cette édition. Le matériel source ne précise pas ses activités, mais les courses solidaires aux Asturies soutiennent généralement des structures locales d'action sociale ou d'accompagnement de personnes en situation de handicap."
+        },
+        "porQue": "Si vous habitez à Villaviciosa ou aux alentours et souhaitez terminer l'année en bougeant tout en apportant quelque chose, cette course est le rendez-vous qu'il vous faut. Elle convient aussi bien aux sportifs réguliers qu'à ceux qui préfèrent se promener avec leurs enfants.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosas San Silvestre sammelt Spenden für Raitana",
+        "entradilla": "Das Silvesterlauf-Event zählt bereits mehr als fünfundzwanzig Auflagen und bietet Strecken für alle Altersgruppen.",
+        "cuerpo": [
+          "Villaviciosa beendet das Jahr mit seinem Solidaritätslauf San Silvestre, dessen Erlös dem Verein Raitana zugutekommen wird.",
+          "Der Lauf besteht seit mehr als einem Vierteljahrhundert und bietet Strecken, die sowohl für die Jüngsten als auch für erwachsene Läuferinnen und Läufer gedacht sind — mit einem ausgesprochen volksnahen Charakter."
+        ],
+        "apunte": "Fünfundzwanzig Jahre laufen, um das Jahr gut abzuschließen und dabei etwas zu bewegen.",
+        "enVeinte": [
+          "Villaviciosa veranstaltet seinen Solidaritätslauf San Silvestre am 31. Dezember, mit Einnahmen zugunsten des Vereins Raitana.",
+          "Der Lauf blickt auf mehr als ein Vierteljahrhundert Geschichte zurück und bietet Strecken für Teilnehmerinnen und Teilnehmer jeden Alters.",
+          "Der Geist der Veranstaltung ist offen für alle: Es spielt keine Rolle, ob man läuft oder am Ende zu Fuß ins Ziel kommt."
+        ],
+        "cifra": {
+          "numero": "+25",
+          "unidad": "Auflagen",
+          "glosa": "Der San Silvestre von Villaviciosa wird seit mehr als fünfundzwanzig Jahren ausgetragen. Nur wenige Volksläufe im östlichen Asturien können auf eine solche Geschichte zurückblicken."
+        },
+        "palabra": null,
+        "porQue": "Wenn Sie in Villaviciosa oder der Umgebung leben und das Jahr mit Bewegung und einem guten Zweck abschließen möchten, ist dieser Lauf genau das Richtige. Er eignet sich ebenso für regelmäßig Trainierende wie für alle, die einfach mit den Kindern spazieren gehen wollen.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "las-empresas-aun-no-tienen-fecha-posible-para-retirar-la-grua-volcada-",
     "url": "/pilona/las-empresas-aun-no-tienen-fecha-posible-para-retirar-la-grua-volcada-/",
     "concejo": "Piloña",
@@ -8584,29 +9073,25 @@
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un convenio con el Centro Asturiano de la ciudad condal para atraer personas interesadas en vivir en el concejo.",
+    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para difundir las posibilidades de vivir y disfrutar el concejo.",
     "cuerpo": [
-      "El municipio de Villaviciosa sale a buscar residentes fuera de Asturias. Alejandro Vega, su alcalde, ha cerrado un acuerdo con el Centro Asturiano de Barcelona para trabajar juntos en la promoción de lo que el concejo ofrece: entorno natural y vivienda.",
-      "El Centro Asturiano barcelonés actúa como puente con la diáspora asturiana y con quienes, sin serlo, barajan un cambio de vida. El acuerdo abre la puerta a acciones conjuntas, aunque el material disponible no detalla cuáles ni cuándo arrancan."
+      "El Ayuntamiento de Villaviciosa ha sellado un convenio con el Centro Asturiano de Barcelona para promover allí los recursos naturales y las opciones residenciales del concejo.",
+      "La cara visible del acuerdo es el alcalde Alejandro Vega, que viajó a Cataluña para cerrar el trato. A partir de ahora, ambas entidades desarrollarán acciones conjuntas de promoción."
     ],
-    "apunte": "Cuando la montaña no va a Mahoma, el alcalde coge el AVE.",
+    "apunte": "Vender Villaviciosa en Barcelona: hay peores misiones diplomáticas.",
     "enVeinte": [
       "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona.",
-      "El objetivo es promocionar los recursos naturales y las opciones residenciales del concejo entre posibles nuevos vecinos.",
-      "El convenio abre la puerta a acciones conjuntas, aunque los detalles concretos no se han hecho públicos todavía."
+      "El objetivo es promocionar conjuntamente los recursos naturales y las opciones de vivienda del concejo entre la comunidad asturiana en Cataluña.",
+      "No se conocen aún acciones concretas ni fechas para las actividades previstas."
     ],
     "cifra": null,
-    "palabra": {
-      "termino": "Centro Asturiano",
-      "como": "centro asturianu",
-      "definicion": "Asociación cultural que agrupa a asturianos emigrados en una ciudad, generalmente con sede social, actividades y biblioteca. Los hay en Madrid, Barcelona, Buenos Aires y otras ciudades con tradición migratoria asturiana."
-    },
-    "porQue": "Si el acuerdo da frutos, Villaviciosa podría ganar vecinos y eso tiene efecto directo en servicios, comercio y en el peso del concejo a la hora de repartir fondos públicos.",
+    "palabra": null,
+    "porQue": "Que Villaviciosa se promocione como destino residencial puede atraer nuevos habitantes y activar el mercado local, algo que beneficia a toda la comarca.",
     "etiquetas": [
       "Villaviciosa",
-      "despoblación",
       "promoción",
-      "Barcelona"
+      "Barcelona",
+      "residencia"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -8625,75 +9110,65 @@
     "trad": {
       "en": {
         "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to attract people interested in living in the municipality.",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to spread the word about living and enjoying the municipality.",
         "cuerpo": [
-          "The municipality of Villaviciosa is going outside Asturias to find new residents. Alejandro Vega, its mayor, has reached an agreement with the Centro Asturiano de Barcelona to work together promoting what the municipality has to offer: natural surroundings and housing.",
-          "The Barcelona Centro Asturiano acts as a bridge between the Asturian diaspora and those who, without Asturian roots, are weighing up a change of life. The agreement opens the door to joint initiatives, though the available material does not specify what they will be or when they will begin."
+          "The Villaviciosa council has sealed an agreement with the Centro Asturiano de Barcelona to promote the municipality's natural resources and residential options there.",
+          "The visible face of the deal is Mayor Alejandro Vega, who travelled to Catalonia to close it. From now on, both entities will carry out joint promotional activities."
         ],
-        "apunte": "When the mountain won't come to Mohammed, the mayor takes the high-speed train.",
+        "apunte": "Selling Villaviciosa in Barcelona: there are worse diplomatic missions.",
         "enVeinte": [
-          "Villaviciosa's mayor, Alejandro Vega, has signed an agreement with the Centro Asturiano de Barcelona.",
-          "The aim is to promote the municipality's natural assets and residential options among potential new residents.",
-          "The agreement opens the door to joint initiatives, though the specific details have not yet been made public."
+          "Villaviciosa mayor Alejandro Vega has signed an agreement with the Centro Asturiano de Barcelona.",
+          "The aim is to jointly promote the municipality's natural resources and housing options among the Asturian community in Catalonia.",
+          "No specific actions or dates for the planned activities are yet known."
         ],
         "cifra": null,
-        "palabra": {
-          "termino": "Centro Asturiano",
-          "como": "centro asturianu",
-          "definicion": "A cultural association that brings together Asturian emigrants in a given city, usually with its own premises, activities and a library. They exist in Madrid, Barcelona, Buenos Aires and other cities with a tradition of Asturian emigration."
-        },
-        "porQue": "If the agreement bears fruit, Villaviciosa could gain new residents — and that has a direct effect on local services, trade and the municipality's weight when public funds are distributed.",
+        "palabra": null,
+        "porQue": "Villaviciosa promoting itself as a residential destination could attract new inhabitants and stimulate the local market, something that benefits the whole county.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
-        "titular": "Villaviciosa part chercher de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe une convention avec le Centro Asturiano de la capitale catalane pour attirer des personnes souhaitant s'installer dans la commune.",
+        "titular": "Villaviciosa part à la recherche de nouveaux habitants à Barcelone",
+        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour faire connaître les possibilités de vivre et de profiter de la commune.",
         "cuerpo": [
-          "La commune de Villaviciosa part chercher des résidents en dehors des Asturies. Alejandro Vega, son maire, a conclu un accord avec le Centro Asturiano de Barcelona pour travailler ensemble à la promotion de ce que la commune offre : cadre naturel et logement.",
-          "Le Centro Asturiano barcelonais sert de passerelle entre la diaspora asturienne et ceux qui, sans l'être, envisagent un changement de vie. L'accord ouvre la porte à des actions communes, même si les documents disponibles ne précisent ni lesquelles ni quand elles débuteront."
+          "La mairie de Villaviciosa a conclu un accord avec le Centro Asturiano de Barcelona pour y promouvoir les ressources naturelles et les options résidentielles de la commune.",
+          "Le visage de cet accord est le maire Alejandro Vega, qui s'est rendu en Catalogne pour le conclure. Désormais, les deux entités mèneront des actions communes de promotion."
         ],
-        "apunte": "Quand la montagne ne vient pas à Mahomet, le maire prend le TGV.",
+        "apunte": "Vendre Villaviciosa à Barcelone : il existe de pires missions diplomatiques.",
         "enVeinte": [
           "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona.",
-          "L'objectif est de promouvoir les richesses naturelles et les possibilités résidentielles de la commune auprès de futurs habitants potentiels.",
-          "L'accord ouvre la porte à des actions communes, mais les détails concrets n'ont pas encore été rendus publics."
+          "L'objectif est de promouvoir conjointement les ressources naturelles et les options de logement de la commune auprès de la communauté asturienne en Catalogne.",
+          "Aucune action concrète ni date pour les activités prévues n'est encore connue."
         ],
         "cifra": null,
-        "palabra": {
-          "termino": "Centro Asturiano",
-          "como": "centro asturianu",
-          "definicion": "Association culturelle qui regroupe les émigrés asturiens dans une ville donnée, généralement dotée d'un local, d'activités et d'une bibliothèque. Il en existe à Madrid, Barcelone, Buenos Aires et dans d'autres villes marquées par une tradition d'émigration asturienne."
-        },
-        "porQue": "Si l'accord porte ses fruits, Villaviciosa pourrait gagner de nouveaux habitants — ce qui aurait un effet direct sur les services locaux, le commerce et le poids de la commune dans la répartition des fonds publics.",
+        "palabra": null,
+        "porQue": "Le fait que Villaviciosa se promette comme destination résidentielle pourrait attirer de nouveaux habitants et dynamiser le marché local, ce qui profite à toute la zone.",
         "lugar": "",
         "precio": ""
       },
       "de": {
-        "titular": "Villaviciosa sucht in Barcelona nach neuen Einwohnern",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um Menschen anzuziehen, die in der Gemeinde leben möchten.",
+        "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um die Möglichkeiten des Lebens und Genießens in der Gemeinde bekannt zu machen.",
         "cuerpo": [
-          "Die Gemeinde Villaviciosa sucht außerhalb Asturiens nach neuen Bewohnern. Alejandro Vega, ihr Bürgermeister, hat mit dem Centro Asturiano de Barcelona eine Vereinbarung getroffen, um gemeinsam dafür zu werben, was die Gemeinde zu bieten hat: Natur und Wohnraum.",
-          "Das Barceloner Centro Asturiano fungiert als Brücke zur asturischen Diaspora und zu jenen, die ohne asturische Wurzeln einen Neuanfang erwägen. Das Abkommen öffnet die Tür für gemeinsame Maßnahmen, obwohl die verfügbaren Unterlagen weder konkretisieren, welche das sind, noch wann sie beginnen."
+          "Das Rathaus von Villaviciosa hat ein Abkommen mit dem Centro Asturiano de Barcelona geschlossen, um dort die natürlichen Ressourcen und die Wohnmöglichkeiten der Gemeinde zu bewerben.",
+          "Das Gesicht des Abkommens ist Bürgermeister Alejandro Vega, der nach Katalonien gereist ist, um es zu besiegeln. Von nun an werden beide Einrichtungen gemeinsame Fördermaßnahmen durchführen."
         ],
-        "apunte": "Wenn der Berg nicht zum Propheten kommt, nimmt der Bürgermeister den Hochgeschwindigkeitszug.",
+        "apunte": "Villaviciosa in Barcelona vermarkten: es gibt schlimmere diplomatische Missionen.",
         "enVeinte": [
           "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet.",
-          "Ziel ist es, die Naturschätze und Wohnmöglichkeiten der Gemeinde bei potenziellen neuen Einwohnern bekannt zu machen.",
-          "Das Abkommen öffnet die Tür für gemeinsame Maßnahmen, doch die konkreten Details wurden noch nicht öffentlich gemacht."
+          "Ziel ist es, die natürlichen Ressourcen und Wohnmöglichkeiten der Gemeinde gemeinsam bei der asturischen Gemeinschaft in Katalonien zu bewerben.",
+          "Konkrete Maßnahmen oder Termine für die geplanten Aktivitäten sind noch nicht bekannt."
         ],
         "cifra": null,
-        "palabra": {
-          "termino": "Centro Asturiano",
-          "como": "centro asturianu",
-          "definicion": "Ein Kulturverein, der asturische Auswanderer in einer bestimmten Stadt zusammenbringt, in der Regel mit eigenem Vereinslokal, Veranstaltungen und einer Bibliothek. Solche Vereine gibt es in Madrid, Barcelona, Buenos Aires und anderen Städten mit einer langen Tradition asturischer Auswanderung."
-        },
-        "porQue": "Trägt das Abkommen Früchte, könnte Villaviciosa neue Einwohner gewinnen — mit unmittelbaren Auswirkungen auf die lokalen Dienstleistungen, den Handel und das Gewicht der Gemeinde bei der Verteilung öffentlicher Mittel.",
+        "palabra": null,
+        "porQue": "Dass Villaviciosa sich als Wohnstandort bewirbt, könnte neue Einwohner anziehen und den lokalen Markt beleben — etwas, das der gesamten Gemeinde zugute kommt.",
         "lugar": "",
         "precio": ""
       }
     },
     "revisar": [
+      "un acuerdo con el centro asturiano de la",
+      "acuerdo con el centro asturiano de la ciudad",
       "con el centro asturiano de la ciudad condal",
       "el centro asturiano de la ciudad condal para"
     ]
@@ -55636,139 +56111,6 @@
         },
         "porQue": "Der Zyklus bringt Villaviciosa auf die Landkarte der internationalen Orgelmusik und öffnet der Öffentlichkeit einen Kulturerbe-Ort, der mehr Besuche verdient, als er bekommt.",
         "lugar": "Iglesia de Santa María de Valdediós, Villaviciosa",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "medio-rural-licita-en-214-000-euros-la-mejora-de-infraestructuras-en-m",
-    "url": "/nava/medio-rural-licita-en-214-000-euros-la-mejora-de-infraestructuras-en-m/",
-    "concejo": "Nava",
-    "concejoSlug": "nava",
-    "seccion": "avisos",
-    "titular": "214.000 euros para pistas forestales de Nava y Villaviciosa",
-    "entradilla": "La Consejería de Medio Rural saca a concurso la mejora de caminos en los montes de la Comarca de la Sidra.",
-    "cuerpo": [
-      "El Gobierno regional pone en marcha una licitación de 214.000 euros para acondicionar la red de pistas forestales que recorre los montes de Nava y Villaviciosa.",
-      "Los trabajos afectan a infraestructuras de uso común en la comarca: esos caminos que usan tanto los propietarios de monte como los servicios que trabajan en el rural."
-    ],
-    "apunte": "214.000 euros para que el barro deje de ganar la partida.",
-    "enVeinte": [
-      "Medio Rural licita por 214.000 euros la mejora de pistas forestales en los montes de Nava y Villaviciosa.",
-      "Los trabajos buscan poner a punto la red de caminos que da servicio al monte en la Comarca de la Sidra.",
-      "El expediente está en fase de licitación, por lo que aún no hay fecha de inicio de las obras."
-    ],
-    "cifra": {
-      "numero": "214.000",
-      "unidad": "euros",
-      "glosa": "Es el presupuesto que el Gobierno regional destina a esta licitación. Cubre el acondicionamiento de pistas forestales en dos concejos, Nava y Villaviciosa."
-    },
-    "palabra": {
-      "termino": "pistas forestales",
-      "como": "caminos del monte",
-      "definicion": "Vías sin asfaltar que atraviesan las zonas de monte para permitir el acceso de maquinaria, servicios de extinción de incendios y propietarios rurales. En Asturias son el esqueleto del trabajo en el rural."
-    },
-    "porQue": "Unas pistas en buen estado facilitan el trabajo en el monte y mejoran la respuesta ante incendios o emergencias en zonas rurales de Nava y Villaviciosa.",
-    "etiquetas": [
-      "montes",
-      "Nava",
-      "Villaviciosa",
-      "Medio Rural"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/09/25/2026092510552588273.jpg",
-    "fecha": "2026-09-25T11:30:00.000Z",
-    "fuente": {
-      "nombre": "El Fielato · Comarca de la Sidra",
-      "url": "https://www.elfielato.es/articulo/comarca-de-la-sidra/medio-rural-licita-infraestructuras-montes-nava-villaviciosa/20260925133000103970.html",
-      "titularOriginal": "Medio Rural licita en 214.000 euros la mejora de infraestructuras en montes de Nava y Villaviciosa"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "214,000 euros for forest tracks in Nava and Villaviciosa",
-        "entradilla": "The Regional Ministry of Rural Affairs has put out to tender the improvement of tracks across the hills of the Comarca de la Sidra.",
-        "cuerpo": [
-          "The regional government is launching a 214,000-euro tender to improve the network of forest tracks running through the hills of Nava and Villaviciosa.",
-          "The works affect infrastructure in common use across the county: the tracks used by both woodland owners and the services that work in rural areas."
-        ],
-        "apunte": "214,000 euros so the mud stops winning.",
-        "enVeinte": [
-          "The Rural Affairs ministry is tendering 214,000 euros to improve forest tracks in the hills of Nava and Villaviciosa.",
-          "The works aim to bring the track network serving the woodland in the Comarca de la Sidra up to standard.",
-          "The file is at the tendering stage, so no start date has been set for the works."
-        ],
-        "cifra": {
-          "numero": "214,000",
-          "unidad": "euros",
-          "glosa": "This is the budget the regional government has allocated to this tender. It covers the improvement of forest tracks in two municipalities, Nava and Villaviciosa."
-        },
-        "palabra": {
-          "termino": "pistas forestales",
-          "como": "caminos del monte",
-          "definicion": "Unpaved tracks running through woodland to allow access for machinery, fire services and rural landowners. In Asturias they are the backbone of work in the countryside. Pronounced: PEES-tas fo-res-TA-les."
-        },
-        "porQue": "Well-maintained tracks make working in the woodland easier and improve response times in the event of fires or other emergencies in rural areas of Nava and Villaviciosa.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "214 000 euros pour les pistes forestières de Nava et Villaviciosa",
-        "entradilla": "La Consejería de Medio Rural lance un appel d'offres pour l'amélioration des chemins dans les montagnes de la Comarca de la Sidra.",
-        "cuerpo": [
-          "Le gouvernement régional lance un appel d'offres de 214 000 euros pour remettre en état le réseau de pistes forestières qui parcourt les massifs de Nava et Villaviciosa.",
-          "Les travaux concernent des infrastructures d'usage commun dans la comarca : ces chemins qu'empruntent aussi bien les propriétaires forestiers que les services intervenant en milieu rural."
-        ],
-        "apunte": "214 000 euros pour que la boue cesse de gagner la partie.",
-        "enVeinte": [
-          "La Consejería de Medio Rural lance un appel d'offres de 214 000 euros pour l'amélioration des pistes forestières dans les massifs de Nava et Villaviciosa.",
-          "Les travaux visent à remettre en état le réseau de chemins desservant la forêt dans la Comarca de la Sidra.",
-          "Le dossier est en phase d'appel d'offres : aucune date de début des travaux n'est encore fixée."
-        ],
-        "cifra": {
-          "numero": "214 000",
-          "unidad": "euros",
-          "glosa": "C'est le budget que le gouvernement régional consacre à cet appel d'offres. Il couvre la remise en état des pistes forestières dans deux communes, Nava et Villaviciosa."
-        },
-        "palabra": {
-          "termino": "pistas forestales",
-          "como": "caminos del monte",
-          "definicion": "Voies non goudronnées qui traversent les zones boisées pour permettre l'accès des engins, des services de lutte contre les incendies et des propriétaires ruraux. En Asturias, elles constituent l'ossature du travail en milieu rural. Prononciation : PISS-tass fo-ress-TA-less."
-        },
-        "porQue": "Des pistes en bon état facilitent le travail en forêt et améliorent la réactivité face aux incendies ou aux urgences dans les zones rurales de Nava et Villaviciosa.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "214.000 Euro für Forstwege in Nava und Villaviciosa",
-        "entradilla": "Die Consejería de Medio Rural schreibt die Verbesserung von Wegen in den Wäldern der Comarca de la Sidra aus.",
-        "cuerpo": [
-          "Die Regionalregierung leitet ein Ausschreibungsverfahren über 214.000 Euro ein, um das Netz der Forstwege in den Wäldern von Nava und Villaviciosa instand zu setzen.",
-          "Die Arbeiten betreffen Infrastrukturen, die in der comarca gemeinschaftlich genutzt werden: jene Wege, die sowohl Waldbesitzer als auch Dienste nutzen, die im ländlichen Raum tätig sind."
-        ],
-        "apunte": "214.000 Euro, damit der Schlamm nicht länger das letzte Wort hat.",
-        "enVeinte": [
-          "Die Consejería de Medio Rural schreibt 214.000 Euro für die Verbesserung von Forstwegen in den Wäldern von Nava und Villaviciosa aus.",
-          "Die Arbeiten sollen das Wegenetz, das die Wälder der Comarca de la Sidra erschließt, auf Vordermann bringen.",
-          "Das Verfahren befindet sich noch in der Ausschreibungsphase; ein Baubeginn steht daher noch nicht fest."
-        ],
-        "cifra": {
-          "numero": "214.000",
-          "unidad": "Euro",
-          "glosa": "Dies ist das Budget, das die Regionalregierung für diese Ausschreibung bereitstellt. Es deckt die Instandsetzung von Forstwegen in zwei Gemeinden, Nava und Villaviciosa."
-        },
-        "palabra": {
-          "termino": "pistas forestales",
-          "como": "caminos del monte",
-          "definicion": "Unbefestigte Wege, die durch Waldgebiete führen und den Zugang für Maschinen, Feuerwehren und Waldbesitzer ermöglichen. In Asturias bilden sie das Rückgrat der Arbeit im ländlichen Raum. Aussprache: PISS-tas fo-res-TA-les."
-        },
-        "porQue": "Gut ausgebaute Forstwege erleichtern die Arbeit im Wald und verbessern die Reaktionsfähigkeit bei Bränden oder anderen Notfällen in den ländlichen Gebieten von Nava und Villaviciosa.",
-        "lugar": "",
         "precio": ""
       }
     }

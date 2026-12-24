@@ -1271,6 +1271,21 @@
       "motivo": "duplicado de /villaviciosa/un-fin-de-semana-en-un-hotel-de-cinco-estrellas-entre-los-premios-del-/",
       "fecha": "2026-12-23T07:56:39.559Z",
       "titulo": "La Ruta de los Belenes de Villaviciosa supera los 8.000 visitantes y amplía los premios de su sorteo"
+    },
+    "elbuscolu.com/noticias-asturias/cogersa-licita-la-construccion-de-un-area-de-voluminosos-en-cabranes-11277800.html": {
+      "motivo": "mismo hecho que /cabranes/cabranes-contara-con-un-nuevo-area-de-voluminosos-cogersa-licita-las-o/",
+      "fecha": "2026-12-24T15:17:02.555Z",
+      "titulo": "Cogersa licita la construcción de un Área de Voluminosos en Cabranes"
+    },
+    "elbuscolu.com/noticias-de-cabrales/el-principado-mejora-el-drenaje-del-arroyo-de-la-ria-en-cabrales-con-mas-de-1-2-kilometros-restaurados-11277796.html": {
+      "motivo": "duplicado de /cabrales/el-principado-mejora-el-drenaje-del-arroyo-de-la-ria-en-cabrales-y-res/",
+      "fecha": "2026-12-24T15:18:58.496Z",
+      "titulo": "El Principado mejora el drenaje del arroyo de La Ría en Cabrales con más de 1,2 kilómetros restaurados"
+    },
+    "elfielato.es/comarca-de-la-sidra/villaviciosa/villaviciosa-despedira-2026-corriendo-raitana-horarios-inscripciones-san-silvestre/20261224093000106698.html": {
+      "motivo": "duplicado de /villaviciosa/villaviciosa-despedira-2026-con-una-san-silvestre-solidaria-a-favor-de/",
+      "fecha": "2026-12-24T15:20:12.174Z",
+      "titulo": "Villaviciosa despedirá 2026 corriendo por Raitana: horarios e inscripciones de la San Silvestre"
     }
   },
   "juicios": {
@@ -1505,6 +1520,10 @@
     "elbuscolu.com/noticias-de-cabrales/los-vecinos-de-sotres-reclaman-una-solucion-a-los-problemas-de-cobertura-movil-11277698.html|sotres-lleva-varios-dias-incomunicada-sin-telefonia-movil": {
       "r": "distinto",
       "fecha": "2026-12-21T19:33:22.684Z"
+    },
+    "elbuscolu.com/noticias-asturias/cogersa-licita-la-construccion-de-un-area-de-voluminosos-en-cabranes-11277800.html|cabranes-contara-con-un-nuevo-area-de-voluminosos-cogersa-licita-las-o": {
+      "r": "mismo",
+      "fecha": "2026-12-24T15:17:02.555Z"
     }
   }
 }
