@@ -1,20 +1,15 @@
 {
-  "fecha": "2026-12-24T15:20:14.691Z",
+  "fecha": "2026-12-24T20:45:21.006Z",
   "puntos": [
     {
-      "concejo": "Cabrales",
-      "frase": "Un millón europeo deja el arroyo de Carreña listo para aguantar crecidas.",
-      "enlace": "/cabrales/el-principado-mejora-el-drenaje-del-arroyo-de-la-ria-en-cabrales-y-res/"
+      "concejo": "Piloña",
+      "frase": "Villaviciosa busca nuevos vecinos: firma un convenio con el Centro Asturiano de Barcelona.",
+      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     },
     {
       "concejo": "Villaviciosa",
-      "frase": "Magia gratis para toda la familia en el Teatro Riera el 26 y el 27.",
-      "enlace": "/villaviciosa/magia-gratis-en-villaviciosa-este-fin-de-semana-el-teatro-riera-recibe/"
-    },
-    {
-      "concejo": "Villaviciosa",
-      "frase": "La San Silvestre de Villaviciosa corre este fin de año con causa solidaria.",
-      "enlace": "/villaviciosa/villaviciosa-despedira-2026-con-una-san-silvestre-solidaria-a-favor-de/"
+      "frase": "Papá Noel llegó a Villaviciosa con Hevia al volante y mucho público en la calle.",
+      "enlace": "/villaviciosa/papa-noel-hace-escala-en-villaviciosa/"
     }
   ]
 }

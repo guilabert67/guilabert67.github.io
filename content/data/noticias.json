@@ -1,5 +1,122 @@
 [
   {
+    "id": "papa-noel-hace-escala-en-villaviciosa",
+    "url": "/villaviciosa/papa-noel-hace-escala-en-villaviciosa/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "Papá Noel llega a Villaviciosa con Hevia al volante",
+    "entradilla": "La capital maliaya recibió al personaje navideño en una tarde con mucho público en la calle.",
+    "cuerpo": [
+      "Villaviciosa vivió una recepción muy concurrida a Papá Noel, que contó con el gaiteru Hevia como chófer de lujo para la ocasión.",
+      "El material disponible no detalla hora ni recorrido exacto del evento, celebrado el 24 de diciembre."
+    ],
+    "apunte": "Pocos chóferes pueden presumir de llevar a Papá Noel en Nochebuena.",
+    "enVeinte": [
+      "Papá Noel visitó Villaviciosa el 24 de diciembre con una recepción multitudinaria.",
+      "El gaiteru Hevia ejerció de chófer durante la visita.",
+      "La capital maliaya llenó las calles para recibir al personaje navideño."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "maliaya",
+      "como": "ma-LIA-ya",
+      "definicion": "Gentilicio popular de Villaviciosa, derivado del nombre asturiano del concejo. Quien nace allí es maliayo o maliaya, y así se conoce a todo lo que viene de esa villa."
+    },
+    "porQue": "Una tarde de Nochebuena con mucha gente en la calle y un nombre propio conocido es el termómetro de cómo se vive la Navidad en Villaviciosa.",
+    "etiquetas": [
+      "Villaviciosa",
+      "Navidad",
+      "Papá Noel",
+      "Hevia"
+    ],
+    "fechaEvento": "2024-12-24",
+    "tipoEvento": "fiesta",
+    "lugar": "Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/24/IMG-20261224-WA0031-RVx8e6WaD2c1BpKSyTM0ZzL-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-24T16:58:51.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/papa-noel-escala-villaviciosa-20261224175835-nt.html",
+      "titularOriginal": "Papá Noel hace escala en Villaviciosa"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Santa Claus arrives in Villaviciosa with Hevia at the wheel",
+        "entradilla": "The maliaya capital welcomed the Christmas character on an afternoon that drew large crowds to the streets.",
+        "cuerpo": [
+          "Villaviciosa held a well-attended reception for Santa Claus, with piper Hevia serving as his chauffeur for the occasion.",
+          "The available material does not specify the exact time or route of the event, which took place on 24 December."
+        ],
+        "apunte": "Few chauffeurs can boast of having driven Santa Claus on Christmas Eve.",
+        "enVeinte": [
+          "Santa Claus visited Villaviciosa on 24 December to a packed reception.",
+          "Piper Hevia acted as chauffeur during the visit.",
+          "The maliaya capital filled its streets to welcome the Christmas character."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "maliaya",
+          "como": "ma-LIA-ya",
+          "definicion": "Popular demonym for Villaviciosa, derived from the Asturian name of the municipality. Someone born there is called maliayo or maliaya, and the word applies to everything that comes from that town."
+        },
+        "porQue": "A Christmas Eve afternoon with large crowds and a well-known name is the clearest measure of how Villaviciosa experiences Christmas.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Le Père Noël arrive à Villaviciosa avec Hevia au volant",
+        "entradilla": "La capitale maliaya a accueilli le personnage de Noël lors d'un après-midi qui a attiré beaucoup de monde dans les rues.",
+        "cuerpo": [
+          "Villaviciosa a réservé un accueil très animé au Père Noël, avec le cornemuseur Hevia dans le rôle du chauffeur d'exception pour l'occasion.",
+          "Les informations disponibles ne précisent ni l'heure ni le parcours exact de l'événement, célébré le 24 décembre."
+        ],
+        "apunte": "Peu de chauffeurs peuvent se vanter d'avoir conduit le Père Noël le soir de Noël.",
+        "enVeinte": [
+          "Le Père Noël a rendu visite à Villaviciosa le 24 décembre lors d'une réception très fréquentée.",
+          "Le cornemuseur Hevia a joué le rôle de chauffeur pendant la visite.",
+          "La capitale maliaya a rempli ses rues pour accueillir le personnage de Noël."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "maliaya",
+          "como": "ma-LIA-ya",
+          "definicion": "Gentilé populaire de Villaviciosa, dérivé du nom asturien de la commune. Celui ou celle qui y naît est appelé maliayo ou maliaya, et c'est ainsi que l'on désigne tout ce qui vient de cette ville."
+        },
+        "porQue": "Un après-midi de réveillon de Noël avec beaucoup de monde dans les rues et un nom connu est le meilleur indicateur de la façon dont Villaviciosa vit les fêtes de fin d'année.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Papá Noel kommt nach Villaviciosa — Hevia am Steuer",
+        "entradilla": "Die maliaya-Hauptstadt empfing die Weihnachtsfigur an einem Nachmittag, der viele Menschen auf die Straße lockte.",
+        "cuerpo": [
+          "Villaviciosa erlebte einen gut besuchten Empfang für Papá Noel, bei dem der Dudelsackpfeifer Hevia als Ehrenchauffeur fungierte.",
+          "Das verfügbare Material nennt weder die genaue Uhrzeit noch die Route der Veranstaltung, die am 24. Dezember stattfand."
+        ],
+        "apunte": "Nur wenige Chauffeure können von sich behaupten, Papá Noel am Heiligabend gefahren zu haben.",
+        "enVeinte": [
+          "Papá Noel besuchte Villaviciosa am 24. Dezember bei einem sehr gut besuchten Empfang.",
+          "Der Dudelsackpfeifer Hevia übernahm während des Besuchs die Rolle des Chauffeurs.",
+          "Die maliaya-Hauptstadt füllte ihre Straßen, um die Weihnachtsfigur zu empfangen."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "maliaya",
+          "como": "ma-LIA-ya",
+          "definicion": "Volkstümliches Demonym für Villaviciosa, abgeleitet vom asturischen Namen der Gemeinde. Wer dort geboren wird, heißt maliayo oder maliaya, und so bezeichnet man alles, was aus dieser Stadt stammt."
+        },
+        "porQue": "Ein Heiligabend-Nachmittag mit vielen Menschen auf den Straßen und einem bekannten Namen ist das deutlichste Zeichen dafür, wie Villaviciosa Weihnachten erlebt.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "pilona-canta-por-venezuela-y-recauda-876-45-euros",
     "url": "/pilona/pilona-canta-por-venezuela-y-recauda-876-45-euros/",
     "concejo": "Piloña",
@@ -9073,25 +9190,25 @@
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para difundir las posibilidades de vivir y disfrutar el concejo.",
+    "entradilla": "El alcalde Alejandro Vega firma un convenio con el Centro Asturiano de la ciudad condal para atraer población y visitantes.",
     "cuerpo": [
-      "El Ayuntamiento de Villaviciosa ha sellado un convenio con el Centro Asturiano de Barcelona para promover allí los recursos naturales y las opciones residenciales del concejo.",
-      "La cara visible del acuerdo es el alcalde Alejandro Vega, que viajó a Cataluña para cerrar el trato. A partir de ahora, ambas entidades desarrollarán acciones conjuntas de promoción."
+      "Villaviciosa ha puesto un pie en Barcelona. El alcalde Alejandro Vega ha cerrado un acuerdo con el Centro Asturiano de la ciudad condal para promover juntos el concejo como destino tanto para vivir como para visitar.",
+      "El trato incluye acciones conjuntas orientadas a dar a conocer los recursos naturales del municipio y su oferta residencial entre los asturianos que llevan años fuera."
     ],
-    "apunte": "Vender Villaviciosa en Barcelona: hay peores misiones diplomáticas.",
+    "apunte": "La montaña va a Mahoma, o en este caso, Villaviciosa va a la Diagonal.",
     "enVeinte": [
-      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona.",
-      "El objetivo es promocionar conjuntamente los recursos naturales y las opciones de vivienda del concejo entre la comunidad asturiana en Cataluña.",
-      "No se conocen aún acciones concretas ni fechas para las actividades previstas."
+      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo.",
+      "El objetivo es atraer tanto turistas como personas que quieran instalarse a vivir allí.",
+      "Las dos entidades realizarán acciones conjuntas para dar visibilidad a los recursos naturales y residenciales del municipio."
     ],
     "cifra": null,
     "palabra": null,
-    "porQue": "Que Villaviciosa se promocione como destino residencial puede atraer nuevos habitantes y activar el mercado local, algo que beneficia a toda la comarca.",
+    "porQue": "Si el acuerdo funciona, puede ayudar a frenar la pérdida de población en el concejo atrayendo a asturianos de la diáspora o a quienes buscan calidad de vida fuera de la gran ciudad.",
     "etiquetas": [
       "Villaviciosa",
+      "despoblación",
       "promoción",
-      "Barcelona",
-      "residencia"
+      "Barcelona"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -9110,67 +9227,67 @@
     "trad": {
       "en": {
         "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to spread the word about living and enjoying the municipality.",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to attract population and visitors.",
         "cuerpo": [
-          "The Villaviciosa council has sealed an agreement with the Centro Asturiano de Barcelona to promote the municipality's natural resources and residential options there.",
-          "The visible face of the deal is Mayor Alejandro Vega, who travelled to Catalonia to close it. From now on, both entities will carry out joint promotional activities."
+          "Villaviciosa has set foot in Barcelona. Mayor Alejandro Vega has reached an agreement with the Centro Asturiano in the Catalan capital to jointly promote the municipality as a destination both to live in and to visit.",
+          "The deal includes joint actions aimed at raising awareness of the municipality's natural assets and residential offer among Asturians who have been living away for years."
         ],
-        "apunte": "Selling Villaviciosa in Barcelona: there are worse diplomatic missions.",
+        "apunte": "If the mountain won't come to Muhammad, in this case Villaviciosa goes to the Diagonal.",
         "enVeinte": [
-          "Villaviciosa mayor Alejandro Vega has signed an agreement with the Centro Asturiano de Barcelona.",
-          "The aim is to jointly promote the municipality's natural resources and housing options among the Asturian community in Catalonia.",
-          "No specific actions or dates for the planned activities are yet known."
+          "Villaviciosa mayor Alejandro Vega has signed an agreement with the Centro Asturiano de Barcelona to promote the municipality.",
+          "The aim is to attract both tourists and people who want to settle there.",
+          "The two organisations will carry out joint actions to raise the profile of the municipality's natural and residential assets."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Villaviciosa promoting itself as a residential destination could attract new inhabitants and stimulate the local market, something that benefits the whole county.",
+        "porQue": "If the agreement delivers, it could help slow population loss in the municipality by drawing in Asturians from the diaspora or those seeking a better quality of life outside the big city.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
         "titular": "Villaviciosa part à la recherche de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour faire connaître les possibilités de vivre et de profiter de la commune.",
+        "entradilla": "Le maire Alejandro Vega signe une convention avec le Centro Asturiano de la capitale catalane pour attirer population et visiteurs.",
         "cuerpo": [
-          "La mairie de Villaviciosa a conclu un accord avec le Centro Asturiano de Barcelona pour y promouvoir les ressources naturelles et les options résidentielles de la commune.",
-          "Le visage de cet accord est le maire Alejandro Vega, qui s'est rendu en Catalogne pour le conclure. Désormais, les deux entités mèneront des actions communes de promotion."
+          "Villaviciosa a posé le pied à Barcelone. Le maire Alejandro Vega a conclu un accord avec le Centro Asturiano de la capitale catalane pour promouvoir ensemble la commune comme destination, que ce soit pour y vivre ou pour la visiter.",
+          "L'accord prévoit des actions conjointes destinées à faire connaître les ressources naturelles de la commune et son offre résidentielle auprès des Asturiens installés depuis des années loin de chez eux."
         ],
-        "apunte": "Vendre Villaviciosa à Barcelone : il existe de pires missions diplomatiques.",
+        "apunte": "Si la montagne ne va pas à Mahomet, en l'occurrence c'est Villaviciosa qui va à la Diagonal.",
         "enVeinte": [
-          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona.",
-          "L'objectif est de promouvoir conjointement les ressources naturelles et les options de logement de la commune auprès de la communauté asturienne en Catalogne.",
-          "Aucune action concrète ni date pour les activités prévues n'est encore connue."
+          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelone pour promouvoir la commune.",
+          "L'objectif est d'attirer aussi bien des touristes que des personnes souhaitant s'y installer.",
+          "Les deux entités mèneront des actions conjointes pour mettre en valeur les ressources naturelles et résidentielles de la commune."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Le fait que Villaviciosa se promette comme destination résidentielle pourrait attirer de nouveaux habitants et dynamiser le marché local, ce qui profite à toute la zone.",
+        "porQue": "Si l'accord porte ses fruits, il pourrait contribuer à freiner la perte de population dans la commune en attirant des Asturiens de la diaspora ou des personnes en quête de qualité de vie hors des grandes villes.",
         "lugar": "",
         "precio": ""
       },
       "de": {
-        "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um die Möglichkeiten des Lebens und Genießens in der Gemeinde bekannt zu machen.",
+        "titular": "Villaviciosa sucht in Barcelona nach neuen Einwohnern",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano in der katalanischen Hauptstadt, um Bevölkerung und Besucher anzuziehen.",
         "cuerpo": [
-          "Das Rathaus von Villaviciosa hat ein Abkommen mit dem Centro Asturiano de Barcelona geschlossen, um dort die natürlichen Ressourcen und die Wohnmöglichkeiten der Gemeinde zu bewerben.",
-          "Das Gesicht des Abkommens ist Bürgermeister Alejandro Vega, der nach Katalonien gereist ist, um es zu besiegeln. Von nun an werden beide Einrichtungen gemeinsame Fördermaßnahmen durchführen."
+          "Villaviciosa hat in Barcelona Fuß gefasst. Bürgermeister Alejandro Vega hat mit dem Centro Asturiano in der katalanischen Hauptstadt eine Vereinbarung getroffen, um die Gemeinde gemeinsam als Ziel zu bewerben – sowohl zum Leben als auch zum Besuchen.",
+          "Das Abkommen umfasst gemeinsame Maßnahmen, um die Naturgüter der Gemeinde und ihr Wohnangebot bei Asturiern bekannt zu machen, die seit Jahren außerhalb leben."
         ],
-        "apunte": "Villaviciosa in Barcelona vermarkten: es gibt schlimmere diplomatische Missionen.",
+        "apunte": "Wenn der Berg nicht zum Propheten kommt, geht in diesem Fall Villaviciosa zur Diagonal.",
         "enVeinte": [
-          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet.",
-          "Ziel ist es, die natürlichen Ressourcen und Wohnmöglichkeiten der Gemeinde gemeinsam bei der asturischen Gemeinschaft in Katalonien zu bewerben.",
-          "Konkrete Maßnahmen oder Termine für die geplanten Aktivitäten sind noch nicht bekannt."
+          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet, um die Gemeinde zu fördern.",
+          "Ziel ist es, sowohl Touristen als auch Menschen anzuziehen, die sich dort niederlassen möchten.",
+          "Die beiden Einrichtungen werden gemeinsame Maßnahmen durchführen, um die natürlichen und wohnbezogenen Vorzüge der Gemeinde sichtbarer zu machen."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Dass Villaviciosa sich als Wohnstandort bewirbt, könnte neue Einwohner anziehen und den lokalen Markt beleben — etwas, das der gesamten Gemeinde zugute kommt.",
+        "porQue": "Wenn das Abkommen Früchte trägt, könnte es dazu beitragen, den Bevölkerungsverlust in der Gemeinde zu bremsen, indem Asturier aus der Diaspora oder Menschen angezogen werden, die außerhalb der Großstadt eine bessere Lebensqualität suchen.",
         "lugar": "",
         "precio": ""
       }
     },
     "revisar": [
-      "un acuerdo con el centro asturiano de la",
-      "acuerdo con el centro asturiano de la ciudad",
       "con el centro asturiano de la ciudad condal",
-      "el centro asturiano de la ciudad condal para"
+      "el centro asturiano de la ciudad condal para",
+      "un acuerdo con el centro asturiano de la",
+      "acuerdo con el centro asturiano de la ciudad"
     ]
   },
   {
