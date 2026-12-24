@@ -1,5 +1,149 @@
 [
   {
+    "id": "las-empresas-aun-no-tienen-fecha-posible-para-retirar-la-grua-volcada-",
+    "url": "/pilona/las-empresas-aun-no-tienen-fecha-posible-para-retirar-la-grua-volcada-/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "avisos",
+    "titular": "La grúa volcada en Sella sigue sin fecha de rescate",
+    "entradilla": "El accidente del martes paraliza los trabajos en el puente y el Ministerio de Transportes no ha dado señales de vida.",
+    "cuerpo": [
+      "La grúa que volcó sobre la ría del Sella durante las obras de rehabilitación del puente de Ribadesella sigue tumbada donde cayó. FCC Construcciones, empresa adjudicataria, y Grúas Roxu, la subcontrata encargada de la elevación, todavía están valorando cómo sacarla de ahí, sin poder dar una fecha.",
+      "El alcalde Paulo García señala que es el Ministerio de Transportes quien tiene que dar la cara: una vez levantada la grúa habrá que medir los daños en el nuevo voladizo sobre el que descansaba. Hasta ahora el Ministerio no ha dicho nada, y García apunta a que el incidente va a provocar un retraso importante en una obra que, por fin, había ganado algo de ritmo.",
+      "El regidor también reprochó la falta de comunicación de la Delegación del Gobierno y la Demarcación de Carreteras: fue él quien llamó a media mañana para gestionar el paso de los colegios, ya que el acceso peatonal estuvo cerrado desde las 9:30 hasta las 14:30 horas. Las obras no avanzaron nada durante la jornada de ayer y hoy comienza el parón navideño; los trabajos se retoman el lunes. Lo mejor del accidente, dijo García, es que los dos trabajadores heridos evolucionan favorablemente, incluido el operador evacuado al HUCA en helicóptero."
+    ],
+    "apunte": "El Ministerio guarda silencio y el alcalde lleva el teléfono: así van las obras del puente.",
+    "enVeinte": [
+      "La grúa volcada en la ría del Sella sigue en el agua y nadie puede decir aún cuándo la van a retirar.",
+      "El alcalde de Ribadesella advierte de nuevos retrasos en la obra y critica que el Ministerio de Transportes no ha dado explicaciones.",
+      "Los dos operarios heridos en el accidente evolucionan bien; los trabajos se retoman el lunes tras el parón navideño."
+    ],
+    "cifra": {
+      "numero": "9:30–14:30",
+      "unidad": "horas",
+      "glosa": "El paso peatonal del puente de Ribadesella estuvo cortado durante cinco horas el martes. Fue el propio alcalde quien gestionó su reapertura para que los escolares pudieran volver a casa."
+    },
+    "palabra": {
+      "termino": "politrauma",
+      "como": "politrauma",
+      "definicion": "Término médico que describe lesiones graves en varias partes del cuerpo a la vez. Así llegó al HUCA el operador de la grúa, evacuado en helicóptero con pronóstico reservado aunque ahora evoluciona bien."
+    },
+    "porQue": "Mientras la grúa no se retire no se puede evaluar el daño al nuevo tramo del puente, lo que puede alargar todavía más una obra que ya acumula demoras y que afecta al tráfico y al paso peatonal en Ribadesella.",
+    "etiquetas": [
+      "Ribadesella",
+      "obras",
+      "puente",
+      "accidente"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/PUENTE-RIBADESELLA-22.12.2026-Grua-Volcada-2-scaled.jpg",
+    "fecha": "2026-12-23T21:54:42.000Z",
+    "fuente": {
+      "nombre": "COPE Ribadesella",
+      "url": "https://coperibadesella.com/23/12/2026/las-empresas-aun-no-tienen-fecha-posible-para-retirar-la-grua-volcada-en-ribadesella/",
+      "titularOriginal": "Las empresas aún no tienen fecha posible para retirar la grúa volcada en Ribadesella"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The crane that toppled into the Sella has no rescue date yet",
+        "entradilla": "Tuesday's accident has halted work on the bridge, and the Ministry of Transport has not been heard from.",
+        "cuerpo": [
+          "The crane that overturned into the Sella estuary during the rehabilitation works on the Ribadesella bridge is still lying where it fell. FCC Construcciones, the main contractor, and Grúas Roxu, the subcontractor responsible for the lifting operation, are still assessing how to remove it, and cannot give a date.",
+          "Mayor Paulo García says it is the Ministry of Transport that must come forward: once the crane is lifted, the damage to the new cantilever section it was resting on will have to be measured. So far the Ministry has said nothing, and García suggests the incident will cause a significant delay to a project that had, at last, been picking up pace.",
+          "The mayor also criticised the lack of communication from the Government Delegation and the Roads Authority: it was he who called mid-morning to manage the school crossing, since pedestrian access was closed from 9:30 to 14:30. No work was done on site yesterday, and the Christmas shutdown begins today; works resume on Monday. The best news of the accident, García said, is that both injured workers are recovering well, including the operator airlifted to the HUCA by helicopter."
+        ],
+        "apunte": "The Ministry stays silent and the mayor is the one making calls: that is how the bridge works are going.",
+        "enVeinte": [
+          "The crane that toppled into the Sella estuary is still in the water and no one can yet say when it will be removed.",
+          "The mayor of Ribadesella warns of further delays and criticises the Ministry of Transport for giving no explanation.",
+          "Both workers injured in the accident are doing well; works resume on Monday after the Christmas shutdown."
+        ],
+        "cifra": {
+          "numero": "9:30–14:30",
+          "unidad": "hours",
+          "glosa": "The pedestrian crossing on the Ribadesella bridge was closed for five hours on Tuesday. It was the mayor himself who managed its reopening so that schoolchildren could get home."
+        },
+        "palabra": {
+          "termino": "politrauma",
+          "como": "politrauma",
+          "definicion": "Medical term describing serious injuries to several parts of the body at the same time. That was the condition in which the crane operator arrived at the HUCA, airlifted by helicopter with a guarded prognosis, though he is now recovering well. Pronounced: po-lee-TROW-mah."
+        },
+        "porQue": "Until the crane is removed, the damage to the new section of the bridge cannot be assessed, which may extend further the delays already affecting traffic and pedestrian access in Ribadesella.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La grue renversée dans la Sella n'a toujours pas de date de renflouage",
+        "entradilla": "L'accident de mardi paralyse les travaux sur le pont et le ministère des Transports ne donne aucun signe de vie.",
+        "cuerpo": [
+          "La grue qui a basculé dans l'estuaire de la Sella lors des travaux de réhabilitation du pont de Ribadesella gît toujours là où elle est tombée. FCC Construcciones, l'entreprise titulaire du marché, et Grúas Roxu, le sous-traitant chargé de l'opération de levage, évaluent encore la manière de la dégager, sans pouvoir indiquer de date.",
+          "Le maire Paulo García souligne que c'est au ministère des Transports d'assumer ses responsabilités : une fois la grue relevée, il faudra mesurer les dégâts sur le nouveau porte-à-faux sur lequel elle reposait. Pour l'heure, le ministère n'a rien dit, et García estime que l'incident va provoquer un retard important sur un chantier qui avait, enfin, commencé à prendre de l'élan.",
+          "Le maire a également reproché le manque de communication de la Délégation du Gouvernement et de la Direction des Routes : c'est lui qui a appelé en milieu de matinée pour gérer le passage des écoliers, l'accès piéton ayant été fermé de 9 h 30 à 14 h 30. Aucun travail n'a avancé sur le chantier hier, et la trêve de Noël commence aujourd'hui ; les travaux reprennent lundi. La bonne nouvelle de l'accident, a déclaré García, c'est que les deux ouvriers blessés évoluent favorablement, y compris l'opérateur évacué au HUCA par hélicoptère."
+        ],
+        "apunte": "Le ministère garde le silence et c'est le maire qui tient le téléphone : voilà où en sont les travaux du pont.",
+        "enVeinte": [
+          "La grue renversée dans l'estuaire de la Sella est toujours dans l'eau et personne ne peut encore dire quand elle sera retirée.",
+          "Le maire de Ribadesella avertit de nouveaux retards sur le chantier et reproche au ministère des Transports de n'avoir fourni aucune explication.",
+          "Les deux ouvriers blessés dans l'accident se rétablissent bien ; les travaux reprennent lundi après la trêve de Noël."
+        ],
+        "cifra": {
+          "numero": "9:30–14:30",
+          "unidad": "heures",
+          "glosa": "Le passage piéton du pont de Ribadesella a été fermé pendant cinq heures mardi. C'est le maire lui-même qui a géré sa réouverture pour que les écoliers puissent rentrer chez eux."
+        },
+        "palabra": {
+          "termino": "politrauma",
+          "como": "politrauma",
+          "definicion": "Terme médical désignant des lésions graves affectant simultanément plusieurs parties du corps. C'est dans cet état qu'est arrivé au HUCA l'opérateur de la grue, évacué par hélicoptère avec un pronostic réservé, bien qu'il évolue désormais favorablement. Prononciation : po-li-TRAW-ma."
+        },
+        "porQue": "Tant que la grue n'est pas retirée, les dégâts sur le nouveau tronçon du pont ne peuvent pas être évalués, ce qui risque de prolonger encore davantage un chantier qui accumule déjà les retards et perturbe la circulation et le passage piéton à Ribadesella.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Für den gekenterten Kran im Sella gibt es noch keinen Bergungstermin",
+        "entradilla": "Der Unfall vom Dienstag legt die Arbeiten an der Brücke lahm, und das Verkehrsministerium hat sich bislang nicht gemeldet.",
+        "cuerpo": [
+          "Der Kran, der während der Sanierungsarbeiten an der Brücke von Ribadesella in die Mündung der Sella gestürzt ist, liegt noch immer dort, wo er gefallen ist. FCC Construcciones, das beauftragte Unternehmen, und Grúas Roxu, der Subunternehmer für den Hebevorgang, prüfen noch, wie sie ihn bergen können, und können keinen Termin nennen.",
+          "Bürgermeister Paulo García betont, dass das Verkehrsministerium Farbe bekennen müsse: Sobald der Kran gehoben sei, müssten die Schäden an dem neuen Kragarmsegment, auf dem er gelegen hatte, begutachtet werden. Das Ministerium hat sich bis jetzt nicht geäußert, und García geht davon aus, dass der Vorfall zu einer erheblichen Verzögerung bei einem Bauvorhaben führen wird, das endlich etwas an Fahrt gewonnen hatte.",
+          "Der Bürgermeister kritisierte auch das fehlende Kommunikationsverhalten der Regierungsdelegation und der Straßenbaubehörde: Er selbst hatte am Vormittag angerufen, um den Schulweg zu regeln, da der Fußgängerübergang von 9:30 bis 14:30 Uhr gesperrt war. Am gestrigen Tag kamen die Arbeiten vollständig zum Erliegen, und heute beginnt die Weihnachtspause; die Arbeiten werden am Montag wieder aufgenommen. Das Erfreulichste an dem Unfall sei, so García, dass sich beide verletzten Arbeiter gut erholten, darunter auch der Kranführer, der per Hubschrauber ins HUCA ausgeflogen worden war."
+        ],
+        "apunte": "Das Ministerium schweigt, und der Bürgermeister greift zum Telefon: So laufen die Brückenarbeiten.",
+        "enVeinte": [
+          "Der gekenterte Kran in der Mündung der Sella liegt noch im Wasser, und niemand kann bisher sagen, wann er geborgen wird.",
+          "Der Bürgermeister von Ribadesella warnt vor weiteren Verzögerungen und kritisiert, dass das Verkehrsministerium keine Erklärungen geliefert hat.",
+          "Beide bei dem Unfall verletzten Arbeiter erholen sich gut; die Arbeiten werden am Montag nach der Weihnachtspause wieder aufgenommen."
+        ],
+        "cifra": {
+          "numero": "9:30–14:30",
+          "unidad": "Uhr",
+          "glosa": "Der Fußgängerübergang der Brücke von Ribadesella war am Dienstag fünf Stunden lang gesperrt. Der Bürgermeister selbst organisierte die Wiederöffnung, damit die Schulkinder nach Hause kommen konnten."
+        },
+        "palabra": {
+          "termino": "politrauma",
+          "como": "politrauma",
+          "definicion": "Medizinischer Begriff für schwere Verletzungen an mehreren Körperstellen gleichzeitig. In diesem Zustand traf der Kranführer im HUCA ein, wohin er per Hubschrauber mit zunächst unsicherem Ausgang geflogen worden war; mittlerweile erholt er sich gut. Aussprache: po-li-TRAW-ma."
+        },
+        "porQue": "Solange der Kran nicht geborgen ist, können die Schäden am neuen Brückenabschnitt nicht beurteilt werden, was ein Bauvorhaben, das ohnehin schon Verzögerungen angehäuft hat und den Verkehr sowie den Fußgängerweg in Ribadesella beeinträchtigt, noch weiter in die Länge ziehen könnte.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "hasta ahora el ministerio no ha dicho nada",
+      "llamo a media manana para gestionar el paso",
+      "a media manana para gestionar el paso de",
+      "media manana para gestionar el paso de los",
+      "manana para gestionar el paso de los colegios"
+    ]
+  },
+  {
     "id": "la-sociedad-cultural-clarin-de-quintes-medalla-de-plata-de-la-villa-im",
     "url": "/villaviciosa/la-sociedad-cultural-clarin-de-quintes-medalla-de-plata-de-la-villa-im/",
     "concejo": "Villaviciosa",
@@ -8440,25 +8584,29 @@
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para difundir allí los atractivos del concejo.",
+    "entradilla": "El alcalde Alejandro Vega firma un convenio con el Centro Asturiano de la ciudad condal para atraer personas interesadas en vivir en el concejo.",
     "cuerpo": [
-      "El municipio de Villaviciosa sale a buscar fuera lo que tiene en casa. Su alcalde, Alejandro Vega, ha cerrado un convenio con el Centro Asturiano de Barcelona para promocionar conjuntamente los recursos naturales y las posibilidades residenciales del concejo entre la comunidad asturiana de Cataluña.",
-      "La idea es llegar a quienes ya tienen un vínculo sentimental con Asturias —emigrantes, hijos de emigrantes— y que podrían plantearse volver o instalarse en la zona."
+      "El municipio de Villaviciosa sale a buscar residentes fuera de Asturias. Alejandro Vega, su alcalde, ha cerrado un acuerdo con el Centro Asturiano de Barcelona para trabajar juntos en la promoción de lo que el concejo ofrece: entorno natural y vivienda.",
+      "El Centro Asturiano barcelonés actúa como puente con la diáspora asturiana y con quienes, sin serlo, barajan un cambio de vida. El acuerdo abre la puerta a acciones conjuntas, aunque el material disponible no detalla cuáles ni cuándo arrancan."
     ],
-    "apunte": "Vender Villaviciosa en Barcelona: de la morriña al empadronamiento hay un paso.",
+    "apunte": "Cuando la montaña no va a Mahoma, el alcalde coge el AVE.",
     "enVeinte": [
       "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona.",
-      "El objetivo es promocionar allí los recursos naturales y las opciones residenciales del concejo.",
-      "La iniciativa apunta a asturianos afincados en Cataluña que pudieran considerar instalarse en Villaviciosa."
+      "El objetivo es promocionar los recursos naturales y las opciones residenciales del concejo entre posibles nuevos vecinos.",
+      "El convenio abre la puerta a acciones conjuntas, aunque los detalles concretos no se han hecho públicos todavía."
     ],
     "cifra": null,
-    "palabra": null,
-    "porQue": "Si el acuerdo atrae nuevos residentes al concejo, puede ayudar a frenar la despoblación y mantener servicios para todos los vecinos.",
+    "palabra": {
+      "termino": "Centro Asturiano",
+      "como": "centro asturianu",
+      "definicion": "Asociación cultural que agrupa a asturianos emigrados en una ciudad, generalmente con sede social, actividades y biblioteca. Los hay en Madrid, Barcelona, Buenos Aires y otras ciudades con tradición migratoria asturiana."
+    },
+    "porQue": "Si el acuerdo da frutos, Villaviciosa podría ganar vecinos y eso tiene efecto directo en servicios, comercio y en el peso del concejo a la hora de repartir fondos públicos.",
     "etiquetas": [
       "Villaviciosa",
+      "despoblación",
       "promoción",
-      "Barcelona",
-      "Centro Asturiano"
+      "Barcelona"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -8477,65 +8625,75 @@
     "trad": {
       "en": {
         "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to promote the attractions of the municipality there.",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to attract people interested in living in the municipality.",
         "cuerpo": [
-          "The municipality of Villaviciosa is going beyond its borders to find what it has at home. Its mayor, Alejandro Vega, has reached an agreement with the Centro Asturiano de Barcelona to jointly promote the natural resources and residential possibilities of the municipality among the Asturian community in Catalonia.",
-          "The idea is to reach those who already have an emotional bond with Asturias — emigrants, children of emigrants — and who might consider returning or settling in the area."
+          "The municipality of Villaviciosa is going outside Asturias to find new residents. Alejandro Vega, its mayor, has reached an agreement with the Centro Asturiano de Barcelona to work together promoting what the municipality has to offer: natural surroundings and housing.",
+          "The Barcelona Centro Asturiano acts as a bridge between the Asturian diaspora and those who, without Asturian roots, are weighing up a change of life. The agreement opens the door to joint initiatives, though the available material does not specify what they will be or when they will begin."
         ],
-        "apunte": "Selling Villaviciosa in Barcelona: from homesickness to registering as a resident is just one step.",
+        "apunte": "When the mountain won't come to Mohammed, the mayor takes the high-speed train.",
         "enVeinte": [
-          "Villaviciosa mayor Alejandro Vega has signed an agreement with the Centro Asturiano de Barcelona.",
-          "The aim is to promote the municipality's natural resources and residential options there.",
-          "The initiative targets Asturians based in Catalonia who might consider moving to Villaviciosa."
+          "Villaviciosa's mayor, Alejandro Vega, has signed an agreement with the Centro Asturiano de Barcelona.",
+          "The aim is to promote the municipality's natural assets and residential options among potential new residents.",
+          "The agreement opens the door to joint initiatives, though the specific details have not yet been made public."
         ],
         "cifra": null,
-        "palabra": null,
-        "porQue": "If the agreement attracts new residents to the municipality, it could help slow depopulation and sustain services for all local residents.",
+        "palabra": {
+          "termino": "Centro Asturiano",
+          "como": "centro asturianu",
+          "definicion": "A cultural association that brings together Asturian emigrants in a given city, usually with its own premises, activities and a library. They exist in Madrid, Barcelona, Buenos Aires and other cities with a tradition of Asturian emigration."
+        },
+        "porQue": "If the agreement bears fruit, Villaviciosa could gain new residents — and that has a direct effect on local services, trade and the municipality's weight when public funds are distributed.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
         "titular": "Villaviciosa part chercher de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la ville catalane pour y diffuser les atouts de la commune.",
+        "entradilla": "Le maire Alejandro Vega signe une convention avec le Centro Asturiano de la capitale catalane pour attirer des personnes souhaitant s'installer dans la commune.",
         "cuerpo": [
-          "La commune de Villaviciosa va chercher au-dehors ce qu'elle a chez elle. Son maire, Alejandro Vega, a conclu un accord avec le Centro Asturiano de Barcelona pour promouvoir conjointement les ressources naturelles et les possibilités résidentielles de la commune auprès de la communauté asturienne de Catalogne.",
-          "L'idée est de toucher ceux qui ont déjà un lien affectif avec les Asturies — émigrés, enfants d'émigrés — et qui pourraient envisager de revenir ou de s'installer dans la zone."
+          "La commune de Villaviciosa part chercher des résidents en dehors des Asturies. Alejandro Vega, son maire, a conclu un accord avec le Centro Asturiano de Barcelona pour travailler ensemble à la promotion de ce que la commune offre : cadre naturel et logement.",
+          "Le Centro Asturiano barcelonais sert de passerelle entre la diaspora asturienne et ceux qui, sans l'être, envisagent un changement de vie. L'accord ouvre la porte à des actions communes, même si les documents disponibles ne précisent ni lesquelles ni quand elles débuteront."
         ],
-        "apunte": "Vendre Villaviciosa à Barcelone : de la nostalgie à l'inscription sur les listes de résidents, il n'y a qu'un pas.",
+        "apunte": "Quand la montagne ne vient pas à Mahomet, le maire prend le TGV.",
         "enVeinte": [
           "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona.",
-          "L'objectif est d'y promouvoir les ressources naturelles et les options résidentielles de la commune.",
-          "L'initiative vise les Asturiens installés en Catalogne qui pourraient envisager de s'établir à Villaviciosa."
+          "L'objectif est de promouvoir les richesses naturelles et les possibilités résidentielles de la commune auprès de futurs habitants potentiels.",
+          "L'accord ouvre la porte à des actions communes, mais les détails concrets n'ont pas encore été rendus publics."
         ],
         "cifra": null,
-        "palabra": null,
-        "porQue": "Si l'accord attire de nouveaux résidents dans la commune, il pourrait contribuer à freiner la dépopulation et à maintenir les services pour tous les habitants.",
+        "palabra": {
+          "termino": "Centro Asturiano",
+          "como": "centro asturianu",
+          "definicion": "Association culturelle qui regroupe les émigrés asturiens dans une ville donnée, généralement dotée d'un local, d'activités et d'une bibliothèque. Il en existe à Madrid, Barcelone, Buenos Aires et dans d'autres villes marquées par une tradition d'émigration asturienne."
+        },
+        "porQue": "Si l'accord porte ses fruits, Villaviciosa pourrait gagner de nouveaux habitants — ce qui aurait un effet direct sur les services locaux, le commerce et le poids de la commune dans la répartition des fonds publics.",
         "lugar": "",
         "precio": ""
       },
       "de": {
         "titular": "Villaviciosa sucht in Barcelona nach neuen Einwohnern",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um dort die Vorzüge der Gemeinde bekannt zu machen.",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um Menschen anzuziehen, die in der Gemeinde leben möchten.",
         "cuerpo": [
-          "Die Gemeinde Villaviciosa zieht aus, um auswärts zu werben, was sie zu Hause hat. Ihr Bürgermeister, Alejandro Vega, hat mit dem Centro Asturiano de Barcelona ein Abkommen geschlossen, um die natürlichen Ressourcen und die Wohnmöglichkeiten der Gemeinde gemeinsam bei der asturischen Gemeinschaft in Katalonien zu bewerben.",
-          "Die Idee ist, jene zu erreichen, die bereits eine emotionale Bindung an Asturien haben — Auswanderer, Kinder von Auswanderern —, die eine Rückkehr oder einen Umzug in die Region in Betracht ziehen könnten."
+          "Die Gemeinde Villaviciosa sucht außerhalb Asturiens nach neuen Bewohnern. Alejandro Vega, ihr Bürgermeister, hat mit dem Centro Asturiano de Barcelona eine Vereinbarung getroffen, um gemeinsam dafür zu werben, was die Gemeinde zu bieten hat: Natur und Wohnraum.",
+          "Das Barceloner Centro Asturiano fungiert als Brücke zur asturischen Diaspora und zu jenen, die ohne asturische Wurzeln einen Neuanfang erwägen. Das Abkommen öffnet die Tür für gemeinsame Maßnahmen, obwohl die verfügbaren Unterlagen weder konkretisieren, welche das sind, noch wann sie beginnen."
         ],
-        "apunte": "Villaviciosa in Barcelona vermarkten: vom Heimweh zur Anmeldung als Einwohner ist es nur ein Schritt.",
+        "apunte": "Wenn der Berg nicht zum Propheten kommt, nimmt der Bürgermeister den Hochgeschwindigkeitszug.",
         "enVeinte": [
-          "Villaviciosas Bürgermeister Alejandro Vega hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet.",
-          "Ziel ist es, dort die natürlichen Ressourcen und die Wohnoptionen der Gemeinde zu bewerben.",
-          "Die Initiative richtet sich an in Katalonien lebende Asturier, die einen Umzug nach Villaviciosa erwägen könnten."
+          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet.",
+          "Ziel ist es, die Naturschätze und Wohnmöglichkeiten der Gemeinde bei potenziellen neuen Einwohnern bekannt zu machen.",
+          "Das Abkommen öffnet die Tür für gemeinsame Maßnahmen, doch die konkreten Details wurden noch nicht öffentlich gemacht."
         ],
         "cifra": null,
-        "palabra": null,
-        "porQue": "Wenn das Abkommen neue Einwohner in die Gemeinde bringt, könnte es dazu beitragen, die Entvölkerung zu bremsen und die Versorgung für alle Bewohner aufrechtzuerhalten.",
+        "palabra": {
+          "termino": "Centro Asturiano",
+          "como": "centro asturianu",
+          "definicion": "Ein Kulturverein, der asturische Auswanderer in einer bestimmten Stadt zusammenbringt, in der Regel mit eigenem Vereinslokal, Veranstaltungen und einer Bibliothek. Solche Vereine gibt es in Madrid, Barcelona, Buenos Aires und anderen Städten mit einer langen Tradition asturischer Auswanderung."
+        },
+        "porQue": "Trägt das Abkommen Früchte, könnte Villaviciosa neue Einwohner gewinnen — mit unmittelbaren Auswirkungen auf die lokalen Dienstleistungen, den Handel und das Gewicht der Gemeinde bei der Verteilung öffentlicher Mittel.",
         "lugar": "",
         "precio": ""
       }
     },
     "revisar": [
-      "un acuerdo con el centro asturiano de la",
-      "acuerdo con el centro asturiano de la ciudad",
       "con el centro asturiano de la ciudad condal",
       "el centro asturiano de la ciudad condal para"
     ]

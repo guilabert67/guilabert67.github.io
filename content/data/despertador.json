@@ -1,9 +1,14 @@
 {
-  "fecha": "2026-12-23T20:57:05.354Z",
+  "fecha": "2026-12-24T07:52:15.985Z",
   "puntos": [
     {
       "concejo": "Piloña",
-      "frase": "Villaviciosa busca nuevos vecinos entre los asturianos emigrados a Barcelona.",
+      "frase": "La grúa volcada en Sella sigue ahí: el puente, parado y sin fecha.",
+      "enlace": "/pilona/las-empresas-aun-no-tienen-fecha-posible-para-retirar-la-grua-volcada-/"
+    },
+    {
+      "concejo": "Piloña",
+      "frase": "Villaviciosa va a Barcelona a buscar vecinos nuevos para el concejo.",
       "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     }
   ]
