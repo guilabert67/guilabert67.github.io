@@ -1237,6 +1237,92 @@
     }
   },
   {
+    "id": "concurso-de-escaparates-navidenos-de-nava-2026",
+    "url": "/nava/concurso-de-escaparates-navidenos-de-nava-2026/",
+    "concejo": "Nava",
+    "concejoSlug": "nava",
+    "seccion": "deporte-y-cultura",
+    "titular": "Nava falla su III Concurso de Escaparates Navideños",
+    "entradilla": "El jurado ya tiene acta y los comercios participantes conocen el resultado de la edición de este año.",
+    "cuerpo": [
+      "El Ayuntamiento de Nava ha cerrado la tercera edición de su Concurso de Escaparates Navideños. El jurado se reunió y dejó por escrito su fallo, con lo que el certamen llega a su fin.",
+      "Las solicitudes se recogieron entre el 25 de noviembre y el 4 de diciembre, ya fuera por vía telemática o presencialmente en el registro municipal."
+    ],
+    "apunte": "Tercer año seguido mirando escaparates con ojos de jurado.",
+    "enVeinte": [],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Si tienes un comercio en Nava o simplemente paseas por el pueblo en Navidad, este concurso es el motivo de que algunos escaparates luzcan un poco más que el resto.",
+    "etiquetas": [
+      "Nava",
+      "Navidad",
+      "comercio local",
+      "concurso"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "feria",
+    "lugar": "Nava",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-23T07:52:05.000Z",
+    "fuente": {
+      "nombre": "Ayuntamiento de Nava",
+      "url": "https://www.ayto-nava.es:443/web/ayto-nava/detalle-rss?p_p_id=56_INSTANCE_GToqljrIlzTL&p_p_lifecycle=0&refererPlid=271641&_56_INSTANCE_GToqljrIlzTL_articleId=20903788&_56_INSTANCE_GToqljrIlzTL_groupId=118304",
+      "titularOriginal": "Concurso de Escaparates Navideños de Nava 2026",
+      "oficial": true
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Nava announces the results of its 3rd Christmas Window Display Competition",
+        "entradilla": "The jury has signed its verdict and the participating shops now know the outcome of this year's edition.",
+        "cuerpo": [
+          "The council of Nava has closed the third edition of its Christmas Window Display Competition. The jury met and set down its decision in writing, bringing the contest to an end.",
+          "Entries were accepted between 25 November and 4 December, either online or in person at the municipal registry."
+        ],
+        "apunte": "Third year running looking at shop windows through a judge's eyes.",
+        "enVeinte": [],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Whether you have a shop in Nava or simply stroll through the village at Christmas, this competition is the reason some windows shine a little brighter than the rest.",
+        "lugar": "Nava",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Nava dévoile les résultats de son 3e Concours de Vitrines de Noël",
+        "entradilla": "Le jury a rendu son verdict et les commerces participants connaissent désormais le résultat de l'édition de cette année.",
+        "cuerpo": [
+          "La mairie de Nava a clos la troisième édition de son Concours de Vitrines de Noël. Le jury s'est réuni et a consigné sa décision par écrit, mettant ainsi fin au concours.",
+          "Les candidatures ont été recueillies du 25 novembre au 4 décembre, que ce soit par voie électronique ou en personne au registre municipal."
+        ],
+        "apunte": "Troisième année consécutive à regarder les vitrines avec des yeux de juré.",
+        "enVeinte": [],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Que vous ayez un commerce à Nava ou que vous vous promeniez simplement dans le village à Noël, ce concours est la raison pour laquelle certaines vitrines brillent un peu plus que les autres.",
+        "lugar": "Nava",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Nava gibt die Ergebnisse seines 3. Weihnachtsschaufenster-Wettbewerbs bekannt",
+        "entradilla": "Die Jury hat ihr Urteil schriftlich festgehalten, und die teilnehmenden Geschäfte kennen das Ergebnis der diesjährigen Ausgabe.",
+        "cuerpo": [
+          "Das Rathaus von Nava hat die dritte Ausgabe seines Weihnachtsschaufenster-Wettbewerbs abgeschlossen. Die Jury trat zusammen und hielt ihre Entscheidung schriftlich fest, womit der Wettbewerb zu Ende geht.",
+          "Die Anmeldungen wurden zwischen dem 25. November und dem 4. Dezember entgegengenommen, entweder auf elektronischem Weg oder persönlich im Gemeinderegister."
+        ],
+        "apunte": "Das dritte Jahr in Folge Schaufenster mit den Augen einer Jury betrachtet.",
+        "enVeinte": [],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Ob Sie ein Geschäft in Nava haben oder einfach zu Weihnachten durch den Ort spazieren – dieser Wettbewerb ist der Grund, warum manche Schaufenster ein wenig heller leuchten als die übrigen.",
+        "lugar": "Nava",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "nava-celebrara-una-pequenochevieja-infantil-en-la-plaza-manuel-uria-el",
     "url": "/nava/nava-celebrara-una-pequenochevieja-infantil-en-la-plaza-manuel-uria-el/",
     "concejo": "Nava",
@@ -7602,108 +7688,6 @@
     }
   },
   {
-    "id": "concurso-de-escaparates-navidenos-de-nava-2026",
-    "url": "/nava/concurso-de-escaparates-navidenos-de-nava-2026/",
-    "concejo": "Nava",
-    "concejoSlug": "nava",
-    "seccion": "deporte-y-cultura",
-    "titular": "Nava busca el mejor escaparate navideño",
-    "entradilla": "El concurso llega a su tercera edición y los comercios tienen hasta el 4 de diciembre para apuntarse.",
-    "cuerpo": [
-      "Los comercios de Nava pueden participar en la tercera edición del Concurso de Escaparates Navideños. El plazo para presentar solicitudes arranca el 25 de noviembre y cierra el 4 de diciembre.",
-      "La inscripción se puede hacer por vía telemática o en persona en el registro del Ayuntamiento de Nava."
-    ],
-    "apunte": "Tres años seguidos y el escaparate de casa todavía puede ganar.",
-    "enVeinte": [
-      "El Ayuntamiento de Nava convoca la tercera edición de su Concurso de Escaparates Navideños.",
-      "El plazo de inscripción va del 25 de noviembre al 4 de diciembre, en el registro municipal o por internet.",
-      "Los comercios interesados deben presentar su solicitud antes de que acabe ese plazo."
-    ],
-    "cifra": null,
-    "palabra": null,
-    "porQue": "Si tienes un comercio en Nava, tienes menos de dos semanas para apuntarte y darle visibilidad a tu escaparate estas fiestas.",
-    "etiquetas": [
-      "Nava",
-      "Navidad",
-      "comercio local",
-      "concurso"
-    ],
-    "fechaEvento": "2025-12-04",
-    "tipoEvento": "feria",
-    "lugar": "Nava",
-    "hora": "",
-    "precio": "gratis",
-    "imagen": "",
-    "imagenFuente": "",
-    "fecha": "2026-12-15T07:58:00.000Z",
-    "fuente": {
-      "nombre": "Ayuntamiento de Nava",
-      "url": "https://www.ayto-nava.es:443/web/ayto-nava/detalle-rss?p_p_id=56_INSTANCE_GToqljrIlzTL&p_p_lifecycle=0&refererPlid=271641&_56_INSTANCE_GToqljrIlzTL_articleId=20903788&_56_INSTANCE_GToqljrIlzTL_groupId=118304",
-      "titularOriginal": "Concurso de Escaparates Navideños de Nava 2026",
-      "oficial": true
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Nava looks for the best Christmas window display",
-        "entradilla": "The contest reaches its third edition and shops have until 4 December to sign up.",
-        "cuerpo": [
-          "Shops in Nava can take part in the third edition of the Concurso de Escaparates Navideños. The application period opens on 25 November and closes on 4 December.",
-          "Registration can be done online or in person at the Nava council registry."
-        ],
-        "apunte": "Three years running, and the shop window next door could still take the prize.",
-        "enVeinte": [
-          "Nava council is holding the third edition of its Concurso de Escaparates Navideños.",
-          "The registration period runs from 25 November to 4 December, at the municipal registry or online.",
-          "Interested shops must submit their application before that deadline."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "If you have a shop in Nava, you have less than two weeks to sign up and give your window display some visibility this festive season.",
-        "lugar": "Nava",
-        "precio": "free"
-      },
-      "fr": {
-        "titular": "Nava cherche la meilleure vitrine de Noël",
-        "entradilla": "Le concours en est à sa troisième édition et les commerces ont jusqu'au 4 décembre pour s'inscrire.",
-        "cuerpo": [
-          "Les commerces de Nava peuvent participer à la troisième édition du Concurso de Escaparates Navideños. La période de dépôt des candidatures s'ouvre le 25 novembre et se clôture le 4 décembre.",
-          "L'inscription peut se faire en ligne ou en personne au registre de la mairie de Nava."
-        ],
-        "apunte": "Trois ans de suite, et la vitrine du coin peut encore remporter le prix.",
-        "enVeinte": [
-          "La mairie de Nava organise la troisième édition de son Concurso de Escaparates Navideños.",
-          "La période d'inscription va du 25 novembre au 4 décembre, au registre municipal ou en ligne.",
-          "Les commerces intéressés doivent déposer leur candidature avant la fin de ce délai."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Si vous avez un commerce à Nava, il vous reste moins de deux semaines pour vous inscrire et donner de la visibilité à votre vitrine pendant les fêtes.",
-        "lugar": "Nava",
-        "precio": "gratuit"
-      },
-      "de": {
-        "titular": "Nava sucht das beste Weihnachtsschaufenster",
-        "entradilla": "Der Wettbewerb geht in seine dritte Auflage, und Geschäfte können sich bis zum 4. Dezember anmelden.",
-        "cuerpo": [
-          "Die Geschäfte in Nava können an der dritten Auflage des Concurso de Escaparates Navideños teilnehmen. Die Anmeldefrist beginnt am 25. November und endet am 4. Dezember.",
-          "Die Anmeldung ist online oder persönlich im Register des Rathauses von Nava möglich."
-        ],
-        "apunte": "Drei Jahre in Folge – und das Schaufenster nebenan könnte immer noch gewinnen.",
-        "enVeinte": [
-          "Das Rathaus von Nava ruft zur dritten Auflage seines Concurso de Escaparates Navideños auf.",
-          "Die Anmeldefrist läuft vom 25. November bis zum 4. Dezember, im Gemeinderegister oder online.",
-          "Interessierte Geschäfte müssen ihre Bewerbung vor Ablauf dieser Frist einreichen."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Wenn Sie ein Geschäft in Nava haben, bleiben Ihnen weniger als zwei Wochen, um sich anzumelden und Ihrem Schaufenster in der Festzeit Sichtbarkeit zu verschaffen.",
-        "lugar": "Nava",
-        "precio": "kostenlos"
-      }
-    }
-  },
-  {
     "id": "cabranes-organiza-una-sesion-de-cortometrajes-europeos-de-animacion-pa",
     "url": "/cabranes/cabranes-organiza-una-sesion-de-cortometrajes-europeos-de-animacion-pa/",
     "concejo": "Cabranes",
@@ -9309,23 +9293,23 @@
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
     "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para atraer residentes.",
     "cuerpo": [
-      "El municipio de Villaviciosa sale a buscar gente fuera de Asturias. Su alcalde, Alejandro Vega, ha cerrado un acuerdo con el Centro Asturiano de Barcelona para promocionar allí los atractivos naturales y residenciales del concejo.",
-      "El acuerdo abre la puerta a acciones conjuntas entre el ayuntamiento y la entidad catalana, aunque de momento no se han concretado públicamente ni fechas ni actividades."
+      "El municipio de Villaviciosa sale a presentarse fuera de Asturias. Su alcalde, Alejandro Vega, ha cerrado un convenio con el Centro Asturiano de Barcelona para hacer campaña conjunta y dar a conocer los recursos naturales y las posibilidades residenciales del concejo.",
+      "La idea es llegar a quienes ya tienen un vínculo con Asturias —emigrantes, hijos de emigrantes, turistas habituales— y animarles a dar el paso de instalarse en el concejo."
     ],
-    "apunte": "Cuando la sidrina no llega a Barcelona, va el alcalde.",
+    "apunte": "Si la montaña no viene a Villaviciosa, Villaviciosa va a Barcelona.",
     "enVeinte": [
-      "El alcalde de Villaviciosa ha firmado un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo fuera de Asturias.",
-      "El objetivo es atraer nuevos residentes destacando los recursos naturales y la calidad de vida del municipio.",
-      "De momento no hay fechas ni actividades concretas anunciadas."
+      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona.",
+      "El objetivo es promocionar el concejo como destino residencial entre quienes tienen lazos con Asturias.",
+      "El convenio contempla acciones conjuntas para atraer nuevos habitantes al municipio."
     ],
     "cifra": null,
     "palabra": null,
-    "porQue": "Si el acuerdo cuaja, puede traducirse en más gente instalándose en el concejo, lo que frenaría aunque sea un poco la pérdida de población que sufre la zona.",
+    "porQue": "Si la iniciativa funciona, más gente instalándose en Villaviciosa puede significar más servicios, más comercio abierto y más vida en el concejo.",
     "etiquetas": [
       "Villaviciosa",
-      "despoblación",
-      "Alejandro Vega",
-      "Barcelona"
+      "repoblación",
+      "Barcelona",
+      "Centro Asturiano"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -9344,58 +9328,58 @@
     "trad": {
       "en": {
         "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to attract new inhabitants.",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the city's Centro Asturiano to attract residents.",
         "cuerpo": [
-          "The municipality of Villaviciosa is going beyond Asturias to recruit people. Its mayor, Alejandro Vega, has reached an agreement with the Centro Asturiano de Barcelona to promote the natural and residential attractions of the municipality there.",
-          "The agreement opens the door to joint actions between the council and the Catalan organisation, although no dates or activities have yet been publicly confirmed."
+          "The municipality of Villaviciosa is taking its case beyond Asturias. Its mayor, Alejandro Vega, has reached an agreement with the Centro Asturiano de Barcelona to run a joint campaign and raise awareness of the municipality's natural assets and residential possibilities.",
+          "The aim is to reach people who already have a connection with Asturias — emigrants, children of emigrants, regular visitors — and encourage them to take the step of settling in the municipality."
         ],
-        "apunte": "When the sidrina (cider) can't make it to Barcelona, the mayor goes instead.",
+        "apunte": "If the mountain won't come to Villaviciosa, Villaviciosa goes to Barcelona.",
         "enVeinte": [
-          "The mayor of Villaviciosa has signed an agreement with the Centro Asturiano de Barcelona to promote the municipality outside Asturias.",
-          "The aim is to attract new residents by highlighting the area's natural resources and quality of life.",
-          "No dates or specific activities have been announced yet."
+          "Villaviciosa mayor Alejandro Vega has signed an agreement with the Centro Asturiano de Barcelona.",
+          "The goal is to promote the municipality as a place to live among people with ties to Asturias.",
+          "The agreement includes joint actions to attract new residents to the municipality."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "If the agreement bears fruit, it could translate into more people settling in the municipality, which would slow — even if only slightly — the population loss the area is experiencing.",
+        "porQue": "If the initiative works, more people settling in Villaviciosa could mean more services, more open shops and more life in the municipality.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
-        "titular": "Villaviciosa part chercher de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour attirer de nouveaux résidents.",
+        "titular": "Villaviciosa part à la recherche de nouveaux habitants à Barcelone",
+        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la ville pour attirer des résidents.",
         "cuerpo": [
-          "La commune de Villaviciosa part chercher des habitants en dehors des Asturies. Son maire, Alejandro Vega, a conclu un accord avec le Centro Asturiano de Barcelona pour y promouvoir les atouts naturels et résidentiels de la commune.",
-          "L'accord ouvre la voie à des actions communes entre la mairie et l'entité catalane, même si aucune date ni activité n'ont encore été annoncées publiquement."
+          "La commune de Villaviciosa sort d'Asturies pour se faire connaître. Son maire, Alejandro Vega, a conclu un accord avec le Centro Asturiano de Barcelona afin de mener une campagne commune et de faire connaître les ressources naturelles et les possibilités résidentielles de la commune.",
+          "L'idée est de toucher ceux qui ont déjà un lien avec les Asturies — émigrés, enfants d'émigrés, visiteurs habituels — et de les encourager à franchir le pas et à s'installer dans la commune."
         ],
-        "apunte": "Quand la sidrina (le cidre) n'arrive pas jusqu'à Barcelone, c'est le maire qui fait le voyage.",
+        "apunte": "Si la montagne ne vient pas à Villaviciosa, Villaviciosa va à Barcelone.",
         "enVeinte": [
-          "Le maire de Villaviciosa a signé un accord avec le Centro Asturiano de Barcelona pour promouvoir la commune en dehors des Asturies.",
-          "L'objectif est d'attirer de nouveaux résidents en mettant en avant les ressources naturelles et la qualité de vie de la commune.",
-          "Aucune date ni activité concrète n'a encore été annoncée."
+          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona.",
+          "L'objectif est de promouvoir la commune comme destination résidentielle auprès de ceux qui ont des liens avec les Asturies.",
+          "L'accord prévoit des actions communes pour attirer de nouveaux habitants dans la commune."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Si l'accord aboutit, il pourrait se traduire par l'installation de nouveaux habitants dans la commune, ce qui freinerait — même légèrement — la perte de population que connaît la zone.",
+        "porQue": "Si l'initiative fonctionne, l'arrivée de nouveaux habitants à Villaviciosa pourrait se traduire par plus de services, plus de commerces ouverts et plus de vie dans la commune.",
         "lugar": "",
         "precio": ""
       },
       "de": {
         "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano in der katalanischen Hauptstadt, um neue Bewohner anzuziehen.",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der Stadt, um Zuzügler zu gewinnen.",
         "cuerpo": [
-          "Die Gemeinde Villaviciosa sucht aktiv nach Menschen außerhalb Asturiens. Bürgermeister Alejandro Vega hat ein Abkommen mit dem Centro Asturiano de Barcelona geschlossen, um dort die natürlichen und wohnlichen Vorzüge der Gemeinde zu bewerben.",
-          "Das Abkommen ebnet den Weg für gemeinsame Aktionen zwischen dem Rathaus und der katalanischen Einrichtung, auch wenn bislang weder Termine noch konkrete Maßnahmen öffentlich bekannt gegeben wurden."
+          "Die Gemeinde Villaviciosa wirbt nun auch außerhalb Asturiens für sich. Bürgermeister Alejandro Vega hat mit dem Centro Asturiano de Barcelona ein Abkommen geschlossen, um gemeinsam eine Kampagne durchzuführen und die natürlichen Vorzüge sowie die Wohnmöglichkeiten der Gemeinde bekanntzumachen.",
+          "Ziel ist es, Menschen anzusprechen, die bereits eine Verbindung zu Asturien haben — Auswanderer, deren Kinder, Stammgäste — und sie zu ermutigen, den Schritt zu wagen und sich in der Gemeinde niederzulassen."
         ],
-        "apunte": "Wenn die sidrina (der Apfelwein) nicht nach Barcelona kommt, fährt eben der Bürgermeister hin.",
+        "apunte": "Wenn der Berg nicht zu Villaviciosa kommt, geht Villaviciosa eben nach Barcelona.",
         "enVeinte": [
-          "Der Bürgermeister von Villaviciosa hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet, um die Gemeinde außerhalb Asturiens zu bewerben.",
-          "Ziel ist es, neue Einwohner anzuziehen, indem die natürlichen Ressourcen und die Lebensqualität der Gemeinde hervorgehoben werden.",
-          "Bislang wurden weder Termine noch konkrete Aktivitäten angekündigt."
+          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet.",
+          "Ziel ist es, die Gemeinde bei Menschen mit Bezug zu Asturien als Wohnort zu bewerben.",
+          "Das Abkommen sieht gemeinsame Maßnahmen vor, um neue Einwohner in die Gemeinde zu holen."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Wenn das Abkommen Früchte trägt, könnten sich mehr Menschen in der Gemeinde niederlassen — was den Bevölkerungsschwund in der Region zumindest ein wenig bremsen würde.",
+        "porQue": "Wenn die Initiative Erfolg hat, könnte mehr Zuzug nach Villaviciosa mehr Dienstleistungen, mehr geöffnete Geschäfte und mehr Leben in der Gemeinde bedeuten.",
         "lugar": "",
         "precio": ""
       }
