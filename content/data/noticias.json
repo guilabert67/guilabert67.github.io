@@ -1,5 +1,122 @@
 [
   {
+    "id": "villaviciosa-celebrara-la-26-san-silvestre-el-31-de-diciembre-con-cara",
+    "url": "/villaviciosa/villaviciosa-celebrara-la-26-san-silvestre-el-31-de-diciembre-con-cara/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "agenda",
+    "titular": "La San Silvestre de Villaviciosa recauda para Raitana",
+    "entradilla": "La carrera de fin de año cumple su 26ª edición con tres categorías y toda la recaudación para una asociación local.",
+    "cuerpo": [
+      "El 31 de diciembre, Villaviciosa despide el año con su San Silvestre solidaria. La prueba llega a su 26ª edición y este año el dinero recaudado irá íntegramente a la Asociación Raitana.",
+      "La carrera se divide en tres pruebas adaptadas a distintas edades, con lo que caben desde los más pequeños hasta quienes llevan décadas calzando las zapatillas cada Nochevieja."
+    ],
+    "apunte": "La mejor excusa para quemar las uvas antes de comérselas.",
+    "enVeinte": [
+      "Villaviciosa celebra el 31 de diciembre la 26ª edición de su San Silvestre con carácter solidario.",
+      "La carrera tiene tres pruebas según la edad y toda la recaudación va a la Asociación Raitana.",
+      "La salida y la llegada están en un punto de la localidad que el material de partida no precisa."
+    ],
+    "cifra": {
+      "numero": "26",
+      "unidad": "ediciones",
+      "glosa": "La San Silvestre de Villaviciosa lleva 26 años cerrando el año a la carrera. Es una de las pruebas populares más veteranas del concejo."
+    },
+    "palabra": null,
+    "porQue": "Si tienes pensado correr el 31 o llevar a los críos, esta es la carrera del día: solidaria, para todas las edades y en el centro de Villaviciosa.",
+    "etiquetas": [
+      "San Silvestre",
+      "Villaviciosa",
+      "solidaridad",
+      "carrera popular"
+    ],
+    "fechaEvento": "2026-12-31",
+    "tipoEvento": "fiesta",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/villaviciosa-celebrara-la-26-san-silvestre-el-31-d-d5e810c4.jpg",
+    "fecha": "2026-12-24T21:38:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-villaviciosa/villaviciosa-celebrara-la-26-san-silvestre-el-31-de-diciembre-con-caracter-solidario-11277806.html",
+      "titularOriginal": "Villaviciosa celebrará la 26ª San Silvestre el 31 de diciembre con carácter solidario"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa's San Silvestre raises funds for Raitana",
+        "entradilla": "The end-of-year race reaches its 26th edition with three categories, and all proceeds go to a local association.",
+        "cuerpo": [
+          "On 31 December, Villaviciosa sees out the year with its charity San Silvestre. The race reaches its 26th edition, and this year all money raised will go entirely to the Asociación Raitana.",
+          "The race is split into three events adapted to different age groups, making room for everyone from the youngest children to those who have been lacing up their trainers every New Year's Eve for decades."
+        ],
+        "apunte": "The perfect excuse to burn off the grapes before you eat them.",
+        "enVeinte": [
+          "Villaviciosa holds the 26th edition of its charity San Silvestre on 31 December.",
+          "The race has three events by age group, and all proceeds go to the Asociación Raitana.",
+          "The start and finish are at a point in the town that the source material does not specify."
+        ],
+        "cifra": {
+          "numero": "26",
+          "unidad": "editions",
+          "glosa": "Villaviciosa's San Silvestre has been closing out the year at a run for 26 years. It is one of the longest-running popular races in the municipality."
+        },
+        "palabra": null,
+        "porQue": "If you are planning to run on the 31st or bring the kids, this is the race of the day: charitable, open to all ages, and in the centre of Villaviciosa.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La San Silvestre de Villaviciosa récolte des fonds pour Raitana",
+        "entradilla": "La course de fin d'année atteint sa 26e édition avec trois catégories, et toutes les recettes vont à une association locale.",
+        "cuerpo": [
+          "Le 31 décembre, Villaviciosa fait ses adieux à l'année avec sa San Silvestre solidaire. L'épreuve arrive à sa 26e édition et, cette année, l'argent récolté ira intégralement à l'Asociación Raitana.",
+          "La course se divise en trois épreuves adaptées à différentes tranches d'âge, ce qui permet d'accueillir aussi bien les plus jeunes que ceux qui lacent leurs chaussures chaque réveillon depuis des décennies."
+        ],
+        "apunte": "La meilleure excuse pour brûler les calories avant de croquer les raisins.",
+        "enVeinte": [
+          "Villaviciosa célèbre le 31 décembre la 26e édition de sa San Silvestre à caractère solidaire.",
+          "La course comprend trois épreuves selon l'âge, et toutes les recettes vont à l'Asociación Raitana.",
+          "Le départ et l'arrivée se trouvent en un point de la localité que le matériel de départ ne précise pas."
+        ],
+        "cifra": {
+          "numero": "26",
+          "unidad": "éditions",
+          "glosa": "La San Silvestre de Villaviciosa clôture l'année en courant depuis 26 ans. C'est l'une des courses populaires les plus anciennes de la commune."
+        },
+        "palabra": null,
+        "porQue": "Si vous envisagez de courir le 31 ou d'emmener les enfants, c'est la course du jour : solidaire, ouverte à tous les âges et au cœur de Villaviciosa.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Die San Silvestre von Villaviciosa sammelt Spenden für Raitana",
+        "entradilla": "Das Silvesterlauf erreicht seine 26. Ausgabe mit drei Kategorien – der gesamte Erlös geht an einen lokalen Verein.",
+        "cuerpo": [
+          "Am 31. Dezember verabschiedet sich Villaviciosa mit seiner solidarischen San Silvestre vom Jahr. Der Lauf erlebt seine 26. Ausgabe, und das gesammelte Geld geht in diesem Jahr vollständig an die Asociación Raitana.",
+          "Das Rennen ist in drei Läufe aufgeteilt, die auf unterschiedliche Altersgruppen zugeschnitten sind – von den Jüngsten bis zu denen, die seit Jahrzehnten an jedem Silvesterabend die Laufschuhe schnüren."
+        ],
+        "apunte": "Die beste Ausrede, um die Trauben abzuarbeiten, bevor man sie isst.",
+        "enVeinte": [
+          "Villaviciosa feiert am 31. Dezember die 26. Ausgabe seiner San Silvestre mit solidarischem Charakter.",
+          "Der Lauf hat drei Wertungen nach Altersgruppe, und der gesamte Erlös geht an die Asociación Raitana.",
+          "Start und Ziel befinden sich an einem Punkt im Ort, den das Ausgangsmaterial nicht genauer benennt."
+        ],
+        "cifra": {
+          "numero": "26",
+          "unidad": "Ausgaben",
+          "glosa": "Die San Silvestre von Villaviciosa beendet das Jahr seit 26 Jahren im Laufschritt. Sie ist einer der traditionsreichsten Volksläufe der Gemeinde."
+        },
+        "palabra": null,
+        "porQue": "Wer am 31. laufen möchte oder die Kinder mitbringen will: Das ist der Lauf des Tages – solidarisch, für alle Altersgruppen und im Zentrum von Villaviciosa.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "papa-noel-hace-escala-en-villaviciosa",
     "url": "/villaviciosa/papa-noel-hace-escala-en-villaviciosa/",
     "concejo": "Villaviciosa",
@@ -9190,24 +9307,24 @@
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un convenio con el Centro Asturiano de la ciudad condal para atraer población y visitantes.",
+    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para atraer residentes.",
     "cuerpo": [
-      "Villaviciosa ha puesto un pie en Barcelona. El alcalde Alejandro Vega ha cerrado un acuerdo con el Centro Asturiano de la ciudad condal para promover juntos el concejo como destino tanto para vivir como para visitar.",
-      "El trato incluye acciones conjuntas orientadas a dar a conocer los recursos naturales del municipio y su oferta residencial entre los asturianos que llevan años fuera."
+      "El municipio de Villaviciosa sale a buscar gente fuera de Asturias. Su alcalde, Alejandro Vega, ha cerrado un acuerdo con el Centro Asturiano de Barcelona para promocionar allí los atractivos naturales y residenciales del concejo.",
+      "El acuerdo abre la puerta a acciones conjuntas entre el ayuntamiento y la entidad catalana, aunque de momento no se han concretado públicamente ni fechas ni actividades."
     ],
-    "apunte": "La montaña va a Mahoma, o en este caso, Villaviciosa va a la Diagonal.",
+    "apunte": "Cuando la sidrina no llega a Barcelona, va el alcalde.",
     "enVeinte": [
-      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo.",
-      "El objetivo es atraer tanto turistas como personas que quieran instalarse a vivir allí.",
-      "Las dos entidades realizarán acciones conjuntas para dar visibilidad a los recursos naturales y residenciales del municipio."
+      "El alcalde de Villaviciosa ha firmado un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo fuera de Asturias.",
+      "El objetivo es atraer nuevos residentes destacando los recursos naturales y la calidad de vida del municipio.",
+      "De momento no hay fechas ni actividades concretas anunciadas."
     ],
     "cifra": null,
     "palabra": null,
-    "porQue": "Si el acuerdo funciona, puede ayudar a frenar la pérdida de población en el concejo atrayendo a asturianos de la diáspora o a quienes buscan calidad de vida fuera de la gran ciudad.",
+    "porQue": "Si el acuerdo cuaja, puede traducirse en más gente instalándose en el concejo, lo que frenaría aunque sea un poco la pérdida de población que sufre la zona.",
     "etiquetas": [
       "Villaviciosa",
       "despoblación",
-      "promoción",
+      "Alejandro Vega",
       "Barcelona"
     ],
     "fechaEvento": "",
@@ -9227,67 +9344,67 @@
     "trad": {
       "en": {
         "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to attract population and visitors.",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to attract new inhabitants.",
         "cuerpo": [
-          "Villaviciosa has set foot in Barcelona. Mayor Alejandro Vega has reached an agreement with the Centro Asturiano in the Catalan capital to jointly promote the municipality as a destination both to live in and to visit.",
-          "The deal includes joint actions aimed at raising awareness of the municipality's natural assets and residential offer among Asturians who have been living away for years."
+          "The municipality of Villaviciosa is going beyond Asturias to recruit people. Its mayor, Alejandro Vega, has reached an agreement with the Centro Asturiano de Barcelona to promote the natural and residential attractions of the municipality there.",
+          "The agreement opens the door to joint actions between the council and the Catalan organisation, although no dates or activities have yet been publicly confirmed."
         ],
-        "apunte": "If the mountain won't come to Muhammad, in this case Villaviciosa goes to the Diagonal.",
+        "apunte": "When the sidrina (cider) can't make it to Barcelona, the mayor goes instead.",
         "enVeinte": [
-          "Villaviciosa mayor Alejandro Vega has signed an agreement with the Centro Asturiano de Barcelona to promote the municipality.",
-          "The aim is to attract both tourists and people who want to settle there.",
-          "The two organisations will carry out joint actions to raise the profile of the municipality's natural and residential assets."
+          "The mayor of Villaviciosa has signed an agreement with the Centro Asturiano de Barcelona to promote the municipality outside Asturias.",
+          "The aim is to attract new residents by highlighting the area's natural resources and quality of life.",
+          "No dates or specific activities have been announced yet."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "If the agreement delivers, it could help slow population loss in the municipality by drawing in Asturians from the diaspora or those seeking a better quality of life outside the big city.",
+        "porQue": "If the agreement bears fruit, it could translate into more people settling in the municipality, which would slow — even if only slightly — the population loss the area is experiencing.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
-        "titular": "Villaviciosa part à la recherche de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe une convention avec le Centro Asturiano de la capitale catalane pour attirer population et visiteurs.",
+        "titular": "Villaviciosa part chercher de nouveaux habitants à Barcelone",
+        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour attirer de nouveaux résidents.",
         "cuerpo": [
-          "Villaviciosa a posé le pied à Barcelone. Le maire Alejandro Vega a conclu un accord avec le Centro Asturiano de la capitale catalane pour promouvoir ensemble la commune comme destination, que ce soit pour y vivre ou pour la visiter.",
-          "L'accord prévoit des actions conjointes destinées à faire connaître les ressources naturelles de la commune et son offre résidentielle auprès des Asturiens installés depuis des années loin de chez eux."
+          "La commune de Villaviciosa part chercher des habitants en dehors des Asturies. Son maire, Alejandro Vega, a conclu un accord avec le Centro Asturiano de Barcelona pour y promouvoir les atouts naturels et résidentiels de la commune.",
+          "L'accord ouvre la voie à des actions communes entre la mairie et l'entité catalane, même si aucune date ni activité n'ont encore été annoncées publiquement."
         ],
-        "apunte": "Si la montagne ne va pas à Mahomet, en l'occurrence c'est Villaviciosa qui va à la Diagonal.",
+        "apunte": "Quand la sidrina (le cidre) n'arrive pas jusqu'à Barcelone, c'est le maire qui fait le voyage.",
         "enVeinte": [
-          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelone pour promouvoir la commune.",
-          "L'objectif est d'attirer aussi bien des touristes que des personnes souhaitant s'y installer.",
-          "Les deux entités mèneront des actions conjointes pour mettre en valeur les ressources naturelles et résidentielles de la commune."
+          "Le maire de Villaviciosa a signé un accord avec le Centro Asturiano de Barcelona pour promouvoir la commune en dehors des Asturies.",
+          "L'objectif est d'attirer de nouveaux résidents en mettant en avant les ressources naturelles et la qualité de vie de la commune.",
+          "Aucune date ni activité concrète n'a encore été annoncée."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Si l'accord porte ses fruits, il pourrait contribuer à freiner la perte de population dans la commune en attirant des Asturiens de la diaspora ou des personnes en quête de qualité de vie hors des grandes villes.",
+        "porQue": "Si l'accord aboutit, il pourrait se traduire par l'installation de nouveaux habitants dans la commune, ce qui freinerait — même légèrement — la perte de population que connaît la zone.",
         "lugar": "",
         "precio": ""
       },
       "de": {
-        "titular": "Villaviciosa sucht in Barcelona nach neuen Einwohnern",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano in der katalanischen Hauptstadt, um Bevölkerung und Besucher anzuziehen.",
+        "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano in der katalanischen Hauptstadt, um neue Bewohner anzuziehen.",
         "cuerpo": [
-          "Villaviciosa hat in Barcelona Fuß gefasst. Bürgermeister Alejandro Vega hat mit dem Centro Asturiano in der katalanischen Hauptstadt eine Vereinbarung getroffen, um die Gemeinde gemeinsam als Ziel zu bewerben – sowohl zum Leben als auch zum Besuchen.",
-          "Das Abkommen umfasst gemeinsame Maßnahmen, um die Naturgüter der Gemeinde und ihr Wohnangebot bei Asturiern bekannt zu machen, die seit Jahren außerhalb leben."
+          "Die Gemeinde Villaviciosa sucht aktiv nach Menschen außerhalb Asturiens. Bürgermeister Alejandro Vega hat ein Abkommen mit dem Centro Asturiano de Barcelona geschlossen, um dort die natürlichen und wohnlichen Vorzüge der Gemeinde zu bewerben.",
+          "Das Abkommen ebnet den Weg für gemeinsame Aktionen zwischen dem Rathaus und der katalanischen Einrichtung, auch wenn bislang weder Termine noch konkrete Maßnahmen öffentlich bekannt gegeben wurden."
         ],
-        "apunte": "Wenn der Berg nicht zum Propheten kommt, geht in diesem Fall Villaviciosa zur Diagonal.",
+        "apunte": "Wenn die sidrina (der Apfelwein) nicht nach Barcelona kommt, fährt eben der Bürgermeister hin.",
         "enVeinte": [
-          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet, um die Gemeinde zu fördern.",
-          "Ziel ist es, sowohl Touristen als auch Menschen anzuziehen, die sich dort niederlassen möchten.",
-          "Die beiden Einrichtungen werden gemeinsame Maßnahmen durchführen, um die natürlichen und wohnbezogenen Vorzüge der Gemeinde sichtbarer zu machen."
+          "Der Bürgermeister von Villaviciosa hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet, um die Gemeinde außerhalb Asturiens zu bewerben.",
+          "Ziel ist es, neue Einwohner anzuziehen, indem die natürlichen Ressourcen und die Lebensqualität der Gemeinde hervorgehoben werden.",
+          "Bislang wurden weder Termine noch konkrete Aktivitäten angekündigt."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Wenn das Abkommen Früchte trägt, könnte es dazu beitragen, den Bevölkerungsverlust in der Gemeinde zu bremsen, indem Asturier aus der Diaspora oder Menschen angezogen werden, die außerhalb der Großstadt eine bessere Lebensqualität suchen.",
+        "porQue": "Wenn das Abkommen Früchte trägt, könnten sich mehr Menschen in der Gemeinde niederlassen — was den Bevölkerungsschwund in der Region zumindest ein wenig bremsen würde.",
         "lugar": "",
         "precio": ""
       }
     },
     "revisar": [
-      "con el centro asturiano de la ciudad condal",
-      "el centro asturiano de la ciudad condal para",
       "un acuerdo con el centro asturiano de la",
-      "acuerdo con el centro asturiano de la ciudad"
+      "acuerdo con el centro asturiano de la ciudad",
+      "con el centro asturiano de la ciudad condal",
+      "el centro asturiano de la ciudad condal para"
     ]
   },
   {
