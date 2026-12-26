@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T06:49:41.045Z",
+  "actualizado": "2026-12-26T13:51:02.456Z",
   "fuente": "Open-Meteo",
   "concejos": {
     "pilona": {
@@ -30,7 +30,7 @@
       "max": 17,
       "min": 4,
       "estado": "Nuboso",
-      "lluvia": 0
+      "lluvia": 3
     }
   }
 }
