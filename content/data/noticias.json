@@ -1,5 +1,122 @@
 [
   {
+    "id": "nava-organiza-una-tarde-de-juegos-y-creatividad-juvenil-en-el-llagar-d",
+    "url": "/nava/nava-organiza-una-tarde-de-juegos-y-creatividad-juvenil-en-el-llagar-d/",
+    "concejo": "Nava",
+    "concejoSlug": "nava",
+    "seccion": "agenda",
+    "titular": "El Llagar de Sorribes recibe el año con juegos",
+    "entradilla": "Nava programa tres horas de actividades creativas para la tarde del 26 de diciembre.",
+    "cuerpo": [
+      "El Centro Sociocultural El Llagar de Sorribes, en Nava, abre sus puertas este sábado para que la chavalería despida el año con juegos y talleres creativos.",
+      "La jornada arranca a las 17:00 y se alarga hasta las 20:00, así que da tiempo de sobra antes de la cena."
+    ],
+    "apunte": "Tres horas para que los críos gasten energía antes de que lleguen las uvas.",
+    "enVeinte": [
+      "El Centro Sociocultural El Llagar de Sorribes organiza una tarde de juegos y actividades creativas el 26 de diciembre.",
+      "El plan es de 17:00 a 20:00 y está pensado para público joven.",
+      "Es una propuesta del concejo de Nava para cerrar el año con actividad en el centro sociocultural."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "llagar",
+      "como": "llagar (la ll asturiana, bien marcada)",
+      "definicion": "Lugar donde se pisa la manzana y se elabora la sidra. En Asturias es también nombre habitual de locales o centros que ocupan antiguos edificios con ese uso, como le pasa a este centro sociocultural de Nava."
+    },
+    "porQue": "Si tienes críos en casa y el 26 se te hace largo, aquí tienes tres horas cubiertas de tarde en Nava.",
+    "etiquetas": [
+      "Nava",
+      "juventud",
+      "El Llagar de Sorribes",
+      "fin de año"
+    ],
+    "fechaEvento": "2026-12-26",
+    "tipoEvento": "taller",
+    "lugar": "Centro Sociocultural El Llagar de Sorribes, Nava",
+    "hora": "17:00",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/nava-organiza-una-tarde-de-juegos-y-creatividad-ju-68919b84.jpg",
+    "fecha": "2026-12-25T20:58:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-nava/nava-organiza-una-tarde-de-juegos-y-creatividad-juvenil-en-el-llagar-de-sorribes-11277813.html",
+      "titularOriginal": "Nava organiza una tarde de juegos y creatividad juvenil en El Llagar de Sorribes"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "El Llagar de Sorribes welcomes the new year with games",
+        "entradilla": "Nava has three hours of creative activities planned for the afternoon of 26 December.",
+        "cuerpo": [
+          "El Centro Sociocultural El Llagar de Sorribes, in Nava, opens its doors this Saturday so that children can round off the year with games and creative workshops.",
+          "The session starts at 17:00 and runs until 20:00, leaving plenty of time before dinner."
+        ],
+        "apunte": "Three hours for the kids to burn off energy before the midnight grapes.",
+        "enVeinte": [
+          "El Centro Sociocultural El Llagar de Sorribes is organising an afternoon of games and creative activities on 26 December.",
+          "The programme runs from 17:00 to 20:00 and is aimed at a young audience.",
+          "It is an initiative from the municipality of Nava to close the year with activity at the community centre."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "llagar",
+          "como": "llagar (the Asturian ll, clearly pronounced)",
+          "definicion": "A place where apples are pressed and cider is made. In Asturias, the word is also commonly used as the name of venues or centres that occupy former buildings with that purpose, as is the case with this community centre in Nava."
+        },
+        "porQue": "If you have children at home and 26 December feels like a long day, here are three covered afternoon hours in Nava.",
+        "lugar": "Centro Sociocultural El Llagar de Sorribes, Nava",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "El Llagar de Sorribes accueille la nouvelle année avec des jeux",
+        "entradilla": "Nava programme trois heures d'activités créatives pour l'après-midi du 26 décembre.",
+        "cuerpo": [
+          "El Centro Sociocultural El Llagar de Sorribes, à Nava, ouvre ses portes ce samedi pour que les enfants terminent l'année avec des jeux et des ateliers créatifs.",
+          "La séance commence à 17 h et se prolonge jusqu'à 20 h, ce qui laisse largement le temps avant le dîner."
+        ],
+        "apunte": "Trois heures pour que les enfants dépensent leur énergie avant le passage à la nouvelle année.",
+        "enVeinte": [
+          "El Centro Sociocultural El Llagar de Sorribes organise un après-midi de jeux et d'activités créatives le 26 décembre.",
+          "Le programme se déroule de 17 h à 20 h et s'adresse à un jeune public.",
+          "C'est une initiative de la commune de Nava pour clore l'année avec des activités au centre socioculturel."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "llagar",
+          "como": "llagar (le ll asturien, bien marqué)",
+          "definicion": "Lieu où l'on presse les pommes et où l'on fabrique le cidre. En Asturies, le mot est aussi couramment utilisé comme nom de lieux ou de centres installés dans d'anciens bâtiments ayant eu cet usage, comme c'est le cas pour ce centre socioculturel de Nava."
+        },
+        "porQue": "Si vous avez des enfants à la maison et que le 26 décembre vous semble long, voici trois heures d'après-midi couvertes à Nava.",
+        "lugar": "Centro Sociocultural El Llagar de Sorribes, Nava",
+        "precio": ""
+      },
+      "de": {
+        "titular": "El Llagar de Sorribes begrüßt das neue Jahr mit Spielen",
+        "entradilla": "Nava plant drei Stunden kreative Aktivitäten für den Nachmittag des 26. Dezember.",
+        "cuerpo": [
+          "El Centro Sociocultural El Llagar de Sorribes in Nava öffnet diesen Samstag seine Türen, damit Kinder das Jahr mit Spielen und kreativen Workshops ausklingen lassen können.",
+          "Der Tag beginnt um 17:00 Uhr und dauert bis 20:00 Uhr – genug Zeit vor dem Abendessen."
+        ],
+        "apunte": "Drei Stunden, damit die Kinder Energie loswerden, bevor das neue Jahr beginnt.",
+        "enVeinte": [
+          "El Centro Sociocultural El Llagar de Sorribes veranstaltet am 26. Dezember einen Nachmittag mit Spielen und kreativen Aktivitäten.",
+          "Das Programm läuft von 17:00 bis 20:00 Uhr und richtet sich an ein junges Publikum.",
+          "Es ist eine Initiative der Gemeinde Nava, das Jahr mit Aktivitäten im Soziokulturellen Zentrum zu beschließen."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "llagar",
+          "como": "llagar (das asturische ll, deutlich ausgesprochen)",
+          "definicion": "Ein Ort, an dem Äpfel gepresst und Cidre hergestellt werden. In Asturien wird das Wort auch häufig als Name für Orte oder Zentren verwendet, die in ehemaligen Gebäuden mit diesem Zweck untergebracht sind – so wie dieses Soziokulturelle Zentrum in Nava."
+        },
+        "porQue": "Wenn Sie Kinder zu Hause haben und der 26. Dezember lang wird, haben Sie hier drei Nachmittagsstunden in Nava, die gut gefüllt sind.",
+        "lugar": "Centro Sociocultural El Llagar de Sorribes, Nava",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "villaviciosa-celebrara-la-26-san-silvestre-el-31-de-diciembre-con-cara",
     "url": "/villaviciosa/villaviciosa-celebrara-la-26-san-silvestre-el-31-de-diciembre-con-cara/",
     "concejo": "Villaviciosa",
@@ -9291,25 +9408,25 @@
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para difundir allí los atractivos naturales y residenciales del concejo.",
+    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para atraer residentes y turistas.",
     "cuerpo": [
-      "Villaviciosa ha dado un paso para atraer población y visitantes desde Cataluña. El alcalde Alejandro Vega cerró un acuerdo de colaboración con el Centro Asturiano de Barcelona para promover conjuntamente el concejo entre los socios y el entorno de esa entidad.",
-      "La iniciativa apunta tanto a los recursos naturales del municipio como a su oferta residencial, presentada como de calidad. El Centro Asturiano actuará como altavoz en una ciudad con una comunidad asturiana asentada y con capacidad de decidir dónde vivir o veranear."
+      "El municipio de Villaviciosa sale a vender sus cartas fuera de Asturias. Alejandro Vega, alcalde de la villa, viajó a Barcelona y cerró un pacto de colaboración con el Centro Asturiano local para promover conjuntamente el concejo entre los posibles visitantes y quienes estén pensando en cambiar de residencia.",
+      "El acuerdo pone el foco en los recursos naturales del municipio y en lo que el Ayuntamiento describe como oferta residencial de calidad, aunque de momento no se han concretado públicamente las acciones que se pondrán en marcha ni los plazos."
     ],
-    "apunte": "Cuando Asturias ya no espera a que la descubran y sale a buscarte a casa.",
+    "apunte": "Cuando la montaña no va a Mahoma, el alcalde coge el AVE.",
     "enVeinte": [
-      "El alcalde de Villaviciosa, Alejandro Vega, firmó un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo en esa ciudad.",
-      "La campaña pondrá el foco en la naturaleza y en las posibilidades de residir en Villaviciosa.",
-      "El Centro Asturiano barcelonés será el canal para llegar a una comunidad con arraigo asturiano y poder de decisión sobre dónde instalarse."
+      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo fuera de Asturias.",
+      "El objetivo es atraer tanto turistas como personas que busquen un lugar donde instalarse, poniendo en valor el entorno natural y la oferta residencial.",
+      "Por ahora no se han dado detalles sobre las acciones concretas ni sobre cuándo comenzarán."
     ],
     "cifra": null,
     "palabra": null,
-    "porQue": "Si el acuerdo atrae nuevos residentes, puede ayudar a frenar el despoblamiento y dar más vida económica al concejo; si trae turistas, el beneficio llega a comercios, alojamientos y hostelería.",
+    "porQue": "Si el acuerdo cuaja, Villaviciosa podría ganar nuevos vecinos y más turismo, lo que a la larga sostiene servicios y comercio en el concejo.",
     "etiquetas": [
       "Villaviciosa",
       "promoción",
       "Barcelona",
-      "Centro Asturiano"
+      "residencia"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -9328,58 +9445,58 @@
     "trad": {
       "en": {
         "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to promote the municipality's natural and residential appeal there.",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the city's Centro Asturiano to attract residents and tourists.",
         "cuerpo": [
-          "Villaviciosa has taken a step to attract population and visitors from Catalonia. Mayor Alejandro Vega reached a cooperation agreement with the Centro Asturiano de Barcelona to jointly promote the municipality among the members and network of that organisation.",
-          "The initiative targets both the area's natural resources and its residential offer, presented as high quality. The Centro Asturiano will act as a loudspeaker in a city with an established Asturian community that has the means to choose where to live or spend the summer."
+          "The municipality of Villaviciosa is taking its case beyond Asturias. Alejandro Vega, the town's mayor, travelled to Barcelona and struck a collaboration deal with the local Centro Asturiano to jointly promote the municipality among potential visitors and people considering a change of residence.",
+          "The agreement focuses on the municipality's natural assets and on what the council describes as quality residential offer, although no specific actions or timelines have yet been made public."
         ],
-        "apunte": "When Asturias stops waiting to be discovered and comes looking for you instead.",
+        "apunte": "When the mountain won't come to Mohammed, the mayor takes the high-speed train.",
         "enVeinte": [
-          "Villaviciosa mayor Alejandro Vega signed an agreement with the Centro Asturiano de Barcelona to promote the municipality in that city.",
-          "The campaign will focus on the natural environment and the possibilities of settling in Villaviciosa.",
-          "The Barcelona-based Centro Asturiano will be the channel to reach a community with Asturian roots and the power to decide where to put down roots."
+          "The mayor of Villaviciosa, Alejandro Vega, has signed an agreement with the Centro Asturiano of Barcelona to promote the municipality outside Asturias.",
+          "The aim is to attract both tourists and people looking for a place to settle, highlighting the natural surroundings and the residential offer.",
+          "No details have yet been given about the specific actions planned or when they will begin."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "If the agreement brings in new residents, it could help slow depopulation and boost economic activity in the municipality; if it brings tourists, the benefit reaches shops, accommodation providers and hospitality businesses.",
+        "porQue": "If the agreement bears fruit, Villaviciosa could gain new residents and more tourism, which in the long run helps sustain services and trade in the municipality.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
         "titular": "Villaviciosa part chercher de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour y diffuser les atouts naturels et résidentiels de la commune.",
+        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la ville pour attirer résidents et touristes.",
         "cuerpo": [
-          "Villaviciosa a franchi un pas pour attirer de la population et des visiteurs depuis la Catalogne. Le maire Alejandro Vega a conclu un accord de collaboration avec le Centro Asturiano de Barcelona afin de promouvoir conjointement la commune auprès des membres et de l'entourage de cette entité.",
-          "L'initiative vise à la fois les ressources naturelles de la commune et son offre résidentielle, présentée comme de qualité. Le Centro Asturiano servira de caisse de résonance dans une ville dotée d'une communauté asturienne établie et en mesure de choisir où vivre ou passer l'été."
+          "La commune de Villaviciosa fait sa promotion hors d'Asturies. Alejandro Vega, le maire de la ville, s'est rendu à Barcelone et a conclu un accord de collaboration avec le Centro Asturiano local pour promouvoir conjointement la commune auprès des visiteurs potentiels et de ceux qui envisagent de changer de résidence.",
+          "L'accord met l'accent sur les ressources naturelles de la commune et sur ce que la mairie décrit comme une offre résidentielle de qualité, même si aucune action concrète ni aucun calendrier n'ont encore été rendus publics."
         ],
-        "apunte": "Quand les Asturies cessent d'attendre d'être découvertes et viennent vous chercher chez vous.",
+        "apunte": "Quand la montagne ne vient pas à Mahomet, le maire prend le TGV.",
         "enVeinte": [
-          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona pour promouvoir la commune dans cette ville.",
-          "La campagne mettra l'accent sur la nature et sur les possibilités de s'installer à Villaviciosa.",
-          "Le Centro Asturiano de Barcelone sera le canal pour toucher une communauté aux racines asturiennes et capable de décider où s'établir."
+          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelone pour promouvoir la commune en dehors des Asturies.",
+          "L'objectif est d'attirer aussi bien des touristes que des personnes cherchant un endroit où s'installer, en mettant en valeur l'environnement naturel et l'offre résidentielle.",
+          "Pour l'instant, aucun détail n'a été communiqué sur les actions concrètes prévues ni sur leur calendrier."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Si l'accord attire de nouveaux résidents, il pourrait contribuer à freiner le dépeuplement et à dynamiser l'économie de la commune ; s'il attire des touristes, le bénéfice rejaillit sur les commerces, les hébergements et la restauration.",
+        "porQue": "Si l'accord aboutit, Villaviciosa pourrait gagner de nouveaux habitants et davantage de tourisme, ce qui contribue à long terme à maintenir les services et le commerce dans la commune.",
         "lugar": "",
         "precio": ""
       },
       "de": {
         "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um dort die natürlichen und wohnlichen Vorzüge der Gemeinde bekannt zu machen.",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Metropole, um Bewohner und Touristen anzuziehen.",
         "cuerpo": [
-          "Villaviciosa hat einen Schritt unternommen, um Bevölkerung und Besucher aus Katalonien anzuziehen. Bürgermeister Alejandro Vega schloss ein Kooperationsabkommen mit dem Centro Asturiano de Barcelona, um die Gemeinde gemeinsam unter den Mitgliedern und dem Umfeld dieser Einrichtung zu bewerben.",
-          "Die Initiative richtet sich sowohl an die natürlichen Ressourcen der Gemeinde als auch an ihr Wohnangebot, das als hochwertig vorgestellt wird. Das Centro Asturiano wird als Sprachrohr in einer Stadt wirken, die über eine fest verwurzelte asturische Gemeinschaft verfügt, die in der Lage ist zu entscheiden, wo sie leben oder den Sommer verbringen möchte."
+          "Die Gemeinde Villaviciosa wirbt nun auch außerhalb Asturiens für sich. Alejandro Vega, Bürgermeister der Stadt, reiste nach Barcelona und schloss dort ein Kooperationsabkommen mit dem örtlichen Centro Asturiano, um die Gemeinde gemeinsam bei möglichen Besuchern und Zuzugswilligen zu bewerben.",
+          "Das Abkommen richtet den Blick auf die natürlichen Ressourcen der Gemeinde und auf das, was das Rathaus als hochwertiges Wohnangebot bezeichnet — konkrete Maßnahmen und Zeitpläne wurden bislang jedoch nicht öffentlich genannt."
         ],
-        "apunte": "Wenn Asturien nicht mehr darauf wartet, entdeckt zu werden, sondern selbst vor Ihrer Tür erscheint.",
+        "apunte": "Wenn der Berg nicht zum Propheten kommt, nimmt der Bürgermeister den Hochgeschwindigkeitszug.",
         "enVeinte": [
-          "Der Bürgermeister von Villaviciosa, Alejandro Vega, unterzeichnete ein Abkommen mit dem Centro Asturiano de Barcelona, um die Gemeinde in dieser Stadt zu bewerben.",
-          "Die Kampagne wird den Fokus auf die Natur und die Möglichkeiten legen, sich in Villaviciosa niederzulassen.",
-          "Das Centro Asturiano in Barcelona wird der Kanal sein, um eine Gemeinschaft mit asturischen Wurzeln und der Entscheidungskraft darüber, wo sie sich ansiedeln möchte, zu erreichen."
+          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano in Barcelona unterzeichnet, um die Gemeinde außerhalb Asturiens bekannt zu machen.",
+          "Ziel ist es, sowohl Touristen als auch Menschen anzuziehen, die einen neuen Wohnort suchen, und dabei die Naturlandschaft sowie das Wohnangebot in den Vordergrund zu stellen.",
+          "Über konkrete Maßnahmen oder deren Zeitplan wurde bisher nichts mitgeteilt."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Wenn das Abkommen neue Einwohner anzieht, könnte es dazu beitragen, die Entvölkerung zu bremsen und das wirtschaftliche Leben der Gemeinde zu beleben; bringt es Touristen, profitieren Geschäfte, Unterkünfte und die Gastronomie.",
+        "porQue": "Trägt das Abkommen Früchte, könnte Villaviciosa neue Einwohner und mehr Tourismus gewinnen, was langfristig Dienstleistungen und Handel in der Gemeinde stützt.",
         "lugar": "",
         "precio": ""
       }
