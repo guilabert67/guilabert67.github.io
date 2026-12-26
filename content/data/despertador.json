@@ -1,9 +1,19 @@
 {
-  "fecha": "2026-12-26T13:51:02.353Z",
+  "fecha": "2026-12-26T18:35:30.700Z",
   "puntos": [
     {
+      "concejo": "Villaviciosa",
+      "frase": "35 vecinos solos en Villaviciosa tendrán cena caliente en Nochevieja.",
+      "enlace": "/villaviciosa/mas-que-un-menu-villaviciosa-y-cruz-roja-llevan-la-cena-de-nochebuena-/"
+    },
+    {
+      "concejo": "Villaviciosa",
+      "frase": "Quintueles despidió a Joselín con placa, gaita y José Ángel Hevia.",
+      "enlace": "/villaviciosa/quintueles-recuerda-a-joselin-gaitero-mayor-de-asturias/"
+    },
+    {
       "concejo": "Piloña",
-      "frase": "Villaviciosa va a Barcelona a buscar vecinos nuevos y turistas para el concejo.",
+      "frase": "Villaviciosa busca nuevos vecinos entre los asturianos de Barcelona.",
       "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     }
   ]
