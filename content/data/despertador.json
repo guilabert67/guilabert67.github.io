@@ -1,15 +1,20 @@
 {
-  "fecha": "2026-12-27T15:46:20.488Z",
+  "fecha": "2026-12-27T20:15:53.362Z",
   "puntos": [
     {
       "concejo": "Villaviciosa",
-      "frase": "35 mayores de Villaviciosa tendrán compañía estas Navidades gracias al concejo.",
-      "enlace": "/villaviciosa/hoy-tu-dia-tambien-tiene-buenas-noticias-by-asturias-mundial-domingo-2/"
+      "frase": "El alcalde de Villaviciosa publica hoy los informes que defienden el convenio urbanístico atacado por el PP.",
+      "enlace": "/villaviciosa/el-alcalde-de-villaviciosa-defiende-el-convenio-urbanistico-que-critic/"
     },
     {
       "concejo": "Piloña",
-      "frase": "Villaviciosa busca nuevos vecinos en Barcelona con un acuerdo del Centro Asturiano.",
+      "frase": "Villaviciosa busca nuevos vecinos entre los asturianos emigrados a Barcelona.",
       "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
+    },
+    {
+      "concejo": "Nava",
+      "frase": "González y Eva Fernández ganan la San Silvestre de Riosa ante casi medio centenar de corredores.",
+      "enlace": "/nava/andres-gonzalez-y-eva-fernandez-ganan-la-san-silvestre-de-riosa/"
     }
   ]
 }

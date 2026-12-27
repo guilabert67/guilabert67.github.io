@@ -1,5 +1,232 @@
 [
   {
+    "id": "andres-gonzalez-y-eva-fernandez-ganan-la-san-silvestre-de-riosa",
+    "url": "/nava/andres-gonzalez-y-eva-fernandez-ganan-la-san-silvestre-de-riosa/",
+    "concejo": "Nava",
+    "concejoSlug": "nava",
+    "seccion": "deporte-y-cultura",
+    "titular": "González y Eva Fernández ganan la San Silvestre de Riosa",
+    "entradilla": "Casi medio centenar de corredores se midieron el domingo en los cuatro kilómetros de la prueba rioseña.",
+    "cuerpo": [
+      "Andrés González, del equipo La Cerezal Team, fue el primero en cruzar la meta en la categoría absoluta masculina de la San Silvestre de Riosa, celebrada este domingo por la tarde.",
+      "En féminas, la victoria fue para Eva Fernández, atleta local, que sacó partido de un fallo de su rival Meritxel Nava en el tramo final y llegó sola a la línea de llegada.",
+      "La jornada arrancó con las carreras de los más pequeños, antes de que los mayores tomaran el relevo en una prueba que reunió a cerca de cincuenta participantes."
+    ],
+    "apunte": "Eva Fernández agradeció el regalo de Navidad antes de Nochevieja.",
+    "enVeinte": [
+      "Andrés González, del equipo La Cerezal Team, ganó la carrera absoluta masculina de la San Silvestre de Riosa.",
+      "Eva Fernández se impuso en féminas tras aprovechar un error de su rival Meritxel Nava en los metros finales.",
+      "La prueba, de cuatro kilómetros, contó con casi medio centenar de participantes y arrancó con las carreras infantiles."
+    ],
+    "cifra": {
+      "numero": "~50",
+      "unidad": "corredores",
+      "glosa": "Casi medio centenar de personas tomaron la salida en la categoría absoluta. No es una cifra enorme, pero para una carrera local de concejo en plenas fiestas, dice mucho del tirón que tiene la San Silvestre en la zona."
+    },
+    "palabra": null,
+    "porQue": "Una victoria de una atleta local en su propia San Silvestre siempre es noticia en el concejo; y para los aficionados al running de la comarca, esta prueba es el calentamiento obligado antes de la Nochevieja.",
+    "etiquetas": [
+      "atletismo",
+      "San Silvestre",
+      "Riosa",
+      "carrera popular"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "Riosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.rtpa.es//26/12//20261227205827_RTPA9028834.webp",
+    "fecha": "2026-12-27T20:04:00.000Z",
+    "fuente": {
+      "nombre": "RTPA",
+      "url": "https://www.rtpa.es/noticias-asturias/2026-12-27/Andres-Gonzalez-y-Eva-Fernandez-ganan-la-San-Silvestre-de-Riosa_111798401595.html",
+      "titularOriginal": "Andrés González y Eva Fernández ganan la San Silvestre de Riosa"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "González and Eva Fernández win the San Silvestre de Riosa",
+        "entradilla": "Almost fifty runners competed on Sunday over the four kilometres of the Riosa race.",
+        "cuerpo": [
+          "Andrés González, from the La Cerezal Team squad, was the first to cross the finish line in the men's open category of the San Silvestre de Riosa, held on Sunday afternoon.",
+          "In the women's race, victory went to Eva Fernández, a local athlete, who capitalised on a mistake by her rival Meritxel Nava in the final stretch and crossed the line alone.",
+          "The day began with the children's races, before the adults took over in an event that brought together nearly fifty participants."
+        ],
+        "apunte": "Eva Fernández called it a Christmas present before New Year's Eve.",
+        "enVeinte": [
+          "Andrés González, from the La Cerezal Team squad, won the men's open race at the San Silvestre de Riosa.",
+          "Eva Fernández took the women's title after making the most of a mistake by her rival Meritxel Nava in the final metres.",
+          "The four-kilometre race drew nearly fifty participants and started with the children's events."
+        ],
+        "cifra": {
+          "numero": "~50",
+          "unidad": "runners",
+          "glosa": "Almost fifty people lined up in the open category. It is not a huge number, but for a local municipality race held in the middle of the festive season, it says a great deal about the pull the San Silvestre has in the area."
+        },
+        "palabra": null,
+        "porQue": "A win by a local athlete in her own San Silvestre is always news in the municipality; and for running enthusiasts in the county, this race is the essential warm-up before New Year's Eve.",
+        "lugar": "Riosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "González et Eva Fernández remportent la San Silvestre de Riosa",
+        "entradilla": "Près d'une cinquantaine de coureurs se sont affrontés dimanche sur les quatre kilomètres de l'épreuve de Riosa.",
+        "cuerpo": [
+          "Andrés González, de l'équipe La Cerezal Team, a été le premier à franchir la ligne d'arrivée dans la catégorie ouverte masculine de la San Silvestre de Riosa, disputée dimanche après-midi.",
+          "Chez les femmes, la victoire est revenue à Eva Fernández, athlète locale, qui a su profiter d'une erreur de sa rivale Meritxel Nava dans le dernier tronçon pour arriver seule à la ligne d'arrivée.",
+          "La journée a débuté par les courses des plus jeunes, avant que les adultes ne prennent le relais lors d'une épreuve qui a rassemblé près de cinquante participants."
+        ],
+        "apunte": "Eva Fernández a remercié ce cadeau de Noël avant le réveillon.",
+        "enVeinte": [
+          "Andrés González, de l'équipe La Cerezal Team, a remporté la course ouverte masculine de la San Silvestre de Riosa.",
+          "Eva Fernández s'est imposée chez les femmes en profitant d'une erreur de sa rivale Meritxel Nava dans les derniers mètres.",
+          "L'épreuve, longue de quatre kilomètres, a réuni près d'une cinquantaine de participants et a débuté par les courses enfantines."
+        ],
+        "cifra": {
+          "numero": "~50",
+          "unidad": "coureurs",
+          "glosa": "Près d'une cinquantaine de personnes ont pris le départ dans la catégorie ouverte. Ce n'est pas un chiffre énorme, mais pour une course locale de commune en pleine période de fêtes, il témoigne du vif attrait que la San Silvestre exerce dans la zone."
+        },
+        "palabra": null,
+        "porQue": "La victoire d'une athlète locale dans sa propre San Silvestre est toujours une information dans la commune ; et pour les amateurs de running de la zone, cette épreuve est l'échauffement incontournable avant le réveillon du Nouvel An.",
+        "lugar": "Riosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "González und Eva Fernández gewinnen die San Silvestre de Riosa",
+        "entradilla": "Fast fünfzig Läuferinnen und Läufer traten am Sonntag auf der vier Kilometer langen Strecke des Riosaner Laufs gegeneinander an.",
+        "cuerpo": [
+          "Andrés González vom Team La Cerezal Team überquerte als Erster die Ziellinie in der offenen Männerkategorie der San Silvestre de Riosa, die am Sonntagsnachmittag stattfand.",
+          "Bei den Frauen ging der Sieg an Eva Fernández, eine Athletin aus der Region, die einen Fehler ihrer Rivalin Meritxel Nava auf dem letzten Abschnitt nutzte und allein ins Ziel einlief.",
+          "Der Tag begann mit den Läufen der Jüngsten, bevor die Erwachsenen in einem Rennen, an dem fast fünfzig Teilnehmerinnen und Teilnehmer mitwirkten, das Staffelholz übernahmen."
+        ],
+        "apunte": "Eva Fernández nannte es ein Weihnachtsgeschenk vor Silvester.",
+        "enVeinte": [
+          "Andrés González vom Team La Cerezal Team gewann den offenen Männerlauf der San Silvestre de Riosa.",
+          "Eva Fernández setzte sich bei den Frauen durch, nachdem sie einen Fehler ihrer Rivalin Meritxel Nava auf den letzten Metern ausgenutzt hatte.",
+          "Das vier Kilometer lange Rennen zählte fast fünfzig Teilnehmerinnen und Teilnehmer und begann mit den Kinderläufen."
+        ],
+        "cifra": {
+          "numero": "~50",
+          "unidad": "Läuferinnen und Läufer",
+          "glosa": "Fast fünfzig Personen gingen in der offenen Kategorie an den Start. Das ist keine riesige Zahl, aber für ein lokales Rennen einer Gemeinde mitten in der Festzeit sagt sie viel über die Anziehungskraft der San Silvestre in der Region aus."
+        },
+        "palabra": null,
+        "porQue": "Der Sieg einer lokalen Athletin bei ihrer eigenen San Silvestre ist in der Gemeinde immer eine Meldung wert; und für Laufbegeisterte der Region ist dieses Rennen das unverzichtbare Aufwärmprogramm vor Silvester.",
+        "lugar": "Riosa",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "gonzalez y eva fernandez ganan la san silvestre",
+      "y eva fernandez ganan la san silvestre de",
+      "eva fernandez ganan la san silvestre de riosa"
+    ]
+  },
+  {
+    "id": "el-alcalde-de-villaviciosa-defiende-el-convenio-urbanistico-que-critic",
+    "url": "/villaviciosa/el-alcalde-de-villaviciosa-defiende-el-convenio-urbanistico-que-critic/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "El alcalde defiende el convenio que ataca el PP",
+    "entradilla": "Los informes técnicos, jurídicos y económicos que respaldan el acuerdo urbanístico se publicarán en la web del Ayuntamiento este lunes.",
+    "cuerpo": [
+      "El alcalde de Villaviciosa salió a defender el convenio urbanístico que el PP lleva criticando, y aseguró que todo lo acordado tiene el respaldo de los informes técnicos, jurídicos y económicos del Ayuntamiento, todos ellos favorables.",
+      "Esos informes, según el regidor, se harán públicos en la web municipal el lunes, lo que permitirá a cualquier vecino consultarlos."
+    ],
+    "apunte": "Los papeles, que hasta ahora no eran públicos, llegan justo cuando más falta hacen.",
+    "enVeinte": [
+      "El alcalde de Villaviciosa defiende el convenio urbanístico que critica el PP y asegura que está respaldado por informes favorables.",
+      "Los informes técnicos, jurídicos y económicos que sustentan el acuerdo se publicarán en la web municipal el lunes.",
+      "La polémica entre el equipo de gobierno y la oposición popular en torno a este convenio sigue abierta."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Si vives en Villaviciosa, el convenio urbanístico en disputa puede afectar al desarrollo del suelo del concejo; publicar los informes dará a cualquiera la posibilidad de juzgar si el acuerdo es sólido o no.",
+    "etiquetas": [
+      "Villaviciosa",
+      "urbanismo",
+      "PP",
+      "Ayuntamiento"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/27/villaviciosa-consistorio-centro-Rvf7dyd2j6p9f9arLyzGTxK-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-27T19:59:26.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/alcalde-villaviciosa-defiende-convenio-urbanistico-critica-pp-20261227205926-nt.html",
+      "titularOriginal": "El alcalde de Villaviciosa defiende el convenio urbanístico que critica el PP"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The mayor defends the planning agreement under attack from the PP",
+        "entradilla": "The technical, legal and financial reports backing the urban planning agreement will be published on the council website this Monday.",
+        "cuerpo": [
+          "The mayor of Villaviciosa stepped forward to defend the urban planning agreement that the PP has been criticising, and stated that everything agreed has the backing of the council's technical, legal and financial reports, all of them favourable.",
+          "Those reports, according to the mayor, will be made public on the municipal website on Monday, allowing any resident to consult them."
+        ],
+        "apunte": "The documents, which until now were not public, arrive just when they are needed most.",
+        "enVeinte": [
+          "The mayor of Villaviciosa defends the urban planning agreement criticised by the PP and states that it is backed by favourable reports.",
+          "The technical, legal and financial reports underpinning the agreement will be published on the municipal website on Monday.",
+          "The dispute between the governing team and the PP opposition over this agreement remains open."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "If you live in Villaviciosa, the contested urban planning agreement may affect land development across the municipality; publishing the reports will give anyone the chance to judge whether the agreement is sound or not.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Le maire défend la convention urbanistique que le PP attaque",
+        "entradilla": "Les rapports techniques, juridiques et financiers qui appuient l'accord urbanistique seront publiés sur le site de la mairie ce lundi.",
+        "cuerpo": [
+          "Le maire de Villaviciosa a pris la parole pour défendre la convention urbanistique que le PP ne cesse de critiquer, et a affirmé que tout ce qui a été convenu bénéficie du soutien des rapports techniques, juridiques et financiers de la mairie, tous favorables.",
+          "Ces rapports, selon le maire, seront rendus publics sur le site municipal lundi, ce qui permettra à tout habitant de les consulter."
+        ],
+        "apunte": "Les documents, jusqu'ici non publics, arrivent exactement au moment où l'on en a le plus besoin.",
+        "enVeinte": [
+          "Le maire de Villaviciosa défend la convention urbanistique critiquée par le PP et affirme qu'elle est soutenue par des rapports favorables.",
+          "Les rapports techniques, juridiques et financiers qui étayent l'accord seront publiés sur le site municipal lundi.",
+          "La polémique entre l'équipe municipale et l'opposition du PP autour de cette convention reste ouverte."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Si vous habitez à Villaviciosa, la convention urbanistique en litige peut affecter le développement foncier de la commune ; la publication des rapports donnera à chacun la possibilité de juger si l'accord est solide ou non.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Der Bürgermeister verteidigt den Bebauungsvertrag, den die PP angreift",
+        "entradilla": "Die technischen, rechtlichen und wirtschaftlichen Gutachten, die das städtebauliche Abkommen stützen, werden am Montag auf der Website des Rathauses veröffentlicht.",
+        "cuerpo": [
+          "Der Bürgermeister von Villaviciosa trat an die Öffentlichkeit, um das städtebauliche Abkommen zu verteidigen, das die PP seit Längerem kritisiert, und versicherte, dass alles Vereinbarte durch die technischen, rechtlichen und wirtschaftlichen Gutachten des Rathauses gedeckt sei – allesamt positiv.",
+          "Diese Gutachten werden laut dem Bürgermeister am Montag auf der städtischen Website veröffentlicht, sodass jeder Einwohner sie einsehen kann."
+        ],
+        "apunte": "Die Unterlagen, die bislang nicht öffentlich waren, kommen genau dann, wenn sie am dringendsten gebraucht werden.",
+        "enVeinte": [
+          "Der Bürgermeister von Villaviciosa verteidigt das städtebauliche Abkommen, das die PP kritisiert, und versichert, es werde durch positive Gutachten gestützt.",
+          "Die technischen, rechtlichen und wirtschaftlichen Gutachten, die das Abkommen untermauern, werden am Montag auf der städtischen Website veröffentlicht.",
+          "Der Streit zwischen dem Regierungsteam und der PP-Opposition um dieses Abkommen ist weiterhin offen."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Wenn Sie in Villaviciosa leben, kann das umstrittene städtebauliche Abkommen die Bodenentwicklung in der Gemeinde beeinflussen; die Veröffentlichung der Gutachten gibt jedem die Möglichkeit, selbst zu urteilen, ob das Abkommen tragfähig ist oder nicht.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "hoy-tu-dia-tambien-tiene-buenas-noticias-by-asturias-mundial-domingo-2",
     "url": "/villaviciosa/hoy-tu-dia-tambien-tiene-buenas-noticias-by-asturias-mundial-domingo-2/",
     "concejo": "Villaviciosa",
@@ -9777,27 +10004,23 @@
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para atraer residentes.",
+    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para llevar los atractivos del concejo a los asturianos de allá.",
     "cuerpo": [
-      "El municipio de Villaviciosa sale a buscar gente fuera de Asturias. Su alcalde, Alejandro Vega, ha cerrado un convenio con el Centro Asturiano de Barcelona para promocionar conjuntamente los recursos naturales del concejo y sus posibilidades como lugar donde vivir.",
-      "La idea es llegar a quienes ya tienen un vínculo con Asturias —emigrantes, hijos de asturianos— y convencerles de que Villaviciosa vale la pena, tanto para quedarse como para volver."
+      "El municipio de Villaviciosa sale a presentarse en Barcelona. El alcalde, Alejandro Vega, ha cerrado un acuerdo con el Centro Asturiano de la ciudad condal para organizar acciones conjuntas de promoción.",
+      "El objetivo es dar a conocer los recursos naturales del concejo y su oferta residencial entre quienes viven fuera de Asturias, especialmente entre los emigrantes asturianos y sus familias."
     ],
-    "apunte": "Cuando la sidrina no llega a Barcelona, Villaviciosa va a buscarla.",
+    "apunte": "Cuando el concejo sale a buscarte en vez de esperar a que llegues.",
     "enVeinte": [
-      "El alcalde de Villaviciosa ha firmado un acuerdo con el Centro Asturiano de Barcelona para promover el concejo como destino residencial.",
-      "La iniciativa apunta a atraer nuevos vecinos destacando los recursos naturales y la calidad de vida de la zona.",
-      "Es la primera acción conjunta entre el Ayuntamiento y esa entidad de la diáspora asturiana en Cataluña."
+      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona para promocionar el municipio allí.",
+      "La iniciativa apunta a mostrar los recursos naturales y las posibilidades residenciales del concejo a quienes viven fuera de Asturias.",
+      "No hay fecha concreta ni detalles de las acciones previstas más allá del acuerdo firmado."
     ],
     "cifra": null,
-    "palabra": {
-      "termino": "Centro Asturiano",
-      "como": "Centro Asturiano",
-      "definicion": "Asociación que agrupa a asturianos emigrados en una ciudad, generalmente con sede social, actividades culturales y vínculos con los concejos de origen. Los hay en muchas capitales españolas y americanas, y llevan siglos siendo punto de encuentro de la diáspora."
-    },
-    "porQue": "Si el acuerdo da fruto, Villaviciosa podría ganar vecinos y frentar un poco la sangría demográfica que afecta a toda la comarca.",
+    "palabra": null,
+    "porQue": "Si el concejo consigue atraer nuevos residentes desde fuera, eso puede traducirse en más servicios, más comercio y más vida en los pueblos.",
     "etiquetas": [
       "Villaviciosa",
-      "despoblación",
+      "promoción",
       "Barcelona",
       "Centro Asturiano"
     ],
@@ -9818,70 +10041,58 @@
     "trad": {
       "en": {
         "titular": "Villaviciosa goes to Barcelona to find new residents",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to attract new residents.",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to bring the municipality's appeal to Asturians living there.",
         "cuerpo": [
-          "The municipality of Villaviciosa is looking for people outside Asturias. Its mayor, Alejandro Vega, has signed an agreement with the Centro Asturiano of Barcelona to jointly promote the natural resources of the municipality and its potential as a place to live.",
-          "The idea is to reach those who already have a connection with Asturias — emigrants, children of Asturians — and convince them that Villaviciosa is worth it, whether to settle there or to return."
+          "The municipality of Villaviciosa is heading to Barcelona to introduce itself. Mayor Alejandro Vega has reached an agreement with the Centro Asturiano in the Catalan capital to organise joint promotional activities.",
+          "The aim is to raise awareness of the municipality's natural resources and residential offer among people living outside Asturias, especially Asturian emigrants and their families."
         ],
-        "apunte": "When the sidrina (cider) doesn't make it to Barcelona, Villaviciosa goes looking for it.",
+        "apunte": "When the municipality comes looking for you instead of waiting for you to arrive.",
         "enVeinte": [
-          "The mayor of Villaviciosa has signed an agreement with the Centro Asturiano of Barcelona to promote the municipality as a residential destination.",
-          "The initiative aims to attract new residents by highlighting the natural resources and quality of life in the area.",
-          "It is the first joint action between the council and this organisation of the Asturian diaspora in Catalonia."
+          "Villaviciosa mayor Alejandro Vega has signed an agreement with the Centro Asturiano de Barcelona to promote the municipality there.",
+          "The initiative aims to showcase the municipality's natural resources and residential possibilities to people living outside Asturias.",
+          "No specific dates or details of planned activities have been announced beyond the signed agreement."
         ],
         "cifra": null,
-        "palabra": {
-          "termino": "Centro Asturiano",
-          "como": "Centro Asturiano",
-          "definicion": "An association that brings together Asturian emigrants in a given city, usually with a social premises, cultural activities and ties to their home municipalities. There are centres of this kind in many Spanish and Latin American cities, and they have been a gathering point for the Asturian diaspora for centuries. Pronounced: then-troh as-too-ree-AH-noh."
-        },
-        "porQue": "If the agreement bears fruit, Villaviciosa could gain new residents and slow the demographic decline that affects the whole county.",
+        "palabra": null,
+        "porQue": "If the municipality manages to attract new residents from outside, that could mean more services, more trade and more life in the villages.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
         "titular": "Villaviciosa part à Barcelone à la recherche de nouveaux habitants",
-        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour attirer de nouveaux résidents.",
+        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour faire connaître les atouts de la commune aux Asturiens qui y vivent.",
         "cuerpo": [
-          "La commune de Villaviciosa part chercher des habitants en dehors des Asturies. Son maire, Alejandro Vega, a conclu un accord avec le Centro Asturiano de Barcelone pour promouvoir conjointement les ressources naturelles de la commune et ses atouts en tant que lieu de vie.",
-          "L'idée est de toucher ceux qui ont déjà un lien avec les Asturies — émigrés, enfants d'Asturiens — et de les convaincre que Villaviciosa en vaut la peine, que ce soit pour s'y installer ou pour y revenir."
+          "La commune de Villaviciosa part se présenter à Barcelone. Le maire, Alejandro Vega, a conclu un accord avec le Centro Asturiano de la capitale catalane pour organiser des actions de promotion communes.",
+          "L'objectif est de faire connaître les ressources naturelles de la commune et son offre résidentielle auprès des personnes vivant hors des Asturies, notamment les émigrés asturiens et leurs familles."
         ],
-        "apunte": "Quand la sidrina (le cidre) ne parvient pas jusqu'à Barcelone, c'est Villaviciosa qui va la chercher.",
+        "apunte": "Quand la commune vient vous chercher au lieu d'attendre que vous arriviez.",
         "enVeinte": [
-          "Le maire de Villaviciosa a signé un accord avec le Centro Asturiano de Barcelone pour promouvoir la commune comme destination résidentielle.",
-          "L'initiative vise à attirer de nouveaux habitants en mettant en avant les ressources naturelles et la qualité de vie de la zone.",
-          "C'est la première action conjointe entre la mairie et cette organisation de la diaspora asturienne en Catalogne."
+          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona pour promouvoir la commune sur place.",
+          "L'initiative vise à présenter les ressources naturelles et les possibilités résidentielles de la commune aux personnes vivant hors des Asturies.",
+          "Aucune date précise ni détail des actions prévues n'ont été annoncés au-delà de l'accord signé."
         ],
         "cifra": null,
-        "palabra": {
-          "termino": "Centro Asturiano",
-          "como": "Centro Asturiano",
-          "definicion": "Association qui regroupe les Asturiens émigrés dans une ville donnée, généralement dotée d'un siège social, d'activités culturelles et de liens avec les communes d'origine. Il en existe dans de nombreuses capitales espagnoles et américaines, et ces centres sont depuis des siècles un point de rencontre pour la diaspora asturienne. Prononciation : then-tro as-tou-ri-AH-no."
-        },
-        "porQue": "Si l'accord porte ses fruits, Villaviciosa pourrait gagner de nouveaux habitants et freiner un peu l'hémorragie démographique qui touche toute la zone.",
+        "palabra": null,
+        "porQue": "Si la commune parvient à attirer de nouveaux habitants de l'extérieur, cela pourrait se traduire par davantage de services, de commerces et de vie dans les villages.",
         "lugar": "",
         "precio": ""
       },
       "de": {
-        "titular": "Villaviciosa sucht in Barcelona neue Einwohner",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um neue Bewohner anzuziehen.",
+        "titular": "Villaviciosa sucht in Barcelona nach neuen Einwohnern",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano in der katalanischen Hauptstadt, um die Vorzüge der Gemeinde den dort lebenden Asturiern näherzubringen.",
         "cuerpo": [
-          "Die Gemeinde Villaviciosa geht außerhalb Asturiens auf Einwohnersuche. Ihr Bürgermeister, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano in Barcelona geschlossen, um die natürlichen Ressourcen der Gemeinde und ihre Möglichkeiten als Wohnort gemeinsam zu bewerben.",
-          "Die Idee ist, Menschen zu erreichen, die bereits eine Verbindung zu Asturien haben — Auswanderer, Kinder von Asturiern — und sie zu überzeugen, dass Villaviciosa es wert ist, ob zum Bleiben oder zur Rückkehr."
+          "Die Gemeinde Villaviciosa stellt sich in Barcelona vor. Bürgermeister Alejandro Vega hat mit dem Centro Asturiano in der katalanischen Hauptstadt ein Abkommen geschlossen, um gemeinsame Förderaktionen zu organisieren.",
+          "Ziel ist es, die Naturressourcen der Gemeinde und ihr Wohnangebot bei Menschen bekanntzumachen, die außerhalb Asturiens leben — vor allem bei asturischen Auswanderern und ihren Familien."
         ],
-        "apunte": "Wenn die sidrina (der Apfelwein) nicht bis nach Barcelona kommt, geht Villaviciosa sie suchen.",
+        "apunte": "Wenn die Gemeinde Sie sucht, anstatt darauf zu warten, dass Sie kommen.",
         "enVeinte": [
-          "Der Bürgermeister von Villaviciosa hat ein Abkommen mit dem Centro Asturiano in Barcelona unterzeichnet, um die Gemeinde als Wohnziel zu bewerben.",
-          "Die Initiative zielt darauf ab, neue Einwohner anzuziehen, indem die natürlichen Ressourcen und die Lebensqualität der Gegend hervorgehoben werden.",
-          "Es ist die erste gemeinsame Aktion zwischen dem Rathaus und dieser Organisation der asturischen Diaspora in Katalonien."
+          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat mit dem Centro Asturiano de Barcelona ein Abkommen unterzeichnet, um die Gemeinde dort zu bewerben.",
+          "Die Initiative soll Menschen, die außerhalb Asturiens leben, die Naturressourcen und Wohnmöglichkeiten der Gemeinde näherbringen.",
+          "Über das unterzeichnete Abkommen hinaus wurden weder konkrete Termine noch Details zu den geplanten Maßnahmen bekannt."
         ],
         "cifra": null,
-        "palabra": {
-          "termino": "Centro Asturiano",
-          "como": "Centro Asturiano",
-          "definicion": "Ein Verein, der in einer bestimmten Stadt ausgewanderte Asturier zusammenbringt, in der Regel mit einem Vereinsheim, Kulturveranstaltungen und Verbindungen zu den Heimatgemeinden. Solche Zentren gibt es in vielen spanischen und lateinamerikanischen Städten; seit Jahrhunderten sind sie Treffpunkt der asturischen Diaspora. Aussprache: then-tro as-tu-ri-AH-no."
-        },
-        "porQue": "Wenn das Abkommen Früchte trägt, könnte Villaviciosa neue Einwohner gewinnen und den demografischen Aderlass, der die gesamte Gegend betrifft, ein wenig bremsen.",
+        "palabra": null,
+        "porQue": "Gelingt es der Gemeinde, neue Einwohner von außerhalb zu gewinnen, könnte das mehr Dienstleistungen, mehr Handel und mehr Leben in den Dörfern bedeuten.",
         "lugar": "",
         "precio": ""
       }
@@ -55831,409 +56042,6 @@
       "la recuperacion de la feria del lino y",
       "recuperacion de la feria del lino y les",
       "de la feria del lino y les nueces"
-    ]
-  },
-  {
-    "id": "inversion-historica-para-la-mejora-forestal-del-cordal-de-peon",
-    "url": "/villaviciosa/inversion-historica-para-la-mejora-forestal-del-cordal-de-peon/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "actualidad",
-    "titular": "El Cordal de Peón recibe una inversión histórica en montes",
-    "entradilla": "Los caminos forestales de la zona serán los primeros en beneficiarse de las obras.",
-    "cuerpo": [
-      "El Cordal de Peón, en el concejo de Villaviciosa, afronta una mejora forestal que el propio proyecto califica de histórica por su envergadura.",
-      "Entre los trabajos previstos está la recuperación y compactación de las plataformas de los caminos, actuaciones que facilitan el acceso y el mantenimiento del monte."
-    ],
-    "apunte": "",
-    "enVeinte": [
-      "El Cordal de Peón recibirá una inversión calificada de histórica para mejorar su masa forestal.",
-      "Los trabajos incluyen recuperar y compactar las plataformas de los caminos del monte.",
-      "La noticia afecta al concejo de Villaviciosa, aunque el material disponible no detalla cifras ni plazos."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "cordal",
-      "como": "cor-dal, igual que suena",
-      "definicion": "En Asturias, un cordal es una sierra o conjunto de alturas alargadas que separan valles o concejos. El Cordal de Peón es la dorsal que corre entre Villaviciosa y el interior, y da nombre a buena parte del monte comunal de la zona."
-    },
-    "porQue": "Unos caminos forestales en buen estado permiten sacar la madera, frenar incendios y que los vecinos del monte accedan a sus fincas sin destrozar el vehículo.",
-    "etiquetas": [
-      "montes",
-      "Cordal de Peón",
-      "Villaviciosa",
-      "infraestructuras forestales"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/28/PHOTO-2026-09-28-14-17-24-RP7Zzexe14MyNcPdQKO85HK-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-09-28T18:27:39.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/inversion-historica-mejora-forestal-cordal-peon-20260928202738-nt.html",
-      "titularOriginal": "Inversión «histórica» para la mejora forestal del Cordal de Peón"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "El Cordal de Peón receives a historic investment in woodland management",
-        "entradilla": "The forestry tracks in the area will be the first to benefit from the works.",
-        "cuerpo": [
-          "El Cordal de Peón, in the municipality of Villaviciosa, is set for a forestry improvement that the project itself describes as historic in scale.",
-          "The planned works include restoring and compacting the track surfaces, measures that improve access to and maintenance of the woodland."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "El Cordal de Peón will receive an investment described as historic to improve its woodland.",
-          "The works include restoring and compacting the surfaces of the woodland tracks.",
-          "The news affects the municipality of Villaviciosa, though the available material gives no figures or timelines."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "cordal",
-          "como": "cor-dal, pronounced as it looks",
-          "definicion": "In Asturias, a cordal is a ridge or elongated line of high ground that separates valleys or municipalities. El Cordal de Peón is the ridge running between Villaviciosa and the interior, and gives its name to much of the communal woodland in the area."
-        },
-        "porQue": "Well-maintained forestry tracks allow timber to be extracted, help stop wildfires, and let local landowners reach their plots without wrecking their vehicles.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "El Cordal de Peón bénéficie d'un investissement historique pour ses forêts",
-        "entradilla": "Les pistes forestières de la zone seront les premières à profiter des travaux.",
-        "cuerpo": [
-          "El Cordal de Peón, dans la commune de Villaviciosa, s'apprête à vivre une amélioration forestière que le projet lui-même qualifie d'historique au regard de son ampleur.",
-          "Parmi les travaux prévus figurent la remise en état et le compactage des plates-formes des pistes, des interventions qui facilitent l'accès et l'entretien de la forêt."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "El Cordal de Peón va recevoir un investissement qualifié d'historique pour améliorer son massif forestier.",
-          "Les travaux comprennent la remise en état et le compactage des plates-formes des pistes forestières.",
-          "La nouvelle concerne la commune de Villaviciosa, mais les informations disponibles ne précisent ni chiffres ni délais."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "cordal",
-          "como": "cor-dal, se prononce comme il s'écrit",
-          "definicion": "En Asturies, un cordal est une crête ou un ensemble de hauteurs allongées qui séparent des vallées ou des communes. El Cordal de Peón est la dorsale qui court entre Villaviciosa et l'intérieur des terres, et donne son nom à une grande partie de la forêt communale de la zone."
-        },
-        "porQue": "Des pistes forestières en bon état permettent de sortir le bois, de freiner les incendies et aux habitants de la montagne d'accéder à leurs terres sans abîmer leur véhicule.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "El Cordal de Peón erhält eine historische Investition in den Waldbestand",
-        "entradilla": "Die Forstwege der Region werden als Erste von den Arbeiten profitieren.",
-        "cuerpo": [
-          "El Cordal de Peón, in der Gemeinde Villaviciosa, steht vor einer forstlichen Verbesserungsmaßnahme, die das Projekt selbst aufgrund ihres Umfangs als historisch bezeichnet.",
-          "Zu den geplanten Arbeiten gehören die Wiederherstellung und Verdichtung der Wegoberflächen – Maßnahmen, die den Zugang zum Wald und dessen Pflege erleichtern."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "El Cordal de Peón wird eine als historisch bezeichnete Investition erhalten, um seinen Waldbestand zu verbessern.",
-          "Die Arbeiten umfassen die Wiederherstellung und Verdichtung der Oberflächen der Forstwege.",
-          "Die Nachricht betrifft die Gemeinde Villaviciosa; das verfügbare Material nennt jedoch weder Zahlen noch Fristen."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "cordal",
-          "como": "cor-dal, wird so gesprochen, wie es geschrieben wird",
-          "definicion": "In Asturien bezeichnet cordal einen Gebirgskamm oder eine langgestreckte Höhenlinie, die Täler oder Gemeinden voneinander trennt. El Cordal de Peón ist der Höhenzug, der zwischen Villaviciosa und dem Landesinneren verläuft, und gibt einem Großteil des kommunalen Waldes der Region seinen Namen."
-        },
-        "porQue": "Gut instand gehaltene Forstwege ermöglichen den Holzabtransport, helfen bei der Brandbekämpfung und erlauben es den Anwohnern, ihre Grundstücke zu erreichen, ohne ihr Fahrzeug zu ruinieren.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "la recuperacion y compactacion de las plataformas de",
-      "recuperacion y compactacion de las plataformas de los",
-      "y compactacion de las plataformas de los caminos"
-    ]
-  },
-  {
-    "id": "pilona-deporte-suma-varios-podios-en-el-campeonato-de-espana-de-mtbo",
-    "url": "/pilona/pilona-deporte-suma-varios-podios-en-el-campeonato-de-espana-de-mtbo/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "deporte-y-cultura",
-    "titular": "Marta Villa, tricampeona de España en MTBO",
-    "entradilla": "La piloñesa se llevó el oro en las tres distancias del campeonato nacional disputado en Zaragoza.",
-    "cuerpo": [
-      "Piloña Deporte viajó a Zaragoza este fin de semana para el Campeonato de España de Orientación en Bicicleta de Montaña 2026 y volvió con un balance sobresaliente. Más de 300 deportistas se midieron en tres modalidades: distancia media, sprint y larga.",
-      "La gran figura fue Marta Villa Rodríguez, que ganó en categoría F20 las tres pruebas sin excepción. Completó la media en 51:14, el sprint en 21:50 y la larga en 1:21:09. Ana Entrerrios Iglesias subió al podio con la plata en el sprint F20, con 28:16, y terminó quinta en la larga.",
-      "En las categorías veteranas, Arsenio Villa Solares fue segundo en M55 en la distancia larga con 1:31:08. El joven Pedro Martínez Cueto, en M17, acabó cuarto tanto en la media como en el sprint. Patricia Iglesias López, José Antonio Martínez González y Ángel Entrerrios Rodríguez también completaron pruebas para el club piloñés."
-    ],
-    "apunte": "Tres oros, una plata y varios diplomas: no está mal para un fin de semana en el interior.",
-    "enVeinte": [
-      "Piloña Deporte compitió en el Campeonato de España de MTBO 2026 en Zaragoza, con más de 300 participantes.",
-      "Marta Villa Rodríguez ganó las tres modalidades en F20 y se proclamó tricampeona nacional.",
-      "Ana Entrerrios y Arsenio Villa también subieron al podio, con plata en sprint y segunda posición en la larga veterana respectivamente."
-    ],
-    "cifra": {
-      "numero": "3",
-      "unidad": "oros nacionales",
-      "glosa": "Marta Villa ganó las tres pruebas del campeonato —media, sprint y larga— en su categoría F20. Que una misma deportista barra el marcador en las tres distancias en un campeonato de España es poco habitual, porque cada modalidad exige un perfil físico distinto."
-    },
-    "palabra": {
-      "termino": "MTBO",
-      "como": "M-T-B-O, siglas en inglés",
-      "definicion": "Son las siglas de Mountain Bike Orienteering, la orientación en bicicleta de montaña. El participante recorre un terreno natural con un mapa y una brújula, eligiendo la ruta entre controles marcados sobre el terreno. Combina la lectura del mapa con la resistencia sobre la bici."
-    },
-    "porQue": "Piloña tiene un club capaz de ganar en tres distancias en un campeonato nacional: una buena noticia para quienes siguen el deporte de base en el concejo y para los jóvenes que se lo estén pensando.",
-    "etiquetas": [
-      "Piloña Deporte",
-      "MTBO",
-      "Marta Villa",
-      "Campeonato de España"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "feria",
-    "lugar": "Zaragoza",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://lacronicadepilona.com/wp-content/uploads/marta-ana-800.webp",
-    "fecha": "2026-09-28T17:20:07.000Z",
-    "fuente": {
-      "nombre": "Piloña · feed propio",
-      "url": "https://lacronicadepilona.com/pilona-deporte-suma-varios-podios-en-el-campeonato-de-espana-de-mtbo/",
-      "titularOriginal": "Piloña Deporte suma varios podios en el Campeonato de España de MTBO"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Marta Villa, three-time national champion in MTBO",
-        "entradilla": "The athlete from Piloña took gold in all three distances at the national championship held in Zaragoza.",
-        "cuerpo": [
-          "Piloña Deporte travelled to Zaragoza this weekend for the 2026 Spanish Mountain Bike Orienteering Championship and came back with an outstanding set of results. More than 300 athletes competed across three disciplines: middle distance, sprint and long.",
-          "The standout performer was Marta Villa Rodríguez, who won all three events in the F20 category without exception. She completed the middle in 51:14, the sprint in 21:50 and the long in 1:21:09. Ana Entrerrios Iglesias stepped onto the podium with silver in the F20 sprint, in 28:16, and finished fifth in the long.",
-          "In the veterans' categories, Arsenio Villa Solares came second in M55 in the long distance with 1:31:08. Young Pedro Martínez Cueto, in M17, finished fourth in both the middle and the sprint. Patricia Iglesias López, José Antonio Martínez González and Ángel Entrerrios Rodríguez also completed events for the Piloña club."
-        ],
-        "apunte": "Three golds, a silver and several diplomas — not bad for a weekend inland.",
-        "enVeinte": [
-          "Piloña Deporte competed at the 2026 Spanish MTBO Championship in Zaragoza, with more than 300 participants.",
-          "Marta Villa Rodríguez won all three disciplines in F20 and was crowned three-time national champion.",
-          "Ana Entrerrios and Arsenio Villa also reached the podium, with silver in the sprint and second place in the veterans' long respectively."
-        ],
-        "cifra": {
-          "numero": "3",
-          "unidad": "national gold medals",
-          "glosa": "Marta Villa won all three events at the championship — middle, sprint and long — in her F20 category. It is unusual for the same athlete to sweep all three distances at a Spanish championship, because each discipline demands a different physical profile."
-        },
-        "palabra": {
-          "termino": "MTBO",
-          "como": "M-T-B-O, initials in English",
-          "definicion": "MTBO stands for Mountain Bike Orienteering. The participant rides through natural terrain using a map and compass, choosing the route between checkpoints marked on the ground. It combines map-reading with endurance on the bike."
-        },
-        "porQue": "Piloña has a club capable of winning across three distances at a national championship — good news for those who follow grassroots sport in the municipality and for young people who are thinking of getting involved.",
-        "lugar": "Zaragoza",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Marta Villa, triple championne d'Espagne en MTBO",
-        "entradilla": "La sportive de Piloña a remporté l'or dans les trois distances du championnat national disputé à Zaragoza.",
-        "cuerpo": [
-          "Piloña Deporte s'est rendu à Zaragoza ce week-end pour le Championnat d'Espagne d'orientation en vélo de montagne 2026 et en est revenu avec un bilan remarquable. Plus de 300 sportifs se sont affrontés dans trois disciplines : distance moyenne, sprint et longue distance.",
-          "La grande figure de la compétition fut Marta Villa Rodríguez, qui a remporté les trois épreuves en catégorie F20 sans exception. Elle a bouclé la moyenne en 51:14, le sprint en 21:50 et la longue en 1:21:09. Ana Entrerrios Iglesias est montée sur le podium avec l'argent en sprint F20, en 28:16, et a terminé cinquième en longue distance.",
-          "Dans les catégories vétérans, Arsenio Villa Solares a pris la deuxième place en M55 sur la longue distance en 1:31:08. Le jeune Pedro Martínez Cueto, en M17, a terminé quatrième aussi bien en moyenne qu'en sprint. Patricia Iglesias López, José Antonio Martínez González et Ángel Entrerrios Rodríguez ont également pris part aux épreuves pour le club de Piloña."
-        ],
-        "apunte": "Trois ors, un argent et plusieurs diplômes : ce n'est pas mal pour un week-end à l'intérieur des terres.",
-        "enVeinte": [
-          "Piloña Deporte a participé au Championnat d'Espagne de MTBO 2026 à Zaragoza, avec plus de 300 participants.",
-          "Marta Villa Rodríguez a remporté les trois disciplines en F20 et s'est proclamée triple championne nationale.",
-          "Ana Entrerrios et Arsenio Villa sont également montés sur le podium, avec l'argent en sprint et la deuxième place en longue distance vétérans respectivement."
-        ],
-        "cifra": {
-          "numero": "3",
-          "unidad": "titres nationaux",
-          "glosa": "Marta Villa a remporté les trois épreuves du championnat — moyenne, sprint et longue — dans sa catégorie F20. Il est rare qu'une même athlète balaie les trois distances dans un championnat d'Espagne, car chaque discipline exige un profil physique différent."
-        },
-        "palabra": null,
-        "porQue": "Piloña dispose d'un club capable de s'imposer dans trois distances lors d'un championnat national : une bonne nouvelle pour ceux qui suivent le sport de base dans la commune et pour les jeunes qui envisagent de s'y mettre.",
-        "lugar": "Zaragoza",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Marta Villa, dreifache Spanische Meisterin im MTBO",
-        "entradilla": "Die Sportlerin aus Piloña gewann Gold in allen drei Distanzen der nationalen Meisterschaft in Zaragoza.",
-        "cuerpo": [
-          "Piloña Deporte reiste an diesem Wochenende nach Zaragoza zur Spanischen Meisterschaft im Mountainbike-Orientierungslauf 2026 und kehrte mit einem herausragenden Ergebnis zurück. Mehr als 300 Sportlerinnen und Sportler maßen sich in drei Disziplinen: Mitteldistanz, Sprint und Langdistanz.",
-          "Die überragende Figur war Marta Villa Rodríguez, die in der Kategorie F20 ausnahmslos alle drei Wettkämpfe gewann. Sie absolvierte die Mitteldistanz in 51:14, den Sprint in 21:50 und die Langdistanz in 1:21:09. Ana Entrerrios Iglesias stand mit Silber im F20-Sprint in 28:16 auf dem Podium und belegte in der Langdistanz den fünften Platz.",
-          "In den Veteranenkategorien wurde Arsenio Villa Solares in M55 auf der Langdistanz Zweiter mit 1:31:08. Der junge Pedro Martínez Cueto belegte in M17 sowohl in der Mitteldistanz als auch im Sprint den vierten Platz. Patricia Iglesias López, José Antonio Martínez González und Ángel Entrerrios Rodríguez absolvierten ebenfalls ihre Wettkämpfe für den Verein aus Piloña."
-        ],
-        "apunte": "Drei Goldmedaillen, ein Silber und mehrere Urkunden — für ein Wochenende im Landesinneren kann sich das sehen lassen.",
-        "enVeinte": [
-          "Piloña Deporte nahm an der Spanischen MTBO-Meisterschaft 2026 in Zaragoza teil, mit mehr als 300 Teilnehmenden.",
-          "Marta Villa Rodríguez gewann alle drei Disziplinen in F20 und wurde dreifache Nationalmeisterin.",
-          "Ana Entrerrios und Arsenio Villa standen ebenfalls auf dem Podium — mit Silber im Sprint beziehungsweise dem zweiten Platz in der Veteranen-Langdistanz."
-        ],
-        "cifra": {
-          "numero": "3",
-          "unidad": "nationale Goldmedaillen",
-          "glosa": "Marta Villa gewann alle drei Wettkämpfe der Meisterschaft — Mittel-, Sprint- und Langdistanz — in ihrer Kategorie F20. Es ist ungewöhnlich, dass eine Athletin bei einer Spanischen Meisterschaft alle drei Distanzen für sich entscheidet, da jede Disziplin ein anderes körperliches Profil erfordert."
-        },
-        "palabra": {
-          "termino": "MTBO",
-          "como": "M-T-B-O, englisches Akronym",
-          "definicion": "MTBO steht für Mountain Bike Orienteering, also Mountainbike-Orientierungslauf. Die Teilnehmenden bewältigen ein natürliches Gelände mit Karte und Kompass und wählen dabei selbst die Route zwischen den im Gelände markierten Kontrollpunkten. Die Disziplin verbindet Kartenlesekompetenz mit Ausdauer auf dem Fahrrad."
-        },
-        "porQue": "Piloña hat einen Verein, der bei einer nationalen Meisterschaft in gleich drei Distanzen siegen kann — eine gute Nachricht für alle, die den Breitensport in der Gemeinde verfolgen, und für junge Menschen, die mit dem Gedanken spielen, selbst anzufangen.",
-        "lugar": "Zaragoza",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "el campeonato de espana de orientacion en bicicleta",
-      "campeonato de espana de orientacion en bicicleta de",
-      "de espana de orientacion en bicicleta de montana"
-    ]
-  },
-  {
-    "id": "cinco-sociedades-asturianas-de-pesca-piden-un-cupo-minimo-de-20-salmon",
-    "url": "/pilona/cinco-sociedades-asturianas-de-pesca-piden-un-cupo-minimo-de-20-salmon/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "actualidad",
-    "titular": "Sociedades de pesca piden 20 salmones por cuenca en 2027",
-    "entradilla": "Cinco entidades fluviales asturianas, El Esmerillón entre ellas, se plantan ante el veto total y llevarán su propuesta al Consejo de Pesca en octubre.",
-    "cuerpo": [
-      "La temporada salmonera de 2026 fue la peor de la historia, y el Principado anunció que a partir de 2027 quedará prohibida la pesca del salmón, salvo capturar el campanu —el primero que sube— en cada río. Cinco sociedades de pesca fluvial asturianas no aceptan esa solución y han buscado una alternativa.",
-      "En una reunión celebrada en Laviana, las cinco sociedades acordaron por unanimidad rechazar también la pesca del campanu. Su argumento, en palabras de Antón Caldevilla, presidente de El Esmerillón: si el salmón está vedado, no tiene sentido permitir matar uno; y si se puede matar uno, debería poderse llegar a veinte por cuenca. Al acabar la temporada, el Narcea contaba con 420 salmones y el Sella con más de 300, datos que usan para sostener que ese cupo mínimo no compromete la población.",
-      "Las sociedades también advierten de que, sin pesca, pierden socios y con ellos la capacidad de mantener las campañas de repoblación. El Principado, que quiere que sigan con esa tarea, está dispuesto a subvencionarlas. Todas las propuestas se debatirán en el Consejo de Pesca a lo largo del mes de octubre."
-    ],
-    "apunte": "Si con 300 salmones en el Sella no hay cupo, apaga y vámonos.",
-    "enVeinte": [
-      "El Principado quiere vedar por completo la pesca del salmón desde 2027, salvo atrapar el campanu.",
-      "Cinco sociedades fluviales, El Esmerillón incluida, piden que se autorice un cupo de 20 salmones por cuenca alegando que los ríos aún tienen ejemplares suficientes.",
-      "El debate se llevará al Consejo de Pesca en octubre, y mientras tanto el Principado negocia subvencionar las campañas de repoblación."
-    ],
-    "cifra": {
-      "numero": "300",
-      "unidad": "salmones contados en el Sella al cerrar la temporada",
-      "glosa": "Pese a ser la peor temporada de la historia, al acabar el verano quedaban más de 300 salmones en el Sella y 420 en el Narcea. Las sociedades usan esos recuentos para argumentar que un cupo de 20 ejemplares por cuenca no pone en riesgo la especie."
-    },
-    "palabra": {
-      "termino": "campanu",
-      "como": "cam-PÁ-nu",
-      "definicion": "En la pesca fluvial asturiana, el campanu es el primer salmón capturado en cada río al inicio de la temporada. Tiene un valor casi simbólico y su captura suele celebrarse con cierta solemnidad; de ahí que el Principado lo dejara como única excepción al veto general."
-    },
-    "porQue": "Los ríos de Piloña vierten al Sella, uno de los dos cauces con datos sobre el estado del salmón. Lo que se decida en octubre en el Consejo de Pesca marcará si los pescadores de la zona pueden seguir faenando —y financiando la repoblación— o cierran la temporada para siempre.",
-    "etiquetas": [
-      "pesca",
-      "salmón",
-      "El Esmerillón",
-      "Principado de Asturias"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/09/SALMON-en-medida.jpg",
-    "fecha": "2026-09-28T15:46:47.000Z",
-    "fuente": {
-      "nombre": "COPE Ribadesella",
-      "url": "https://coperibadesella.com/28/09/2026/cinco-sociedades-de-pesca-fluvial-piden-un-cupo-minimo-de-20-salmones-por-cuenca-para-la-temporada-2027/",
-      "titularOriginal": "Cinco sociedades asturianas de pesca piden un cupo mínimo de 20 salmones por cuenca para la temporada 2027"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Fishing societies ask for 20 salmon per river basin in 2027",
-        "entradilla": "Five Asturian fluvial fishing societies, including El Esmerillón, are pushing back against the total ban and will bring their proposal to the Consejo de Pesca in October.",
-        "cuerpo": [
-          "The 2026 salmon season was the worst on record, and the Principado announced that from 2027 salmon fishing will be banned, except for catching the campanu (the first salmon to swim upriver) in each river. Five Asturian fluvial fishing societies have refused to accept that solution and have sought an alternative.",
-          "At a meeting held in Laviana, the five societies unanimously agreed to reject the campanu catch as well. Their argument, in the words of Antón Caldevilla, president of El Esmerillón: if salmon fishing is banned, there is no point in allowing one to be killed; and if one can be killed, it should be possible to go up to twenty per river basin. At the end of the season, the Narcea counted 420 salmon and the Sella more than 300 — figures they use to argue that a minimum quota of that size does not threaten the population.",
-          "The societies also warn that without fishing they lose members, and with them the capacity to maintain restocking campaigns. The Principado, which wants them to continue that work, is willing to subsidise them. All proposals will be debated at the Consejo de Pesca throughout the month of October."
-        ],
-        "apunte": "If 300 salmon in the Sella is not enough for a quota, we may as well pack up and go home.",
-        "enVeinte": [
-          "The Principado wants to ban salmon fishing entirely from 2027, except for catching the campanu.",
-          "Five fluvial fishing societies, including El Esmerillón, are calling for a quota of 20 salmon per river basin, arguing that the rivers still hold enough fish.",
-          "The debate will go to the Consejo de Pesca in October, and in the meantime the Principado is negotiating subsidies for restocking campaigns."
-        ],
-        "cifra": {
-          "numero": "300",
-          "unidad": "salmon counted in the Sella at the close of the season",
-          "glosa": "Despite being the worst season on record, more than 300 salmon remained in the Sella and 420 in the Narcea at the end of summer. The societies use those counts to argue that a quota of 20 fish per river basin does not put the species at risk."
-        },
-        "palabra": {
-          "termino": "campanu",
-          "como": "cam-PÁ-nu",
-          "definicion": "In Asturian river fishing, the campanu is the first salmon caught in each river at the start of the season. It carries an almost symbolic value and its capture is usually celebrated with a degree of ceremony; hence the Principado left it as the sole exception to the general ban."
-        },
-        "porQue": "The rivers of Piloña flow into the Sella, one of the two watercourses with data on the state of the salmon population. What is decided in October at the Consejo de Pesca will determine whether local anglers can keep fishing — and funding restocking — or whether the season closes for good.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Des sociétés de pêche réclament 20 saumons par bassin versant en 2027",
-        "entradilla": "Cinq sociétés fluviales asturiennes, dont El Esmerillón, s'opposent à l'interdiction totale et porteront leur proposition au Consejo de Pesca en octobre.",
-        "cuerpo": [
-          "La saison salmonicole de 2026 a été la pire de l'histoire, et le Principado a annoncé qu'à partir de 2027 la pêche au saumon sera interdite, sauf la capture du campanu (le premier saumon à remonter) dans chaque rivière. Cinq sociétés asturiennes de pêche fluviale refusent d'accepter cette solution et ont cherché une alternative.",
-          "Lors d'une réunion tenue à Laviana, les cinq sociétés ont unanimement décidé de rejeter également la pêche du campanu. Leur argument, selon les mots d'Antón Caldevilla, président d'El Esmerillón : si le saumon est interdit, il n'a aucun sens d'autoriser l'abattage d'un seul ; et si l'on peut en tuer un, on devrait pouvoir aller jusqu'à vingt par bassin versant. À la fin de la saison, le Narcea comptait 420 saumons et le Sella plus de 300, des chiffres qu'ils utilisent pour soutenir que ce quota minimal ne compromet pas la population.",
-          "Les sociétés avertissent également que, sans pêche, elles perdent des adhérents et, avec eux, la capacité à maintenir les campagnes de repeuplement. Le Principado, qui souhaite qu'elles poursuivent cette mission, est prêt à les subventionner. Toutes les propositions seront débattues au Consejo de Pesca au cours du mois d'octobre."
-        ],
-        "apunte": "Si 300 saumons dans le Sella ne suffisent pas à justifier un quota, autant baisser les bras.",
-        "enVeinte": [
-          "Le Principado veut interdire totalement la pêche au saumon à partir de 2027, sauf la capture du campanu.",
-          "Cinq sociétés fluviales, dont El Esmerillón, demandent qu'un quota de 20 saumons par bassin versant soit autorisé, faisant valoir que les rivières comptent encore suffisamment d'individus.",
-          "Le débat sera porté au Consejo de Pesca en octobre, et dans l'intervalle le Principado négocie pour subventionner les campagnes de repeuplement."
-        ],
-        "cifra": {
-          "numero": "300",
-          "unidad": "saumons comptabilisés dans le Sella à la clôture de la saison",
-          "glosa": "Malgré la pire saison jamais enregistrée, plus de 300 saumons demeuraient dans le Sella et 420 dans le Narcea à la fin de l'été. Les sociétés s'appuient sur ces comptages pour affirmer qu'un quota de 20 individus par bassin versant ne met pas l'espèce en danger."
-        },
-        "palabra": {
-          "termino": "campanu",
-          "como": "cam-PÁ-nu",
-          "definicion": "Dans la pêche fluviale asturienne, le campanu est le premier saumon capturé dans chaque rivière au début de la saison. Sa capture revêt une valeur quasi symbolique et se célèbre généralement avec une certaine solennité ; c'est pourquoi le Principado en a fait la seule exception à l'interdiction générale."
-        },
-        "porQue": "Les rivières de Piloña se jettent dans le Sella, l'un des deux cours d'eau pour lesquels des données sur l'état de la population de saumons sont disponibles. Ce qui sera décidé en octobre au Consejo de Pesca déterminera si les pêcheurs de la zone peuvent continuer à exercer leur activité — et à financer le repeuplement — ou si la saison se ferme pour toujours.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Angelvereine fordern 20 Lachse pro Flusseinzugsgebiet im Jahr 2027",
-        "entradilla": "Fünf asturische Flussfischereivereine, darunter El Esmerillón, stemmen sich gegen das vollständige Verbot und werden ihren Vorschlag im Oktober dem Consejo de Pesca vorlegen.",
-        "cuerpo": [
-          "Die Lachssaison 2026 war die schlechteste der Geschichte, und das Principado kündigte an, dass ab 2027 die Lachsfischerei verboten sein wird, mit Ausnahme des Fangs des campanu (des ersten flussaufwärts ziehenden Lachses) in jedem Fluss. Fünf asturische Flussfischereivereine akzeptieren diese Lösung nicht und haben nach einer Alternative gesucht.",
-          "Bei einem Treffen in Laviana beschlossen die fünf Vereine einstimmig, auch den Fang des campanu abzulehnen. Ihr Argument, in den Worten von Antón Caldevilla, Vorsitzendem von El Esmerillón: Wenn der Lachs verboten ist, hat es keinen Sinn, das Töten eines einzigen zu erlauben; und wenn man einen töten darf, sollte man bis zu zwanzig pro Einzugsgebiet gehen dürfen. Am Ende der Saison wurden im Narcea 420 Lachse und im Sella mehr als 300 gezählt — Zahlen, die sie heranziehen, um zu belegen, dass diese Mindestquote den Bestand nicht gefährdet.",
-          "Die Vereine warnen zudem davor, dass sie ohne Fischerei Mitglieder verlieren und damit die Fähigkeit, die Wiederbesatzmaßnahmen aufrechtzuerhalten. Das Principado, das möchte, dass sie diese Aufgabe fortführen, ist bereit, sie zu subventionieren. Alle Vorschläge werden im Laufe des Oktobers im Consejo de Pesca debattiert."
-        ],
-        "apunte": "Wenn 300 Lachse im Sella keine Quote rechtfertigen, kann man den Laden auch gleich dichtmachen.",
-        "enVeinte": [
-          "Das Principado will die Lachsfischerei ab 2027 vollständig verbieten, mit Ausnahme des Fangs des campanu.",
-          "Fünf Flussfischereivereine, darunter El Esmerillón, fordern eine Quote von 20 Lachsen pro Einzugsgebiet und argumentieren, dass die Flüsse noch ausreichend Exemplare aufweisen.",
-          "Die Debatte wird im Oktober dem Consejo de Pesca vorgetragen, und in der Zwischenzeit verhandelt das Principado über Subventionen für die Wiederbesatzmaßnahmen."
-        ],
-        "cifra": {
-          "numero": "300",
-          "unidad": "am Saisonende im Sella gezählte Lachse",
-          "glosa": "Trotz der schlechtesten Saison der Geschichte verblieben am Ende des Sommers mehr als 300 Lachse im Sella und 420 im Narcea. Die Vereine stützen sich auf diese Zählungen, um zu argumentieren, dass eine Quote von 20 Exemplaren pro Einzugsgebiet die Art nicht gefährdet."
-        },
-        "palabra": {
-          "termino": "campanu",
-          "como": "cam-PÁ-nu",
-          "definicion": "In der asturischen Flussfischerei ist der campanu der erste Lachs, der zu Beginn der Saison in jedem Fluss gefangen wird. Sein Fang hat einen nahezu symbolischen Wert und wird gewöhnlich mit einer gewissen Feierlichkeit begangen; daher hat das Principado ihn als einzige Ausnahme vom allgemeinen Verbot zugelassen."
-        },
-        "porQue": "Die Fl",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "matar uno y si se puede matar uno",
-      "consejo de pesca a lo largo del mes",
-      "de pesca a lo largo del mes de",
-      "pesca a lo largo del mes de octubre"
     ]
   }
 ]
