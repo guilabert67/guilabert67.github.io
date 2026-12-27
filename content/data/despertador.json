@@ -1,9 +1,14 @@
 {
-  "fecha": "2026-12-27T08:43:33.652Z",
+  "fecha": "2026-12-27T15:46:20.488Z",
   "puntos": [
     {
+      "concejo": "Villaviciosa",
+      "frase": "35 mayores de Villaviciosa tendrán compañía estas Navidades gracias al concejo.",
+      "enlace": "/villaviciosa/hoy-tu-dia-tambien-tiene-buenas-noticias-by-asturias-mundial-domingo-2/"
+    },
+    {
       "concejo": "Piloña",
-      "frase": "Villaviciosa busca nuevos vecinos en Barcelona para repoblar el concejo.",
+      "frase": "Villaviciosa busca nuevos vecinos en Barcelona con un acuerdo del Centro Asturiano.",
       "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     }
   ]

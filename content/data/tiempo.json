@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T08:43:33.938Z",
+  "actualizado": "2026-12-27T15:46:20.561Z",
   "fuente": "Open-Meteo",
   "concejos": {
     "pilona": {
@@ -18,16 +18,16 @@
       "max": 11,
       "min": 8,
       "estado": "Orbayu",
-      "lluvia": 8
+      "lluvia": 13
     },
     "cabrales": {
       "max": 11,
       "min": 7,
       "estado": "Orbayu",
-      "lluvia": 45
+      "lluvia": 53
     },
     "villaviciosa": {
-      "max": 13,
+      "max": 14,
       "min": 10,
       "estado": "Orbayu",
       "lluvia": 15

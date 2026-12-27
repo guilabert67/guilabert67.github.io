@@ -1,5 +1,122 @@
 [
   {
+    "id": "hoy-tu-dia-tambien-tiene-buenas-noticias-by-asturias-mundial-domingo-2",
+    "url": "/villaviciosa/hoy-tu-dia-tambien-tiene-buenas-noticias-by-asturias-mundial-domingo-2/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "Villaviciosa lleva la Navidad a 35 mayores solos",
+    "entradilla": "El concejo organiza visitas y compañía para personas que estas fiestas habrían pasado sin nadie cerca.",
+    "cuerpo": [
+      "Treinta y cinco hogares de Villaviciosa donde vive alguien solo reciben este año una atención especial en Navidad, según recoge el medio AsturiasMundial.",
+      "La iniciativa busca que las fiestas no sean sinónimo de aislamiento para los vecinos más mayores o sin familia próxima."
+    ],
+    "apunte": "Treinta y cinco puertas que estas fiestas no se quedan sin que alguien llame.",
+    "enVeinte": [
+      "Villaviciosa llega estas Navidades a 35 hogares donde sus habitantes viven solos.",
+      "La medida trata de combatir el aislamiento de personas mayores durante las fiestas.",
+      "La noticia la recoge AsturiasMundial en su edición del 27 de diciembre de 2026."
+    ],
+    "cifra": {
+      "numero": "35",
+      "unidad": "hogares",
+      "glosa": "Son las casas de Villaviciosa a las que llega esta iniciativa navideña. Detrás de cada número hay una persona que, sin este gesto, habría pasado las fiestas sin compañía."
+    },
+    "palabra": null,
+    "porQue": "Si tienes un vecino mayor que vive solo, estas fechas pesan el doble; saber que el concejo se ha organizado para no dejarles sin nadie cerca es lo que cambia.",
+    "etiquetas": [
+      "Villaviciosa",
+      "mayores",
+      "soledad",
+      "Navidad"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-27T10:05:24.000Z",
+    "fuente": {
+      "nombre": "AsturiasMundial",
+      "url": "https://www.asturiasmundial.com/noticia/145630/hoy-tu-dia-tambien-tiene-buenas-noticias-by-asturias-mundial-domingo-27-diciembre-2026/",
+      "titularOriginal": "HOY TU DÍA TAMBIÉN TIENE BUENAS NOTICIAS by Asturias Mundial | Domingo, 27 de diciembre de 2026"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa brings Christmas to 35 lonely older residents",
+        "entradilla": "The municipality organises visits and company for people who would have spent the holidays with no one nearby.",
+        "cuerpo": [
+          "Thirty-five households in Villaviciosa where someone lives alone are receiving special attention this Christmas, as reported by AsturiasMundial.",
+          "The initiative aims to ensure that the festivities do not become a byword for isolation among the oldest residents or those with no close family."
+        ],
+        "apunte": "Thirty-five doors that will not go unknocked this holiday season.",
+        "enVeinte": [
+          "Villaviciosa is reaching out to 35 households whose inhabitants live alone this Christmas.",
+          "The measure seeks to tackle the isolation of older people during the holiday period.",
+          "The story was covered by AsturiasMundial in its edition of 27 December 2026."
+        ],
+        "cifra": {
+          "numero": "35",
+          "unidad": "households",
+          "glosa": "These are the homes in Villaviciosa reached by this Christmas initiative. Behind each number is a person who, without this gesture, would have spent the holidays alone."
+        },
+        "palabra": null,
+        "porQue": "If you have an older neighbour who lives alone, this time of year weighs twice as heavily; knowing that the municipality has organised itself to make sure no one is left without company is what makes the difference.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa apporte Noël à 35 personnes âgées vivant seules",
+        "entradilla": "La commune organise des visites et de la compagnie pour des personnes qui auraient passé ces fêtes sans personne à leurs côtés.",
+        "cuerpo": [
+          "Trente-cinq foyers de Villaviciosa où vit une personne seule bénéficient cette année d'une attention particulière pour les fêtes de Noël, comme le rapporte AsturiasMundial.",
+          "L'initiative vise à faire en sorte que les fêtes ne riment pas avec isolement pour les habitants les plus âgés ou sans famille proche."
+        ],
+        "apunte": "Trente-cinq portes auxquelles quelqu'un frappera cette saison des fêtes.",
+        "enVeinte": [
+          "Villaviciosa rejoint ces fêtes 35 foyers dont les habitants vivent seuls.",
+          "La mesure cherche à lutter contre l'isolement des personnes âgées pendant les fêtes.",
+          "L'information est reprise par AsturiasMundial dans son édition du 27 décembre 2026."
+        ],
+        "cifra": {
+          "numero": "35",
+          "unidad": "foyers",
+          "glosa": "Ce sont les maisons de Villaviciosa que cette initiative de Noël vient toucher. Derrière chaque chiffre se cache une personne qui, sans ce geste, aurait passé les fêtes sans compagnie."
+        },
+        "palabra": null,
+        "porQue": "Si vous avez un voisin âgé qui vit seul, cette période pèse doublement ; savoir que la commune s'est organisée pour ne laisser personne sans compagnie, c'est ce qui change tout.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa bringt Weihnachten zu 35 alleinlebenden älteren Menschen",
+        "entradilla": "Die Gemeinde organisiert Besuche und Gesellschaft für Menschen, die diese Feiertage sonst ohne jemanden in ihrer Nähe verbracht hätten.",
+        "cuerpo": [
+          "Fünfunddreißig Haushalte in Villaviciosa, in denen jemand allein lebt, erhalten in diesem Jahr zu Weihnachten besondere Aufmerksamkeit, wie AsturiasMundial berichtet.",
+          "Die Initiative soll dafür sorgen, dass die Feiertage für die ältesten Bewohnerinnen und Bewohner oder jene ohne nahe Angehörige nicht zum Sinnbild der Einsamkeit werden."
+        ],
+        "apunte": "Fünfunddreißig Türen, an die in dieser Festzeit jemand klopfen wird.",
+        "enVeinte": [
+          "Villaviciosa erreicht in diesem Weihnachten 35 Haushalte, deren Bewohner allein leben.",
+          "Die Maßnahme soll der Isolation älterer Menschen während der Feiertage entgegenwirken.",
+          "AsturiasMundial berichtete über die Nachricht in seiner Ausgabe vom 27. Dezember 2026."
+        ],
+        "cifra": {
+          "numero": "35",
+          "unidad": "Haushalte",
+          "glosa": "Das sind die Häuser in Villaviciosa, die diese Weihnachtsinitiative erreicht. Hinter jeder Zahl steckt ein Mensch, der die Feiertage ohne diesen Einsatz allein verbracht hätte."
+        },
+        "palabra": null,
+        "porQue": "Wer eine ältere Nachbarin oder einen älteren Nachbarn hat, der allein lebt, weiß: Diese Zeit des Jahres wiegt doppelt schwer. Zu wissen, dass die Gemeinde dafür gesorgt hat, dass niemand ohne Gesellschaft bleibt, ist das, was den Unterschied macht.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "quema-por-completo-un-tractor-en-lue-colunga",
     "url": "/villaviciosa/quema-por-completo-un-tractor-en-lue-colunga/",
     "concejo": "Villaviciosa",
@@ -9660,25 +9777,29 @@
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un convenio con el Centro Asturiano de la ciudad condal para atraer personas que quieran vivir o invertir en el concejo.",
+    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para atraer residentes.",
     "cuerpo": [
-      "Villaviciosa ha dado el salto a Barcelona para darse a conocer. El alcalde Alejandro Vega cerró un acuerdo con el Centro Asturiano de la ciudad para trabajar juntos en la promoción del municipio, tanto por sus entornos naturales como por su oferta residencial.",
-      "El convenio abre la puerta a acciones conjuntas entre el Ayuntamiento y la entidad barcelonesa, aunque el material disponible no detalla todavía qué actividades concretas están previstas ni en qué plazos."
+      "El municipio de Villaviciosa sale a buscar gente fuera de Asturias. Su alcalde, Alejandro Vega, ha cerrado un convenio con el Centro Asturiano de Barcelona para promocionar conjuntamente los recursos naturales del concejo y sus posibilidades como lugar donde vivir.",
+      "La idea es llegar a quienes ya tienen un vínculo con Asturias —emigrantes, hijos de asturianos— y convencerles de que Villaviciosa vale la pena, tanto para quedarse como para volver."
     ],
-    "apunte": "Vender Asturias en Cataluña: una misión que siempre suena bien desde aquí.",
+    "apunte": "Cuando la sidrina no llega a Barcelona, Villaviciosa va a buscarla.",
     "enVeinte": [
-      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona para promover el concejo fuera de Asturias.",
-      "El convenio apunta tanto a los recursos naturales del municipio como a su oferta residencial, buscando atraer personas e inversión.",
-      "Por ahora no se conocen las acciones concretas que se derivarán del acuerdo."
+      "El alcalde de Villaviciosa ha firmado un acuerdo con el Centro Asturiano de Barcelona para promover el concejo como destino residencial.",
+      "La iniciativa apunta a atraer nuevos vecinos destacando los recursos naturales y la calidad de vida de la zona.",
+      "Es la primera acción conjunta entre el Ayuntamiento y esa entidad de la diáspora asturiana en Cataluña."
     ],
     "cifra": null,
-    "palabra": null,
-    "porQue": "Si el acuerdo cuaja en resultados, Villaviciosa podría atraer nuevos vecinos o visitantes, lo que repercutiría en la actividad económica y en los servicios del concejo.",
+    "palabra": {
+      "termino": "Centro Asturiano",
+      "como": "Centro Asturiano",
+      "definicion": "Asociación que agrupa a asturianos emigrados en una ciudad, generalmente con sede social, actividades culturales y vínculos con los concejos de origen. Los hay en muchas capitales españolas y americanas, y llevan siglos siendo punto de encuentro de la diáspora."
+    },
+    "porQue": "Si el acuerdo da fruto, Villaviciosa podría ganar vecinos y frentar un poco la sangría demográfica que afecta a toda la comarca.",
     "etiquetas": [
       "Villaviciosa",
-      "promoción",
+      "despoblación",
       "Barcelona",
-      "Alejandro Vega"
+      "Centro Asturiano"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -9696,68 +9817,80 @@
     "reescrito": true,
     "trad": {
       "en": {
-        "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to attract people who want to live or invest in the municipality.",
+        "titular": "Villaviciosa goes to Barcelona to find new residents",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to attract new residents.",
         "cuerpo": [
-          "Villaviciosa has made the leap to Barcelona to raise its profile. Mayor Alejandro Vega reached an agreement with the Centro Asturiano in the city to work together on promoting the municipality, both for its natural surroundings and its residential offer.",
-          "The agreement opens the door to joint actions between the council and the Barcelona-based organisation, although the available material does not yet detail what specific activities are planned or on what timescale."
+          "The municipality of Villaviciosa is looking for people outside Asturias. Its mayor, Alejandro Vega, has signed an agreement with the Centro Asturiano of Barcelona to jointly promote the natural resources of the municipality and its potential as a place to live.",
+          "The idea is to reach those who already have a connection with Asturias — emigrants, children of Asturians — and convince them that Villaviciosa is worth it, whether to settle there or to return."
         ],
-        "apunte": "Selling Asturias in Catalonia: a mission that always sounds good from here.",
+        "apunte": "When the sidrina (cider) doesn't make it to Barcelona, Villaviciosa goes looking for it.",
         "enVeinte": [
-          "Villaviciosa's mayor, Alejandro Vega, has signed an agreement with the Centro Asturiano de Barcelona to promote the municipality outside Asturias.",
-          "The agreement targets both the municipality's natural resources and its residential offer, aiming to attract people and investment.",
-          "No specific actions arising from the agreement are yet known."
+          "The mayor of Villaviciosa has signed an agreement with the Centro Asturiano of Barcelona to promote the municipality as a residential destination.",
+          "The initiative aims to attract new residents by highlighting the natural resources and quality of life in the area.",
+          "It is the first joint action between the council and this organisation of the Asturian diaspora in Catalonia."
         ],
         "cifra": null,
-        "palabra": null,
-        "porQue": "If the agreement delivers results, Villaviciosa could attract new residents or visitors, which would have a positive impact on economic activity and services in the municipality.",
+        "palabra": {
+          "termino": "Centro Asturiano",
+          "como": "Centro Asturiano",
+          "definicion": "An association that brings together Asturian emigrants in a given city, usually with a social premises, cultural activities and ties to their home municipalities. There are centres of this kind in many Spanish and Latin American cities, and they have been a gathering point for the Asturian diaspora for centuries. Pronounced: then-troh as-too-ree-AH-noh."
+        },
+        "porQue": "If the agreement bears fruit, Villaviciosa could gain new residents and slow the demographic decline that affects the whole county.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
-        "titular": "Villaviciosa cherche de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe une convention avec le Centro Asturiano de la capitale catalane pour attirer des personnes souhaitant vivre ou investir dans la commune.",
+        "titular": "Villaviciosa part à Barcelone à la recherche de nouveaux habitants",
+        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour attirer de nouveaux résidents.",
         "cuerpo": [
-          "Villaviciosa a fait le saut jusqu'à Barcelone pour se faire connaître. Le maire Alejandro Vega a conclu un accord avec le Centro Asturiano de la ville afin de travailler ensemble à la promotion de la commune, aussi bien pour ses cadres naturels que pour son offre résidentielle.",
-          "La convention ouvre la porte à des actions conjointes entre la mairie et l'entité barcelonaise, même si les documents disponibles ne précisent pas encore quelles activités concrètes sont prévues ni dans quels délais."
+          "La commune de Villaviciosa part chercher des habitants en dehors des Asturies. Son maire, Alejandro Vega, a conclu un accord avec le Centro Asturiano de Barcelone pour promouvoir conjointement les ressources naturelles de la commune et ses atouts en tant que lieu de vie.",
+          "L'idée est de toucher ceux qui ont déjà un lien avec les Asturies — émigrés, enfants d'Asturiens — et de les convaincre que Villaviciosa en vaut la peine, que ce soit pour s'y installer ou pour y revenir."
         ],
-        "apunte": "Vendre les Asturies en Catalogne : une mission qui sonne toujours bien vue d'ici.",
+        "apunte": "Quand la sidrina (le cidre) ne parvient pas jusqu'à Barcelone, c'est Villaviciosa qui va la chercher.",
         "enVeinte": [
-          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelone pour promouvoir la commune en dehors des Asturies.",
-          "La convention vise à la fois les ressources naturelles de la commune et son offre résidentielle, dans le but d'attirer des habitants et des investissements.",
-          "Les actions concrètes qui découleront de l'accord ne sont pas encore connues."
+          "Le maire de Villaviciosa a signé un accord avec le Centro Asturiano de Barcelone pour promouvoir la commune comme destination résidentielle.",
+          "L'initiative vise à attirer de nouveaux habitants en mettant en avant les ressources naturelles et la qualité de vie de la zone.",
+          "C'est la première action conjointe entre la mairie et cette organisation de la diaspora asturienne en Catalogne."
         ],
         "cifra": null,
-        "palabra": null,
-        "porQue": "Si l'accord se concrétise, Villaviciosa pourrait attirer de nouveaux habitants ou visiteurs, ce qui aurait des retombées sur l'activité économique et les services de la commune.",
+        "palabra": {
+          "termino": "Centro Asturiano",
+          "como": "Centro Asturiano",
+          "definicion": "Association qui regroupe les Asturiens émigrés dans une ville donnée, généralement dotée d'un siège social, d'activités culturelles et de liens avec les communes d'origine. Il en existe dans de nombreuses capitales espagnoles et américaines, et ces centres sont depuis des siècles un point de rencontre pour la diaspora asturienne. Prononciation : then-tro as-tou-ri-AH-no."
+        },
+        "porQue": "Si l'accord porte ses fruits, Villaviciosa pourrait gagner de nouveaux habitants et freiner un peu l'hémorragie démographique qui touche toute la zone.",
         "lugar": "",
         "precio": ""
       },
       "de": {
-        "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano in der katalanischen Hauptstadt, um Menschen anzuziehen, die in der Gemeinde leben oder investieren möchten.",
+        "titular": "Villaviciosa sucht in Barcelona neue Einwohner",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um neue Bewohner anzuziehen.",
         "cuerpo": [
-          "Villaviciosa hat den Sprung nach Barcelona gewagt, um sich bekannt zu machen. Bürgermeister Alejandro Vega schloss ein Abkommen mit dem Centro Asturiano der Stadt, um gemeinsam für die Gemeinde zu werben – sowohl für ihre natürliche Umgebung als auch für ihr Wohnangebot.",
-          "Das Abkommen öffnet die Tür für gemeinsame Maßnahmen zwischen dem Rathaus und der barcelonesischen Organisation, auch wenn aus den vorliegenden Unterlagen noch nicht hervorgeht, welche konkreten Aktivitäten geplant sind und in welchem Zeitrahmen."
+          "Die Gemeinde Villaviciosa geht außerhalb Asturiens auf Einwohnersuche. Ihr Bürgermeister, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano in Barcelona geschlossen, um die natürlichen Ressourcen der Gemeinde und ihre Möglichkeiten als Wohnort gemeinsam zu bewerben.",
+          "Die Idee ist, Menschen zu erreichen, die bereits eine Verbindung zu Asturien haben — Auswanderer, Kinder von Asturiern — und sie zu überzeugen, dass Villaviciosa es wert ist, ob zum Bleiben oder zur Rückkehr."
         ],
-        "apunte": "Asturien in Katalonien verkaufen: eine Mission, die von hier aus immer gut klingt.",
+        "apunte": "Wenn die sidrina (der Apfelwein) nicht bis nach Barcelona kommt, geht Villaviciosa sie suchen.",
         "enVeinte": [
-          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet, um die Gemeinde außerhalb Asturiens zu fördern.",
-          "Das Abkommen zielt sowohl auf die natürlichen Ressourcen der Gemeinde als auch auf ihr Wohnangebot ab und soll Menschen und Investitionen anziehen.",
-          "Welche konkreten Maßnahmen sich aus dem Abkommen ergeben werden, ist bislang nicht bekannt."
+          "Der Bürgermeister von Villaviciosa hat ein Abkommen mit dem Centro Asturiano in Barcelona unterzeichnet, um die Gemeinde als Wohnziel zu bewerben.",
+          "Die Initiative zielt darauf ab, neue Einwohner anzuziehen, indem die natürlichen Ressourcen und die Lebensqualität der Gegend hervorgehoben werden.",
+          "Es ist die erste gemeinsame Aktion zwischen dem Rathaus und dieser Organisation der asturischen Diaspora in Katalonien."
         ],
         "cifra": null,
-        "palabra": null,
-        "porQue": "Wenn das Abkommen Früchte trägt, könnte Villaviciosa neue Einwohner oder Besucher anziehen, was sich positiv auf die Wirtschaftstätigkeit und die Dienstleistungen der Gemeinde auswirken würde.",
+        "palabra": {
+          "termino": "Centro Asturiano",
+          "como": "Centro Asturiano",
+          "definicion": "Ein Verein, der in einer bestimmten Stadt ausgewanderte Asturier zusammenbringt, in der Regel mit einem Vereinsheim, Kulturveranstaltungen und Verbindungen zu den Heimatgemeinden. Solche Zentren gibt es in vielen spanischen und lateinamerikanischen Städten; seit Jahrhunderten sind sie Treffpunkt der asturischen Diaspora. Aussprache: then-tro as-tu-ri-AH-no."
+        },
+        "porQue": "Wenn das Abkommen Früchte trägt, könnte Villaviciosa neue Einwohner gewinnen und den demografischen Aderlass, der die gesamte Gegend betrifft, ein wenig bremsen.",
         "lugar": "",
         "precio": ""
       }
     },
     "revisar": [
-      "con el centro asturiano de la ciudad condal",
-      "el centro asturiano de la ciudad condal para",
       "un acuerdo con el centro asturiano de la",
-      "acuerdo con el centro asturiano de la ciudad"
+      "acuerdo con el centro asturiano de la ciudad",
+      "con el centro asturiano de la ciudad condal",
+      "el centro asturiano de la ciudad condal para"
     ]
   },
   {
@@ -56102,239 +56235,5 @@
       "de pesca a lo largo del mes de",
       "pesca a lo largo del mes de octubre"
     ]
-  },
-  {
-    "id": "samantha-hudson-de-la-acampada-por-la-vivienda-en-madrid-a-actuar-en-a",
-    "url": "/pilona/samantha-hudson-de-la-acampada-por-la-vivienda-en-madrid-a-actuar-en-a/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "deporte-y-cultura",
-    "titular": "Samantha Hudson actúa en La Benéfica de Piloña",
-    "entradilla": "La artista lleva su nuevo disco a Infiesto después de protagonizar la acampada por la vivienda en Madrid.",
-    "cuerpo": [
-      "Samantha Hudson trae 'Música para muñecas' a La Benéfica de Piloña. El concierto supone la presentación del disco en Asturias.",
-      "La artista viene directa de la acampada por el derecho a la vivienda que se celebró en Madrid, donde tuvo un papel destacado."
-    ],
-    "apunte": "De la tienda de campaña al escenario, y sin parar.",
-    "enVeinte": [
-      "Samantha Hudson presenta su disco 'Música para muñecas' en La Benéfica de Piloña.",
-      "La artista llega a Asturias tras su participación en la acampada por la vivienda en Madrid.",
-      "La fecha y el precio de la entrada no están confirmados todavía."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "La Benéfica",
-      "como": "La Benéfica, tal cual",
-      "definicion": "Nombre con el que se conoce en Piloña la sala y espacio cultural de referencia del concejo. El nombre viene de las antiguas sociedades benéficas o de socorro mutuo que construyeron locales de uso vecinal en muchos pueblos de Asturias."
-    },
-    "porQue": "Un nombre de proyección nacional actúa en el concejo: para quien vive en Piloña, es una noche de cultura de primera sin salir de casa.",
-    "etiquetas": [
-      "Samantha Hudson",
-      "La Benéfica",
-      "concierto",
-      "Piloña"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "concierto",
-    "lugar": "La Benéfica de Piloña",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/28/samantha-hudson.jpg",
-    "fecha": "2026-09-28T15:09:17.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Oriente",
-      "url": "https://www.elcomercio.es/asturias/oriente/samantha-hudson-concierto-asturias-benefica-pilona-acampada-vivienda-madrid-20260928165431-nt.html",
-      "titularOriginal": "Samantha Hudson, de la acampada por la vivienda en Madrid a actuar en Asturias"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Samantha Hudson performs at La Benéfica de Piloña",
-        "entradilla": "The artist brings her new album to Infiesto after taking a leading role in the housing camp in Madrid.",
-        "cuerpo": [
-          "Samantha Hudson brings 'Música para muñecas' to La Benéfica de Piloña. The concert marks the album's launch in Asturias.",
-          "The artist comes straight from the housing-rights camp held in Madrid, where she played a prominent role."
-        ],
-        "apunte": "From the tent to the stage, without stopping.",
-        "enVeinte": [
-          "Samantha Hudson presents her album 'Música para muñecas' at La Benéfica de Piloña.",
-          "The artist arrives in Asturias after taking part in the housing camp in Madrid.",
-          "The date and ticket price have not yet been confirmed."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "La Benéfica",
-          "como": "La Benéfica, as written",
-          "definicion": "The name by which Piloña's main cultural venue and space is known in the municipality. The name comes from the old mutual-aid and welfare societies that built community halls in many villages across Asturias."
-        },
-        "porQue": "A nationally recognised name is performing in the municipality: for anyone living in Piloña, it is a night of first-rate culture without leaving home.",
-        "lugar": "La Benéfica de Piloña",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Samantha Hudson se produit à La Benéfica de Piloña",
-        "entradilla": "L'artiste apporte son nouvel album à Infiesto après avoir joué un rôle central dans le campement pour le logement à Madrid.",
-        "cuerpo": [
-          "Samantha Hudson apporte 'Música para muñecas' à La Benéfica de Piloña. Le concert marque la présentation de l'album en Asturias.",
-          "L'artiste arrive directement du campement pour le droit au logement qui s'est tenu à Madrid, où elle a joué un rôle de premier plan."
-        ],
-        "apunte": "De la tente de camping à la scène, sans s'arrêter.",
-        "enVeinte": [
-          "Samantha Hudson présente son album 'Música para muñecas' à La Benéfica de Piloña.",
-          "L'artiste arrive en Asturias après sa participation au campement pour le logement à Madrid.",
-          "La date et le prix de l'entrée ne sont pas encore confirmés."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "La Benéfica",
-          "como": "La Benéfica, tel quel",
-          "definicion": "Nom sous lequel est connue à Piloña la principale salle et espace culturel de la commune. Le nom vient des anciennes sociétés de bienfaisance ou de secours mutuel qui ont construit des locaux à usage collectif dans de nombreux villages d'Asturias."
-        },
-        "porQue": "Un nom de rayonnement national se produit dans la commune : pour ceux qui vivent à Piloña, c'est une soirée culturelle de premier ordre sans quitter la région.",
-        "lugar": "La Benéfica de Piloña",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Samantha Hudson tritt in La Benéfica de Piloña auf",
-        "entradilla": "Die Künstlerin bringt ihr neues Album nach Infiesto – direkt nach ihrer zentralen Rolle im Wohnrechts-Camp in Madrid.",
-        "cuerpo": [
-          "Samantha Hudson bringt 'Música para muñecas' nach La Benéfica de Piloña. Das Konzert ist die Präsentation des Albums in Asturien.",
-          "Die Künstlerin kommt direkt aus dem Camp für das Recht auf Wohnen in Madrid, wo sie eine herausragende Rolle spielte."
-        ],
-        "apunte": "Vom Zelt auf die Bühne – ohne Pause.",
-        "enVeinte": [
-          "Samantha Hudson präsentiert ihr Album 'Música para muñecas' in La Benéfica de Piloña.",
-          "Die Künstlerin kommt nach Asturien nach ihrer Teilnahme am Wohnrechts-Camp in Madrid.",
-          "Datum und Eintrittspreis sind noch nicht bestätigt."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "La Benéfica",
-          "como": "La Benéfica, wie geschrieben",
-          "definicion": "So heißt in Piloña der wichtigste Kulturraum der Gemeinde. Der Name geht auf die alten Wohlfahrts- und Gegenseitigkeitsvereine zurück, die in vielen Dörfern Asturiens Gemeinschaftsräume für die Bevölkerung errichteten."
-        },
-        "porQue": "Ein national bekannter Name tritt in der Gemeinde auf: Für alle, die in Piloña leben, ist es ein Kulturabend erster Güte – ohne das Viertel zu verlassen.",
-        "lugar": "La Benéfica de Piloña",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "de-vuelta-a-pilona-para-construir-un-proyecto-propio",
-    "url": "/pilona/de-vuelta-a-pilona-para-construir-un-proyecto-propio/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "actualidad",
-    "titular": "Inés volvió a Infiesto y montó su ecotienda",
-    "entradilla": "Lleva año y medio con su propio negocio en Infiesto tras regresar a Piloña después de varios años fuera.",
-    "cuerpo": [
-      "Inés González se marchó de Piloña, pero acabó volviendo. Lo hizo hace ocho años, y desde hace año y medio regenta la Ecotienda de Inés, en Infiesto, un comercio que apuesta por el consumo consciente y el producto local.",
-      "En una entrevista firmada por Ángela Medrano, Inés habla de cómo fue emprender en casa, del día a día del negocio y de lo que ve por delante para Piloña."
-    ],
-    "apunte": "Volver al pueblo ya no es rendirse; a veces es el plan.",
-    "enVeinte": [
-      "Inés González regresó a Piloña hace ocho años tras una temporada fuera y montó su propia tienda en Infiesto.",
-      "La Ecotienda de Inés lleva año y medio abierta y combina comercio de proximidad con consumo responsable.",
-      "La periodista Ángela Medrano la entrevista sobre su vuelta, el reto de emprender en el concejo y el futuro de Piloña."
-    ],
-    "cifra": {
-      "numero": "8",
-      "unidad": "años",
-      "glosa": "Hace ocho años que Inés González volvió a Piloña. De esos ocho, el último año y medio los lleva al frente de su propio negocio en Infiesto."
-    },
-    "palabra": null,
-    "porQue": "Un comercio nuevo en Infiesto que apuesta por el producto local es una opción más para quien quiere comprar cerca de casa.",
-    "etiquetas": [
-      "Infiesto",
-      "emprendimiento",
-      "comercio local",
-      "Piloña"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s.w.org/images/core/emoji/15.0.3/72x72/1f449.png",
-    "fecha": "2026-09-28T12:17:35.000Z",
-    "fuente": {
-      "nombre": "Piloña · feed propio",
-      "url": "https://lacronicadepilona.com/de-vuelta-a-pilona-para-construir-un-proyecto-propio/",
-      "titularOriginal": "De vuelta a Piloña para construir un proyecto propio"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Inés came back to Infiesto and opened her eco-shop",
-        "entradilla": "She has been running her own business in Infiesto for a year and a half, after returning to Piloña following several years away.",
-        "cuerpo": [
-          "Inés González left Piloña, but ended up coming back. She did so eight years ago, and for the past year and a half she has been running the Ecotienda de Inés, in Infiesto, a shop committed to conscious consumption and local produce.",
-          "In an interview by Ángela Medrano, Inés talks about what it was like to start a business back home, the day-to-day reality of running the shop, and what she sees ahead for Piloña."
-        ],
-        "apunte": "Moving back to your village is no longer giving up; sometimes it is the plan.",
-        "enVeinte": [
-          "Inés González returned to Piloña eight years ago after a spell away and set up her own shop in Infiesto.",
-          "The Ecotienda de Inés has been open for a year and a half, combining local retail with responsible consumption.",
-          "Journalist Ángela Medrano interviews her about her return, the challenge of starting a business in the municipality, and the future of Piloña."
-        ],
-        "cifra": {
-          "numero": "8",
-          "unidad": "years",
-          "glosa": "It has been eight years since Inés González returned to Piloña. Of those eight, the last year and a half she has spent running her own business in Infiesto."
-        },
-        "palabra": null,
-        "porQue": "A new shop in Infiesto that champions local produce is one more option for anyone who wants to buy close to home.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Inés est revenue à Infiesto et a ouvert sa éco-boutique",
-        "entradilla": "Elle tient son propre commerce à Infiesto depuis un an et demi, après être revenue à Piloña après plusieurs années ailleurs.",
-        "cuerpo": [
-          "Inés González avait quitté Piloña, mais elle a fini par y revenir. C'était il y a huit ans, et depuis un an et demi elle dirige la Ecotienda de Inés, à Infiesto, un commerce qui mise sur la consommation consciente et les produits locaux.",
-          "Dans un entretien signé par Ángela Medrano, Inés raconte ce que c'était que de se lancer chez soi, le quotidien du commerce et ce qu'elle entrevoit pour l'avenir de Piloña."
-        ],
-        "apunte": "Rentrer au village n'est plus un aveu d'échec ; parfois, c'est le plan.",
-        "enVeinte": [
-          "Inés González est revenue à Piloña il y a huit ans, après un séjour ailleurs, et a ouvert sa propre boutique à Infiesto.",
-          "La Ecotienda de Inés est ouverte depuis un an et demi et associe commerce de proximité et consommation responsable.",
-          "La journaliste Ángela Medrano l'interroge sur son retour, le défi d'entreprendre dans la commune et l'avenir de Piloña."
-        ],
-        "cifra": {
-          "numero": "8",
-          "unidad": "ans",
-          "glosa": "Cela fait huit ans qu'Inés González est revenue à Piloña. Sur ces huit années, le dernier an et demi s'est passé à la tête de son propre commerce à Infiesto."
-        },
-        "palabra": null,
-        "porQue": "Un nouveau commerce à Infiesto qui mise sur les produits locaux est une option de plus pour ceux qui souhaitent acheter près de chez eux.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Inés kehrte nach Infiesto zurück und eröffnete ihren Ökoladen",
-        "entradilla": "Seit anderthalb Jahren führt sie ihr eigenes Geschäft in Infiesto, nachdem sie nach mehreren Jahren in der Ferne nach Piloña zurückgekehrt ist.",
-        "cuerpo": [
-          "Inés González hatte Piloña verlassen, kehrte aber schließlich zurück. Das war vor acht Jahren. Seit anderthalb Jahren leitet sie die Ecotienda de Inés in Infiesto, ein Laden, der auf bewussten Konsum und lokale Produkte setzt.",
-          "In einem Interview von Ángela Medrano erzählt Inés, wie es war, in der Heimat ein Unternehmen zu gründen, von ihrem Geschäftsalltag und davon, was sie für Piloña vor sich sieht."
-        ],
-        "apunte": "Zurück ins Dorf zu ziehen ist keine Niederlage mehr; manchmal ist es der Plan.",
-        "enVeinte": [
-          "Inés González kehrte vor acht Jahren nach einer Zeit woanders nach Piloña zurück und eröffnete ihren eigenen Laden in Infiesto.",
-          "Die Ecotienda de Inés ist seit anderthalb Jahren geöffnet und verbindet Nahversorgung mit verantwortungsvollem Konsum.",
-          "Die Journalistin Ángela Medrano interviewt sie über ihre Rückkehr, die Herausforderung, in der Gemeinde ein Unternehmen zu gründen, und die Zukunft von Piloña."
-        ],
-        "cifra": {
-          "numero": "8",
-          "unidad": "Jahre",
-          "glosa": "Vor acht Jahren kehrte Inés González nach Piloña zurück. Von diesen acht Jahren hat sie die letzten anderthalb an der Spitze ihres eigenen Geschäfts in Infiesto verbracht."
-        },
-        "palabra": null,
-        "porQue": "Ein neuer Laden in Infiesto, der auf lokale Produkte setzt, ist eine weitere Möglichkeit für alle, die nah von zu Hause einkaufen möchten.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
   }
 ]
