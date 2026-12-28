@@ -1,15 +1,20 @@
 {
-  "fecha": "2026-12-28T06:10:17.230Z",
+  "fecha": "2026-12-28T17:01:19.471Z",
   "puntos": [
     {
-      "concejo": "Piloña",
-      "frase": "Villaviciosa va a Barcelona a buscar vecinos nuevos para el concejo.",
-      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
+      "concejo": "Villaviciosa",
+      "frase": "Villaviciosa pelea para que los presupuestos regionales arreglen la carretera a Peón.",
+      "enlace": "/villaviciosa/villaviciosa-urge-el-arreglo-de-la-carretera-de-puente-arroes-a-peon/"
+    },
+    {
+      "concejo": "Villaviciosa",
+      "frase": "El gobierno local explica qué hay detrás del convenio urbanístico que criticó el PP.",
+      "enlace": "/villaviciosa/nota-informativa-aclaracion-convenio-de-la-unidad-de-ejecucion-urbanis/"
     },
     {
       "concejo": "Piloña",
-      "frase": "Ribadesella tendrá una carrera de unicornios hinchables en la ría.",
-      "enlace": "/pilona/ribadesella-acogera-en-2027-el-i-ascenso-descenso-del-sella-en-flotado/"
+      "frase": "Villaviciosa busca futuros vecinos entre los asturianos emigrados a Barcelona.",
+      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     }
   ]
 }

@@ -1,5 +1,247 @@
 [
   {
+    "id": "villaviciosa-urge-el-arreglo-de-la-carretera-de-puente-arroes-a-peon",
+    "url": "/villaviciosa/villaviciosa-urge-el-arreglo-de-la-carretera-de-puente-arroes-a-peon/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "avisos",
+    "titular": "Villaviciosa exige fondos para la carretera Puente Arroes-Peón",
+    "entradilla": "El momento es ahora: los presupuestos regionales acaban de aprobarse y el concejo quiere que el arreglo entre en alguna partida.",
+    "cuerpo": [
+      "Vecinos y equipo de gobierno del concejo coinciden en la urgencia: la carretera que une Puente Arroes con Peón necesita obras y piden que el dinero salga de los presupuestos del Principado, aprobados este mismo lunes.",
+      "La petición llega justo cuando la ventana está abierta. Con las cuentas autonómicas recién aprobadas, el concejo busca que se habiliten fondos antes de que la asignación quede cerrada."
+    ],
+    "apunte": "Vecinos y políticos de acuerdo en algo: no es poco.",
+    "enVeinte": [
+      "Villaviciosa pide que los presupuestos regionales recién aprobados incluyan fondos para reparar la carretera entre Puente Arroes y Peón.",
+      "La petición viene tanto de los vecinos como del propio equipo de gobierno municipal.",
+      "El calendario es clave: la solicitud llega el mismo día en que el Principado aprueba sus cuentas."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "Peón",
+      "como": "Peón, con acento en la última sílaba",
+      "definicion": "Parroquia del concejo de Villaviciosa, en la costa asturiana. Los topónimos de los concejos asturianos se escriben y pronuncian tal como los lleva usando la gente de aquí desde siempre."
+    },
+    "porQue": "Si el Principado no recoge la obra en estas cuentas, habrá que esperar al siguiente ciclo presupuestario y la carretera seguirá igual otro año más.",
+    "etiquetas": [
+      "carreteras",
+      "Villaviciosa",
+      "Principado",
+      "infraestructuras"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/28/villaviciosa-carretera-arroes-RFE8IoWJdY1REW9zAmrTAtL-1200x840@El%20Comercio.jpg",
+    "fecha": "2026-12-28T14:26:13.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-urge-arreglo-carretera-puente-arroes-peon-20261228152528-nt.html",
+      "titularOriginal": "Villaviciosa urge el arreglo de la carretera de Puente Arroes a Peón"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa demands funding for the Puente Arroes–Peón road",
+        "entradilla": "The moment is now: the regional budgets have just been approved and the municipality wants the repairs included in some line item.",
+        "cuerpo": [
+          "Residents and the municipal government of the municipality agree on the urgency: the road linking Puente Arroes with Peón needs work, and they are asking for the money to come from the Principality's budget, approved this very Monday.",
+          "The request comes just as the window is open. With the regional accounts freshly approved, the municipality is seeking to have funds allocated before the assignment is locked in."
+        ],
+        "apunte": "Residents and politicians agreeing on something: that is no small thing.",
+        "enVeinte": [
+          "Villaviciosa is asking that the newly approved regional budgets include funds to repair the road between Puente Arroes and Peón.",
+          "The request comes from both residents and the municipal government itself.",
+          "The timing is key: the request arrives on the very day the Principality approves its accounts."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Peón",
+          "como": "Peón, with the stress on the last syllable",
+          "definicion": "A parish in the municipality of Villaviciosa, on the Asturian coast. Place names in Asturian municipalities are written and pronounced exactly as local people have always used them."
+        },
+        "porQue": "If the Principality does not include the works in this budget, the next opportunity will not come until the following budget cycle, and the road will stay as it is for another year.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa réclame des fonds pour la route Puente Arroes–Peón",
+        "entradilla": "Le moment est venu : les budgets régionaux viennent d'être adoptés et la commune veut que les travaux figurent dans une ligne budgétaire.",
+        "cuerpo": [
+          "Les habitants et l'équipe municipale de la commune s'accordent sur l'urgence : la route qui relie Puente Arroes à Peón a besoin de travaux et ils demandent que l'argent provienne du budget de la Principauté, approuvé ce lundi même.",
+          "La demande arrive au bon moment. Les comptes régionaux tout juste adoptés, la commune cherche à obtenir des fonds avant que les dotations ne soient définitivement arrêtées."
+        ],
+        "apunte": "Habitants et élus d'accord sur quelque chose : ce n'est pas rien.",
+        "enVeinte": [
+          "Villaviciosa demande que les budgets régionaux nouvellement adoptés prévoient des fonds pour réparer la route entre Puente Arroes et Peón.",
+          "La demande émane à la fois des habitants et de l'équipe municipale elle-même.",
+          "Le calendrier est décisif : la requête arrive le jour même où la Principauté approuve ses comptes."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Peón",
+          "como": "Peón, avec l'accent sur la dernière syllabe",
+          "definicion": "Paroisse de la commune de Villaviciosa, sur la côte des Asturies. Les toponymes des communes asturiennes s'écrivent et se prononcent exactement comme les gens du pays les ont toujours utilisés."
+        },
+        "porQue": "Si la Principauté n'inscrit pas les travaux dans ce budget, il faudra attendre le cycle budgétaire suivant et la route restera en l'état pendant encore un an.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa fordert Mittel für die Straße Puente Arroes–Peón",
+        "entradilla": "Der Moment ist jetzt: Der Regionalhaushalt wurde soeben verabschiedet, und die Gemeinde will, dass die Reparatur in einem Haushaltsposten berücksichtigt wird.",
+        "cuerpo": [
+          "Anwohner und die Gemeindeverwaltung der Gemeinde sind sich in der Dringlichkeit einig: Die Straße zwischen Puente Arroes und Peón braucht Baumaßnahmen, und sie fordern, dass das Geld aus dem Haushalt des Fürstentums kommt, der diesen Montag verabschiedet wurde.",
+          "Die Forderung kommt genau zur richtigen Zeit. Da der Regionalhaushalt gerade erst beschlossen wurde, bemüht sich die Gemeinde darum, Mittel freizusetzen, bevor die Mittelzuweisung festgeschrieben wird."
+        ],
+        "apunte": "Anwohner und Politiker sind sich in etwas einig: Das will schon etwas heißen.",
+        "enVeinte": [
+          "Villaviciosa fordert, dass der soeben verabschiedete Regionalhaushalt Mittel für die Reparatur der Straße zwischen Puente Arroes und Peón vorsieht.",
+          "Die Forderung kommt sowohl von den Anwohnern als auch von der Gemeindeverwaltung selbst.",
+          "Der Zeitpunkt ist entscheidend: Der Antrag wird an dem Tag gestellt, an dem das Fürstentum seinen Haushalt verabschiedet."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "Peón",
+          "como": "Peón, mit Betonung auf der letzten Silbe",
+          "definicion": "Kirchspiel der Gemeinde Villaviciosa an der asturischen Küste. Ortsnamen in den asturischen Gemeinden werden genau so geschrieben und ausgesprochen, wie die Einheimischen sie seit jeher verwenden."
+        },
+        "porQue": "Nimmt das Fürstentum die Baumaßnahme nicht in diesen Haushalt auf, muss bis zum nächsten Haushaltszyklus gewartet werden, und die Straße bleibt ein weiteres Jahr im jetzigen Zustand.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "nota-informativa-aclaracion-convenio-de-la-unidad-de-ejecucion-urbanis",
+    "url": "/villaviciosa/nota-informativa-aclaracion-convenio-de-la-unidad-de-ejecucion-urbanis/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "El Ayuntamiento replica al PP por el convenio urbanístico",
+    "entradilla": "El gobierno local sale a aclarar públicamente los términos del acuerdo que permitirá construir viviendas y abrir una nueva calle en Villaviciosa.",
+    "cuerpo": [
+      "El Ayuntamiento de Villaviciosa ha publicado una nota informativa en respuesta a las declaraciones del PP municipal sobre el convenio de la unidad de ejecución urbanística que permitiría levantar viviendas y conectar mediante una nueva calle el Salín —calle Dr. Pando Valle— con la calle de la Oliva.",
+      "El gobierno local atribuye la nota a las manifestaciones del portavoz popular Adrián García y de su sustituto en la comisión informativa, Javier Fernández, y advierte de que las informaciones difundidas por el PP pueden generar confusión entre los vecinos.",
+      "El consistorio ampara la publicación en la normativa de transparencia y en su propio reglamento de participación ciudadana, que le obliga a difundir de forma comprensible los asuntos de relevancia municipal."
+    ],
+    "apunte": "Cuando la nota aclaratoria ocupa más folios que el asunto, algo pica.",
+    "enVeinte": [
+      "El Ayuntamiento de Villaviciosa publica una nota para rebatir lo que el PP ha dicho en medios y redes sobre un convenio urbanístico.",
+      "El convenio en cuestión abriría una nueva calle entre el Salín y la calle de la Oliva y posibilitaría la construcción de viviendas.",
+      "El gobierno local acusa al PP de difundir información que puede confundir a los vecinos y se ampara en la ley de transparencia para publicar su versión."
+    ],
+    "cifra": null,
+    "palabra": {
+      "termino": "unidad de ejecución urbanística",
+      "como": "se dice tal cual, aunque en la oficina también verás «UE» en los planos",
+      "definicion": "Es el trozo de suelo que el planeamiento agrupa para desarrollar de una vez: viales, parcelas y todo. Hasta que no se tramita su convenio, no se puede construir ni abrir la calle que lo atraviesa."
+    },
+    "porQue": "El convenio decide si una zona céntrica de Villaviciosa se transforma o sigue igual; lo que el PP y el gobierno se digan sobre él afecta a quienes viven o tienen propiedades en ese entorno.",
+    "etiquetas": [
+      "urbanismo",
+      "Villaviciosa",
+      "PP",
+      "Ayuntamiento"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "",
+    "fecha": "2026-12-28T13:09:13.000Z",
+    "fuente": {
+      "nombre": "Ayuntamiento de Villaviciosa",
+      "url": "https://www.villaviciosa.es:443/detalle-rss?p_p_id=56_INSTANCE_Vnc0RwLBXJby&p_p_lifecycle=0&refererPlid=1456886&_56_INSTANCE_Vnc0RwLBXJby_articleId=20984586&_56_INSTANCE_Vnc0RwLBXJby_groupId=262722",
+      "titularOriginal": "NOTA INFORMATIVA - ACLARACIÓN CONVENIO DE LA UNIDAD DE EJECUCIÓN URBANISTICA",
+      "oficial": true
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "The council hits back at the PP over the planning agreement",
+        "entradilla": "The local government moves to publicly clarify the terms of the deal that would allow new homes to be built and a new street to be opened in Villaviciosa.",
+        "cuerpo": [
+          "The council of Villaviciosa has published an information note in response to statements made by the local PP about the planning agreement for the urban development unit that would allow homes to be built and connect, via a new street, the Salín —calle Dr. Pando Valle— with the calle de la Oliva.",
+          "The local government attributes the note to remarks made by PP spokesperson Adrián García and his substitute on the scrutiny committee, Javier Fernández, and warns that the information put out by the PP may cause confusion among residents.",
+          "The council justifies the publication on the basis of transparency legislation and its own civic participation by-laws, which require it to communicate matters of municipal relevance in a clear and accessible way."
+        ],
+        "apunte": "When the clarifying note runs longer than the matter itself, something smells off.",
+        "enVeinte": [
+          "The council of Villaviciosa publishes a note to counter what the PP has said in the media and on social networks about a planning agreement.",
+          "The agreement in question would open a new street between the Salín and the calle de la Oliva and would allow homes to be built.",
+          "The local government accuses the PP of spreading information that may confuse residents, and cites transparency law as the basis for publishing its own account."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "unidad de ejecución urbanística",
+          "como": "said exactly as written; in planning offices you will also see it shortened to «UE» on drawings",
+          "definicion": "A parcel of land that the urban plan groups together to be developed in one go: roads, plots and everything within it. Until the associated agreement has been processed, neither construction nor the opening of any street running through it is permitted."
+        },
+        "porQue": "The agreement determines whether a central area of Villaviciosa is redeveloped or stays as it is; what the PP and the local government say about it matters to everyone who lives or owns property in that neighbourhood.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La mairie répond au PP sur la convention d'urbanisme",
+        "entradilla": "Le gouvernement local intervient publiquement pour clarifier les termes de l'accord qui permettrait de construire des logements et d'ouvrir une nouvelle rue à Villaviciosa.",
+        "cuerpo": [
+          "La mairie de Villaviciosa a publié une note d'information en réponse aux déclarations du PP municipal sur la convention de l'unité d'exécution urbanistique qui permettrait de construire des logements et de relier, par une nouvelle rue, le Salín — calle Dr. Pando Valle — à la calle de la Oliva.",
+          "Le gouvernement local impute cette note aux propos du porte-parole du PP Adrián García et de son remplaçant à la commission d'information, Javier Fernández, et avertit que les informations diffusées par le PP risquent de semer la confusion parmi les riverains.",
+          "La commune fonde cette publication sur la législation relative à la transparence et sur son propre règlement de participation citoyenne, qui l'oblige à communiquer de façon compréhensible sur les sujets d'importance municipale."
+        ],
+        "apunte": "Quand la note de clarification est plus longue que l'affaire elle-même, c'est qu'il y a anguille sous roche.",
+        "enVeinte": [
+          "La mairie de Villaviciosa publie une note pour contredire ce que le PP a déclaré dans les médias et sur les réseaux à propos d'une convention d'urbanisme.",
+          "La convention en question ouvrirait une nouvelle rue entre le Salín et la calle de la Oliva et permettrait la construction de logements.",
+          "Le gouvernement local accuse le PP de diffuser des informations susceptibles de semer la confusion parmi les riverains, et s'appuie sur la loi de transparence pour publier sa propre version."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "unidad de ejecución urbanística",
+          "como": "se dit tel quel ; dans les services d'urbanisme, vous verrez aussi l'abréviation «UE» sur les plans",
+          "definicion": "Il s'agit d'une portion de terrain que le plan d'urbanisme regroupe pour être aménagée en une seule opération : voiries, parcelles et tout ce qu'elle contient. Tant que la convention correspondante n'a pas été instruite, ni la construction ni l'ouverture d'une voie la traversant ne sont autorisées."
+        },
+        "porQue": "La convention détermine si un secteur central de Villaviciosa se transforme ou reste en l'état ; ce que le PP et le gouvernement local se disent à ce sujet concerne directement ceux qui y habitent ou y possèdent des biens.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Das Rathaus antwortet der PP auf den städtebaulichen Vertrag",
+        "entradilla": "Die Gemeindeverwaltung tritt an die Öffentlichkeit, um die Bedingungen der Vereinbarung klarzustellen, die den Bau von Wohnungen und die Anlage einer neuen Straße in Villaviciosa ermöglichen würde.",
+        "cuerpo": [
+          "Das Rathaus von Villaviciosa hat eine Pressemitteilung als Reaktion auf die Erklärungen der örtlichen PP zum Vertrag über die städtebauliche Ausführungseinheit veröffentlicht, der den Bau von Wohnungen und die Verbindung des Salín — calle Dr. Pando Valle — mit der calle de la Oliva über eine neue Straße ermöglichen würde.",
+          "Die Gemeindeverwaltung führt die Mitteilung auf Äußerungen des PP-Sprechers Adrián García und seines Vertreters im Ausschuss, Javier Fernández, zurück und warnt davor, dass die von der PP verbreiteten Informationen bei den Anwohnern zu Verwirrung führen könnten.",
+          "Die Gemeinde stützt die Veröffentlichung auf das Transparenzgesetz und ihre eigene Satzung zur Bürgerbeteiligung, die sie verpflichtet, Angelegenheiten von kommunaler Bedeutung verständlich zu kommunizieren."
+        ],
+        "apunte": "Wenn die Klarstellungsmitteilung mehr Seiten umfasst als der eigentliche Sachverhalt, stimmt irgendetwas nicht.",
+        "enVeinte": [
+          "Das Rathaus von Villaviciosa veröffentlicht eine Mitteilung, um dem zu widersprechen, was die PP in Medien und sozialen Netzwerken über einen städtebaulichen Vertrag geäußert hat.",
+          "Der betreffende Vertrag würde eine neue Straße zwischen dem Salín und der calle de la Oliva schaffen und den Bau von Wohnungen ermöglichen.",
+          "Die Gemeindeverwaltung wirft der PP vor, Informationen zu verbreiten, die die Anwohner verwirren könnten, und beruft sich auf das Transparenzgesetz, um ihre eigene Darstellung zu veröffentlichen."
+        ],
+        "cifra": null,
+        "palabra": {
+          "termino": "unidad de ejecución urbanística",
+          "como": "wird genau so ausgesprochen, wie es geschrieben ist; in Planungsbüros findet man auf Plänen auch die Abkürzung «UE»",
+          "definicion": "Ein Grundstücksbereich, den der Bebauungsplan zusammenfasst, um ihn in einem einzigen Verfahren zu entwickeln: Straßen, Parzellen und alles, was dazugehört. Solange der zugehörige Vertrag nicht abgewickelt ist, darf weder gebaut noch eine durch das Gebiet führende Straße geöffnet werden."
+        },
+        "porQue": "Der Vertrag entscheidet, ob ein zentraler Bereich von Villaviciosa umgestaltet wird oder so bleibt, wie er ist; was die PP und die Gemeindeverwaltung darüber sagen, betrifft alle, die dort wohnen oder Eigentum besitzen.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "convenio de la unidad de ejecucion urbanistica que"
+    ]
+  },
+  {
     "id": "ribadesella-acogera-en-2027-el-i-ascenso-descenso-del-sella-en-flotado",
     "url": "/pilona/ribadesella-acogera-en-2027-el-i-ascenso-descenso-del-sella-en-flotado/",
     "concejo": "Piloña",
@@ -5226,124 +5468,6 @@
     }
   },
   {
-    "id": "noticia-tarjeta-navidad",
-    "url": "/villaviciosa/noticia-tarjeta-navidad/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "Un alumno del San Rafael gana el concurso de postales navideñas",
-    "entradilla": "Alejandro Bejan Rodríguez, de 6º de Primaria, se lleva el VIII Concurso de Postales Escolares de Navidad de Villaviciosa.",
-    "cuerpo": [
-      "El Ayuntamiento de Villaviciosa ha fallado la octava edición de su concurso de postales navideñas escolares, y el ganador es Alejandro Bejan Rodríguez, alumno de sexto de Primaria del Colegio San Rafael.",
-      "El certamen lleva ya ocho años animando a los escolares del concejo a dar forma a la felicitación oficial de las fiestas."
-    ],
-    "apunte": "Ocho ediciones, y el San Rafael sigue dando guerra en las postales.",
-    "enVeinte": [
-      "Alejandro Bejan Rodríguez, de 6º de Primaria del Colegio San Rafael, gana el VIII Concurso de Postales Escolares de Navidad de Villaviciosa.",
-      "El certamen, organizado por el Ayuntamiento, lleva ocho años convocándose entre los escolares del concejo.",
-      "Su diseño se convierte en la felicitación navideña oficial del municipio."
-    ],
-    "cifra": {
-      "numero": "VIII",
-      "unidad": "ediciones",
-      "glosa": "El concurso de postales escolares de Navidad de Villaviciosa celebra su octava convocatoria. Ocho años invitando a los niños y niñas del concejo a que sean ellos quienes le pongan cara a la Navidad municipal."
-    },
-    "palabra": null,
-    "porQue": "La postal ganadora representa al concejo en sus felicitaciones navideñas oficiales, así que es, literalmente, la cara de Villaviciosa en estas fiestas.",
-    "etiquetas": [
-      "Villaviciosa",
-      "Navidad",
-      "escolares",
-      "concurso"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "feria",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "",
-    "fecha": "2026-12-18T12:25:02.000Z",
-    "fuente": {
-      "nombre": "Ayuntamiento de Villaviciosa",
-      "url": "https://www.villaviciosa.es/-/noticia-tarjeta-navidad",
-      "titularOriginal": "noticia: tarjeta navidad",
-      "oficial": true
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "A San Rafael pupil wins the Christmas card contest",
-        "entradilla": "Alejandro Bejan Rodríguez, a Year 6 pupil, takes the VIII Concurso de Postales Escolares de Navidad de Villaviciosa.",
-        "cuerpo": [
-          "The council of Villaviciosa has announced the winner of the eighth edition of its school Christmas card contest: Alejandro Bejan Rodríguez, a Year 6 pupil at Colegio San Rafael.",
-          "The competition has spent eight years encouraging schoolchildren across the municipality to design the official seasonal greeting card."
-        ],
-        "apunte": "Eight editions in, and San Rafael is still a force to be reckoned with in the card contest.",
-        "enVeinte": [
-          "Alejandro Bejan Rodríguez, a Year 6 pupil at Colegio San Rafael, wins the VIII Concurso de Postales Escolares de Navidad de Villaviciosa.",
-          "The contest, organised by the council, has been running for eight years among schoolchildren in the municipality.",
-          "His design becomes the official Christmas greeting card of the municipality."
-        ],
-        "cifra": {
-          "numero": "VIII",
-          "unidad": "editions",
-          "glosa": "The Villaviciosa school Christmas card contest reaches its eighth edition. Eight years of inviting the children of the municipality to put a face to the town's official Christmas."
-        },
-        "palabra": null,
-        "porQue": "The winning card represents the municipality in its official Christmas greetings — it is, quite literally, the face of Villaviciosa during the festive season.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Un élève du San Rafael remporte le concours de cartes de vœux de Noël",
-        "entradilla": "Alejandro Bejan Rodríguez, en CM2, remporte le VIII Concurso de Postales Escolares de Navidad de Villaviciosa.",
-        "cuerpo": [
-          "La mairie de Villaviciosa a désigné le lauréat de la huitième édition de son concours scolaire de cartes de Noël : Alejandro Bejan Rodríguez, élève de CM2 au Colegio San Rafael.",
-          "Depuis huit ans, le concours invite les écoliers de la commune à imaginer le vœu officiel des fêtes."
-        ],
-        "apunte": "Huit éditions au compteur, et le San Rafael continue de faire parler de lui dans les cartes de vœux.",
-        "enVeinte": [
-          "Alejandro Bejan Rodríguez, élève de CM2 au Colegio San Rafael, remporte le VIII Concurso de Postales Escolares de Navidad de Villaviciosa.",
-          "Le concours, organisé par la mairie, est lancé depuis huit ans auprès des écoliers de la commune.",
-          "Son dessin devient le vœu de Noël officiel de la commune."
-        ],
-        "cifra": {
-          "numero": "VIII",
-          "unidad": "éditions",
-          "glosa": "Le concours scolaire de cartes de Noël de Villaviciosa fête sa huitième édition. Huit ans à inviter les enfants de la commune à donner un visage au Noël municipal."
-        },
-        "palabra": null,
-        "porQue": "La carte gagnante représente la commune dans ses vœux officiels de Noël : elle est, au sens propre, le visage de Villaviciosa pendant les fêtes.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Ein Schüler des San Rafael gewinnt den Weihnachtskarten-Wettbewerb",
-        "entradilla": "Alejandro Bejan Rodríguez aus der sechsten Klasse gewinnt den VIII Concurso de Postales Escolares de Navidad de Villaviciosa.",
-        "cuerpo": [
-          "Das Rathaus von Villaviciosa hat den Gewinner der achten Ausgabe seines schulischen Weihnachtskarten-Wettbewerbs bekanntgegeben: Alejandro Bejan Rodríguez, Sechstklässler am Colegio San Rafael.",
-          "Seit acht Jahren motiviert der Wettbewerb die Schulkinder der Gemeinde dazu, die offizielle Weihnachtsgrußkarte zu gestalten."
-        ],
-        "apunte": "Acht Ausgaben, und das San Rafael mischt beim Kartenwettbewerb weiterhin ganz vorne mit.",
-        "enVeinte": [
-          "Alejandro Bejan Rodríguez, Sechstklässler am Colegio San Rafael, gewinnt den VIII Concurso de Postales Escolares de Navidad de Villaviciosa.",
-          "Der vom Rathaus organisierte Wettbewerb wird seit acht Jahren unter den Schulkindern der Gemeinde ausgeschrieben.",
-          "Sein Entwurf wird zur offiziellen Weihnachtsgrußkarte der Gemeinde."
-        ],
-        "cifra": {
-          "numero": "VIII",
-          "unidad": "Ausgaben",
-          "glosa": "Der schulische Weihnachtskarten-Wettbewerb von Villaviciosa feiert seine achte Ausgabe. Acht Jahre, in denen die Kinder der Gemeinde eingeladen werden, dem offiziellen Weihnachten der Stadt ein Gesicht zu geben."
-        },
-        "palabra": null,
-        "porQue": "Die Gewinnerpostkarte vertritt die Gemeinde bei den offiziellen Weihnachtsgrüßen — sie ist buchstäblich das Gesicht von Villaviciosa in der Festzeit.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
     "id": "pilona-arranca-la-27-campana-de-recogida-de-juguetes-de-proteccion-civ",
     "url": "/pilona/pilona-arranca-la-27-campana-de-recogida-de-juguetes-de-proteccion-civ/",
     "concejo": "Piloña",
@@ -10059,25 +10183,25 @@
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad para atraer personas al concejo.",
+    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para difundir allí los atractivos naturales y residenciales del concejo.",
     "cuerpo": [
-      "Villaviciosa ha dado el paso de promocionarse fuera de Asturias. El alcalde Alejandro Vega cerró un pacto con el Centro Asturiano de Barcelona para trabajar juntos en dar a conocer lo que ofrece el concejo: su entorno natural y sus posibilidades como lugar donde vivir.",
-      "El acuerdo abre la puerta a acciones conjuntas de promoción, aunque el material disponible no detalla todavía cuáles serán ni en qué plazos."
+      "El municipio de Villaviciosa ha puesto un pie en Barcelona para atraer tanto a visitantes como a posibles residentes. El alcalde, Alejandro Vega, ha cerrado un convenio con el Centro Asturiano de la ciudad condal para trabajar juntos en esa promoción.",
+      "El acuerdo contempla acciones conjuntas que pongan en valor los recursos naturales del concejo y su oferta residencial, que el propio alcalde califica de calidad."
     ],
-    "apunte": "La diáspora asturiana, primer escaparate para vender el concejo a quien busca dónde echar raíces.",
+    "apunte": "Cuando el mar Cantábrico y la sidrina no llegan solos a Barcelona, hay que ir a contarlo.",
     "enVeinte": [
       "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona.",
-      "El objetivo es promocionar los recursos naturales y las opciones residenciales del concejo fuera de Asturias.",
-      "Por ahora no se conocen las acciones concretas que se derivarán del pacto."
+      "El objetivo es promocionar los recursos naturales y las opciones residenciales del concejo entre la comunidad asturiana de Cataluña.",
+      "No se han dado detalles sobre las acciones concretas ni el calendario previsto."
     ],
     "cifra": null,
     "palabra": null,
-    "porQue": "Si el concejo logra atraer nuevos residentes, puede suponer más actividad económica y frenار la pérdida de población que afecta a toda la comarca.",
+    "porQue": "Si el acuerdo cuaja, Villaviciosa podría atraer nuevos habitantes o inversión desde fuera de Asturias, algo que beneficia a toda la comarca.",
     "etiquetas": [
       "Villaviciosa",
       "promoción",
       "Barcelona",
-      "Alejandro Vega"
+      "residencia"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -10096,65 +10220,67 @@
     "trad": {
       "en": {
         "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the city's Centro Asturiano to attract people to the municipality.",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to promote the municipality's natural attractions and residential offer there.",
         "cuerpo": [
-          "Villaviciosa has taken the step of promoting itself outside Asturias. Mayor Alejandro Vega reached a deal with the Centro Asturiano de Barcelona to work together on raising awareness of what the municipality has to offer: its natural surroundings and its potential as a place to live.",
-          "The agreement opens the door to joint promotional activities, although the available material does not yet detail what these will be or on what timescale."
+          "The municipality of Villaviciosa has made its presence felt in Barcelona, aiming to attract both visitors and potential residents. Mayor Alejandro Vega has reached an agreement with the Centro Asturiano of the Catalan capital to work together on that promotion.",
+          "The agreement includes joint actions to highlight the municipality's natural resources and residential offer, which the mayor himself describes as high quality."
         ],
-        "apunte": "The Asturian diaspora: the first showcase for selling the municipality to those looking for a place to put down roots.",
+        "apunte": "When the Cantabrian Sea and the sidrina don't make it to Barcelona on their own, someone has to go and tell the story.",
         "enVeinte": [
           "Villaviciosa mayor Alejandro Vega has signed an agreement with the Centro Asturiano de Barcelona.",
-          "The aim is to promote the municipality's natural resources and residential options outside Asturias.",
-          "The specific actions that will follow from the agreement are not yet known."
+          "The aim is to promote the municipality's natural resources and residential options among the Asturian community in Catalonia.",
+          "No details have been given about specific actions or the planned timeline."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "If the municipality manages to attract new residents, it could mean greater economic activity and help slow the population loss affecting the entire county.",
+        "porQue": "If the agreement bears fruit, Villaviciosa could attract new residents or investment from outside Asturias — something that benefits the whole county.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
         "titular": "Villaviciosa part à la recherche de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la ville pour attirer des personnes dans la commune.",
+        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour y diffuser les atouts naturels et résidentiels de la commune.",
         "cuerpo": [
-          "Villaviciosa a franchi le pas de se promouvoir en dehors des Asturies. Le maire Alejandro Vega a conclu un pacte avec le Centro Asturiano de Barcelona pour travailler ensemble à faire connaître ce que la commune a à offrir : son environnement naturel et ses atouts en tant que lieu de vie.",
-          "L'accord ouvre la porte à des actions de promotion conjointes, même si le matériel disponible ne précise pas encore lesquelles ni dans quels délais."
+          "La commune de Villaviciosa a pris pied à Barcelone pour attirer aussi bien des visiteurs que de futurs résidents. Le maire, Alejandro Vega, a conclu une convention avec le Centro Asturiano de la capitale catalane afin de travailler ensemble à cette promotion.",
+          "L'accord prévoit des actions communes pour mettre en valeur les ressources naturelles de la commune et son offre résidentielle, que le maire lui-même qualifie de qualité."
         ],
-        "apunte": "La diaspora asturienne, première vitrine pour vendre la commune à ceux qui cherchent où s'établir.",
+        "apunte": "Quand la mer Cantabrique et la sidrina ne se rendent pas seules à Barcelone, il faut aller les raconter.",
         "enVeinte": [
-          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona.",
-          "L'objectif est de promouvoir les ressources naturelles et les possibilités résidentielles de la commune en dehors des Asturies.",
-          "Les actions concrètes qui découleront du pacte ne sont pas encore connues."
+          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelone.",
+          "L'objectif est de promouvoir les ressources naturelles et les options résidentielles de la commune auprès de la communauté asturienne de Catalogne.",
+          "Aucun détail n'a été communiqué sur les actions concrètes ni sur le calendrier prévu."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Si la commune parvient à attirer de nouveaux résidents, cela pourrait se traduire par une activité économique accrue et contribuer à freiner la perte de population qui touche l'ensemble de la comarca.",
+        "porQue": "Si l'accord se concrétise, Villaviciosa pourrait attirer de nouveaux habitants ou des investissements venus de l'extérieur des Asturies, ce qui bénéficierait à toute la commune.",
         "lugar": "",
         "precio": ""
       },
       "de": {
-        "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der Stadt, um Menschen in die Gemeinde zu holen.",
+        "titular": "Villaviciosa sucht in Barcelona neue Einwohner",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um dort die natürlichen Vorzüge und das Wohnangebot der Gemeinde bekannt zu machen.",
         "cuerpo": [
-          "Villaviciosa hat den Schritt gewagt, sich außerhalb Asturiens zu vermarkten. Bürgermeister Alejandro Vega schloss einen Pakt mit dem Centro Asturiano de Barcelona, um gemeinsam bekannt zu machen, was die Gemeinde zu bieten hat: ihre natürliche Umgebung und ihre Möglichkeiten als Wohnort.",
-          "Das Abkommen öffnet die Tür für gemeinsame Werbemaßnahmen, obwohl das vorliegende Material noch nicht darlegt, welche das sein werden oder in welchem Zeitrahmen."
+          "Die Gemeinde Villaviciosa hat in Barcelona Fuß gefasst, um sowohl Besucher als auch mögliche neue Einwohner anzuziehen. Bürgermeister Alejandro Vega hat mit dem Centro Asturiano der katalanischen Hauptstadt eine Vereinbarung getroffen, um gemeinsam an dieser Werbung zu arbeiten.",
+          "Das Abkommen sieht gemeinsame Maßnahmen vor, die die natürlichen Ressourcen der Gemeinde und ihr Wohnangebot in den Vordergrund rücken sollen — Letzteres bezeichnet der Bürgermeister selbst als hochwertig."
         ],
-        "apunte": "Die asturische Diaspora — erstes Schaufenster, um die Gemeinde an jene zu vermarkten, die einen Ort suchen, um sesshaft zu werden.",
+        "apunte": "Wenn das Kantabrische Meer und die sidrina nicht von allein nach Barcelona gelangen, muss jemand hinfahren und davon erzählen.",
         "enVeinte": [
           "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet.",
-          "Ziel ist es, die natürlichen Ressourcen und die Wohnmöglichkeiten der Gemeinde außerhalb Asturiens bekannt zu machen.",
-          "Die konkreten Maßnahmen, die sich aus dem Pakt ergeben werden, sind noch nicht bekannt."
+          "Ziel ist es, die natürlichen Ressourcen und die Wohnmöglichkeiten der Gemeinde bei der asturischen Gemeinschaft in Katalonien zu bewerben.",
+          "Über konkrete Maßnahmen oder einen geplanten Zeitrahmen wurden keine Angaben gemacht."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Gelingt es der Gemeinde, neue Einwohner anzuziehen, könnte das mehr wirtschaftliche Aktivität bedeuten und dem Bevölkerungsschwund entgegenwirken, der die gesamte comarca betrifft.",
+        "porQue": "Wenn das Abkommen Früchte trägt, könnte Villaviciosa neue Einwohner oder Investitionen von außerhalb Asturiens anziehen — was der gesamten Region zugutekäme.",
         "lugar": "",
         "precio": ""
       }
     },
     "revisar": [
       "un acuerdo con el centro asturiano de la",
-      "acuerdo con el centro asturiano de la ciudad"
+      "acuerdo con el centro asturiano de la ciudad",
+      "con el centro asturiano de la ciudad condal",
+      "el centro asturiano de la ciudad condal para"
     ]
   },
   {
@@ -55670,431 +55796,6 @@
       "el fresnedal y amador rodriguez de el taradiellu",
       "fresnedal y amador rodriguez de el taradiellu en",
       "y amador rodriguez de el taradiellu en cardes"
-    ]
-  },
-  {
-    "id": "el-pp-asegura-que-no-hay-motivos-para-la-veda-porque-en-los-rios-hay-m",
-    "url": "/pilona/el-pp-asegura-que-no-hay-motivos-para-la-veda-porque-en-los-rios-hay-m/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "actualidad",
-    "titular": "El PP defiende que los salmones van en aumento",
-    "entradilla": "El diputado Luis Venta pide gestión en lugar de veda y aporta recuentos de buzos que muestran subidas importantes en los ríos asturianos.",
-    "cuerpo": [
-      "El diputado del PP Luis Venta asegura que no hay base técnica para prohibir la pesca del salmón en 2027. En rueda de prensa, acusó a la Consejería de manejar los datos de forma torticera para justificar una decisión que considera caprichosa y sin respaldo científico.",
-      "Los números que aportó Venta son recuentos de buzos en pozos, que él distingue de las capturas. El Sella ha pasado de 226 salmones en 2025 a 439 en 2026; el Cares, de 132 a 417; el Narcea, de 360 a 580; y el Esva, en Canero, de 28 a 95. Venta añadió que en rías como la de Ribadesella siguen entrando salmones estas semanas y que un nuevo recuento en noviembre podría elevar aún más las cifras.",
-      "El diputado no niega que el salmón atraviesa un momento difícil, pero propone un plan de choque: control de vertidos, retirada de obstáculos obsoletos, recuperación de riberas, gestión de depredadores y repoblación con criterios científicos. Mientras tanto, cinco sociedades de pesca fluvial asturianas piden abrir la temporada de 2027 con un cupo de 20 salmones por cuenca; si el Principado rechaza la propuesta, anuncian que no colaborarán en repoblaciones y exigirán que tampoco se autorice la captura del campanu."
-    ],
-    "apunte": "Prohibir o gestionar: esa es la pregunta, y de momento cada parte tiene sus propios números.",
-    "enVeinte": [
-      "El diputado del PP Luis Venta defiende que los recuentos de buzos en los ríos asturianos muestran más salmones en 2026 que en años anteriores, incluido 2019.",
-      "Venta acusa a la Consejería de manipular datos para justificar la veda de 2027 y propone en cambio un plan de gestión integral con medidas nacionales y europeas.",
-      "Cinco sociedades de pesca fluvial piden un cupo de 20 salmones por cuenca para 2027 y amenazan con cortar la colaboración en repoblaciones si el Principado no acepta."
-    ],
-    "cifra": {
-      "numero": "439",
-      "unidad": "salmones contados en el Sella en 2026",
-      "glosa": "Los buzos del Sella encontraron 439 salmones en los pozos este año, frente a 226 en 2025. Venta usa ese dato para argumentar que la población remonta, aunque la Consejería y él no coinciden en cómo interpretar las cifras."
-    },
-    "palabra": {
-      "termino": "campanu",
-      "como": "cam-pá-nu",
-      "definicion": "En Asturias se llama campanu al primer salmón capturado en cada río al inicio de la temporada. Tiene un valor simbólico enorme entre los pescadores y su captura marca el arranque oficial de la campaña salmonera."
-    },
-    "porQue": "Si el Principado mantiene la veda y las sociedades de pesca rompen la colaboración, los ríos del concejo y de la comarca podrían quedarse sin programas de repoblación justo cuando el salmón más los necesita.",
-    "etiquetas": [
-      "salmón",
-      "pesca fluvial",
-      "PP",
-      "medio ambiente"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/09/LUIS-VENTA-Grafica-salmones-scaled.jpeg",
-    "fecha": "2026-09-29T14:55:00.000Z",
-    "fuente": {
-      "nombre": "COPE Ribadesella",
-      "url": "https://coperibadesella.com/29/09/2026/el-pp-asegura-que-no-hay-motivos-para-la-veda-porque-en-los-rios-hay-mas-salmones-que-en-2019/",
-      "titularOriginal": "El PP asegura que no hay motivos para la veda, porque en los ríos hay más salmones que en 2019"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "The PP argues that salmon numbers are on the rise",
-        "entradilla": "MP Luis Venta calls for management instead of a ban and presents diver counts showing significant increases in Asturian rivers.",
-        "cuerpo": [
-          "PP MP Luis Venta says there is no technical basis for banning salmon fishing in 2027. At a press conference, he accused the Regional Department of manipulating data to justify a decision he considers arbitrary and without scientific backing.",
-          "The figures Venta presented are diver counts at river pools, which he distinguishes from catch records. The Sella has gone from 226 salmon in 2025 to 439 in 2026; the Cares, from 132 to 417; the Narcea, from 360 to 580; and the Esva, at Canero, from 28 to 95. Venta added that salmon are still entering estuaries such as the one at Ribadesella in recent weeks, and that a new count in November could push the figures even higher.",
-          "The MP does not deny that salmon are going through a difficult period, but he proposes an action plan: controlling discharges, removing obsolete obstacles, restoring riverbanks, managing predators, and restocking with scientific criteria. Meanwhile, five Asturian freshwater fishing associations are asking for the 2027 season to open with a quota of 20 salmon per river basin; if the Principality rejects the proposal, they warn they will not cooperate in restocking programmes and will demand that the capture of the campanu also be banned."
-        ],
-        "apunte": "Ban or manage: that is the question, and for now each side has its own numbers.",
-        "enVeinte": [
-          "PP MP Luis Venta argues that diver counts in Asturian rivers show more salmon in 2026 than in previous years, including 2019.",
-          "Venta accuses the Regional Department of manipulating data to justify the 2027 ban and instead proposes a comprehensive management plan involving national and European measures.",
-          "Five freshwater fishing associations are asking for a quota of 20 salmon per river basin for 2027 and threaten to cut cooperation on restocking if the Principality does not agree."
-        ],
-        "cifra": {
-          "numero": "439",
-          "unidad": "salmon counted in the Sella in 2026",
-          "glosa": "Divers on the Sella found 439 salmon in the pools this year, compared with 226 in 2025. Venta uses that figure to argue that the population is recovering, though he and the Regional Department do not agree on how to interpret the numbers."
-        },
-        "palabra": {
-          "termino": "campanu",
-          "como": "cam-pá-nu",
-          "definicion": "In Asturias, campanu is the name given to the first salmon caught in each river at the start of the season. It carries great symbolic weight among anglers, and its capture marks the official opening of the salmon fishing campaign."
-        },
-        "porQue": "If the Principality maintains the ban and the fishing associations break off cooperation, the rivers of the municipality and the area could be left without restocking programmes at the very moment salmon need them most.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Le PP soutient que les populations de saumons sont en hausse",
-        "entradilla": "Le député Luis Venta réclame une gestion plutôt qu'une interdiction et présente des comptages de plongeurs montrant des augmentations importantes dans les rivières asturiennes.",
-        "cuerpo": [
-          "Le député du PP Luis Venta affirme qu'il n'existe aucune base technique pour interdire la pêche au saumon en 2027. Lors d'une conférence de presse, il a accusé la Consejería de manipuler les données pour justifier une décision qu'il juge arbitraire et dépourvue de fondement scientifique.",
-          "Les chiffres présentés par Venta sont des comptages de plongeurs dans les fosses, qu'il distingue des captures. Le Sella est passé de 226 saumons en 2025 à 439 en 2026 ; le Cares, de 132 à 417 ; le Narcea, de 360 à 580 ; et l'Esva, à Canero, de 28 à 95. Venta a ajouté que des saumons continuent d'entrer ces dernières semaines dans des rias comme celle de Ribadesella, et qu'un nouveau comptage en novembre pourrait encore faire monter les chiffres.",
-          "Le député ne nie pas que le saumon traverse une période difficile, mais il propose un plan d'action : contrôle des rejets, suppression des obstacles obsolètes, restauration des berges, gestion des prédateurs et repeuplement selon des critères scientifiques. Pendant ce temps, cinq associations asturiennes de pêche en eau douce demandent l'ouverture de la saison 2027 avec un quota de 20 saumons par bassin versant ; si la Principauté rejette la proposition, elles annoncent qu'elles ne coopéreront plus aux programmes de repeuplement et exigeront que la capture du campanu soit elle aussi interdite."
-        ],
-        "apunte": "Interdire ou gérer : telle est la question, et pour l'instant chaque camp a ses propres chiffres.",
-        "enVeinte": [
-          "Le député du PP Luis Venta soutient que les comptages de plongeurs dans les rivières asturiennes montrent davantage de saumons en 2026 que les années précédentes, y compris en 2019.",
-          "Venta accuse la Consejería de manipuler les données pour justifier l'interdiction de 2027 et propose à la place un plan de gestion intégrale incluant des mesures nationales et européennes.",
-          "Cinq associations de pêche en eau douce demandent un quota de 20 saumons par bassin versant pour 2027 et menacent de mettre fin à leur coopération pour les repeuplements si la Principauté n'accepte pas."
-        ],
-        "cifra": {
-          "numero": "439",
-          "unidad": "saumons comptés dans le Sella en 2026",
-          "glosa": "Les plongeurs du Sella ont trouvé 439 saumons dans les fosses cette année, contre 226 en 2025. Venta utilise ce chiffre pour affirmer que la population est en train de se redresser, même si lui et la Consejería ne s'accordent pas sur l'interprétation des données."
-        },
-        "palabra": {
-          "termino": "campanu",
-          "como": "cam-pá-nu",
-          "definicion": "En Asturies, on appelle campanu le premier saumon capturé dans chaque rivière au début de la saison. Il revêt une valeur symbolique considérable pour les pêcheurs et sa capture marque le début officiel de la campagne salmonicole."
-        },
-        "porQue": "Si la Principauté maintient l'interdiction et que les associations de pêche rompent leur coopération, les rivières de la commune et de la zone pourraient se retrouver sans programmes de repeuplement au moment même où le saumon en a le plus besoin.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Die PP argumentiert, dass die Lachsbestände zunehmen",
-        "entradilla": "Abgeordneter Luis Venta fordert ein Bestandsmanagement statt eines Verbots und legt Taucherzählungen vor, die in asturischen Flüssen deutliche Zuwächse zeigen.",
-        "cuerpo": [
-          "Der PP-Abgeordnete Luis Venta erklärt, es gebe keine fachliche Grundlage, um den Lachsfang 2027 zu verbieten. Bei einer Pressekonferenz warf er der Consejería vor, die Daten zu manipulieren, um eine Entscheidung zu rechtfertigen, die er als willkürlich und wissenschaftlich nicht haltbar betrachtet.",
-          "Die Zahlen, die Venta vorlegte, stammen aus Taucherzählungen in Flussgumpen, die er von den Fangstatistiken unterscheidet. Im Sella stieg die Zahl von 226 Lachsen im Jahr 2025 auf 439 im Jahr 2026; im Cares von 132 auf 417; im Narcea von 360 auf 580; und im Esva bei Canero von 28 auf 95. Venta fügte hinzu, dass in diesen Wochen weiterhin Lachse in Mündungen wie die von Ribadesella einwandern und eine neue Zählung im November die Zahlen noch weiter erhöhen könnte.",
-          "Der Abgeordnete bestreitet nicht, dass der Lachs eine schwierige Phase durchmacht, schlägt aber ein Sofortprogramm vor: Kontrolle von Einleitungen, Beseitigung veralteter Hindernisse, Wiederherstellung von Ufern, Regulierung von Raubtieren und Wiederbesatz nach wissenschaftlichen Kriterien. Unterdessen fordern fünf asturische Anglervereine für die Süßwasserfischerei, die Saison 2027 mit einem Kontingent von 20 Lachsen pro Einzugsgebiet zu eröffnen; sollte das Fürstentum den Vorschlag ablehnen, kündigen sie an, die Zusammenarbeit bei Wiederbesatzprogrammen einzustellen, und verlangen, dass dann auch der Fang des campanu nicht genehmigt wird."
-        ],
-        "apunte": "Verbot oder Management: Das ist die Frage, und vorerst hat jede Seite ihre eigenen Zahlen.",
-        "enVeinte": [
-          "Der PP-Abgeordnete Luis Venta argumentiert, dass Taucherzählungen in asturischen Flüssen für 2026 mehr Lachse zeigen als in den Vorjahren, einschließlich 2019.",
-          "Venta wirft der Consejería vor, Daten zu manipulieren, um das Verbot 2027 zu rechtfertigen, und schlägt stattdessen ein umfassendes Managementprogramm mit nationalen und europäischen Maßnahmen vor.",
-          "Fünf Anglervereine für die Süßwasserfischerei fordern für 2027 ein Kontingent von 20 Lachsen pro Einzugsgebiet und drohen damit, die Zusammenarbeit bei Wiederbesatzprogrammen zu beenden, falls das Fürstentum nicht zustimmt."
-        ],
-        "cifra": {
-          "numero": "439",
-          "unidad": "im Sella im Jahr 2026 gezählte Lachse",
-          "glosa": "Taucher im Sella fanden in diesem Jahr 439 Lachse in den Gumpen, gegenüber 226 im Jahr 2025. Venta nutzt diese Zahl, um zu belegen, dass sich der Bestand erholt, obwohl er und die Consejería bei der Interpretation der Daten nicht übereinstimmen."
-        },
-        "palabra": {
-          "termino": "campanu",
-          "como": "cam-pá-nu",
-          "definicion": "In Asturien bezeichnet man als campanu den ersten Lachs, der zu Beginn der Saison in einem Fluss gefangen wird. Unter den Anglern hat er einen hohen symbolischen Stellenwert, und sein Fang markiert den offi"
-        },
-        "porQue": "",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "el sella ha pasado de 226 salmones en",
-      "sella ha pasado de 226 salmones en 2025",
-      "ha pasado de 226 salmones en 2025 a",
-      "pasado de 226 salmones en 2025 a 439",
-      "de 226 salmones en 2025 a 439 en",
-      "226 salmones en 2025 a 439 en 2026",
-      "salmones en 2025 a 439 en 2026 el",
-      "en 2025 a 439 en 2026 el cares",
-      "2025 a 439 en 2026 el cares de",
-      "a 439 en 2026 el cares de 132",
-      "439 en 2026 el cares de 132 a",
-      "en 2026 el cares de 132 a 417",
-      "2026 el cares de 132 a 417 el",
-      "el cares de 132 a 417 el narcea",
-      "cares de 132 a 417 el narcea de",
-      "de 132 a 417 el narcea de 360",
-      "132 a 417 el narcea de 360 a",
-      "a 417 el narcea de 360 a 580",
-      "417 el narcea de 360 a 580 y",
-      "el narcea de 360 a 580 y el",
-      "de 2027 con un cupo de 20 salmones",
-      "2027 con un cupo de 20 salmones por",
-      "con un cupo de 20 salmones por cuenca",
-      "un cupo de 20 salmones por cuenca si",
-      "cupo de 20 salmones por cuenca si el",
-      "de 20 salmones por cuenca si el principado"
-    ]
-  },
-  {
-    "id": "la-fundacion-corripio-alonso-entrega-sus-primeros-galardones-el-2-de-o",
-    "url": "/villaviciosa/la-fundacion-corripio-alonso-entrega-sus-primeros-galardones-el-2-de-o/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "agenda",
-    "titular": "Corripio Alonso entrega sus primeros galardones en Villaviciosa",
-    "entradilla": "La ceremonia es el jueves 2 de octubre en el Teatro Riera, a partir de las seis de la tarde.",
-    "cuerpo": [
-      "La Fundación Corripio Alonso celebra el próximo 2 de octubre la primera entrega de sus galardones. El acto arranca a las 18:00 horas en el Teatro Riera de Villaviciosa.",
-      "Es la primera vez que la fundación reparte estos premios, así que la cita tiene algo de estreno."
-    ],
-    "apunte": "Primera vez que se entregan: todo el mundo llega sin saber si va a ganar.",
-    "enVeinte": [
-      "La Fundación Corripio Alonso entrega sus primeros galardones el 2 de octubre en Villaviciosa.",
-      "El acto es en el Teatro Riera y empieza a las 18:00 horas.",
-      "Es la primera edición de estos premios."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "maliaya",
-      "como": "ma-LIA-ya",
-      "definicion": "Apodo con el que se conoce a Villaviciosa y a sus vecinos. El origen del término es incierto, aunque lo usan con orgullo los propios villaviciosinos para referirse a su villa."
-    },
-    "porQue": "Una nueva fundación local empieza a repartir reconocimientos: vale la pena saber quiénes son y a quién premian.",
-    "etiquetas": [
-      "Fundación Corripio Alonso",
-      "premios",
-      "Teatro Riera",
-      "Villaviciosa"
-    ],
-    "fechaEvento": "2026-10-02",
-    "tipoEvento": "escena",
-    "lugar": "Teatro Riera, Villaviciosa",
-    "hora": "18:00",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/03/31/2026033110091824308.jpg",
-    "fecha": "2026-09-29T10:34:42.000Z",
-    "fuente": {
-      "nombre": "Villaviciosa · feed propio",
-      "url": "https://www.elfielato.es/articulo/villaviciosa/primeros-premios-corripio-alonso/20260929123442104079.html",
-      "titularOriginal": "La Fundación Corripio Alonso entrega sus primeros galardones el 2 de octubre en Villaviciosa"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Corripio Alonso presents its first awards in Villaviciosa",
-        "entradilla": "The ceremony takes place on Thursday, 2 October at the Teatro Riera, starting at six in the evening.",
-        "cuerpo": [
-          "The Fundación Corripio Alonso holds its first awards ceremony on 2 October. The event begins at 18:00 at the Teatro Riera in Villaviciosa.",
-          "It is the first time the foundation has given out these awards, so the occasion has something of a debut about it."
-        ],
-        "apunte": "First edition: everyone arrives without knowing whether they have won.",
-        "enVeinte": [
-          "The Fundación Corripio Alonso presents its first awards on 2 October in Villaviciosa.",
-          "The event is at the Teatro Riera and starts at 18:00.",
-          "This is the first edition of these awards."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "maliaya",
-          "como": "ma-LIA-ya",
-          "definicion": "The nickname by which Villaviciosa and its residents are known. The origin of the term is uncertain, though the people of Villaviciosa themselves use it with pride to refer to their town."
-        },
-        "porQue": "A new local foundation is beginning to hand out recognition: it is worth knowing who they are and who they award.",
-        "lugar": "Teatro Riera, Villaviciosa",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Corripio Alonso remet ses premiers prix à Villaviciosa",
-        "entradilla": "La cérémonie a lieu le jeudi 2 octobre au Teatro Riera, à partir de dix-huit heures.",
-        "cuerpo": [
-          "La Fundación Corripio Alonso organise le 2 octobre la première remise de ses prix. L'événement commence à 18 h 00 au Teatro Riera de Villaviciosa.",
-          "C'est la première fois que la fondation décerne ces récompenses, ce qui donne à la soirée un air de première."
-        ],
-        "apunte": "Première édition : tout le monde arrive sans savoir s'il va gagner.",
-        "enVeinte": [
-          "La Fundación Corripio Alonso remet ses premiers prix le 2 octobre à Villaviciosa.",
-          "L'événement se tient au Teatro Riera et commence à 18 h 00.",
-          "C'est la première édition de ces prix."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "maliaya",
-          "como": "ma-LIA-ya",
-          "definicion": "Le surnom par lequel on désigne Villaviciosa et ses habitants. L'origine du terme est incertaine, mais les Villaviciosins eux-mêmes l'emploient avec fierté pour parler de leur ville."
-        },
-        "porQue": "Une nouvelle fondation locale commence à décerner des distinctions : il vaut la peine de savoir qui elle est et qui elle récompense.",
-        "lugar": "Teatro Riera, Villaviciosa",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Corripio Alonso verleiht seine ersten Auszeichnungen in Villaviciosa",
-        "entradilla": "Die Zeremonie findet am Donnerstag, den 2. Oktober, im Teatro Riera statt und beginnt um achtzehn Uhr.",
-        "cuerpo": [
-          "Die Fundación Corripio Alonso veranstaltet am 2. Oktober die erste Verleihung ihrer Auszeichnungen. Die Veranstaltung beginnt um 18:00 Uhr im Teatro Riera in Villaviciosa.",
-          "Es ist das erste Mal, dass die Stiftung diese Preise vergibt, und so hat der Abend etwas von einer Premiere."
-        ],
-        "apunte": "Erste Ausgabe: Alle kommen, ohne zu wissen, ob sie gewonnen haben.",
-        "enVeinte": [
-          "Die Fundación Corripio Alonso verleiht ihre ersten Auszeichnungen am 2. Oktober in Villaviciosa.",
-          "Die Veranstaltung findet im Teatro Riera statt und beginnt um 18:00 Uhr.",
-          "Es ist die erste Ausgabe dieser Preise."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "maliaya",
-          "como": "ma-LIA-ya",
-          "definicion": "Der Spitzname, unter dem Villaviciosa und seine Bewohner bekannt sind. Der Ursprung des Begriffs ist ungewiss, doch die Einwohner von Villaviciosa verwenden ihn selbst mit Stolz, wenn sie von ihrer Stadt sprechen."
-        },
-        "porQue": "Eine neue lokale Stiftung beginnt, Anerkennungen zu vergeben: Es lohnt sich zu wissen, wer sie sind und wen sie auszeichnen.",
-        "lugar": "Teatro Riera, Villaviciosa",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "camoca-celebra-el-domingo-el-25-aniversario-de-la-recuperacion-de-la-f",
-    "url": "/villaviciosa/camoca-celebra-el-domingo-el-25-aniversario-de-la-recuperacion-de-la-f/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "agenda",
-    "titular": "Camoca celebra el domingo 25 años de la Feria del Lino",
-    "entradilla": "Vicente Alonso, el hostelero detrás de 'Villaviciosa Hermosa', será el pregonero de una feria que ya existía en 1615.",
-    "cuerpo": [
-      "La parroquia de Camoca conmemora este domingo el 25.º aniversario de la recuperación de la Feria del Lino y les Nueces, uno de los mercados tradicionales más antiguos del concejo.",
-      "El encargado de abrir el acto con el pregón será Vicente Alonso, hostelero conocido por impulsar el proyecto 'Villaviciosa Hermosa'."
-    ],
-    "apunte": "Cuatro siglos larga la feria, y el pregonero se la gana haciendo sidrina y promoción local.",
-    "enVeinte": [
-      "Camoca celebra este domingo el 25.º aniversario de la recuperación de la Feria del Lino y les Nueces.",
-      "Vicente Alonso, hostelero y creador de 'Villaviciosa Hermosa', será el pregonero del acto.",
-      "La feria tiene raíces documentadas en 1615, lo que la convierte en una de las más antiguas del oriente asturiano."
-    ],
-    "cifra": {
-      "numero": "1615",
-      "unidad": "año de origen",
-      "glosa": "La Feria del Lino y les Nueces de Camoca aparece ya documentada en 1615, hace más de cuatro siglos. Se recuperó hace 25 años y desde entonces se celebra cada otoño."
-    },
-    "palabra": {
-      "termino": "les Nueces",
-      "como": "les NUE-ces (en asturiano, plural de 'la nuez')",
-      "definicion": "En asturiano, 'les nueces' son las nueces. El otoño era la temporada natural de recolecta, y los mercados tradicionales de la zona juntaban el lino y los frutos secos como productos de temporada."
-    },
-    "porQue": "Una feria de este calibre pone a Camoca en el mapa regional un domingo de otoño y da vida al comercio y la hostelería de toda la zona.",
-    "etiquetas": [
-      "Camoca",
-      "Feria del Lino",
-      "Villaviciosa",
-      "tradición"
-    ],
-    "fechaEvento": "2026-10-04",
-    "tipoEvento": "feria",
-    "lugar": "Camoca",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/09/29/2026092911024257152.jpg",
-    "fecha": "2026-09-29T09:03:15.000Z",
-    "fuente": {
-      "nombre": "Villaviciosa · feed propio",
-      "url": "https://www.elfielato.es/articulo/villaviciosa/camoca-aniversario-recuperacion-feria-lino-nueces/20260929110315104068.html",
-      "titularOriginal": "Camoca celebra el domingo el 25.º aniversario de la recuperación de la Feria del Lino y les Nueces"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Camoca celebrates 25 years of the Feria del Lino this Sunday",
-        "entradilla": "Vicente Alonso, the hotelier behind 'Villaviciosa Hermosa', will give the opening address at a fair that already existed in 1615.",
-        "cuerpo": [
-          "The parish of Camoca marks this Sunday the 25th anniversary of the revival of the Feria del Lino y les Nueces (the Linen and Walnut Fair), one of the oldest traditional markets in the municipality.",
-          "Vicente Alonso, a hotelier known for driving the 'Villaviciosa Hermosa' project, will open the event with the pregón (traditional public address)."
-        ],
-        "apunte": "Four centuries and counting, and the pregonero earns his place by making sidrina and promoting the area.",
-        "enVeinte": [
-          "Camoca celebrates this Sunday the 25th anniversary of the revival of the Feria del Lino y les Nueces.",
-          "Vicente Alonso, hotelier and creator of 'Villaviciosa Hermosa', will deliver the opening address.",
-          "The fair has documented roots going back to 1615, making it one of the oldest in eastern Asturias."
-        ],
-        "cifra": {
-          "numero": "1615",
-          "unidad": "year of origin",
-          "glosa": "The Feria del Lino y les Nueces de Camoca is already documented in 1615, more than four centuries ago. It was revived 25 years ago and has been held every autumn since."
-        },
-        "palabra": {
-          "termino": "les Nueces",
-          "como": "les NUE-ces (in Asturian, plural of 'la nuez')",
-          "definicion": "In Asturian, 'les nueces' means walnuts. Autumn was the natural harvest season, and traditional markets in the area brought together linen and dried fruits as seasonal produce."
-        },
-        "porQue": "A fair of this standing puts Camoca on the regional map on an autumn Sunday and brings life to the trade and hospitality of the whole area.",
-        "lugar": "Camoca",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Camoca fête dimanche les 25 ans de la Feria del Lino",
-        "entradilla": "Vicente Alonso, le restaurateur à l'origine de 'Villaviciosa Hermosa', sera le pregonero d'une foire qui existait déjà en 1615.",
-        "cuerpo": [
-          "La paroisse de Camoca commémore ce dimanche le 25e anniversaire de la renaissance de la Feria del Lino y les Nueces (la foire du Lin et des Noix), l'un des marchés traditionnels les plus anciens de la commune.",
-          "Vicente Alonso, restaurateur connu pour avoir lancé le projet 'Villaviciosa Hermosa', ouvrira la manifestation avec le pregón (discours d'ouverture traditionnel)."
-        ],
-        "apunte": "Quatre siècles de foire, et le pregonero la mérite en faisant de la sidrina et de la promotion locale.",
-        "enVeinte": [
-          "Camoca fête ce dimanche le 25e anniversaire de la renaissance de la Feria del Lino y les Nueces.",
-          "Vicente Alonso, restaurateur et créateur de 'Villaviciosa Hermosa', sera le pregonero de l'événement.",
-          "La foire a des racines documentées remontant à 1615, ce qui en fait l'une des plus anciennes de l'est des Asturies."
-        ],
-        "cifra": {
-          "numero": "1615",
-          "unidad": "année d'origine",
-          "glosa": "La Feria del Lino y les Nueces de Camoca est déjà documentée en 1615, il y a plus de quatre siècles. Elle a été relancée il y a 25 ans et se tient chaque automne depuis lors."
-        },
-        "palabra": {
-          "termino": "les Nueces",
-          "como": "les NUE-ces (en asturien, pluriel de 'la nuez')",
-          "definicion": "En asturien, 'les nueces' désigne les noix. L'automne était la saison naturelle de la récolte, et les marchés traditionnels de la région rassemblaient le lin et les fruits secs comme produits de saison."
-        },
-        "porQue": "Une foire de cette envergure met Camoca sur la carte régionale un dimanche d'automne et donne vie au commerce et à la restauration de toute la zone.",
-        "lugar": "Camoca",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Camoca feiert am Sonntag 25 Jahre Feria del Lino",
-        "entradilla": "Vicente Alonso, der Gastronom hinter 'Villaviciosa Hermosa', wird der Pregonero einer Messe sein, die bereits 1615 existierte.",
-        "cuerpo": [
-          "Die Pfarrgemeinde Camoca begeht diesen Sonntag das 25-jährige Jubiläum der Wiederbelebung der Feria del Lino y les Nueces (Flachs- und Nussmesse), einem der ältesten traditionellen Märkte der Gemeinde.",
-          "Vicente Alonso, ein Gastronom, der für die Förderung des Projekts 'Villaviciosa Hermosa' bekannt ist, wird die Veranstaltung mit dem Pregón (traditionelle Eröffnungsansprache) eröffnen."
-        ],
-        "apunte": "Vier Jahrhunderte Markt – und der Pregonero verdient sich seinen Platz mit Sidrina und lokaler Werbung.",
-        "enVeinte": [
-          "Camoca feiert diesen Sonntag das 25-jährige Jubiläum der Wiederbelebung der Feria del Lino y les Nueces.",
-          "Vicente Alonso, Gastronom und Gründer von 'Villaviciosa Hermosa', wird die Eröffnungsansprache halten.",
-          "Die Messe hat dokumentierte Wurzeln bis ins Jahr 1615 und ist damit eine der ältesten in Ostasturien."
-        ],
-        "cifra": {
-          "numero": "1615",
-          "unidad": "Gründungsjahr",
-          "glosa": "Die Feria del Lino y les Nueces de Camoca ist bereits für das Jahr 1615 belegt, vor mehr als vier Jahrhunderten. Sie wurde vor 25 Jahren wiederbelebt und wird seitdem jeden Herbst abgehalten."
-        },
-        "palabra": {
-          "termino": "les Nueces",
-          "como": "les NUE-ces (auf Asturisch, Plural von 'la nuez')",
-          "definicion": "Auf Asturisch bedeutet 'les nueces' Walnüsse. Der Herbst war die natürliche Erntezeit, und auf den traditionellen Märkten der Region wurden Flachs und Trockenfrüchte als Saisonprodukte zusammen angeboten."
-        },
-        "porQue": "Eine Messe dieser Bedeutung setzt Camoca an einem Herbstsonntag auf die regionale Landkarte und belebt Handel und Gastronomie der gesamten Umgebung.",
-        "lugar": "Camoca",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "domingo el 25 aniversario de la recuperacion de",
-      "el 25 aniversario de la recuperacion de la",
-      "25 aniversario de la recuperacion de la feria",
-      "aniversario de la recuperacion de la feria del",
-      "de la recuperacion de la feria del lino",
-      "la recuperacion de la feria del lino y",
-      "recuperacion de la feria del lino y les",
-      "de la feria del lino y les nueces"
     ]
   }
 ]
