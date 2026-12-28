@@ -1,20 +1,15 @@
 {
-  "fecha": "2026-12-27T20:15:53.362Z",
+  "fecha": "2026-12-28T06:10:17.230Z",
   "puntos": [
     {
-      "concejo": "Villaviciosa",
-      "frase": "El alcalde de Villaviciosa publica hoy los informes que defienden el convenio urbanístico atacado por el PP.",
-      "enlace": "/villaviciosa/el-alcalde-de-villaviciosa-defiende-el-convenio-urbanistico-que-critic/"
-    },
-    {
       "concejo": "Piloña",
-      "frase": "Villaviciosa busca nuevos vecinos entre los asturianos emigrados a Barcelona.",
+      "frase": "Villaviciosa va a Barcelona a buscar vecinos nuevos para el concejo.",
       "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     },
     {
-      "concejo": "Nava",
-      "frase": "González y Eva Fernández ganan la San Silvestre de Riosa ante casi medio centenar de corredores.",
-      "enlace": "/nava/andres-gonzalez-y-eva-fernandez-ganan-la-san-silvestre-de-riosa/"
+      "concejo": "Piloña",
+      "frase": "Ribadesella tendrá una carrera de unicornios hinchables en la ría.",
+      "enlace": "/pilona/ribadesella-acogera-en-2027-el-i-ascenso-descenso-del-sella-en-flotado/"
     }
   ]
 }
