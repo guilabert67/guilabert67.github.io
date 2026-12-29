@@ -1,5 +1,474 @@
 [
   {
+    "id": "borja-martinez-y-carla-fernandez-vencen-en-la-xii-carrera-de-los-inoce",
+    "url": "/pilona/borja-martinez-y-carla-fernandez-vencen-en-la-xii-carrera-de-los-inoce/",
+    "concejo": "Piloña",
+    "concejoSlug": "pilona",
+    "seccion": "deporte-y-cultura",
+    "titular": "Borja Martínez y Carla Fernández ganan en Arriondas",
+    "entradilla": "La carrera benéfica del 28 de diciembre reunió a 266 atletas y recaudó fondos para el viaje de fin de etapa del CP Río Sella.",
+    "cuerpo": [
+      "La XII edición de la Carrera de los Inocentes se disputó en Arriondas con 266 participantes repartidos en varias categorías. El objetivo era el de siempre: llenar la hucha del viaje de estudios del alumnado de 6º de Primaria del Colegio Público Río Sella.",
+      "En la carrera masculina se impuso el cangués Borja Martínez, del equipo La Czal Team. Enrique Pérez llegó segundo y el podio lo completaron, compartiendo el tercer puesto, el parragués Pedro Vázquez y el riosellano Pelayo Roza: entraron tan juntos que la organización decidió darles el premio a los dos.",
+      "En categoría femenina, la victoria fue para la cadete riosellana Carla Fernández Tejero. Tras ella llegaron la local Andrea Rodríguez Alonso y Tania Huerta."
+    ],
+    "apunte": "Codo a codo hasta el final: el tercer puesto masculino acabó en empate y la organización hizo lo único decente, repartirlo.",
+    "enVeinte": [
+      "La XII Carrera de los Inocentes de Arriondas reunió a 266 atletas el 28 de diciembre para recaudar fondos para el viaje escolar del CP Río Sella.",
+      "Borja Martínez ganó en hombres y Carla Fernández Tejero en mujeres; el tercer puesto masculino se compartió entre Pedro Vázquez y Pelayo Roza al cruzar la meta juntos.",
+      "La prueba tiene carácter benéfico y su beneficiaria es la clase de 6º de Primaria del colegio local."
+    ],
+    "cifra": {
+      "numero": "266",
+      "unidad": "atletas",
+      "glosa": "Doscientos sesenta y seis corredores se alinearon en Arriondas para esta carrera popular. No está mal para una prueba de fin de año cuyo premio gordo no es un trofeo sino ayudar a unos críos a llegar de viaje de estudios."
+    },
+    "palabra": null,
+    "porQue": "El dinero recaudado va directo al viaje de fin de etapa de los alumnos de 6º del CP Río Sella, así que cada dorsal vendido es un euro más en la hucha de esos chavales.",
+    "etiquetas": [
+      "atletismo popular",
+      "Arriondas",
+      "carrera benéfica",
+      "CP Río Sella"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "Arriondas",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/12/CARRERA-INOCENTES-2026-Arriondas-3-scaled.jpeg",
+    "fecha": "2026-12-29T16:06:39.000Z",
+    "fuente": {
+      "nombre": "COPE Ribadesella",
+      "url": "https://coperibadesella.com/29/12/2026/borja-martinez-y-carla-fernandez-vencen-en-la-xii-carrera-de-los-inocentes-de-arriondas/",
+      "titularOriginal": "Borja Martínez y Carla Fernández vencen en la XII Carrera de los Inocentes de Arriondas"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Borja Martínez and Carla Fernández win in Arriondas",
+        "entradilla": "The charity race on 28 December brought together 266 athletes and raised funds for the end-of-primary school trip at CP Río Sella.",
+        "cuerpo": [
+          "The twelfth edition of the Carrera de los Inocentes was held in Arriondas with 266 participants across several categories. The goal was the same as always: to fill the piggy bank for the Year 6 school trip at CP Río Sella.",
+          "In the men's race, Borja Martínez, from Cangas de Onís and running for La Czal Team, took victory. Enrique Pérez finished second, and the podium was completed by Pedro Vázquez, from Parres, and Pelayo Roza, from Ribadesella, who shared third place: they crossed the line so close together that the organisers decided to award the prize to both.",
+          "In the women's category, victory went to Carla Fernández Tejero, a junior athlete from Ribadesella. Behind her came local runner Andrea Rodríguez Alonso and Tania Huerta."
+        ],
+        "apunte": "Neck and neck to the finish: the men's third place ended in a tie, and the organisers did the only decent thing — they shared it.",
+        "enVeinte": [
+          "The twelfth Carrera de los Inocentes in Arriondas brought together 266 athletes on 28 December to raise funds for the CP Río Sella school trip.",
+          "Borja Martínez won the men's race and Carla Fernández Tejero won the women's; third place in the men's race was shared between Pedro Vázquez and Pelayo Roza after they crossed the line together.",
+          "The race is a charity event and its beneficiary is the Year 6 class at the local school."
+        ],
+        "cifra": {
+          "numero": "266",
+          "unidad": "athletes",
+          "glosa": "Two hundred and sixty-six runners lined up in Arriondas for this popular race. Not bad for an end-of-year event whose top prize is not a trophy but helping a group of kids get to their school trip."
+        },
+        "palabra": null,
+        "porQue": "The money raised goes directly towards the end-of-primary school trip for the Year 6 pupils at CP Río Sella, so every race number sold is one more euro in those children's kitty.",
+        "lugar": "Arriondas",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Borja Martínez et Carla Fernández s'imposent à Arriondas",
+        "entradilla": "La course caritative du 28 décembre a réuni 266 athlètes et permis de collecter des fonds pour le voyage de fin de cycle du CP Río Sella.",
+        "cuerpo": [
+          "La douzième édition de la Carrera de los Inocentes s'est disputée à Arriondas avec 266 participants répartis en plusieurs catégories. L'objectif était toujours le même : renflouer la tirelire du voyage scolaire des élèves de CM2 du CP Río Sella.",
+          "Dans la course masculine, c'est le canguès Borja Martínez, de l'équipe La Czal Team, qui s'est imposé. Enrique Pérez a terminé deuxième, et le podium a été complété par Pedro Vázquez, de Parres, et Pelayo Roza, de Ribadesella, qui ont partagé la troisième place : ils sont arrivés si proches que l'organisation a décidé de leur attribuer le prix à tous les deux.",
+          "Chez les femmes, la victoire est revenue à la cadette riosellana Carla Fernández Tejero. Derrière elle ont terminé la locale Andrea Rodríguez Alonso et Tania Huerta."
+        ],
+        "apunte": "Coude à coude jusqu'au bout : la troisième place masculine s'est achevée sur une égalité, et l'organisation a fait la seule chose raisonnable — la partager.",
+        "enVeinte": [
+          "La douzième Carrera de los Inocentes d'Arriondas a réuni 266 athlètes le 28 décembre pour collecter des fonds pour le voyage scolaire du CP Río Sella.",
+          "Borja Martínez a gagné chez les hommes et Carla Fernández Tejero chez les femmes ; la troisième place masculine a été partagée entre Pedro Vázquez et Pelayo Roza, qui ont franchi la ligne d'arrivée ensemble.",
+          "L'épreuve a un caractère caritatif et sa bénéficiaire est la classe de CM2 de l'école locale."
+        ],
+        "cifra": {
+          "numero": "266",
+          "unidad": "athlètes",
+          "glosa": "Deux cent soixante-six coureurs se sont alignés à Arriondas pour cette course populaire. Pas mal pour une épreuve de fin d'année dont le premier prix n'est pas un trophée, mais l'aide à quelques enfants pour partir en voyage scolaire."
+        },
+        "palabra": null,
+        "porQue": "L'argent collecté va directement financer le voyage de fin de cycle des élèves de CM2 du CP Río Sella : chaque dossard vendu, c'est un euro de plus dans la tirelire de ces enfants.",
+        "lugar": "Arriondas",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Borja Martínez und Carla Fernández siegen in Arriondas",
+        "entradilla": "Das Benefizrennen vom 28. Dezember versammelte 266 Athleten und sammelte Gelder für die Abschlussfahrt des CP Río Sella.",
+        "cuerpo": [
+          "Die zwölfte Ausgabe der Carrera de los Inocentes fand in Arriondas mit 266 Teilnehmern in mehreren Kategorien statt. Das Ziel war wie immer dasselbe: die Reisekasse für den Schulausflug der sechsten Klasse des CP Río Sella zu füllen.",
+          "Im Männerrennen setzte sich Borja Martínez aus Cangas de Onís vom Team La Czal Team durch. Enrique Pérez belegte den zweiten Platz, das Podium vervollständigten Pedro Vázquez aus Parres und Pelayo Roza aus Ribadesella, die sich den dritten Platz teilten: Sie liefen so dicht zusammen ins Ziel, dass die Organisation entschied, den Preis beiden zuzuerkennen.",
+          "Bei den Frauen gewann die Juniorin Carla Fernández Tejero aus Ribadesella. Hinter ihr folgten die Lokalmatadorin Andrea Rodríguez Alonso und Tania Huerta."
+        ],
+        "apunte": "Bis ins Ziel Seite an Seite: Der dritte Platz bei den Männern endete unentschieden, und die Organisation tat das Einzig-Vernünftige — und teilte ihn.",
+        "enVeinte": [
+          "Die zwölfte Carrera de los Inocentes in Arriondas versammelte am 28. Dezember 266 Athleten, um Gelder für die Abschlussfahrt des CP Río Sella zu sammeln.",
+          "Borja Martínez gewann bei den Männern und Carla Fernández Tejero bei den Frauen; der dritte Platz bei den Männern wurde zwischen Pedro Vázquez und Pelayo Roza geteilt, die gemeinsam ins Ziel liefen.",
+          "Das Rennen hat Benefizcharakter und Nutzniesserin ist die sechste Klasse der lokalen Schule."
+        ],
+        "cifra": {
+          "numero": "266",
+          "unidad": "Athleten",
+          "glosa": "Zweihundertsechsundsechzig Läufer gingen in Arriondas bei diesem Volksrennen an den Start. Kein schlechtes Ergebnis für einen Jahresabschlaufwettbewerb, dessen Hauptpreis kein Pokal ist, sondern die Unterstützung einiger Kinder auf ihrem Schulausflug."
+        },
+        "palabra": null,
+        "porQue": "Das gesammelte Geld geht direkt an die Abschlussfahrt der Sechstklässler des CP Río Sella — jede verkaufte Startnummer ist ein Euro mehr in der Spardose dieser Kinder.",
+        "lugar": "Arriondas",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "viaje de estudios del alumnado de 6 de",
+      "de estudios del alumnado de 6 de primaria",
+      "estudios del alumnado de 6 de primaria del",
+      "el parragues pedro vazquez y el riosellano pelayo",
+      "parragues pedro vazquez y el riosellano pelayo roza"
+    ]
+  },
+  {
+    "id": "villaviciosa-acerca-la-magia-del-alumbrado-navideno-a-los-mayores-de-l",
+    "url": "/villaviciosa/villaviciosa-acerca-la-magia-del-alumbrado-navideno-a-los-mayores-de-l/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "Las luces navideñas llegan a las residencias de Villaviciosa",
+    "entradilla": "El Ayuntamiento repite por sexto año el programa que acerca la iluminación navideña a los mayores que no pueden salir a verla.",
+    "cuerpo": [
+      "El Ayuntamiento de Villaviciosa organiza una vez más «Luces para Nuestros Mayores», una iniciativa que desde hace seis años lleva el alumbrado navideño a quienes viven en las residencias del concejo.",
+      "El programa se enmarca en las líneas municipales de envejecimiento activo y de atención a la soledad no deseada."
+    ],
+    "apunte": "Seis años seguidos: hay tradiciones que merecen serlo.",
+    "enVeinte": [
+      "El Ayuntamiento de Villaviciosa lleva por sexto año consecutivo el alumbrado navideño a las residencias del concejo.",
+      "La iniciativa se llama «Luces para Nuestros Mayores» y se integra en los programas municipales contra la soledad no deseada.",
+      "El objetivo es que los mayores que no pueden salir a la calle también disfruten de la magia de las luces de Navidad."
+    ],
+    "cifra": {
+      "numero": "6",
+      "unidad": "años",
+      "glosa": "Lleva seis ediciones consecutivas este programa, lo que lo convierte ya en una cita fija del calendario navideño municipal de Villaviciosa."
+    },
+    "palabra": null,
+    "porQue": "Si tienes un familiar en una residencia del concejo, esta iniciativa es una forma de que las fiestas también lleguen hasta donde él o ella está.",
+    "etiquetas": [
+      "mayores",
+      "Navidad",
+      "Villaviciosa",
+      "envejecimiento activo"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/villaviciosa-acerca-la-magia-del-alumbrado-navideno-a-73035.jpg",
+    "fecha": "2026-12-29T15:51:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-asturias/villaviciosa-acerca-la-magia-del-alumbrado-navideno-a-los-mayores-de-las-residencias-del-concejo-11277853.html",
+      "titularOriginal": "Villaviciosa acerca la magia del alumbrado navideño a los mayores de las residencias del concejo"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Christmas lights come to Villaviciosa's care homes",
+        "entradilla": "The council is running for the sixth year the programme that brings festive lighting to elderly residents who cannot go out to see it.",
+        "cuerpo": [
+          "The Villaviciosa council is once again organising «Luces para Nuestros Mayores», an initiative that for six years has been bringing Christmas lights to people living in the municipality's care homes.",
+          "The programme forms part of the municipal policies on active ageing and tackling unwanted loneliness."
+        ],
+        "apunte": "Six years in a row: some traditions earn that name.",
+        "enVeinte": [
+          "The Villaviciosa council is bringing Christmas lighting to the municipality's care homes for the sixth consecutive year.",
+          "The initiative is called «Luces para Nuestros Mayores» and is part of the municipal programmes against unwanted loneliness.",
+          "The aim is for elderly residents who cannot go outside to also enjoy the magic of Christmas lights."
+        ],
+        "cifra": {
+          "numero": "6",
+          "unidad": "years",
+          "glosa": "This programme has now run for six consecutive editions, making it a fixed date in Villaviciosa's municipal Christmas calendar."
+        },
+        "palabra": null,
+        "porQue": "If you have a relative in a care home in the municipality, this initiative is a way of making sure the festive season reaches wherever they are.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Les lumières de Noël arrivent dans les maisons de retraite de Villaviciosa",
+        "entradilla": "La mairie reconduit pour la sixième année le programme qui apporte les illuminations de Noël aux personnes âgées ne pouvant pas sortir pour les voir.",
+        "cuerpo": [
+          "La mairie de Villaviciosa organise une nouvelle fois «Luces para Nuestros Mayores», une initiative qui, depuis six ans, apporte les illuminations de Noël aux résidents des maisons de retraite de la commune.",
+          "Le programme s'inscrit dans les politiques municipales de vieillissement actif et de lutte contre la solitude non désirée."
+        ],
+        "apunte": "Six années de suite : certaines traditions méritent de l'être.",
+        "enVeinte": [
+          "La mairie de Villaviciosa apporte pour la sixième année consécutive les illuminations de Noël dans les maisons de retraite de la commune.",
+          "L'initiative s'appelle «Luces para Nuestros Mayores» et s'intègre dans les programmes municipaux contre la solitude non désirée.",
+          "L'objectif est que les personnes âgées ne pouvant pas sortir profitent elles aussi de la magie des lumières de Noël."
+        ],
+        "cifra": {
+          "numero": "6",
+          "unidad": "ans",
+          "glosa": "Ce programme en est à sa sixième édition consécutive, ce qui en fait désormais un rendez-vous incontournable du calendrier de Noël municipal de Villaviciosa."
+        },
+        "palabra": null,
+        "porQue": "Si vous avez un proche dans une maison de retraite de la commune, cette initiative est une façon de faire en sorte que les fêtes arrivent aussi jusqu'à lui ou elle.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Weihnachtslichter kommen in die Pflegeheime von Villaviciosa",
+        "entradilla": "Das Rathaus führt zum sechsten Mal das Programm durch, das festliche Beleuchtung zu älteren Menschen bringt, die nicht selbst hinausgehen können, um sie zu sehen.",
+        "cuerpo": [
+          "Das Rathaus von Villaviciosa organisiert erneut «Luces para Nuestros Mayores», eine Initiative, die seit sechs Jahren Weihnachtsbeleuchtung zu den Bewohnerinnen und Bewohnern der Pflegeheime in der Gemeinde bringt.",
+          "Das Programm ist Teil der kommunalen Leitlinien zu aktivem Altern und zur Bekämpfung ungewollter Einsamkeit."
+        ],
+        "apunte": "Sechs Jahre in Folge: Manche Traditionen verdienen diesen Namen.",
+        "enVeinte": [
+          "Das Rathaus von Villaviciosa bringt zum sechsten Mal in Folge Weihnachtsbeleuchtung in die Pflegeheime der Gemeinde.",
+          "Die Initiative heißt «Luces para Nuestros Mayores» und ist Teil der kommunalen Programme gegen ungewollte Einsamkeit.",
+          "Ziel ist es, dass auch ältere Menschen, die nicht auf die Straße gehen können, den Zauber der Weihnachtslichter erleben."
+        ],
+        "cifra": {
+          "numero": "6",
+          "unidad": "Jahre",
+          "glosa": "Das Programm findet nun zum sechsten Mal in Folge statt und ist damit ein fester Bestandteil des Weihnachtskalenders der Gemeinde Villaviciosa."
+        },
+        "palabra": null,
+        "porQue": "Wenn Sie ein Familienmitglied in einem Pflegeheim der Gemeinde haben, ist diese Initiative eine Möglichkeit, dafür zu sorgen, dass die Festtage auch dorthin gelangen, wo er oder sie lebt.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
+    "id": "la-antartida-sera-el-tema-central-de-la-sexta-edicion-de-navidades-con",
+    "url": "/villaviciosa/la-antartida-sera-el-tema-central-de-la-sexta-edicion-de-navidades-con/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "La Antártida llega al Teatro Riera el martes",
+    "entradilla": "La sexta edición de «Navidades ConCiencia» dedica su jornada final al continente helado y su papel en el clima del planeta.",
+    "cuerpo": [
+      "El martes 30 de diciembre, el Teatro Riera de Villaviciosa acoge dos conferencias sobre la Antártida dentro del ciclo «Navidades ConCiencia», que llega a su sexta edición.",
+      "Las charlas abordarán la influencia del continente helado en la regulación del clima terrestre y la riqueza de los mares antárticos."
+    ],
+    "apunte": "El polo sur, en Villaviciosa. Hay cosas peores para el 30 de diciembre.",
+    "enVeinte": [
+      "El 30 de diciembre el Teatro Riera acoge dos conferencias sobre la Antártida con entrada libre.",
+      "El ciclo «Navidades ConCiencia» llega a su sexta edición con el continente helado como protagonista.",
+      "Las charlas tratan el papel de la Antártida en el clima global y la biodiversidad de sus mares."
+    ],
+    "cifra": null,
+    "palabra": null,
+    "porQue": "Entrada libre y en casa: una manera de terminar las fiestas aprendiendo algo sin salir del concejo.",
+    "etiquetas": [
+      "Villaviciosa",
+      "Navidades ConCiencia",
+      "ciencia",
+      "Teatro Riera"
+    ],
+    "fechaEvento": "2025-12-30",
+    "tipoEvento": "taller",
+    "lugar": "Teatro Riera, Villaviciosa",
+    "hora": "",
+    "precio": "gratis",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/la-antartida-sera-el-tema-central-de-la-sexta-edicion-73036.jpg",
+    "fecha": "2026-12-29T15:51:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-asturias/la-antartida-sera-el-tema-central-de-la-sexta-edicion-de-navidades-conciencia-en-villaviciosa-11277852.html",
+      "titularOriginal": "La Antártida será el tema central de la sexta edición de «Navidades ConCiencia» en Villaviciosa"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Antarctica comes to the Teatro Riera on Tuesday",
+        "entradilla": "The sixth edition of «Navidades ConCiencia» dedicates its final day to the frozen continent and its role in the planet's climate.",
+        "cuerpo": [
+          "On Tuesday 30 December, the Teatro Riera in Villaviciosa hosts two talks about Antarctica as part of the «Navidades ConCiencia» series, now in its sixth edition.",
+          "The talks will cover the frozen continent's influence on the regulation of Earth's climate and the richness of the Antarctic seas."
+        ],
+        "apunte": "The South Pole, in Villaviciosa. There are worse ways to spend 30 December.",
+        "enVeinte": [
+          "On 30 December the Teatro Riera hosts two free-admission talks about Antarctica.",
+          "The «Navidades ConCiencia» series reaches its sixth edition with the frozen continent as its theme.",
+          "The talks cover Antarctica's role in global climate and the biodiversity of its seas."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Free admission and close to home: a way to end the holidays learning something without leaving the municipality.",
+        "lugar": "Teatro Riera, Villaviciosa",
+        "precio": "free"
+      },
+      "fr": {
+        "titular": "L'Antarctique s'invite au Teatro Riera mardi",
+        "entradilla": "La sixième édition de «Navidades ConCiencia» consacre sa dernière journée au continent gelé et à son rôle dans le climat de la planète.",
+        "cuerpo": [
+          "Le mardi 30 décembre, le Teatro Riera de Villaviciosa accueille deux conférences sur l'Antarctique dans le cadre du cycle «Navidades ConCiencia», qui en est à sa sixième édition.",
+          "Les conférences porteront sur l'influence du continent gelé dans la régulation du climat terrestre et sur la richesse des mers antarctiques."
+        ],
+        "apunte": "Le pôle Sud, à Villaviciosa. Il y a des façons bien moins agréables de passer le 30 décembre.",
+        "enVeinte": [
+          "Le 30 décembre, le Teatro Riera accueille deux conférences sur l'Antarctique, entrée libre.",
+          "Le cycle «Navidades ConCiencia» atteint sa sixième édition avec le continent gelé comme fil rouge.",
+          "Les conférences traitent du rôle de l'Antarctique dans le climat mondial et de la biodiversité de ses mers."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Entrée libre et à deux pas de chez soi : une façon de terminer les fêtes en apprenant quelque chose sans quitter la commune.",
+        "lugar": "Teatro Riera, Villaviciosa",
+        "precio": "gratuit"
+      },
+      "de": {
+        "titular": "Die Antarktis kommt am Dienstag ins Teatro Riera",
+        "entradilla": "Die sechste Ausgabe von «Navidades ConCiencia» widmet ihren Abschlusstag dem gefrorenen Kontinent und seiner Rolle im Klima der Erde.",
+        "cuerpo": [
+          "Am Dienstag, dem 30. Dezember, empfängt das Teatro Riera in Villaviciosa zwei Vorträge über die Antarktis im Rahmen des Zyklus «Navidades ConCiencia», der nun seine sechste Ausgabe erlebt.",
+          "Die Vorträge befassen sich mit dem Einfluss des gefrorenen Kontinents auf die Regulierung des Erdklimas sowie mit dem Reichtum der antarktischen Meere."
+        ],
+        "apunte": "Der Südpol, in Villaviciosa. Es gibt Schlimmeres für den 30. Dezember.",
+        "enVeinte": [
+          "Am 30. Dezember finden im Teatro Riera zwei Vorträge über die Antarktis mit freiem Eintritt statt.",
+          "Der Zyklus «Navidades ConCiencia» erreicht seine sechste Ausgabe – mit dem gefrorenen Kontinent als Hauptthema.",
+          "Die Vorträge behandeln die Rolle der Antarktis im globalen Klima und die Artenvielfalt ihrer Meere."
+        ],
+        "cifra": null,
+        "palabra": null,
+        "porQue": "Freier Eintritt und vor der Haustür: eine Möglichkeit, die Feiertage mit etwas Neuem abzuschließen, ohne die Gemeinde zu verlassen.",
+        "lugar": "Teatro Riera, Villaviciosa",
+        "precio": "kostenlos"
+      }
+    },
+    "revisar": [
+      "del continente helado en la regulacion del clima",
+      "continente helado en la regulacion del clima terrestre",
+      "helado en la regulacion del clima terrestre y",
+      "en la regulacion del clima terrestre y la"
+    ]
+  },
+  {
+    "id": "la-ruta-de-los-belenes-de-villaviciosa-ya-supera-los-11-000-visitantes",
+    "url": "/villaviciosa/la-ruta-de-los-belenes-de-villaviciosa-ya-supera-los-11-000-visitantes/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "deporte-y-cultura",
+    "titular": "Los belenes de Villaviciosa rozan el récord",
+    "entradilla": "La ruta ya ha recibido más de 11.000 visitas y aún quedan días para su cierre, el 5 de enero.",
+    "cuerpo": [
+      "La Ruta de los Belenes de Villaviciosa ha superado los 11.000 visitantes antes de llegar a su último día, el 5 de enero.",
+      "Con esa cifra en la mano, todo apunta a que el cierre dejará un número de visitas récord para la edición."
+    ],
+    "apunte": "Queda poco: si aún no has ido, el 5 de enero es la última oportunidad.",
+    "enVeinte": [
+      "La Ruta de los Belenes de Villaviciosa ha superado los 11.000 visitantes antes de cerrar.",
+      "El último día para recorrerla es el 5 de enero.",
+      "Se espera que al cierre se alcance una cifra récord de asistencia."
+    ],
+    "cifra": {
+      "numero": "11.000",
+      "unidad": "visitantes",
+      "glosa": "Es la cifra que ya ha alcanzado la ruta antes de terminar, con días aún por delante. La organización da por hecho que el dato final superará cualquier edición anterior."
+    },
+    "palabra": null,
+    "porQue": "Si vives en el concejo y no has pasado por los belenes, tienes hasta el 5 de enero: después habrá que esperar a las próximas navidades.",
+    "etiquetas": [
+      "Villaviciosa",
+      "belenes",
+      "Navidad",
+      "turismo"
+    ],
+    "fechaEvento": "2026-01-05",
+    "tipoEvento": "expo",
+    "lugar": "Villaviciosa",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/12/29/2026122911081652442.jpg",
+    "fecha": "2026-12-29T10:09:22.000Z",
+    "fuente": {
+      "nombre": "Villaviciosa · feed propio",
+      "url": "https://www.elfielato.es/comarca-de-la-sidra/villaviciosa/ruta-belenes-villaviciosa-record/20261229110922106885.html",
+      "titularOriginal": "La Ruta de los Belenes de Villaviciosa ya supera los 11.000 visitantes"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa's nativity trail is nearing a record",
+        "entradilla": "La Ruta de los Belenes de Villaviciosa has already received more than 11,000 visits, and there are still days to go before it closes on 5 January.",
+        "cuerpo": [
+          "La Ruta de los Belenes de Villaviciosa has passed 11,000 visitors before reaching its final day, 5 January.",
+          "With that figure in hand, everything points to the closing day delivering a record number of visits for this edition."
+        ],
+        "apunte": "Time is running out: if you haven't been yet, 5 January is your last chance.",
+        "enVeinte": [
+          "La Ruta de los Belenes de Villaviciosa has passed 11,000 visitors before closing.",
+          "The last day to visit is 5 January.",
+          "A record attendance figure is expected by the time it closes."
+        ],
+        "cifra": {
+          "numero": "11,000",
+          "unidad": "visitors",
+          "glosa": "This is the figure the trail has already reached before it ends, with days still to come. The organisers take it as given that the final number will surpass any previous edition."
+        },
+        "palabra": null,
+        "porQue": "If you live in the municipality and haven't visited the nativity scenes yet, you have until 5 January: after that, you'll have to wait until next Christmas.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "La route des crèches de Villaviciosa frôle le record",
+        "entradilla": "La Ruta de los Belenes de Villaviciosa a déjà accueilli plus de 11 000 visites, et il reste encore quelques jours avant la clôture, le 5 janvier.",
+        "cuerpo": [
+          "La Ruta de los Belenes de Villaviciosa a dépassé les 11 000 visiteurs avant d'atteindre son dernier jour, le 5 janvier.",
+          "Avec ce chiffre en main, tout laisse penser que la clôture établira un record de fréquentation pour cette édition."
+        ],
+        "apunte": "Il reste peu de temps : si vous n'y êtes pas encore allé, le 5 janvier est la dernière occasion.",
+        "enVeinte": [
+          "La Ruta de los Belenes de Villaviciosa a dépassé les 11 000 visiteurs avant de fermer.",
+          "Le dernier jour pour la parcourir est le 5 janvier.",
+          "On s'attend à ce qu'un record de fréquentation soit atteint à la clôture."
+        ],
+        "cifra": {
+          "numero": "11 000",
+          "unidad": "visiteurs",
+          "glosa": "C'est le chiffre que la route a déjà atteint avant sa fin, alors qu'il reste encore des jours. Les organisateurs tiennent pour acquis que le chiffre final dépassera toutes les éditions précédentes."
+        },
+        "palabra": null,
+        "porQue": "Si vous vivez dans la commune et que vous n'avez pas encore vu les crèches, vous avez jusqu'au 5 janvier : ensuite, il faudra attendre les prochaines fêtes de Noël.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Die Krippenroute von Villaviciosa kommt einem Rekord nahe",
+        "entradilla": "La Ruta de los Belenes de Villaviciosa hat bereits mehr als 11.000 Besuche verzeichnet, und bis zum Ende am 5. Januar sind noch einige Tage zu gehen.",
+        "cuerpo": [
+          "La Ruta de los Belenes de Villaviciosa hat vor ihrem letzten Tag, dem 5. Januar, die Marke von 11.000 Besuchern überschritten.",
+          "Mit dieser Zahl vor Augen deutet alles darauf hin, dass die Abschlusszahl für diese Ausgabe ein Rekordergebnis sein wird."
+        ],
+        "apunte": "Die Zeit läuft ab: Wer noch nicht dort war, hat am 5. Januar die letzte Gelegenheit.",
+        "enVeinte": [
+          "La Ruta de los Belenes de Villaviciosa hat vor der Schließung die 11.000-Besucher-Marke überschritten.",
+          "Der letzte Tag für einen Besuch ist der 5. Januar.",
+          "Bis zur Schließung wird eine Rekordbesucherzahl erwartet."
+        ],
+        "cifra": {
+          "numero": "11.000",
+          "unidad": "Besucher",
+          "glosa": "Das ist die Zahl, die die Route bereits vor ihrem Ende erreicht hat, obwohl noch Tage verbleiben. Die Veranstalter gehen davon aus, dass die endgültige Zahl alle früheren Ausgaben übertreffen wird."
+        },
+        "palabra": null,
+        "porQue": "Wer in der Gemeinde lebt und die Krippen noch nicht besucht hat, hat bis zum 5. Januar Zeit: Danach muss man bis zum nächsten Weihnachtsfest warten.",
+        "lugar": "Villaviciosa",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "equipo-de-gobierno-y-oposicion-enfrentados-por-el-convenio-que-abrira-",
     "url": "/villaviciosa/equipo-de-gobierno-y-oposicion-enfrentados-por-el-convenio-que-abrira-/",
     "concejo": "Villaviciosa",
@@ -10420,29 +10889,25 @@
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para difundir allí las posibilidades de vivir y disfrutar del concejo.",
+    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para difundir lo que el concejo ofrece a quien quiera instalarse.",
     "cuerpo": [
-      "Villaviciosa ha dado un paso para atraer tanto turistas como posibles residentes desde Cataluña. El alcalde Alejandro Vega cerró un acuerdo con el Centro Asturiano de Barcelona para actuar conjuntamente en la promoción del concejo.",
-      "La apuesta pasa por presentar los recursos naturales y la oferta residencial del municipio ante una comunidad de asturianos y simpatizantes que ya tiene allí sede propia y arraigo."
+      "Villaviciosa ha dado el paso de salir a buscarse a sus futuros vecinos. El alcalde Alejandro Vega cerró un pacto con el Centro Asturiano de Barcelona para promover conjuntamente los recursos naturales y las opciones residenciales del concejo entre la comunidad asturiana de la ciudad.",
+      "El acuerdo abre la puerta a acciones compartidas: el Centro Asturiano tiene arraigo y canales propios, y el Ayuntamiento lleva el argumento de un concejo con calidad de vida para ofrecer."
     ],
-    "apunte": "Cuando el concejo no va a ti, va a buscarte él.",
+    "apunte": "Cuando la montaña no viene al concejo, el alcalde se va a Barcelona.",
     "enVeinte": [
-      "El alcalde de Villaviciosa, Alejandro Vega, firmó un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo en la ciudad condal.",
-      "La iniciativa busca dar a conocer los recursos naturales y la oferta residencial de Villaviciosa entre el público barcelonés y la colonia asturiana allí asentada.",
-      "Ambas partes trabajarán de forma conjunta en las acciones de difusión que se deriven del acuerdo."
+      "El alcalde de Villaviciosa, Alejandro Vega, firmó un acuerdo con el Centro Asturiano de Barcelona.",
+      "El objetivo es promover los recursos naturales y las posibilidades de vivir en el concejo entre los asturianos de la ciudad.",
+      "El pacto contempla acciones conjuntas, aunque la fuente no detalla cuáles ni en qué plazos."
     ],
     "cifra": null,
-    "palabra": {
-      "termino": "concejo",
-      "como": "con-CE-jo",
-      "definicion": "En Asturias, el concejo es la división administrativa equivalente al municipio en el resto de España. Villaviciosa, como Piloña o Cabrales, es un concejo con su propio ayuntamiento y territorio."
-    },
-    "porQue": "Si el acuerdo da frutos, Villaviciosa podría ganar vecinos nuevos y visitantes que lleguen ya con ganas de quedarse, lo que beneficia al comercio y a los servicios de toda la zona.",
+    "palabra": null,
+    "porQue": "Si la campaña funciona, Villaviciosa puede atraer nuevos residentes, lo que sostiene servicios, comercio y población en el concejo.",
     "etiquetas": [
       "Villaviciosa",
       "promoción",
       "Barcelona",
-      "Alejandro Vega"
+      "residencia"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -10460,71 +10925,59 @@
     "reescrito": true,
     "trad": {
       "en": {
-        "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to promote the possibilities of living and enjoying the municipality there.",
+        "titular": "Villaviciosa goes to Barcelona to find new residents",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to spread the word about what the municipality has to offer those thinking of settling there.",
         "cuerpo": [
-          "Villaviciosa has taken a step to attract both tourists and potential residents from Catalonia. Mayor Alejandro Vega reached an agreement with the Centro Asturiano de Barcelona to work together on promoting the municipality.",
-          "The plan involves presenting the area's natural resources and residential offer to a community of Asturians and Asturian sympathisers that already has its own established base there."
+          "Villaviciosa has taken the step of going out to find its future residents. Mayor Alejandro Vega reached an agreement with the Centro Asturiano de Barcelona to jointly promote the municipality's natural assets and residential options among the Asturian community in the city.",
+          "The agreement opens the door to shared initiatives: the Centro Asturiano has deep roots and its own channels, while the council brings the case for a municipality with a high quality of life to offer."
         ],
-        "apunte": "When the municipality can't come to you, it comes looking for you.",
+        "apunte": "When the mountain won't come to the municipality, the mayor goes to Barcelona.",
         "enVeinte": [
-          "Villaviciosa mayor Alejandro Vega signed an agreement with the Centro Asturiano de Barcelona to promote the municipality in the Catalan capital.",
-          "The initiative aims to raise awareness of Villaviciosa's natural resources and residential offer among Barcelona audiences and the Asturian community settled there.",
-          "Both parties will work together on the outreach activities arising from the agreement."
+          "Villaviciosa mayor Alejandro Vega signed an agreement with the Centro Asturiano de Barcelona.",
+          "The aim is to promote the municipality's natural assets and the possibilities of living there among Asturians in the city.",
+          "The agreement envisages joint actions, though the source gives no details of what they will be or when."
         ],
         "cifra": null,
-        "palabra": {
-          "termino": "concejo",
-          "como": "con-CE-ho",
-          "definicion": "In Asturias, a concejo is the administrative division equivalent to a municipality in the rest of Spain. Villaviciosa, like Piloña or Cabrales, is a concejo with its own council and territory."
-        },
-        "porQue": "If the agreement bears fruit, Villaviciosa could gain new residents and visitors who arrive already wanting to stay, which benefits trade and services across the whole area.",
+        "palabra": null,
+        "porQue": "If the campaign works, Villaviciosa could attract new residents, which would help sustain services, commerce and population in the municipality.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
-        "titular": "Villaviciosa part à la recherche de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour y faire connaître les possibilités de vivre et de profiter de la commune.",
+        "titular": "Villaviciosa part à Barcelone à la recherche de nouveaux habitants",
+        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour faire connaître ce que la commune peut offrir à ceux qui souhaitent s'y installer.",
         "cuerpo": [
-          "Villaviciosa a franchi un pas pour attirer touristes et résidents potentiels depuis la Catalogne. Le maire Alejandro Vega a conclu un accord avec le Centro Asturiano de Barcelona afin d'agir conjointement pour promouvoir la commune.",
-          "La démarche consiste à présenter les ressources naturelles et l'offre résidentielle de la commune à une communauté d'Asturiens et de sympathisants qui dispose déjà là-bas de son propre siège et d'un ancrage solide."
+          "Villaviciosa a décidé de partir à la rencontre de ses futurs habitants. Le maire Alejandro Vega a conclu un accord avec le Centro Asturiano de Barcelona pour promouvoir conjointement les ressources naturelles et les possibilités résidentielles de la commune auprès de la communauté asturienne de la ville.",
+          "L'accord ouvre la voie à des actions communes : le Centro Asturiano dispose d'un ancrage solide et de ses propres canaux, tandis que la mairie apporte l'argument d'une commune offrant une qualité de vie attractive."
         ],
-        "apunte": "Quand la commune ne vient pas à vous, c'est elle qui part vous chercher.",
+        "apunte": "Quand la montagne ne vient pas à la commune, le maire prend la route de Barcelone.",
         "enVeinte": [
-          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona pour promouvoir la commune dans la capitale catalane.",
-          "L'initiative vise à faire connaître les ressources naturelles et l'offre résidentielle de Villaviciosa auprès du public barcelonais et de la colonie asturienne qui s'y est installée.",
-          "Les deux parties travailleront conjointement aux actions de diffusion découlant de l'accord."
+          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona.",
+          "L'objectif est de promouvoir les ressources naturelles et les possibilités de s'installer dans la commune auprès des Asturiens de la ville.",
+          "L'accord prévoit des actions conjointes, mais la source ne précise ni lesquelles ni dans quels délais."
         ],
         "cifra": null,
-        "palabra": {
-          "termino": "concejo",
-          "como": "con-CE-ho",
-          "definicion": "En Asturies, le concejo est la division administrative équivalente à la commune dans le reste de l'Espagne. Villaviciosa, comme Piloña ou Cabrales, est un concejo doté de sa propre mairie et de son propre territoire."
-        },
-        "porQue": "Si l'accord porte ses fruits, Villaviciosa pourrait gagner de nouveaux habitants et des visiteurs qui arrivent déjà avec l'envie de s'installer, ce qui profite au commerce et aux services de toute la zone.",
+        "palabra": null,
+        "porQue": "Si la campagne fonctionne, Villaviciosa pourrait attirer de nouveaux résidents, ce qui contribuerait à maintenir les services, le commerce et la population de la commune.",
         "lugar": "",
         "precio": ""
       },
       "de": {
-        "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um dort die Möglichkeiten des Lebens und Genießens in der Gemeinde bekannt zu machen.",
+        "titular": "Villaviciosa sucht in Barcelona nach neuen Einwohnern",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um bekannt zu machen, was die Gemeinde Menschen bietet, die sich dort niederlassen möchten.",
         "cuerpo": [
-          "Villaviciosa hat einen Schritt unternommen, um sowohl Touristen als auch potenzielle Bewohner aus Katalonien anzuziehen. Bürgermeister Alejandro Vega schloss ein Abkommen mit dem Centro Asturiano de Barcelona, um gemeinsam für die Gemeinde zu werben.",
-          "Das Vorhaben sieht vor, die natürlichen Ressourcen und das Wohnangebot der Gemeinde einer Gemeinschaft von Asturiern und Asturienfreunden vorzustellen, die dort bereits über einen eigenen Sitz und eine verwurzelte Präsenz verfügt."
+          "Villaviciosa hat den Schritt gewagt, aktiv nach künftigen Einwohnern zu suchen. Bürgermeister Alejandro Vega schloss ein Abkommen mit dem Centro Asturiano de Barcelona, um die natürlichen Vorzüge und die Wohnmöglichkeiten der Gemeinde gemeinsam bei der asturischen Gemeinschaft der Stadt zu bewerben.",
+          "Das Abkommen eröffnet die Möglichkeit gemeinsamer Maßnahmen: Das Centro Asturiano verfügt über verwurzelte Strukturen und eigene Kanäle, während das Rathaus das Argument einer Gemeinde mit hoher Lebensqualität einbringt."
         ],
-        "apunte": "Wenn die Gemeinde nicht zu Ihnen kommt, macht sie sich selbst auf die Suche nach Ihnen.",
+        "apunte": "Wenn der Berg nicht zur Gemeinde kommt, fährt der Bürgermeister nach Barcelona.",
         "enVeinte": [
-          "Der Bürgermeister von Villaviciosa, Alejandro Vega, unterzeichnete ein Abkommen mit dem Centro Asturiano de Barcelona, um die Gemeinde in der katalanischen Hauptstadt zu bewerben.",
-          "Die Initiative soll die natürlichen Ressourcen und das Wohnangebot von Villaviciosa dem Barceloneser Publikum und der dort ansässigen asturischen Gemeinschaft näherbringen.",
-          "Beide Seiten werden bei den aus dem Abkommen hervorgehenden Öffentlichkeitsmaßnahmen zusammenarbeiten."
+          "Der Bürgermeister von Villaviciosa, Alejandro Vega, unterzeichnete ein Abkommen mit dem Centro Asturiano de Barcelona.",
+          "Ziel ist es, die natürlichen Ressourcen und die Möglichkeiten des Lebens in der Gemeinde bei den Asturiern der Stadt zu bewerben.",
+          "Das Abkommen sieht gemeinsame Maßnahmen vor, die Quelle nennt jedoch weder Details noch Fristen."
         ],
         "cifra": null,
-        "palabra": {
-          "termino": "concejo",
-          "como": "con-CE-ho",
-          "definicion": "In Asturien ist ein concejo die Verwaltungseinheit, die dem Municipio im übrigen Spanien entspricht. Villaviciosa ist, wie Piloña oder Cabrales, ein concejo mit eigenem Rathaus und eigenem Gebiet."
-        },
-        "porQue": "Wenn das Abkommen Früchte trägt, könnte Villaviciosa neue Einwohner und Besucher gewinnen, die bereits mit dem Wunsch ankommen zu bleiben — zum Vorteil von Handel und Dienstleistungen in der gesamten Region.",
+        "palabra": null,
+        "porQue": "Wenn die Kampagne Erfolg hat, könnte Villaviciosa neue Einwohner anziehen, was Dienstleistungen, Handel und Bevölkerung in der Gemeinde stärken würde.",
         "lugar": "",
         "precio": ""
       }
@@ -55321,371 +55774,6 @@
     },
     "revisar": [
       "en tercera rfef se llevara 38 000 euros"
-    ]
-  },
-  {
-    "id": "este-jueves-1-de-octubre-nuevo-corte-puntual-en-el-puente-de-ribadesel",
-    "url": "/pilona/este-jueves-1-de-octubre-nuevo-corte-puntual-en-el-puente-de-ribadesel/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "avisos",
-    "titular": "El puente de Ribadesella cierra seis horas este jueves",
-    "entradilla": "El corte es total entre las 9:00 y las 15:00 para trabajos en las tuberías de saneamiento y abastecimiento.",
-    "cuerpo": [
-      "El Ministerio de Transportes cierra al tráfico el puente sobre el río Sella el jueves 1 de octubre, de 9:00 a 15:00 horas. Seis horas de corte total para preparar el paso de las redes de saneamiento y abastecimiento que hay que reponer.",
-      "Quien tenga que cruzar ese día puede rodear por la A-8, saliendo en Llovio (kilómetro 319) y entrando en Pando/Bones (kilómetro 326). Es el desvío de siempre, el mismo que se ha venido usando durante toda la obra.",
-      "Terminados los trabajos del jueves, el puente vuelve al semáforo: un carril alternando en ambos sentidos, de lunes a domingo sin parar. Las obras de refuerzo de las pilas en la margen derecha de la ría arrancaron de nuevo el 9 de septiembre, después del parón de verano."
-    ],
-    "apunte": "Obras que pretenden ser eternas, pero que al menos avisan con tiempo.",
-    "enVeinte": [
-      "El puente de Ribadesella corta al tráfico rodado este jueves 1 de octubre de 9:00 a 15:00 horas.",
-      "El desvío obligatorio es la A-8 entre los enlaces de Llovio y Pando/Bones.",
-      "Después del corte, el puente vuelve al semáforo con tráfico alternativo en ambos sentidos."
-    ],
-    "cifra": {
-      "numero": "6",
-      "unidad": "horas de corte total",
-      "glosa": "El jueves, el puente estará completamente cerrado durante seis horas seguidas. Fuera de ese tramo, la restricción habitual —un carril con semáforo— se mantiene todos los días de la semana sin excepción."
-    },
-    "palabra": null,
-    "porQue": "Quien viva en Piloña y tenga que cruzar a Ribadesella el jueves por la mañana necesita salir con tiempo de sobra o tirar por la autovía.",
-    "etiquetas": [
-      "puente Ribadesella",
-      "corte de tráfico",
-      "obras N-632",
-      "Ministerio de Transportes"
-    ],
-    "fechaEvento": "2026-10-01",
-    "tipoEvento": "",
-    "lugar": "Puente sobre el río Sella, N-632 kilómetro 3, Ribadesella",
-    "hora": "09:00",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/09/PUENTE-RIBADESELLA-Obras-Sept2026-1-scaled.jpg",
-    "fecha": "2026-09-30T13:11:40.000Z",
-    "fuente": {
-      "nombre": "COPE Ribadesella",
-      "url": "https://coperibadesella.com/30/09/2026/este-jueves-1-de-octubre-nuevo-corte-puntual-en-el-puente-de-ribadesella/",
-      "titularOriginal": "Este jueves 1 de octubre, nuevo corte puntual en el puente de Ribadesella"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "The Ribadesella bridge closes for six hours this Thursday",
-        "entradilla": "The road is completely shut between 9:00 and 15:00 for work on the sewage and water supply pipes.",
-        "cuerpo": [
-          "The Ministry of Transport is closing the bridge over the River Sella to traffic on Thursday 1 October, from 9:00 to 15:00. Six hours of total closure to prepare the passage of the sewage and water supply networks that need to be replaced.",
-          "Anyone who needs to cross that day can go around via the A-8, leaving at Llovio (kilometre 319) and rejoining at Pando/Bones (kilometre 326). It is the usual diversion, the same one that has been used throughout the works.",
-          "Once Thursday's work is finished, the bridge reverts to traffic-light control: one lane alternating in both directions, seven days a week without a break. The reinforcement works on the piers on the right bank of the estuary resumed on 9 September, after the summer pause."
-        ],
-        "apunte": "Works that seem to last forever, but at least they give fair warning.",
-        "enVeinte": [
-          "The Ribadesella bridge is closed to road traffic this Thursday 1 October from 9:00 to 15:00.",
-          "The mandatory diversion is the A-8 between the Llovio and Pando/Bones junctions.",
-          "After the closure, the bridge reverts to traffic-light control with alternating traffic in both directions."
-        ],
-        "cifra": {
-          "numero": "6",
-          "unidad": "hours of total closure",
-          "glosa": "On Thursday, the bridge will be completely closed for six consecutive hours. Outside that period, the usual restriction — one lane with a traffic light — remains in place every day of the week without exception."
-        },
-        "palabra": null,
-        "porQue": "Anyone living in Piloña who needs to cross to Ribadesella on Thursday morning should allow plenty of extra time or take the motorway.",
-        "lugar": "Bridge over the River Sella, N-632 kilometre 3, Ribadesella",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Le pont de Ribadesella fermé six heures ce jeudi",
-        "entradilla": "La coupure est totale de 9 h 00 à 15 h 00 pour des travaux sur les canalisations d'assainissement et d'alimentation en eau.",
-        "cuerpo": [
-          "Le ministère des Transports ferme le pont sur le río Sella à la circulation le jeudi 1er octobre, de 9 h 00 à 15 h 00. Six heures de fermeture totale pour préparer le passage des réseaux d'assainissement et d'alimentation en eau qui doivent être remplacés.",
-          "Ceux qui doivent traverser ce jour-là peuvent faire le tour par l'A-8, en sortant à Llovio (kilomètre 319) et en reprenant la route à Pando/Bones (kilomètre 326). C'est le détour habituel, le même qui a été utilisé tout au long des travaux.",
-          "Une fois les travaux du jeudi terminés, le pont revient au feu de signalisation : une voie alternée dans les deux sens, du lundi au dimanche sans interruption. Les travaux de renforcement des piles sur la rive droite de la ría ont repris le 9 septembre, après la pause estivale."
-        ],
-        "apunte": "Des travaux qui semblent éternels, mais qui préviennent au moins à l'avance.",
-        "enVeinte": [
-          "Le pont de Ribadesella est fermé à la circulation routière ce jeudi 1er octobre de 9 h 00 à 15 h 00.",
-          "Le détour obligatoire emprunte l'A-8 entre les échangeurs de Llovio et Pando/Bones.",
-          "Après la fermeture, le pont revient à la circulation alternée par feu de signalisation dans les deux sens."
-        ],
-        "cifra": {
-          "numero": "6",
-          "unidad": "heures de fermeture totale",
-          "glosa": "Le jeudi, le pont sera complètement fermé pendant six heures consécutives. En dehors de ce créneau, la restriction habituelle — une voie avec feu de signalisation — reste en vigueur tous les jours de la semaine sans exception."
-        },
-        "palabra": null,
-        "porQue": "Toute personne vivant dans la commune de Piloña et devant se rendre à Ribadesella jeudi matin doit partir largement à l'avance ou prendre l'autoroute.",
-        "lugar": "Pont sur le río Sella, N-632 kilomètre 3, Ribadesella",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Die Brücke von Ribadesella ist diesen Donnerstag sechs Stunden gesperrt",
-        "entradilla": "Die Vollsperrung gilt von 9:00 bis 15:00 Uhr für Arbeiten an den Abwasser- und Wasserleitungen.",
-        "cuerpo": [
-          "Das Verkehrsministerium sperrt die Brücke über den Río Sella am Donnerstag, dem 1. Oktober, von 9:00 bis 15:00 Uhr für den Verkehr. Sechs Stunden Vollsperrung, um die Verlegung der Abwasser- und Wasserversorgungsnetze vorzubereiten, die erneuert werden müssen.",
-          "Wer an diesem Tag die Brücke überqueren muss, kann über die A-8 ausweichen: Ausfahrt Llovio (Kilometer 319), Auffahrt Pando/Bones (Kilometer 326). Es ist die übliche Umleitung, dieselbe, die während der gesamten Bauarbeiten genutzt wurde.",
-          "Nach Abschluss der Arbeiten am Donnerstag kehrt die Brücke zum Ampelbetrieb zurück: eine Fahrspur im Wechsel für beide Richtungen, sieben Tage die Woche ohne Unterbrechung. Die Verstärkungsarbeiten an den Pfeilern am rechten Ufer der Ría wurden am 9. September wieder aufgenommen, nach der Sommerpause."
-        ],
-        "apunte": "Bauarbeiten, die ewig zu dauern scheinen – aber wenigstens rechtzeitig ankündigen.",
-        "enVeinte": [
-          "Die Brücke von Ribadesella ist diesen Donnerstag, dem 1. Oktober, von 9:00 bis 15:00 Uhr für den Straßenverkehr gesperrt.",
-          "Die vorgeschriebene Umleitung führt über die A-8 zwischen den Anschlussstellen Llovio und Pando/Bones.",
-          "Nach der Sperrung kehrt die Brücke zum Ampelbetrieb mit abwechselndem Verkehr in beiden Richtungen zurück."
-        ],
-        "cifra": {
-          "numero": "6",
-          "unidad": "Stunden Vollsperrung",
-          "glosa": "Am Donnerstag ist die Brücke sechs Stunden lang vollständig gesperrt. Außerhalb dieses Zeitraums gilt die übliche Einschränkung – eine Fahrspur mit Ampel – an jedem Tag der Woche ohne Ausnahme."
-        },
-        "palabra": null,
-        "porQue": "Wer in der Gemeinde Piloña wohnt und am Donnerstagmorgen nach Ribadesella muss, sollte deutlich früher aufbrechen oder die Autobahn nehmen.",
-        "lugar": "Brücke über den Río Sella, N-632 Kilometer 3, Ribadesella",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "corte-total-en-la-as-264-en-cabrales-por-obras-en-la-central-hidraulic",
-    "url": "/cabrales/corte-total-en-la-as-264-en-cabrales-por-obras-en-la-central-hidraulic/",
-    "concejo": "Cabrales",
-    "concejoSlug": "cabrales",
-    "seccion": "avisos",
-    "titular": "La AS-264 cortará una hora el 3 de octubre",
-    "entradilla": "Las obras en la central de Camarmeña dejan sin paso la carretera a Sotres sin desvío posible.",
-    "cuerpo": [
-      "La AS-264, que une Arenas de Cabrales con el límite de Cantabria por Sotres, quedará cortada al tráfico durante una hora la mañana del 3 de octubre por trabajos en la central hidráulica de Camarmeña.",
-      "No habrá desvío alternativo, así que quien necesite pasar por ese tramo tendrá que ajustar el horario. La fuente no concreta a qué hora exacta empezará el corte."
-    ],
-    "apunte": "Quien suela madrugar hacia Sotres ese día que madrugue un poco más, o un poco menos.",
-    "enVeinte": [
-      "La AS-264 entre Arenas de Cabrales y Sotres estará cortada una hora la mañana del 3 de octubre.",
-      "El motivo son obras en la central hidráulica de Camarmeña.",
-      "No existe desvío alternativo, así que conviene evitar ese tramo durante el corte."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "Camarmeña",
-      "como": "Ca-mar-me-ña, con acento en la primera sílaba",
-      "definicion": "Aldea del concejo de Cabrales encaramada sobre el desfiladero del Cares, conocida por sus vistas al macizo central de los Picos de Europa. Aquí se ubica la central hidráulica que motiva las obras."
-    },
-    "porQue": "Quien tenga que ir o volver por la AS-264 hacia Sotres o la frontera con Cantabria esa mañana no podrá pasar durante una hora y no hay vuelta alternativa por la que salir del paso.",
-    "etiquetas": [
-      "carreteras",
-      "Cabrales",
-      "obras",
-      "Sotres"
-    ],
-    "fechaEvento": "2026-10-03",
-    "tipoEvento": "",
-    "lugar": "AS-264, entre Arenas de Cabrales y el límite con Cantabria por Sotres",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/09/30/2026093010595574471.jpg",
-    "fecha": "2026-09-30T10:00:00.000Z",
-    "fuente": {
-      "nombre": "Cabrales · feed propio",
-      "url": "https://www.elfielato.es/articulo/cabrales/corte-cabrales-obras-central-hidraulica-camarmena/20260930104830104093.html",
-      "titularOriginal": "Corte total en la AS-264 en Cabrales por obras en la central hidráulica de Camarmeña"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "The AS-264 will be closed for one hour on 3 October",
-        "entradilla": "Works at the Camarmeña power station will block the road to Sotres with no alternative route available.",
-        "cuerpo": [
-          "The AS-264, which links Arenas de Cabrales with the Cantabria border via Sotres, will be closed to traffic for one hour on the morning of 3 October due to works at the Camarmeña hydroelectric power station.",
-          "There will be no alternative route, so anyone needing to use that stretch will have to plan around the closure. The source does not specify the exact time it will begin."
-        ],
-        "apunte": "Anyone who usually heads early to Sotres that day should set off a little earlier — or a little later.",
-        "enVeinte": [
-          "The AS-264 between Arenas de Cabrales and Sotres will be closed for one hour on the morning of 3 October.",
-          "The reason is works at the Camarmeña hydroelectric power station.",
-          "There is no alternative route, so it is worth avoiding that stretch during the closure."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Camarmeña",
-          "como": "Ca-mar-ME-ña, stress on the first syllable",
-          "definicion": "A village in the municipality of Cabrales perched above the Cares gorge, known for its views of the central massif of the Picos de Europa. The hydroelectric power station behind the current works is located here."
-        },
-        "porQue": "Anyone who needs to travel along the AS-264 towards Sotres or the Cantabria border that morning will be unable to pass for one hour, and there is no alternative road to get around it.",
-        "lugar": "AS-264, between Arenas de Cabrales and the Cantabria border via Sotres",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "La AS-264 sera coupée une heure le 3 octobre",
-        "entradilla": "Des travaux à la centrale de Camarmeña bloqueront la route vers Sotres sans déviation possible.",
-        "cuerpo": [
-          "La AS-264, qui relie Arenas de Cabrales à la frontière avec la Cantabrie par Sotres, sera fermée à la circulation pendant une heure dans la matinée du 3 octobre en raison de travaux à la centrale hydroélectrique de Camarmeña.",
-          "Il n'y aura pas d'itinéraire de déviation, aussi ceux qui doivent emprunter ce tronçon devront-ils adapter leur horaire. La source ne précise pas l'heure exacte à laquelle la fermeture commencera."
-        ],
-        "apunte": "Ceux qui ont l'habitude de partir tôt vers Sotres ce jour-là devront partir un peu plus tôt — ou un peu plus tard.",
-        "enVeinte": [
-          "La AS-264 entre Arenas de Cabrales et Sotres sera fermée une heure dans la matinée du 3 octobre.",
-          "La cause est des travaux à la centrale hydroélectrique de Camarmeña.",
-          "Il n'existe pas de déviation, il est donc conseillé d'éviter ce tronçon pendant la fermeture."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Camarmeña",
-          "como": "Ca-mar-ME-ña, accent tonique sur la première syllabe",
-          "definicion": "Village de la commune de Cabrales accroché au-dessus des gorges du Cares, connu pour ses vues sur le massif central des Picos de Europa. La centrale hydroélectrique à l'origine des travaux s'y trouve."
-        },
-        "porQue": "Quiconque doit emprunter la AS-264 vers Sotres ou la frontière avec la Cantabrie ce matin-là ne pourra pas passer pendant une heure, et il n'existe aucune route alternative pour contourner le problème.",
-        "lugar": "AS-264, entre Arenas de Cabrales et la frontière avec la Cantabrie par Sotres",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Die AS-264 wird am 3. Oktober eine Stunde gesperrt",
-        "entradilla": "Arbeiten am Kraftwerk Camarmeña blockieren die Straße nach Sotres ohne Umleitung.",
-        "cuerpo": [
-          "Die AS-264, die Arenas de Cabrales über Sotres mit der Grenze zu Kantabrien verbindet, wird am Morgen des 3. Oktober wegen Arbeiten am Wasserkraftwerk Camarmeña für eine Stunde für den Verkehr gesperrt.",
-          "Es wird keine Ausweichroute geben. Wer diesen Streckenabschnitt nutzen muss, sollte seine Fahrt entsprechend planen. Die genaue Uhrzeit der Sperrung ist laut Quelle noch nicht bekannt."
-        ],
-        "apunte": "Wer an diesem Tag gewöhnlich früh nach Sotres aufbricht, sollte etwas früher — oder etwas später — losfahren.",
-        "enVeinte": [
-          "Die AS-264 zwischen Arenas de Cabrales und Sotres wird am Morgen des 3. Oktober eine Stunde gesperrt.",
-          "Grund sind Arbeiten am Wasserkraftwerk Camarmeña.",
-          "Es gibt keine Umleitung; der Abschnitt sollte während der Sperrung gemieden werden."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Camarmeña",
-          "como": "Ca-mar-ME-ña, Betonung auf der ersten Silbe",
-          "definicion": "Ein Dorf in der Gemeinde Cabrales, das hoch über der Cares-Schlucht liegt und für seinen Blick auf das zentrale Massiv der Picos de Europa bekannt ist. Hier befindet sich das Wasserkraftwerk, das Anlass für die Arbeiten ist."
-        },
-        "porQue": "Wer an diesem Morgen die AS-264 Richtung Sotres oder zur Grenze nach Kantabrien befahren muss, kann während einer Stunde nicht passieren — und es gibt keine alternative Straße, die weiterhilft.",
-        "lugar": "AS-264, zwischen Arenas de Cabrales und der Grenze zu Kantabrien über Sotres",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "una hora la manana del 3 de octubre"
-    ]
-  },
-  {
-    "id": "abogados-cristianos-espera-que-se-abra-juicio-oral-contra-el-president",
-    "url": "/villaviciosa/abogados-cristianos-espera-que-se-abra-juicio-oral-contra-el-president/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "actualidad",
-    "titular": "El juez decidirá si juzga al presidente de AMA",
-    "entradilla": "La causa arranca de la 'Santina queer' que el colectivo feminista sacó en el 8M de Villaviciosa.",
-    "cuerpo": [
-      "Abogados Cristianos ha denunciado al presidente de AMA Asturies y espera que el caso llegue a juicio oral. El motivo es la aparición de la llamada 'Santina queer' durante la manifestación del 8 de marzo en Villaviciosa: una muñeca Rosaura ataviada a imagen de la Virgen de Covadonga. La asociación sostiene que eso podría ser un delito de escarnio contra los sentimientos religiosos.",
-      "AMA Asturies rechaza que hubiera ánimo de ofender. El colectivo defiende que la figura tiene un carácter reivindicativo y que la ha empleado en varias movilizaciones con mensajes distintos.",
-      "Ahora es el juez quien tiene la palabra: puede abrir juicio oral o archivar la denuncia."
-    ],
-    "apunte": "Una muñeca Rosaura en el centro de un asunto que ahora resuelve un juez.",
-    "enVeinte": [
-      "Abogados Cristianos denuncia al presidente de AMA Asturies por llevar la 'Santina queer' al 8M de Villaviciosa.",
-      "La figura en cuestión es una muñeca Rosaura vestida como la Virgen de Covadonga; AMA niega cualquier intención de ofender.",
-      "El juez decidirá si abre juicio oral por un posible delito de escarnio contra los sentimientos religiosos o archiva el caso."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "Rosaura",
-      "como": "Ro-sáu-ra",
-      "definicion": "Muñeca de trapo artesanal asturiana, con traje regional, que se convirtió en un icono popular de la identidad de Asturias. Aquí, el colectivo la reinterpretó vistiéndola como la Virgen de Covadonga para su acción reivindicativa."
-    },
-    "porQue": "Si el juez abre juicio oral, el presidente de una asociación feminista asturiana se sentará en el banquillo por una acción llevada a cabo en las calles de Villaviciosa, lo que convierte al concejo en escenario de un debate sobre los límites de la protesta y la libertad de expresión.",
-    "etiquetas": [
-      "AMA Asturies",
-      "Villaviciosa",
-      "8M",
-      "denuncia judicial"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://www.rtpa.es//26/09//20260929210907_RTPA8660402.webp",
-    "fecha": "2026-09-30T08:55:39.975Z",
-    "fuente": {
-      "nombre": "RTPA",
-      "url": "https://www.rtpa.es/noticias-asturias/2026-09-29/Abogados-Cristianos-espera-que-se-abra-juicio-oral-contra-el-presidente-de-AMA-por-la-Santina-queer_111790710759.html",
-      "titularOriginal": "Abogados Cristianos espera que se abra juicio oral contra el presidente de AMA por la 'Santina queer'"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "The judge will decide whether to put the president of AMA on trial",
-        "entradilla": "The case stems from the 'Santina queer' that the feminist collective brought out on 8M in Villaviciosa.",
-        "cuerpo": [
-          "Abogados Cristianos has filed a complaint against the president of AMA Asturies and hopes the case goes to trial. The reason is the appearance of the so-called 'Santina queer' during the 8 March demonstration in Villaviciosa: a Rosaura doll dressed in the likeness of the Virgin of Covadonga. The association argues that this could constitute the offence of mockery of religious feelings.",
-          "AMA Asturies denies any intent to offend. The collective maintains that the figure has a campaigning character and that it has been used in several mobilisations with different messages.",
-          "It is now for the judge to decide: he or she can open a trial or dismiss the complaint."
-        ],
-        "apunte": "A Rosaura doll at the centre of a matter that a judge must now resolve.",
-        "enVeinte": [
-          "Abogados Cristianos files a complaint against the president of AMA Asturies for bringing the 'Santina queer' to the 8M demonstration in Villaviciosa.",
-          "The figure in question is a Rosaura doll dressed as the Virgin of Covadonga; AMA denies any intention to offend.",
-          "The judge will decide whether to open a trial for a possible offence of mockery of religious feelings or to dismiss the case."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Rosaura",
-          "como": "Ro-sáu-ra",
-          "definicion": "A handmade Asturian rag doll in regional dress that became a popular icon of Asturian identity. Here, the collective reinterpreted it by dressing it as the Virgin of Covadonga for their campaigning action."
-        },
-        "porQue": "If the judge opens a trial, the president of an Asturian feminist association will stand in the dock for an action carried out on the streets of Villaviciosa, making the municipality the setting for a debate about the limits of protest and freedom of expression.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Le juge décidera s'il renvoie le président d'AMA en jugement",
-        "entradilla": "L'affaire part de la 'Santina queer' que le collectif féministe a sortie lors du 8M à Villaviciosa.",
-        "cuerpo": [
-          "Abogados Cristianos a porté plainte contre le président d'AMA Asturies et espère que l'affaire ira en jugement. Le motif est l'apparition de la dite 'Santina queer' lors de la manifestation du 8 mars à Villaviciosa : une poupée Rosaura habillée à l'image de la Vierge de Covadonga. L'association soutient que cela pourrait constituer un délit de blasphème contre les sentiments religieux.",
-          "AMA Asturies réfute toute intention d'offenser. Le collectif défend que la figure a un caractère revendicatif et qu'elle a été utilisée dans plusieurs mobilisations avec des messages différents.",
-          "C'est désormais au juge de trancher : il peut renvoyer l'affaire en jugement ou classer la plainte."
-        ],
-        "apunte": "Une poupée Rosaura au cœur d'une affaire que doit maintenant trancher un juge.",
-        "enVeinte": [
-          "Abogados Cristianos porte plainte contre le président d'AMA Asturies pour avoir amené la 'Santina queer' au 8M de Villaviciosa.",
-          "La figure en question est une poupée Rosaura habillée en Vierge de Covadonga ; AMA nie toute intention d'offenser.",
-          "Le juge décidera s'il ouvre un procès pour un possible délit de blasphème contre les sentiments religieux ou s'il classe l'affaire."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Rosaura",
-          "como": "Ro-sáu-ra",
-          "definicion": "Poupée de chiffon artisanale asturienne, vêtue du costume régional, devenue une icône populaire de l'identité asturienne. Ici, le collectif l'a réinterprétée en la costumant en Vierge de Covadonga pour leur action revendicative."
-        },
-        "porQue": "Si le juge ouvre un procès, le président d'une association féministe asturienne comparaîtra dans le box des accusés pour une action menée dans les rues de Villaviciosa, faisant de cette commune le cadre d'un débat sur les limites de la protestation et la liberté d'expression.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Der Richter entscheidet, ob der Vorsitzende von AMA vor Gericht kommt",
-        "entradilla": "Der Fall geht auf die 'Santina queer' zurück, die das feministische Kollektiv beim 8M in Villaviciosa zeigte.",
-        "cuerpo": [
-          "Abogados Cristianos hat Anzeige gegen den Vorsitzenden von AMA Asturies erstattet und hofft, dass der Fall zur Hauptverhandlung kommt. Auslöser war das Erscheinen der sogenannten 'Santina queer' bei der Demonstration am 8. März in Villaviciosa: eine Rosaura-Puppe, die der Jungfrau von Covadonga nachempfunden war. Der Verein ist der Ansicht, dass es sich dabei um eine Straftat der Verhöhnung religiöser Gefühle handeln könnte.",
-          "AMA Asturies weist jede Beleidigungsabsicht zurück. Das Kollektiv betont, dass die Figur einen politischen Charakter hat und bei verschiedenen Aktionen mit unterschiedlichen Botschaften eingesetzt wurde.",
-          "Nun hat der Richter das letzte Wort: Er kann die Hauptverhandlung eröffnen oder die Anzeige einstellen."
-        ],
-        "apunte": "Eine Rosaura-Puppe im Mittelpunkt einer Angelegenheit, die jetzt ein Richter klären muss.",
-        "enVeinte": [
-          "Abogados Cristianos erstattet Anzeige gegen den Vorsitzenden von AMA Asturies, weil dieser die 'Santina queer' zum 8M in Villaviciosa mitgebracht hat.",
-          "Bei der Figur handelt es sich um eine Rosaura-Puppe, die als Jungfrau von Covadonga gekleidet war; AMA bestreitet jede Beleidigungsabsicht.",
-          "Der Richter entscheidet, ob er wegen eines möglichen Delikts der Verhöhnung religiöser Gefühle eine Hauptverhandlung eröffnet oder den Fall einstellt."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "Rosaura",
-          "como": "Ro-sáu-ra",
-          "definicion": "Eine handgefertigte asturische Stoffpuppe im regionalen Tracht, die zu einer populären Ikone der asturischen Identität wurde. Hier interpretierte das Kollektiv sie neu, indem es sie für seine politische Aktion als Jungfrau von Covadonga kleidete."
-        },
-        "porQue": "Sollte der Richter eine Hauptverhandlung eröffnen, wird die Vorsitzende eines asturischen feministischen Vereins wegen einer Aktion auf den Straßen von Villaviciosa auf der Anklagebank sitzen – und macht die Gemeinde damit zum Schauplatz einer Debatte über die Grenzen des Protests und der Meinungsfreiheit.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "un delito de escarnio contra los sentimientos religiosos"
     ]
   }
 ]

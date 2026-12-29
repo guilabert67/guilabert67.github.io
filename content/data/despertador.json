@@ -1,9 +1,19 @@
 {
-  "fecha": "2026-12-29T08:14:27.910Z",
+  "fecha": "2026-12-29T16:41:15.915Z",
   "puntos": [
     {
       "concejo": "Piloña",
-      "frase": "Villaviciosa busca nuevos vecinos: su alcalde va a por los asturianos de Barcelona.",
+      "frase": "266 corredores en Arriondas: Borja Martínez y Carla Fernández se llevan la carrera benéfica.",
+      "enlace": "/pilona/borja-martinez-y-carla-fernandez-vencen-en-la-xii-carrera-de-los-inoce/"
+    },
+    {
+      "concejo": "Villaviciosa",
+      "frase": "Los belenes de Villaviciosa superan 11.000 visitas y cierran el 5 de enero.",
+      "enlace": "/villaviciosa/la-ruta-de-los-belenes-de-villaviciosa-ya-supera-los-11-000-visitantes/"
+    },
+    {
+      "concejo": "Piloña",
+      "frase": "Piloña busca nuevos vecinos en Barcelona con un acuerdo firmado por el alcalde Vega.",
       "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     }
   ]
