@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-29T16:41:15.915Z",
+  "fecha": "2026-12-29T22:32:30.392Z",
   "puntos": [
     {
-      "concejo": "Piloña",
-      "frase": "266 corredores en Arriondas: Borja Martínez y Carla Fernández se llevan la carrera benéfica.",
-      "enlace": "/pilona/borja-martinez-y-carla-fernandez-vencen-en-la-xii-carrera-de-los-inoce/"
-    },
-    {
       "concejo": "Villaviciosa",
-      "frase": "Los belenes de Villaviciosa superan 11.000 visitas y cierran el 5 de enero.",
-      "enlace": "/villaviciosa/la-ruta-de-los-belenes-de-villaviciosa-ya-supera-los-11-000-visitantes/"
+      "frase": "El martes 5 de enero, la cabalgata de Reyes recorre Villaviciosa desde las 19:00.",
+      "enlace": "/villaviciosa/villaviciosa-se-prepara-para-una-gran-cabalgata-de-reyes-2027-con-la-p/"
+    },
+    {
+      "concejo": "Cabranes",
+      "frase": "El Credine de Barros ya atiende pacientes y tendrá 20 camas de neurorrehabilitación en primavera.",
+      "enlace": "/cabranes/langreo-empieza-a-atender-a-pacientes-con-dano-cerebral-y-abrira-20-ca/"
     },
     {
       "concejo": "Piloña",
-      "frase": "Piloña busca nuevos vecinos en Barcelona con un acuerdo firmado por el alcalde Vega.",
-      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
+      "frase": "Un taller de El Prial pone a Infiesto y el patrimonio de Piloña en Wikipedia.",
+      "enlace": "/pilona/pilona-recupera-su-memoria-colectiva-a-traves-de-wikipedia/"
     }
   ]
 }
