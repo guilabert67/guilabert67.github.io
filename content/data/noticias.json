@@ -10420,25 +10420,29 @@
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un convenio con el Centro Asturiano de la ciudad condal para atraer población y turismo al concejo.",
+    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para difundir allí las posibilidades de vivir y disfrutar del concejo.",
     "cuerpo": [
-      "El Ayuntamiento de Villaviciosa se ha plantado en Barcelona con un objetivo claro: que la villa y su entorno suenen entre quienes piensen en cambiar de vida o de residencia. El alcalde Alejandro Vega cerró allí un acuerdo con el Centro Asturiano de la ciudad para trabajar juntos en esa dirección.",
-      "El convenio apunta a dar a conocer tanto el patrimonio natural del concejo como sus posibilidades para vivir, dos argumentos que el Ayuntamiento presenta como puntos fuertes frente a la vida en la gran ciudad."
+      "Villaviciosa ha dado un paso para atraer tanto turistas como posibles residentes desde Cataluña. El alcalde Alejandro Vega cerró un acuerdo con el Centro Asturiano de Barcelona para actuar conjuntamente en la promoción del concejo.",
+      "La apuesta pasa por presentar los recursos naturales y la oferta residencial del municipio ante una comunidad de asturianos y simpatizantes que ya tiene allí sede propia y arraigo."
     ],
-    "apunte": "Vender Asturias en Cataluña: lo de siempre, pero con firma.",
+    "apunte": "Cuando el concejo no va a ti, va a buscarte él.",
     "enVeinte": [
-      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo fuera de Asturias.",
-      "El objetivo es atraer tanto turistas como posibles nuevos residentes, poniendo en valor la naturaleza y la calidad de vida de la zona.",
-      "No se conocen aún acciones concretas ni fechas, más allá del acuerdo marco entre ambas instituciones."
+      "El alcalde de Villaviciosa, Alejandro Vega, firmó un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo en la ciudad condal.",
+      "La iniciativa busca dar a conocer los recursos naturales y la oferta residencial de Villaviciosa entre el público barcelonés y la colonia asturiana allí asentada.",
+      "Ambas partes trabajarán de forma conjunta en las acciones de difusión que se deriven del acuerdo."
     ],
     "cifra": null,
-    "palabra": null,
-    "porQue": "Si el acuerdo cuaja en iniciativas reales, Villaviciosa podría ganar vecinos y visitantes llegados desde fuera de Asturias, lo que repercute en el comercio y los servicios locales.",
+    "palabra": {
+      "termino": "concejo",
+      "como": "con-CE-jo",
+      "definicion": "En Asturias, el concejo es la división administrativa equivalente al municipio en el resto de España. Villaviciosa, como Piloña o Cabrales, es un concejo con su propio ayuntamiento y territorio."
+    },
+    "porQue": "Si el acuerdo da frutos, Villaviciosa podría ganar vecinos nuevos y visitantes que lleguen ya con ganas de quedarse, lo que beneficia al comercio y a los servicios de toda la zona.",
     "etiquetas": [
       "Villaviciosa",
       "promoción",
       "Barcelona",
-      "municipio"
+      "Alejandro Vega"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -10457,67 +10461,79 @@
     "trad": {
       "en": {
         "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to attract population and tourism to the municipality.",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to promote the possibilities of living and enjoying the municipality there.",
         "cuerpo": [
-          "The Villaviciosa council has made its way to Barcelona with a clear goal: to put the town and its surroundings on the radar of anyone thinking about changing their life or their address. Mayor Alejandro Vega signed an agreement there with the city's Centro Asturiano to work together towards that end.",
-          "The agreement aims to promote both the municipality's natural heritage and its potential as a place to live — two arguments the council presents as strong points against life in a big city."
+          "Villaviciosa has taken a step to attract both tourists and potential residents from Catalonia. Mayor Alejandro Vega reached an agreement with the Centro Asturiano de Barcelona to work together on promoting the municipality.",
+          "The plan involves presenting the area's natural resources and residential offer to a community of Asturians and Asturian sympathisers that already has its own established base there."
         ],
-        "apunte": "Selling Asturias in Catalonia: the same old story, but now in writing.",
+        "apunte": "When the municipality can't come to you, it comes looking for you.",
         "enVeinte": [
-          "Villaviciosa mayor Alejandro Vega has signed an agreement with the Centro Asturiano of Barcelona to promote the municipality beyond Asturias.",
-          "The goal is to attract both tourists and potential new residents, highlighting the area's nature and quality of life.",
-          "No specific actions or dates are yet known, beyond the framework agreement between the two institutions."
+          "Villaviciosa mayor Alejandro Vega signed an agreement with the Centro Asturiano de Barcelona to promote the municipality in the Catalan capital.",
+          "The initiative aims to raise awareness of Villaviciosa's natural resources and residential offer among Barcelona audiences and the Asturian community settled there.",
+          "Both parties will work together on the outreach activities arising from the agreement."
         ],
         "cifra": null,
-        "palabra": null,
-        "porQue": "If the agreement leads to real initiatives, Villaviciosa could gain residents and visitors from outside Asturias, with knock-on effects for local trade and services.",
+        "palabra": {
+          "termino": "concejo",
+          "como": "con-CE-ho",
+          "definicion": "In Asturias, a concejo is the administrative division equivalent to a municipality in the rest of Spain. Villaviciosa, like Piloña or Cabrales, is a concejo with its own council and territory."
+        },
+        "porQue": "If the agreement bears fruit, Villaviciosa could gain new residents and visitors who arrive already wanting to stay, which benefits trade and services across the whole area.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
         "titular": "Villaviciosa part à la recherche de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe une convention avec le Centro Asturiano de la capitale catalane pour attirer population et tourisme dans la commune.",
+        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour y faire connaître les possibilités de vivre et de profiter de la commune.",
         "cuerpo": [
-          "La mairie de Villaviciosa a posé ses valises à Barcelone avec un objectif précis : faire connaître la ville et ses environs à ceux qui envisagent de changer de vie ou de lieu de résidence. Le maire Alejandro Vega y a conclu un accord avec le Centro Asturiano de la ville pour avancer ensemble dans cette direction.",
-          "La convention vise à faire connaître à la fois le patrimoine naturel de la commune et ses atouts pour y vivre — deux arguments que la mairie présente comme des points forts face à la vie dans la grande ville."
+          "Villaviciosa a franchi un pas pour attirer touristes et résidents potentiels depuis la Catalogne. Le maire Alejandro Vega a conclu un accord avec le Centro Asturiano de Barcelona afin d'agir conjointement pour promouvoir la commune.",
+          "La démarche consiste à présenter les ressources naturelles et l'offre résidentielle de la commune à une communauté d'Asturiens et de sympathisants qui dispose déjà là-bas de son propre siège et d'un ancrage solide."
         ],
-        "apunte": "Vendre les Asturies en Catalogne : la même rengaine, mais avec une signature.",
+        "apunte": "Quand la commune ne vient pas à vous, c'est elle qui part vous chercher.",
         "enVeinte": [
-          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelone pour promouvoir la commune en dehors des Asturies.",
-          "L'objectif est d'attirer aussi bien des touristes que de futurs résidents, en mettant en valeur la nature et la qualité de vie de la zone.",
-          "Aucune action concrète ni aucune date ne sont encore connues, au-delà de l'accord-cadre entre les deux institutions."
+          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona pour promouvoir la commune dans la capitale catalane.",
+          "L'initiative vise à faire connaître les ressources naturelles et l'offre résidentielle de Villaviciosa auprès du public barcelonais et de la colonie asturienne qui s'y est installée.",
+          "Les deux parties travailleront conjointement aux actions de diffusion découlant de l'accord."
         ],
         "cifra": null,
-        "palabra": null,
-        "porQue": "Si l'accord débouche sur des initiatives concrètes, Villaviciosa pourrait gagner des habitants et des visiteurs venus de l'extérieur des Asturies, ce qui rejaillirait sur le commerce et les services locaux.",
+        "palabra": {
+          "termino": "concejo",
+          "como": "con-CE-ho",
+          "definicion": "En Asturies, le concejo est la division administrative équivalente à la commune dans le reste de l'Espagne. Villaviciosa, comme Piloña ou Cabrales, est un concejo doté de sa propre mairie et de son propre territoire."
+        },
+        "porQue": "Si l'accord porte ses fruits, Villaviciosa pourrait gagner de nouveaux habitants et des visiteurs qui arrivent déjà avec l'envie de s'installer, ce qui profite au commerce et aux services de toute la zone.",
         "lugar": "",
         "precio": ""
       },
       "de": {
-        "titular": "Villaviciosa sucht in Barcelona nach neuen Einwohnern",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um Menschen und Touristen in die Gemeinde zu locken.",
+        "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um dort die Möglichkeiten des Lebens und Genießens in der Gemeinde bekannt zu machen.",
         "cuerpo": [
-          "Das Rathaus von Villaviciosa hat sich nach Barcelona aufgemacht mit einem klaren Ziel: Die Stadt und ihre Umgebung sollen bei all jenen bekannt werden, die über einen Neuanfang oder einen Umzug nachdenken. Bürgermeister Alejandro Vega schloss dort ein Abkommen mit dem Centro Asturiano der Stadt, um gemeinsam in diese Richtung zu arbeiten.",
-          "Das Abkommen zielt darauf ab, sowohl das Naturerbe der Gemeinde als auch ihre Möglichkeiten als Wohnort bekannt zu machen — zwei Argumente, die das Rathaus als starke Pluspunkte gegenüber dem Leben in der Großstadt anführt."
+          "Villaviciosa hat einen Schritt unternommen, um sowohl Touristen als auch potenzielle Bewohner aus Katalonien anzuziehen. Bürgermeister Alejandro Vega schloss ein Abkommen mit dem Centro Asturiano de Barcelona, um gemeinsam für die Gemeinde zu werben.",
+          "Das Vorhaben sieht vor, die natürlichen Ressourcen und das Wohnangebot der Gemeinde einer Gemeinschaft von Asturiern und Asturienfreunden vorzustellen, die dort bereits über einen eigenen Sitz und eine verwurzelte Präsenz verfügt."
         ],
-        "apunte": "Asturien in Katalonien verkaufen: das altbekannte Spiel, diesmal mit Unterschrift.",
+        "apunte": "Wenn die Gemeinde nicht zu Ihnen kommt, macht sie sich selbst auf die Suche nach Ihnen.",
         "enVeinte": [
-          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat mit dem Centro Asturiano in Barcelona ein Abkommen unterzeichnet, um die Gemeinde außerhalb Asturiens zu bewerben.",
-          "Ziel ist es, sowohl Touristen als auch potenzielle neue Einwohner anzuziehen und dabei die Natur und die Lebensqualität der Region in den Vordergrund zu stellen.",
-          "Konkrete Maßnahmen oder Termine sind über den Rahmenvertrag zwischen beiden Institutionen hinaus noch nicht bekannt."
+          "Der Bürgermeister von Villaviciosa, Alejandro Vega, unterzeichnete ein Abkommen mit dem Centro Asturiano de Barcelona, um die Gemeinde in der katalanischen Hauptstadt zu bewerben.",
+          "Die Initiative soll die natürlichen Ressourcen und das Wohnangebot von Villaviciosa dem Barceloneser Publikum und der dort ansässigen asturischen Gemeinschaft näherbringen.",
+          "Beide Seiten werden bei den aus dem Abkommen hervorgehenden Öffentlichkeitsmaßnahmen zusammenarbeiten."
         ],
         "cifra": null,
-        "palabra": null,
-        "porQue": "Sollte das Abkommen in konkrete Maßnahmen münden, könnte Villaviciosa Einwohner und Besucher von außerhalb Asturiens gewinnen, was sich auf den lokalen Handel und die Dienstleistungen auswirken würde.",
+        "palabra": {
+          "termino": "concejo",
+          "como": "con-CE-ho",
+          "definicion": "In Asturien ist ein concejo die Verwaltungseinheit, die dem Municipio im übrigen Spanien entspricht. Villaviciosa ist, wie Piloña oder Cabrales, ein concejo mit eigenem Rathaus und eigenem Gebiet."
+        },
+        "porQue": "Wenn das Abkommen Früchte trägt, könnte Villaviciosa neue Einwohner und Besucher gewinnen, die bereits mit dem Wunsch ankommen zu bleiben — zum Vorteil von Handel und Dienstleistungen in der gesamten Region.",
         "lugar": "",
         "precio": ""
       }
     },
     "revisar": [
-      "con el centro asturiano de la ciudad condal",
-      "el centro asturiano de la ciudad condal para",
       "un acuerdo con el centro asturiano de la",
-      "acuerdo con el centro asturiano de la ciudad"
+      "acuerdo con el centro asturiano de la ciudad",
+      "con el centro asturiano de la ciudad condal",
+      "el centro asturiano de la ciudad condal para"
     ]
   },
   {
@@ -55670,112 +55686,6 @@
     },
     "revisar": [
       "un delito de escarnio contra los sentimientos religiosos"
-    ]
-  },
-  {
-    "id": "el-ayuntamiento-de-villaviciosa-firma-su-primer-convenio-con-la-comisi",
-    "url": "/villaviciosa/el-ayuntamiento-de-villaviciosa-firma-su-primer-convenio-con-la-comisi/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "actualidad",
-    "titular": "Villaviciosa firma convenio con la Comisión del Portal",
-    "entradilla": "El acuerdo llega con el voto en contra del PP y la concejal no adscrita en los presupuestos todavía en el aire.",
-    "cuerpo": [
-      "El Ayuntamiento de Villaviciosa ha suscrito su primer convenio con la Comisión de Fiestas del Portal, un paso que el alcalde quiso destacar pese a las resistencias: tanto el PP como la concejal no adscrita votaron contra esta partida cuando se aprobaron los presupuestos.",
-      "El regidor no dejó pasar la ocasión de señalar ese detalle, dejando claro que el convenio sale adelante a pesar de la oposición registrada en el pleno."
-    ],
-    "apunte": "Primer convenio con las fiestas del Portal: bienvenido, aunque tarde.",
-    "enVeinte": [
-      "El Ayuntamiento de Villaviciosa firma por primera vez un convenio con la Comisión de Fiestas del Portal.",
-      "PP y la concejal no adscrita votaron en contra de esta partida cuando se debatieron los presupuestos.",
-      "El alcalde aprovechó la firma para dejar constancia pública de esa oposición."
-    ],
-    "cifra": null,
-    "palabra": null,
-    "porQue": "Las fiestas del Portal pasan a tener respaldo institucional formal por primera vez, lo que puede suponer más garantías económicas y de organización para uno de los eventos de referencia del concejo.",
-    "etiquetas": [
-      "Villaviciosa",
-      "fiestas del Portal",
-      "Ayuntamiento",
-      "convenio"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/09/30/2026093009253831221.jpg",
-    "fecha": "2026-09-30T07:29:03.000Z",
-    "fuente": {
-      "nombre": "Villaviciosa · feed propio",
-      "url": "https://www.elfielato.es/articulo/villaviciosa/ayuntamiento-villaviciosa-primer-convenio-comision-fiestas-portal/20260930092903104086.html",
-      "titularOriginal": "El Ayuntamiento de Villaviciosa firma su primer convenio con la Comisión de Fiestas del Portal"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa signs agreement with the Comisión del Portal",
-        "entradilla": "The deal comes with votes against from the PP and the unaffiliated councillor, while the budget remains up in the air.",
-        "cuerpo": [
-          "Villaviciosa council has signed its first agreement with the Comisión de Fiestas del Portal, a step the mayor was keen to highlight despite the resistance: both the PP and the unaffiliated councillor voted against this budget line when the estimates were approved.",
-          "The mayor did not miss the chance to point out that detail, making clear that the agreement goes ahead despite the opposition recorded in the full council session."
-        ],
-        "apunte": "First agreement with the Fiestas del Portal: welcome, if long overdue.",
-        "enVeinte": [
-          "Villaviciosa council signs an agreement with the Comisión de Fiestas del Portal for the first time.",
-          "The PP and the unaffiliated councillor voted against this budget line when the estimates were debated.",
-          "The mayor used the signing to put that opposition on the public record."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "The Fiestas del Portal now have formal institutional backing for the first time, which may provide greater financial and organisational guarantees for one of the municipality's flagship events.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Villaviciosa signe une convention avec la Comisión del Portal",
-        "entradilla": "L'accord arrive avec les votes contre du PP et de la conseillère non inscrite, tandis que le budget reste encore en suspens.",
-        "cuerpo": [
-          "La mairie de Villaviciosa a signé sa première convention avec la Comisión de Fiestas del Portal, une étape que le maire a tenu à souligner malgré les résistances : le PP comme la conseillère non inscrite avaient voté contre ce poste budgétaire lors de l'adoption du budget.",
-          "Le maire n'a pas laissé passer l'occasion de signaler ce détail, précisant que la convention aboutit malgré l'opposition enregistrée en séance plénière."
-        ],
-        "apunte": "Première convention avec les Fiestas del Portal : bienvenue, même si tardive.",
-        "enVeinte": [
-          "La mairie de Villaviciosa signe pour la première fois une convention avec la Comisión de Fiestas del Portal.",
-          "Le PP et la conseillère non inscrite avaient voté contre ce poste budgétaire lors du débat sur le budget.",
-          "Le maire a profité de la signature pour consigner publiquement cette opposition."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Les Fiestas del Portal bénéficient désormais pour la première fois d'un soutien institutionnel formel, ce qui peut offrir de meilleures garanties financières et organisationnelles à l'un des événements phares de la commune.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Villaviciosa schließt Vereinbarung mit der Comisión del Portal",
-        "entradilla": "Die Vereinbarung kommt trotz der Gegenstimmen der PP und der fraktionslosen Stadträtin, während der Haushalt noch in der Schwebe ist.",
-        "cuerpo": [
-          "Das Rathaus von Villaviciosa hat seine erste Vereinbarung mit der Comisión de Fiestas del Portal unterzeichnet – ein Schritt, den der Bürgermeister trotz des Widerstands hervorheben wollte: Sowohl die PP als auch die fraktionslose Stadträtin stimmten gegen diesen Haushaltsposten, als der Etat verabschiedet wurde.",
-          "Der Bürgermeister ließ die Gelegenheit nicht verstreichen, dieses Detail anzusprechen, und stellte klar, dass die Vereinbarung trotz der im Plenum verzeichneten Opposition zustande kommt."
-        ],
-        "apunte": "Erste Vereinbarung mit den Fiestas del Portal: willkommen, wenn auch spät.",
-        "enVeinte": [
-          "Das Rathaus von Villaviciosa unterzeichnet erstmals eine Vereinbarung mit der Comisión de Fiestas del Portal.",
-          "Die PP und die fraktionslose Stadträtin stimmten gegen diesen Haushaltsposten, als der Haushalt beraten wurde.",
-          "Der Bürgermeister nutzte die Unterzeichnung, um diesen Widerspruch öffentlich festzuhalten."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Die Fiestas del Portal erhalten erstmals eine formelle institutionelle Unterstützung, was für eines der bedeutendsten Ereignisse der Gemeinde mehr finanzielle und organisatorische Sicherheit bedeuten kann.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "su primer convenio con la comision de fiestas",
-      "primer convenio con la comision de fiestas del",
-      "convenio con la comision de fiestas del portal"
     ]
   }
 ]
