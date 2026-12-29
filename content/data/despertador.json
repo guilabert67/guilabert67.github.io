@@ -1,19 +1,19 @@
 {
-  "fecha": "2026-12-28T17:01:19.471Z",
+  "fecha": "2026-12-29T01:03:41.258Z",
   "puntos": [
     {
       "concejo": "Villaviciosa",
-      "frase": "Villaviciosa pelea para que los presupuestos regionales arreglen la carretera a Peón.",
-      "enlace": "/villaviciosa/villaviciosa-urge-el-arreglo-de-la-carretera-de-puente-arroes-a-peon/"
-    },
-    {
-      "concejo": "Villaviciosa",
-      "frase": "El gobierno local explica qué hay detrás del convenio urbanístico que criticó el PP.",
-      "enlace": "/villaviciosa/nota-informativa-aclaracion-convenio-de-la-unidad-de-ejecucion-urbanis/"
+      "frase": "El Ayuntamiento de Villaviciosa publica todos los documentos del polémico convenio de El Salín-La Oliva.",
+      "enlace": "/villaviciosa/equipo-de-gobierno-y-oposicion-enfrentados-por-el-convenio-que-abrira-/"
     },
     {
       "concejo": "Piloña",
-      "frase": "Villaviciosa busca futuros vecinos entre los asturianos emigrados a Barcelona.",
+      "frase": "La Peñona Mattuso entregó placas de cerámica al Leganés por honrar la memoria del socio fallecido en El Molinón.",
+      "enlace": "/pilona/la-penona-mattuso-de-sevares-abandero-un-homenaje-en-la-previa-del-ult/"
+    },
+    {
+      "concejo": "Piloña",
+      "frase": "Villaviciosa busca nuevos vecinos: su alcalde firmó un convenio con el Centro Asturiano de Barcelona.",
       "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     }
   ]
