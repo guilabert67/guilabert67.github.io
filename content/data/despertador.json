@@ -1,10 +1,20 @@
 {
-  "fecha": "2026-12-30T10:36:45.852Z",
+  "fecha": "2026-12-30T18:06:15.656Z",
   "puntos": [
     {
+      "concejo": "Villaviciosa",
+      "frase": "Un vecino de Villaviciosa, herido grave en un incendio y evacuado en helicóptero al HUCA.",
+      "enlace": "/villaviciosa/herido-grave-un-hombre-en-el-incendio-de-una-vivienda-prefabricada-en-/"
+    },
+    {
+      "concejo": "Cabranes",
+      "frase": "El Credine de Cabranes abre en primavera 20 camas nuevas de neurorrehabilitación.",
+      "enlace": "/cabranes/el-credine-se-consolida-como-centro-de-referencia-estatal-con-una-nuev/"
+    },
+    {
       "concejo": "Piloña",
-      "frase": "Villaviciosa busca nuevos vecinos entre los asturianos de Barcelona.",
-      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
+      "frase": "Sevares estrena parque renovado con juegos para todas las edades y ajedrez para los mayores.",
+      "enlace": "/pilona/el-principado-destina-70-000-euros-para-renovar-el-arque-de-sevares-pi/"
     }
   ]
 }
