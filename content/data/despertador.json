@@ -1,20 +1,10 @@
 {
-  "fecha": "2026-12-29T22:32:30.392Z",
+  "fecha": "2026-12-30T10:36:45.852Z",
   "puntos": [
     {
-      "concejo": "Villaviciosa",
-      "frase": "El martes 5 de enero, la cabalgata de Reyes recorre Villaviciosa desde las 19:00.",
-      "enlace": "/villaviciosa/villaviciosa-se-prepara-para-una-gran-cabalgata-de-reyes-2027-con-la-p/"
-    },
-    {
-      "concejo": "Cabranes",
-      "frase": "El Credine de Barros ya atiende pacientes y tendrá 20 camas de neurorrehabilitación en primavera.",
-      "enlace": "/cabranes/langreo-empieza-a-atender-a-pacientes-con-dano-cerebral-y-abrira-20-ca/"
-    },
-    {
       "concejo": "Piloña",
-      "frase": "Un taller de El Prial pone a Infiesto y el patrimonio de Piloña en Wikipedia.",
-      "enlace": "/pilona/pilona-recupera-su-memoria-colectiva-a-traves-de-wikipedia/"
+      "frase": "Villaviciosa busca nuevos vecinos entre los asturianos de Barcelona.",
+      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     }
   ]
 }

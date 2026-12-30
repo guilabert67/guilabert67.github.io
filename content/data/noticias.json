@@ -11357,25 +11357,29 @@
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para difundir allí las bondades del concejo.",
+    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para atraer residentes.",
     "cuerpo": [
-      "El municipio de Villaviciosa sale a buscar gente fuera de Asturias. El alcalde Alejandro Vega ha cerrado un convenio con el Centro Asturiano de Barcelona para hacer juntos acciones de promoción del concejo.",
-      "El objetivo es dar a conocer los recursos naturales y las opciones residenciales que ofrece Villaviciosa entre los asturianos de la diáspora y quienes buscan dónde vivir fuera de las grandes ciudades."
+      "Villaviciosa ha dado el salto a Barcelona para promocionar sus recursos naturales y sus opciones residenciales. El alcalde Alejandro Vega firmó un acuerdo con el Centro Asturiano de la ciudad para desarrollar acciones conjuntas de difusión.",
+      "La idea es llegar a quienes viven fuera de Asturias, especialmente a los emigrantes y sus familias, y convencerles de que el concejo es una opción real para instalarse."
     ],
-    "apunte": "Cuando la montaña no va a Mahoma, el alcalde coge el AVE.",
+    "apunte": "Si ya cuesta convencer a los de aquí de quedarse, a ver qué tal con los de la Diagonal.",
     "enVeinte": [
-      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona.",
-      "El pacto busca promover los recursos naturales y las posibilidades de vivir en el concejo entre el público catalán y la diáspora asturiana.",
-      "El concejo apuesta por atraer nuevos residentes desde fuera de Asturias."
+      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo.",
+      "El objetivo es dar a conocer los recursos naturales y las posibilidades residenciales de Villaviciosa entre la comunidad asturiana en Cataluña.",
+      "Las dos partes desarrollarán acciones conjuntas, aunque el material no detalla cuáles ni en qué plazos."
     ],
     "cifra": null,
-    "palabra": null,
-    "porQue": "Si la campaña funciona, Villaviciosa podría ganar nuevos vecinos y frenar así la sangría de población que sufre buena parte del oriente asturiano.",
+    "palabra": {
+      "termino": "Centro Asturiano",
+      "como": "Centro Asturiano",
+      "definicion": "Asociación que agrupa a asturianos emigrados en una ciudad, generalmente con fines culturales y de ayuda mutua. Los hay en Madrid, Barcelona, Buenos Aires y otras capitales con tradición migratoria asturiana."
+    },
+    "porQue": "Si el acuerdo cuaja y llega gente nueva a vivir al concejo, puede ayudar a sostener servicios, comercio y escuelas en un territorio que lleva años perdiendo población.",
     "etiquetas": [
       "Villaviciosa",
-      "despoblación",
-      "Barcelona",
-      "promoción"
+      "promoción",
+      "emigración",
+      "Barcelona"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -11394,58 +11398,70 @@
     "trad": {
       "en": {
         "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to promote the municipality there.",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to attract residents.",
         "cuerpo": [
-          "The municipality of Villaviciosa is going beyond Asturias to recruit new residents. Mayor Alejandro Vega has signed an agreement with the Centro Asturiano de Barcelona to jointly carry out promotional activities for the municipality.",
-          "The aim is to raise awareness of the natural resources and residential options that Villaviciosa offers among Asturians living in the diaspora and those looking for a place to live outside major cities."
+          "Villaviciosa has taken its case to Barcelona to promote its natural resources and residential options. Mayor Alejandro Vega signed an agreement with the Centro Asturiano of the city to develop joint outreach actions.",
+          "The idea is to reach people living outside Asturias, especially emigrants and their families, and persuade them that the municipality is a real option for settling down."
         ],
-        "apunte": "When the mountain won't come to Muhammad, the mayor takes the high-speed train.",
+        "apunte": "If convincing the locals to stay is already hard enough, let's see how it goes with people from the Diagonal.",
         "enVeinte": [
-          "Mayor of Villaviciosa, Alejandro Vega, has signed an agreement with the Centro Asturiano de Barcelona.",
-          "The deal aims to promote the municipality's natural resources and residential possibilities to Catalan audiences and the Asturian diaspora.",
-          "The municipality is committed to attracting new residents from outside Asturias."
+          "Villaviciosa mayor Alejandro Vega has signed an agreement with the Centro Asturiano of Barcelona to promote the municipality.",
+          "The aim is to raise awareness of Villaviciosa's natural resources and residential possibilities among the Asturian community in Catalonia.",
+          "Both parties will carry out joint actions, though the material does not specify which ones or on what timescale."
         ],
         "cifra": null,
-        "palabra": null,
-        "porQue": "If the campaign works, Villaviciosa could gain new residents and help stem the population decline affecting much of eastern Asturias.",
+        "palabra": {
+          "termino": "Centro Asturiano",
+          "como": "Centro Asturiano",
+          "definicion": "An association that brings together Asturian emigrants in a given city, generally for cultural and mutual-aid purposes. There are branches in Madrid, Barcelona, Buenos Aires and other cities with a tradition of Asturian migration."
+        },
+        "porQue": "If the agreement takes hold and new people come to live in the municipality, it could help sustain services, businesses and schools in an area that has been losing population for years.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
         "titular": "Villaviciosa part à la recherche de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour y faire connaître les atouts de la commune.",
+        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour attirer des résidents.",
         "cuerpo": [
-          "La commune de Villaviciosa part chercher des habitants hors d'Asturies. Le maire Alejandro Vega a conclu une convention avec le Centro Asturiano de Barcelona pour mener ensemble des actions de promotion de la commune.",
-          "L'objectif est de faire connaître les ressources naturelles et les possibilités de résidence qu'offre Villaviciosa aux Asturiens de la diaspora et à ceux qui cherchent où vivre en dehors des grandes villes."
+          "Villaviciosa a fait le déplacement à Barcelone pour promouvoir ses ressources naturelles et ses possibilités résidentielles. Le maire Alejandro Vega a signé un accord avec le Centro Asturiano de la ville afin de développer des actions de communication conjointes.",
+          "L'idée est de toucher ceux qui vivent hors des Asturies, notamment les émigrés et leurs familles, et de les convaincre que la commune est une option concrète pour s'installer."
         ],
-        "apunte": "Quand la montagne ne vient pas à Mahomet, le maire prend le train à grande vitesse.",
+        "apunte": "S'il est déjà difficile de convaincre les habitants de rester, voyons ce que ça donnera avec ceux de la Diagonal.",
         "enVeinte": [
-          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona.",
-          "Le pacte vise à promouvoir les ressources naturelles et les possibilités de s'installer dans la commune auprès du public catalan et de la diaspora asturienne.",
-          "La commune mise sur l'attraction de nouveaux résidents venus d'ailleurs en Espagne."
+          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelone pour promouvoir la commune.",
+          "L'objectif est de faire connaître les ressources naturelles et les possibilités résidentielles de Villaviciosa auprès de la communauté asturienne en Catalogne.",
+          "Les deux parties mèneront des actions conjointes, bien que le document ne précise ni lesquelles ni dans quels délais."
         ],
         "cifra": null,
-        "palabra": null,
-        "porQue": "Si la campagne fonctionne, Villaviciosa pourrait gagner de nouveaux habitants et enrayer ainsi la saignée démographique que subit une grande partie de l'est des Asturies.",
+        "palabra": {
+          "termino": "Centro Asturiano",
+          "como": "Centro Asturiano",
+          "definicion": "Association regroupant des émigrés asturiens dans une ville donnée, généralement à des fins culturelles et d'entraide. Il en existe à Madrid, Barcelone, Buenos Aires et dans d'autres capitales ayant une tradition d'émigration asturienne."
+        },
+        "porQue": "Si l'accord porte ses fruits et que de nouveaux habitants viennent s'installer dans la commune, cela pourrait contribuer à maintenir les services, le commerce et les écoles d'un territoire qui perd de la population depuis des années.",
         "lugar": "",
         "precio": ""
       },
       "de": {
-        "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um die Gemeinde dort bekanntzumachen.",
+        "titular": "Villaviciosa sucht in Barcelona nach neuen Einwohnern",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um neue Bewohner anzuziehen.",
         "cuerpo": [
-          "Die Gemeinde Villaviciosa geht auf die Suche nach Einwohnern außerhalb Asturiens. Bürgermeister Alejandro Vega hat mit dem Centro Asturiano de Barcelona ein Abkommen geschlossen, um gemeinsam Aktionen zur Förderung der Gemeinde durchzuführen.",
-          "Ziel ist es, die Naturschätze und Wohnmöglichkeiten, die Villaviciosa bietet, unter Asturiern in der Diaspora und unter Menschen bekanntzumachen, die einen Wohnort außerhalb der großen Städte suchen."
+          "Villaviciosa hat den Schritt nach Barcelona gewagt, um seine natürlichen Ressourcen und Wohnmöglichkeiten zu bewerben. Bürgermeister Alejandro Vega unterzeichnete mit dem Centro Asturiano der Stadt ein Abkommen zur Entwicklung gemeinsamer Öffentlichkeitsmaßnahmen.",
+          "Ziel ist es, Menschen zu erreichen, die außerhalb Asturiens leben, insbesondere Auswanderer und ihre Familien, und sie davon zu überzeugen, dass die Gemeinde eine echte Option für eine Niederlassung ist."
         ],
-        "apunte": "Wenn der Berg nicht zum Propheten kommt, nimmt der Bürgermeister den Hochgeschwindigkeitszug.",
+        "apunte": "Wenn es schon schwer ist, die Einheimischen zum Bleiben zu bewegen, mal sehen, wie es mit den Leuten von der Diagonal klappt.",
         "enVeinte": [
-          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet.",
-          "Der Pakt soll die Naturressourcen und die Möglichkeiten des Lebens in der Gemeinde beim katalanischen Publikum und der asturischen Diaspora bekanntmachen.",
-          "Die Gemeinde setzt darauf, neue Einwohner von außerhalb Asturiens zu gewinnen."
+          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat mit dem Centro Asturiano in Barcelona ein Abkommen zur Förderung der Gemeinde unterzeichnet.",
+          "Ziel ist es, die asturische Gemeinschaft in Katalonien auf die natürlichen Ressourcen und Wohnmöglichkeiten von Villaviciosa aufmerksam zu machen.",
+          "Beide Seiten werden gemeinsame Maßnahmen ergreifen, wobei das Material weder konkrete Vorhaben noch Zeitrahmen nennt."
         ],
         "cifra": null,
-        "palabra": null,
-        "porQue": "Wenn die Kampagne Erfolg hat, könnte Villaviciosa neue Einwohner gewinnen und so dem Bevölkerungsschwund entgegenwirken, der weite Teile des östlichen Asturiens betrifft.",
+        "palabra": {
+          "termino": "Centro Asturiano",
+          "como": "Centro Asturiano",
+          "definicion": "Ein Verein, der in einer bestimmten Stadt ausgewanderte Asturier zusammenbringt, in der Regel zu kulturellen Zwecken und zur gegenseitigen Hilfe. Es gibt solche Vereine in Madrid, Barcelona, Buenos Aires und anderen Städten mit einer Tradition asturischer Auswanderung."
+        },
+        "porQue": "Sollte das Abkommen Früchte tragen und neue Menschen in die Gemeinde ziehen, könnte das dazu beitragen, Dienstleistungen, Handel und Schulen in einem Gebiet zu erhalten, das seit Jahren Einwohner verliert.",
         "lugar": "",
         "precio": ""
       }
@@ -55795,331 +55811,6 @@
         },
         "porQue": "Wer in Piloña oder den benachbarten Gemeinden wohnt, findet diesen Sonntag in Infiesto den besten Ort, um Haselnüsse aus lokalem Anbau direkt beim Erzeuger zu kaufen.",
         "lugar": "Infiesto",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "los-caserinos-logra-por-segunda-vez-el-premio-al-mejor-queso-en-el-cer",
-    "url": "/villaviciosa/los-caserinos-logra-por-segunda-vez-el-premio-al-mejor-queso-en-el-cer/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "Los Caserinos repite como mejor queso artesano de Asturias",
-    "entradilla": "El premio lo deciden los propios asistentes al certamen, no un jurado técnico.",
-    "cuerpo": [
-      "La quesería villaviciosina Los Caserinos se llevó por segunda vez el galardón al Mejor Queso en el Certamen de Quesos Artesanos de Asturias.",
-      "El reconocimiento no lo otorga ningún panel de expertos: son los asistentes quienes votan, así que ganar dos veces dice algo del tirón que tiene este queso entre la gente."
-    ],
-    "apunte": "Dos veces no es casualidad.",
-    "enVeinte": [
-      "La quesería Los Caserinos, de Villaviciosa, gana por segunda vez el premio al Mejor Queso Artesano de Asturias.",
-      "El galardón lo decide el voto popular de los asistentes al certamen, no un jurado especializado.",
-      "Es la segunda vez que este queso villaviciosino se lleva el reconocimiento más popular de la muestra."
-    ],
-    "cifra": null,
-    "palabra": null,
-    "porQue": "Un queso del concejo vuelve a ser el favorito de Asturias por elección directa del público, lo que pone a Villaviciosa en el mapa quesero regional.",
-    "etiquetas": [
-      "queso artesano",
-      "Los Caserinos",
-      "Villaviciosa",
-      "certamen"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "feria",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/10/01/2026100110252375019.jpg",
-    "fecha": "2026-10-01T09:27:09.000Z",
-    "fuente": {
-      "nombre": "El Fielato",
-      "url": "https://www.elfielato.es/articulo/villaviciosa/caserinos-premio-quesos-artesanos-asturias/20261001112709104117.html",
-      "titularOriginal": "Los Caserinos logra por segunda vez el premio al Mejor Queso en el Certamen de Quesos Artesanos de Asturias"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Los Caserinos wins again as best artisan cheese in Asturias",
-        "entradilla": "The prize is decided by the attendees themselves, not by a technical jury.",
-        "cuerpo": [
-          "The Villaviciosa cheesery Los Caserinos took the Best Cheese award at the Certamen de Quesos Artesanos de Asturias for the second time.",
-          "The recognition is not given by any panel of experts: it is the attendees who vote, so winning twice says something about the pull this cheese has with the public."
-        ],
-        "apunte": "Twice is no coincidence.",
-        "enVeinte": [
-          "The cheesery Los Caserinos, from Villaviciosa, wins the Best Artisan Cheese in Asturias award for the second time.",
-          "The prize is decided by the popular vote of the attendees, not by a specialist jury.",
-          "This is the second time this Villaviciosa cheese has taken the most popular award at the show."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "A cheese from the municipality is once again Asturias's favourite, chosen directly by the public, putting Villaviciosa on the regional cheese map.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Los Caserinos remporte à nouveau le titre de meilleur fromage artisanal des Asturies",
-        "entradilla": "Le prix est décidé par les participants eux-mêmes, et non par un jury technique.",
-        "cuerpo": [
-          "La fromagerie villaviciosina Los Caserinos a remporté pour la deuxième fois le prix du Meilleur Fromage au Certamen de Quesos Artesanos de Asturias.",
-          "La récompense n'est pas attribuée par un panel d'experts : ce sont les participants qui votent, et gagner deux fois dit quelque chose de l'attrait que ce fromage exerce sur le grand public."
-        ],
-        "apunte": "Deux fois, ce n'est pas un hasard.",
-        "enVeinte": [
-          "La fromagerie Los Caserinos, de Villaviciosa, remporte pour la deuxième fois le prix du Meilleur Fromage Artisanal des Asturies.",
-          "Le prix est décidé par le vote populaire des participants au certamen, et non par un jury spécialisé.",
-          "C'est la deuxième fois que ce fromage de Villaviciosa emporte la récompense la plus populaire du salon."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Un fromage de la commune redevient le favori des Asturies par élection directe du public, plaçant Villaviciosa sur la carte fromagère régionale.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Los Caserinos gewinnt erneut als bester handwerklicher Käse Asturiens",
-        "entradilla": "Den Preis vergeben die Besucher selbst – kein Fachjury.",
-        "cuerpo": [
-          "Die Käserei Los Caserinos aus Villaviciosa hat beim Certamen de Quesos Artesanos de Asturias zum zweiten Mal den Preis für den Besten Käse gewonnen.",
-          "Die Auszeichnung wird von keinem Expertengremium vergeben: Die Besucher stimmen ab – und zweimal zu gewinnen sagt einiges darüber, wie beliebt dieser Käse beim Publikum ist."
-        ],
-        "apunte": "Zweimal ist kein Zufall.",
-        "enVeinte": [
-          "Die Käserei Los Caserinos aus Villaviciosa gewinnt zum zweiten Mal den Preis für den besten handwerklichen Käse Asturiens.",
-          "Den Preis entscheidet die Volksabstimmung der Besucher des Certamen, keine Fachjury.",
-          "Es ist das zweite Mal, dass dieser Käse aus Villaviciosa die beliebteste Auszeichnung der Messe erhält."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Ein Käse aus der Gemeinde ist erneut Asturiens Liebling – gewählt direkt vom Publikum – und bringt Villaviciosa auf die regionale Käselandkarte.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "al mejor queso en el certamen de quesos",
-      "mejor queso en el certamen de quesos artesanos",
-      "queso en el certamen de quesos artesanos de",
-      "en el certamen de quesos artesanos de asturias"
-    ]
-  },
-  {
-    "id": "trabajos-de-limpieza-en-los-cuaces-de-los-rios-espana-y-sebrayu",
-    "url": "/villaviciosa/trabajos-de-limpieza-en-los-cuaces-de-los-rios-espana-y-sebrayu/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "avisos",
-    "titular": "Limpian los cauces del España y el Sebrayu",
-    "entradilla": "Los trabajos retiran troncos y desbrozan la vegetación que crece a orillas de los dos ríos.",
-    "cuerpo": [
-      "El concejo de Villaviciosa acomete trabajos de limpieza en los cauces del río España y el río Sebrayu. La intervención consiste en sacar troncos y aclarar la vegetación que se ha ido acumulando en las riberas.",
-      "Este tipo de actuaciones reduce el riesgo de que los ríos se atasquen y desborden cuando llegan las crecidas, algo que no es menor en una zona con inviernos húmedos."
-    ],
-    "apunte": "",
-    "enVeinte": [
-      "Se están limpiando los cauces del río España y el río Sebrayu, en Villaviciosa.",
-      "Los trabajos consisten en retirar troncos y desbrozan la vegetación de las orillas.",
-      "La actuación busca mantener el flujo de los ríos y prevenir problemas ante las crecidas."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "cuaz",
-      "como": "cuaz (plural: cuaces)",
-      "definicion": "Palabra asturiana para referirse al cauce de un río o arroyo, es decir, el lecho por donde corre el agua. Se usa a diario en el campo y en los concejos, donde estos canales naturales marcan linderos y riegan los praus."
-    },
-    "porQue": "Limpiar los cauces antes del otoño ayuda a que el agua baje bien cuando arrecien las lluvias y baja el riesgo de que los ríos se salgan y afecten a fincas y caminos del concejo.",
-    "etiquetas": [
-      "ríos",
-      "Villaviciosa",
-      "limpieza",
-      "cauces"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/10/01/2026100110075515246.jpg",
-    "fecha": "2026-10-01T08:09:35.000Z",
-    "fuente": {
-      "nombre": "El Fielato",
-      "url": "https://www.elfielato.es/articulo/villaviciosa/limpieza-rios-espana-sebrayu-villaviciosa/20261001100935104113.html",
-      "titularOriginal": "Trabajos de limpieza en los cuaces de los ríos España y Sebrayu"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Clearing the España and Sebrayu riverbeds",
-        "entradilla": "The work removes logs and cuts back the vegetation growing along the banks of both rivers.",
-        "cuerpo": [
-          "The municipality of Villaviciosa is carrying out clearance work on the riverbeds of the España and the Sebrayu. The work involves removing logs and thinning the vegetation that has been building up along the banks.",
-          "This type of action reduces the risk of the rivers becoming blocked and overflowing when floods arrive — no small concern in an area with wet winters."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "The riverbeds of the España and the Sebrayu, in Villaviciosa, are being cleared.",
-          "The work involves removing logs and cutting back vegetation along the banks.",
-          "The aim is to keep the rivers flowing freely and prevent problems when floodwaters rise."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "cuaz",
-          "como": "cuaz (plural: cuaces)",
-          "definicion": "Asturian word for the bed of a river or stream — the channel through which the water runs. It is used every day in the countryside and across the municipalities, where these natural channels mark boundaries and water the praus (meadows)."
-        },
-        "porQue": "Clearing the riverbeds before autumn helps the water flow smoothly when the rains intensify, and lowers the risk of the rivers breaking their banks and affecting farmland and tracks across the municipality.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Curage des lits de l'España et du Sebrayu",
-        "entradilla": "Les travaux consistent à retirer des troncs et à débroussailler la végétation qui pousse sur les berges des deux rivières.",
-        "cuerpo": [
-          "La commune de Villaviciosa entreprend des travaux de nettoyage dans les lits de la rivière España et de la rivière Sebrayu. L'intervention consiste à retirer des troncs et à éclaircir la végétation qui s'est accumulée sur les berges.",
-          "Ce type d'action réduit le risque que les rivières se bouchent et débordent lors des crues, ce qui n'est pas anodin dans une zone aux hivers pluvieux."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Les lits de la rivière España et de la rivière Sebrayu, à Villaviciosa, sont en cours de nettoyage.",
-          "Les travaux consistent à retirer des troncs et à débroussailler la végétation des berges.",
-          "L'objectif est de maintenir le débit des rivières et de prévenir les problèmes lors des crues."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "cuaz",
-          "como": "cuaz (pluriel : cuaces)",
-          "definicion": "Mot asturien désignant le lit d'une rivière ou d'un ruisseau, c'est-à-dire le chenal par lequel l'eau s'écoule. Il est utilisé quotidiennement à la campagne et dans les communes, où ces canaux naturels délimitent des parcelles et irriguent les praus (prairies)."
-        },
-        "porQue": "Curer les lits avant l'automne permet à l'eau de s'écouler correctement quand les pluies s'intensifient, et réduit le risque que les rivières sortent de leur lit et affectent les terres agricoles et les chemins de la commune.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Räumung der Flussbetten von España und Sebrayu",
-        "entradilla": "Bei den Arbeiten werden Baumstämme entfernt und der Bewuchs an den Ufern beider Flüsse zurückgeschnitten.",
-        "cuerpo": [
-          "Die Gemeinde Villaviciosa führt Reinigungsarbeiten in den Flussbetten des España und des Sebrayu durch. Die Maßnahme umfasst das Entfernen von Baumstämmen und das Auslichten der Vegetation, die sich an den Ufern angesammelt hat.",
-          "Solche Maßnahmen verringern das Risiko, dass die Flüsse sich stauen und bei Hochwasser über die Ufer treten — in einer Region mit feuchten Wintern kein unerhebliches Problem."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Die Flussbetten des España und des Sebrayu in Villaviciosa werden derzeit geräumt.",
-          "Die Arbeiten bestehen darin, Baumstämme zu entfernen und den Uferbewuchs zurückzuschneiden.",
-          "Ziel ist es, den Wasserfluss der Flüsse zu sichern und Probleme bei Hochwasser zu vermeiden."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "cuaz",
-          "como": "cuaz (Plural: cuaces)",
-          "definicion": "Asturisches Wort für das Bett eines Flusses oder Baches — also das Gerinne, durch das das Wasser fließt. Es wird im ländlichen Alltag und in den Gemeinden regelmäßig verwendet, wo diese natürlichen Kanäle Grundstücksgrenzen markieren und die praus (Wiesen) bewässern."
-        },
-        "porQue": "Die Räumung der Flussbetten vor dem Herbst sorgt dafür, dass das Wasser gut abfließt, wenn die Regenfälle zunehmen, und senkt das Risiko, dass die Flüsse über die Ufer treten und Felder sowie Wege in der Gemeinde beschädigen.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "inyeccion-economica-del-ayuntamiento-de-villaviciosa-a-las-escuelas-de",
-    "url": "/villaviciosa/inyeccion-economica-del-ayuntamiento-de-villaviciosa-a-las-escuelas-de/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "deporte-y-cultura",
-    "titular": "Villaviciosa apoya con dinero a sus escuelas de fútbol",
-    "entradilla": "El Ayuntamiento destina fondos tanto al Lealtad como al Rodiles F.S. para impulsar la cantera local.",
-    "cuerpo": [
-      "El Ayuntamiento de Villaviciosa ha decidido inyectar dinero público en las escuelas de fútbol del concejo, beneficiando al Lealtad y al Rodiles F.S.",
-      "Con este apoyo, ambos clubes podrán sostener sus programas de formación para los más jóvenes del concejo."
-    ],
-    "apunte": "",
-    "enVeinte": [
-      "El Ayuntamiento de Villaviciosa destina fondos públicos a las escuelas de fútbol del concejo.",
-      "Los clubes beneficiados son el Lealtad y el Rodiles F.S.",
-      "El dinero está pensado para sostener la formación de los jugadores más jóvenes."
-    ],
-    "cifra": null,
-    "palabra": null,
-    "porQue": "Si tienes un crío apuntado al fútbol en Villaviciosa, este dinero ayuda a mantener los programas de cantera en los que entrena.",
-    "etiquetas": [
-      "fútbol",
-      "Villaviciosa",
-      "cantera",
-      "ayuntamiento"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/10/01/2026100109422995366.jpg",
-    "fecha": "2026-10-01T07:45:57.000Z",
-    "fuente": {
-      "nombre": "El Fielato",
-      "url": "https://www.elfielato.es/articulo/deportes/inyeccion-economica-ayuntamiento-villaviciosa-futbol/20261001094557104112.html",
-      "titularOriginal": "Inyección económica del Ayuntamiento de Villaviciosa a las escuelas de fútbol"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa backs its football academies with public money",
-        "entradilla": "The council allocates funds to both Lealtad and Rodiles F.S. to support local youth development.",
-        "cuerpo": [
-          "The council of Villaviciosa has decided to inject public money into the municipality's football academies, benefiting Lealtad and Rodiles F.S.",
-          "With this support, both clubs will be able to sustain their training programmes for the youngest players in the municipality."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "The council of Villaviciosa is allocating public funds to the municipality's football academies.",
-          "The clubs receiving support are Lealtad and Rodiles F.S.",
-          "The money is intended to sustain training for the youngest players."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "If you have a child enrolled in football in Villaviciosa, this money helps keep the youth development programmes they train in running.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Villaviciosa soutient financièrement ses écoles de football",
-        "entradilla": "La mairie alloue des fonds au Lealtad et au Rodiles F.S. pour encourager la formation locale des jeunes.",
-        "cuerpo": [
-          "La mairie de Villaviciosa a décidé d'injecter des fonds publics dans les écoles de football de la commune, au bénéfice du Lealtad et du Rodiles F.S.",
-          "Grâce à ce soutien, les deux clubs pourront maintenir leurs programmes de formation pour les plus jeunes de la commune."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "La mairie de Villaviciosa alloue des fonds publics aux écoles de football de la commune.",
-          "Les clubs bénéficiaires sont le Lealtad et le Rodiles F.S.",
-          "L'argent est destiné à soutenir la formation des joueurs les plus jeunes."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Si vous avez un enfant inscrit au football à Villaviciosa, cet argent contribue à maintenir les programmes de formation dans lesquels il s'entraîne.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Villaviciosa fördert seine Fußballschulen mit öffentlichen Mitteln",
-        "entradilla": "Das Rathaus stellt sowohl dem Lealtad als auch dem Rodiles F.S. Mittel bereit, um die lokale Nachwuchsarbeit zu stärken.",
-        "cuerpo": [
-          "Das Rathaus von Villaviciosa hat beschlossen, öffentliche Gelder in die Fußballschulen der Gemeinde zu investieren, wovon Lealtad und Rodiles F.S. profitieren.",
-          "Mit dieser Unterstützung können beide Vereine ihre Ausbildungsprogramme für die jüngsten Spieler der Gemeinde aufrechterhalten."
-        ],
-        "apunte": "",
-        "enVeinte": [
-          "Das Rathaus von Villaviciosa stellt der Gemeinde öffentliche Mittel für die Fußballschulen bereit.",
-          "Die geförderten Vereine sind Lealtad und Rodiles F.S.",
-          "Das Geld ist dafür gedacht, die Ausbildung der jüngsten Spieler zu sichern."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Wenn Ihr Kind in Villaviciosa Fußball spielt, hilft dieses Geld dabei, die Nachwuchsprogramme zu erhalten, in denen es trainiert.",
-        "lugar": "",
         "precio": ""
       }
     }
