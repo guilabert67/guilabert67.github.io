@@ -1,5 +1,145 @@
 [
   {
+    "id": "el-ultimo-salmon-hembra-de-2026-se-ha-desovado-en-la-piscifactoria-de-",
+    "url": "/villaviciosa/el-ultimo-salmon-hembra-de-2026-se-ha-desovado-en-la-piscifactoria-de-/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "Las Mestas cierra 2026 con 9.000 huevas de salmón",
+    "entradilla": "El octavo y último salmón hembra del año ya ha desovado, y de ahí saldrán al menos 7.000 alevines para repoblar el río.",
+    "cuerpo": [
+      "La piscifactoría de las Mestas del Narcea completó el 31 de diciembre el desove del último ejemplar hembra de la temporada. En total, las ocho hembras de 2026 han producido unas 9.000 huevas, de las que esperan obtener como mínimo 7.000 alevines.",
+      "Este último pez lo donó Gabriel Llera, pescador de Villaviciosa, que lo sacó del agua el 9 de junio en el coto de la Cerezalina, en Pravia, y lo cedió al proyecto Arca. En 2026 se aportaron 16 salmones al proyecto; sobrevivieron 14.",
+      "Desde las Mestas no tienen decidido cuándo soltarán los alevines al río: valoran esperar a que pase el verano para reducir el riesgo de depredadores. Y habrá que aprovechar bien este año, porque en 2027 la pesca del salmón queda vedada y no habrá nuevas donaciones."
+    ],
+    "apunte": "En 2027 la veda cierra el grifo: lo que haya en el río será lo que haya.",
+    "enVeinte": [
+      "La piscifactoría de las Mestas del Narcea desovó el 31 de diciembre el último salmón hembra de 2026, el octavo de la temporada.",
+      "De las 9.000 huevas obtenidas se esperan al menos 7.000 alevines, aunque aún no está decidido cuándo se soltarán al río.",
+      "En 2027 no habrá nuevas donaciones porque la pesca del salmón quedará vedada."
+    ],
+    "cifra": {
+      "numero": "7.000",
+      "unidad": "alevines",
+      "glosa": "Es el mínimo que esperan conseguir a partir de las 9.000 huevas obtenidas esta temporada. Cada alevín es un salmón en sus primeras semanas de vida, y servirá para reforzar la población del río cuando llegue el momento de soltarlos."
+    },
+    "palabra": {
+      "termino": "desove",
+      "como": "de-so-ve, igual que en castellano estándar",
+      "definicion": "Proceso por el que la hembra del salmón libera sus huevas para que sean fecundadas. En la piscifactoría se hace a mano y es rápido; así se controla el número de huevos y se garantiza su supervivencia dentro del proyecto de repoblación."
+    },
+    "porQue": "Los ríos asturianos llevan años con poblaciones de salmón muy mermadas; cada alevín que se suelte es un paso para recuperarlos, y en 2027 no habrá pesca que aporte nuevos ejemplares al proyecto.",
+    "etiquetas": [
+      "salmón",
+      "proyecto Arca",
+      "Narcea",
+      "Villaviciosa"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.rtpa.es//26/12//20261231200030_RTPA9042768.webp",
+    "fecha": "2026-12-31T19:02:00.000Z",
+    "fuente": {
+      "nombre": "RTPA",
+      "url": "https://www.rtpa.es/noticias-asturias/2026-12-31/El-ultimo-salmon-hembra-de-2026-se-ha-desovado-en-la-piscifactoria-de-las-Mestas-del-Narcea_111798743718.html",
+      "titularOriginal": "El último salmón hembra de 2026 se ha desovado en la piscifactoría de las Mestas del Narcea"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Las Mestas closes 2026 with 9,000 salmon eggs",
+        "entradilla": "The eighth and last female salmon of the year has already spawned, and from that haul at least 7,000 fry will be released to restock the river.",
+        "cuerpo": [
+          "The Las Mestas del Narcea fish farm completed the spawning of the last female of the season on 31 December. In total, the eight females of 2026 produced around 9,000 eggs, from which they expect to obtain at least 7,000 fry.",
+          "This last fish was donated by Gabriel Llera, a fisherman from Villaviciosa, who landed it on 9 June in the Cerezalina beat, in Pravia, and handed it over to the Arca project. In 2026, 16 salmon were contributed to the project; 14 survived.",
+          "Las Mestas has not yet decided when it will release the fry into the river: they are considering waiting until after summer to reduce the risk from predators. And this year will have to be used well, because in 2027 salmon fishing will be banned and there will be no new donations."
+        ],
+        "apunte": "In 2027 the ban turns off the tap: whatever is in the river will be all there is.",
+        "enVeinte": [
+          "The Las Mestas del Narcea fish farm spawned the last female salmon of 2026 on 31 December — the eighth of the season.",
+          "At least 7,000 fry are expected from the 9,000 eggs obtained, although no decision has yet been made on when they will be released into the river.",
+          "In 2027 there will be no new donations because salmon fishing will be banned."
+        ],
+        "cifra": {
+          "numero": "7,000",
+          "unidad": "fry",
+          "glosa": "This is the minimum they expect to obtain from the 9,000 eggs collected this season. Each fry is a salmon in its first weeks of life, and will help strengthen the river population when the time comes to release them."
+        },
+        "palabra": {
+          "termino": "desove",
+          "como": "de-so-ve, as in standard Spanish",
+          "definicion": "The process by which a female salmon releases her eggs to be fertilised. At the fish farm it is done by hand and is quick; this allows the number of eggs to be monitored and their survival within the restocking project to be guaranteed."
+        },
+        "porQue": "Asturian rivers have had severely depleted salmon populations for years; every fry released is a step towards their recovery, and in 2027 there will be no fishing to contribute new specimens to the project.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Las Mestas clôture 2026 avec 9 000 œufs de saumon",
+        "entradilla": "Le huitième et dernier saumon femelle de l'année a déjà frayé, et de cette ponte sortiront au moins 7 000 alevins pour repeupler la rivière.",
+        "cuerpo": [
+          "La pisciculture de Las Mestas del Narcea a achevé le 31 décembre la ponte du dernier exemplaire femelle de la saison. Au total, les huit femelles de 2026 ont produit environ 9 000 œufs, dont on espère obtenir au minimum 7 000 alevins.",
+          "Ce dernier poisson a été donné par Gabriel Llera, pêcheur de Villaviciosa, qui l'a sorti de l'eau le 9 juin dans le secteur de pêche de la Cerezalina, à Pravia, et l'a cédé au projet Arca. En 2026, 16 saumons ont été apportés au projet ; 14 ont survécu.",
+          "Las Mestas n'a pas encore décidé à quel moment les alevins seront relâchés dans la rivière : ils envisagent d'attendre la fin de l'été pour réduire le risque de prédateurs. Il faudra bien mettre à profit cette année, car en 2027 la pêche au saumon sera interdite et il n'y aura plus de nouveaux dons."
+        ],
+        "apunte": "En 2027, la fermeture de la pêche coupe le robinet : ce qui sera dans la rivière sera tout ce qu'il y aura.",
+        "enVeinte": [
+          "La pisciculture de Las Mestas del Narcea a réalisé la ponte du dernier saumon femelle de 2026 le 31 décembre — le huitième de la saison.",
+          "Au moins 7 000 alevins sont attendus à partir des 9 000 œufs obtenus, mais la date de leur relâcher dans la rivière n'est pas encore fixée.",
+          "En 2027, il n'y aura pas de nouveaux dons car la pêche au saumon sera interdite."
+        ],
+        "cifra": {
+          "numero": "7 000",
+          "unidad": "alevins",
+          "glosa": "C'est le minimum qu'ils espèrent obtenir à partir des 9 000 œufs récoltés cette saison. Chaque alevin est un saumon dans ses premières semaines de vie, et servira à renforcer la population de la rivière au moment où viendra le temps de les relâcher."
+        },
+        "palabra": {
+          "termino": "desove",
+          "como": "de-so-ve, comme en espagnol standard",
+          "definicion": "Processus par lequel la femelle du saumon libère ses œufs pour qu'ils soient fécondés. En pisciculture, cela se fait à la main et rapidement ; on contrôle ainsi le nombre d'œufs et on garantit leur survie dans le cadre du projet de repeuplement."
+        },
+        "porQue": "Les rivières asturiennes connaissent depuis des années des populations de saumons très appauvries ; chaque alevin relâché est un pas vers leur reconstitution, et en 2027 il n'y aura plus de pêche pour apporter de nouveaux spécimens au projet.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Las Mestas schließt 2026 mit 9.000 Lachseiern ab",
+        "entradilla": "Der achte und letzte weibliche Lachs des Jahres hat bereits gelaicht, und aus diesem Laich sollen mindestens 7.000 Jungfische zur Wiederbesetzung des Flusses gewonnen werden.",
+        "cuerpo": [
+          "Die Fischzucht Las Mestas del Narcea schloss am 31. Dezember den Laichvorgang des letzten weiblichen Exemplars der Saison ab. Insgesamt haben die acht Weibchen des Jahres 2026 rund 9.000 Eier produziert, aus denen mindestens 7.000 Jungfische gewonnen werden sollen.",
+          "Dieser letzte Fisch wurde von Gabriel Llera gespendet, einem Fischer aus Villaviciosa, der ihn am 9. Juni im Fischereibezirk Cerezalina in Pravia aus dem Wasser holte und ihn dem Projekt Arca überließ. Im Jahr 2026 wurden 16 Lachse in das Projekt eingebracht; 14 überlebten.",
+          "Las Mestas hat noch nicht entschieden, wann die Jungfische in den Fluss entlassen werden: Man erwägt, den Sommer abzuwarten, um das Risiko durch Fressfeinde zu verringern. Dieses Jahr muss gut genutzt werden, denn 2027 wird die Lachsfischerei verboten sein und es wird keine neuen Spenden geben."
+        ],
+        "apunte": "2027 dreht das Fangverbot den Hahn zu: Was dann im Fluss ist, ist alles, was es gibt.",
+        "enVeinte": [
+          "Die Fischzucht Las Mestas del Narcea ließ am 31. Dezember den letzten weiblichen Lachs der Saison 2026 ablaichen — den achten der Saison.",
+          "Aus den 9.000 gewonnenen Eiern werden mindestens 7.000 Jungfische erwartet, obwohl noch nicht entschieden ist, wann sie in den Fluss entlassen werden.",
+          "2027 wird es keine neuen Spenden geben, da die Lachsfischerei verboten sein wird."
+        ],
+        "cifra": {
+          "numero": "7.000",
+          "unidad": "Jungfische",
+          "glosa": "Dies ist das Minimum, das aus den 9.000 in dieser Saison gewonnenen Eiern erwartet wird. Jeder Jungfisch ist ein Lachs in seinen ersten Lebenswochen und soll dazu beitragen, die Flussbestände zu stärken, wenn der Zeitpunkt für die Aussetzung gekommen ist."
+        },
+        "palabra": {
+          "termino": "desove",
+          "como": "de-so-ve, wie im kastilischen Standardspanisch",
+          "definicion": "Der Vorgang, bei dem das Lachsweibchen seine Eier zur Befruchtung freisetzt. In der Fischzucht geschieht dies von Hand und ist schnell abgeschlossen; so lässt sich die Anzahl der Eier kontrollieren und ihr Überleben im Rahmen des Wiederbesetzungsprojekts sicherstellen."
+        },
+        "porQue": "Die asturischen Flüsse weisen seit Jahren stark dezimierte Lachsbestände auf; jeder ausgesetzte Jungfisch ist ein Schritt zu ihrer Erholung, und 2027 wird es keine Fischerei geben, die neue Exemplare in das Projekt einbringen könnte.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "en el coto de la cerezalina en pravia"
+    ]
+  },
+  {
     "id": "villaviciosa-distingue-a-los-autores-de-las-mejores-postales-navidenas",
     "url": "/villaviciosa/villaviciosa-distingue-a-los-autores-de-las-mejores-postales-navidenas/",
     "concejo": "Villaviciosa",
@@ -5850,144 +5990,6 @@
           "definicion": "Ein Ort in den Bergen, an dem Hirten ihr Vieh zusammentreiben und während des Sommers vorübergehend leben. Sotres ist eines der Dörfer in Cabrales, die für ihre Majadas und ihre Käsetradition bekannt sind."
         },
         "porQue": "Ohne Mobilfunkempfang hängt es in Sotres vom Zufall ab, ob man den Notruf erreicht, Behördengänge erledigt oder schlicht erreichbar ist; dass jemand dies offiziell einfordert, ist der erste Schritt zur Veränderung.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "acuerdo-de-desistimiento-del-procedimiento-selectivo-para-el-acceso-a-",
-    "url": "/villaviciosa/acuerdo-de-desistimiento-del-procedimiento-selectivo-para-el-acceso-a-/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "trabajo",
-    "titular": "Villaviciosa cancela la oposición de cuatro auxiliares",
-    "entradilla": "Quienes pagaron la tasa de examen recuperarán el dinero cuando el ayuntamiento habilite el trámite.",
-    "cuerpo": [
-      "La Junta de Gobierno Local de Villaviciosa decidió el 14 de diciembre de 2026 retirar el proceso selectivo que debía cubrir cuatro plazas de Auxiliar Administrativo en régimen de funcionario de carrera. La convocatoria, que arrancó en primavera de 2025, quedó sin efecto.",
-      "El ayuntamiento devolverá a todos los aspirantes presentados el importe que abonaron en concepto de derechos de examen. Todavía no hay plazo ni formulario disponible: el consistorio anuncia que próximamente abrirá un trámite específico para pedirla.",
-      "Quien se hubiera presentado a estas oposiciones debe estar pendiente de ese aviso para solicitar la devolución en cuanto se habilite la vía."
-    ],
-    "apunte": "Cuatro plazas que no llegaron a examinarse, y ahora toca recuperar lo que se pagó.",
-    "enVeinte": [
-      "El ayuntamiento de Villaviciosa ha cancelado la oposición para cubrir cuatro plazas de Auxiliar Administrativo convocadas en 2025.",
-      "Los aspirantes que pagaron la tasa de examen tienen derecho a que se les devuelva el importe.",
-      "El trámite para pedir esa devolución aún no está disponible; el consistorio lo anunciará próximamente."
-    ],
-    "cifra": {
-      "numero": "4",
-      "unidad": "plazas canceladas",
-      "glosa": "Eran cuatro puestos de Auxiliar Administrativo que el ayuntamiento debía cubrir con personal funcionario de carrera. Las ofertas de empleo público de 2022 y 2024 las recogían, pero el proceso se cierra ahora sin que nadie llegara a examinarse."
-    },
-    "palabra": {
-      "termino": "OPE",
-      "como": "o-pe-e",
-      "definicion": "Oferta de Empleo Público: el documento anual en que un ayuntamiento declara qué puestos tiene vacantes y piensa cubrir. Publicarla obliga a convocar las plazas en un plazo determinado; si el proceso se abandona, como aquí, hay que dejar constancia oficial del desistimiento."
-    },
-    "porQue": "Quien se apuntó a estas oposiciones y pagó la tasa debe esperar el aviso del ayuntamiento para recuperar su dinero; sin ese trámite, no llega solo.",
-    "etiquetas": [
-      "Villaviciosa",
-      "empleo público",
-      "oposiciones",
-      "devolución tasa"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "",
-    "fecha": "2026-12-21T14:22:41.000Z",
-    "fuente": {
-      "nombre": "Ayuntamiento de Villaviciosa",
-      "url": "https://www.villaviciosa.es/-/acuerdo-de-desistimiento-del-procedimiento-selectivo-para-el-acceso-a-cuatro-plazas-de-auxiliar-administrativo-del-ayuntamiento-de-villaviciosa-ope-2022-y-2024-",
-      "titularOriginal": "Acuerdo de desistimiento del procedimiento selectivo para el acceso a cuatro plazas de Auxiliar Administrativo del Ayuntamiento de Villaviciosa (OPE 2022 Y 2024)",
-      "oficial": true
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa cancels the recruitment process for four administrative posts",
-        "entradilla": "Those who paid the exam fee will get their money back once the council sets up the refund procedure.",
-        "cuerpo": [
-          "The Junta de Gobierno Local of Villaviciosa decided on 14 December 2026 to withdraw the selection process that was due to fill four posts of Administrative Assistant as career civil servants. The call, which had opened in spring 2025, was declared void.",
-          "The council will refund all applicants the amount they paid in examination fees. No deadline or form is yet available: the council announces that it will shortly open a specific procedure to request the refund.",
-          "Anyone who applied for these posts should watch out for that announcement so they can request their refund as soon as the procedure is open."
-        ],
-        "apunte": "Four posts that never reached the exam stage, and now it is time to recover what was paid.",
-        "enVeinte": [
-          "The council of Villaviciosa has cancelled the recruitment process for four Administrative Assistant posts advertised in 2025.",
-          "Applicants who paid the exam fee are entitled to a refund.",
-          "The procedure to request that refund is not yet available; the council will announce it shortly."
-        ],
-        "cifra": {
-          "numero": "4",
-          "unidad": "cancelled posts",
-          "glosa": "These were four Administrative Assistant posts that the council was required to fill with career civil servants. They were included in the public employment offers of 2022 and 2024, but the process is now closed without anyone having sat an exam."
-        },
-        "palabra": {
-          "termino": "OPE",
-          "como": "o-pe-e",
-          "definicion": "Oferta de Empleo Público: the annual document in which a council declares which posts are vacant and it intends to fill. Publishing it creates a legal obligation to open a recruitment process within a set period; if the process is abandoned, as here, the withdrawal must be formally recorded."
-        },
-        "porQue": "Anyone who applied for these posts and paid the fee must wait for the council's announcement to get their money back; without that procedure, the refund does not happen automatically.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Villaviciosa annule le concours pour quatre postes d'agents administratifs",
-        "entradilla": "Ceux qui ont payé les droits d'inscription seront remboursés une fois que la mairie aura mis en place la procédure.",
-        "cuerpo": [
-          "La Junta de Gobierno Local de Villaviciosa a décidé le 14 décembre 2026 de retirer la procédure de sélection destinée à pourvoir quatre postes d'agent administratif en qualité de fonctionnaires titulaires. L'appel à candidatures, lancé au printemps 2025, a été annulé.",
-          "La mairie remboursera à tous les candidats inscrits le montant qu'ils ont versé au titre des droits d'inscription. Aucun délai ni formulaire n'est encore disponible : la mairie annonce qu'elle ouvrira prochainement une procédure spécifique pour en faire la demande.",
-          "Toute personne ayant candidaté à ce concours doit rester attentive à cet avis afin de demander le remboursement dès que la voie sera ouverte."
-        ],
-        "apunte": "Quatre postes qui n'ont jamais atteint l'étape des épreuves, et il s'agit maintenant de récupérer ce qui a été payé.",
-        "enVeinte": [
-          "La mairie de Villaviciosa a annulé le concours pour quatre postes d'agent administratif ouverts en 2025.",
-          "Les candidats qui ont payé les droits d'inscription ont droit à un remboursement.",
-          "La procédure pour demander ce remboursement n'est pas encore disponible ; la mairie l'annoncera prochainement."
-        ],
-        "cifra": {
-          "numero": "4",
-          "unidad": "postes annulés",
-          "glosa": "Il s'agissait de quatre postes d'agent administratif que la mairie devait pourvoir avec des fonctionnaires titulaires. Ils figuraient dans les offres d'emploi public de 2022 et de 2024, mais la procédure se clôt aujourd'hui sans qu'aucun candidat n'ait passé d'épreuve."
-        },
-        "palabra": {
-          "termino": "OPE",
-          "como": "o-pe-e",
-          "definicion": "Oferta de Empleo Público : le document annuel par lequel une mairie déclare quels postes sont vacants et qu'elle entend pourvoir. Sa publication crée l'obligation d'ouvrir un concours dans un délai déterminé ; si la procédure est abandonnée, comme ici, le désistement doit être officiellement constaté."
-        },
-        "porQue": "Toute personne inscrite à ce concours et ayant payé les droits doit attendre l'avis de la mairie pour récupérer son argent ; sans cette procédure, le remboursement ne se fait pas automatiquement.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Villaviciosa bricht das Auswahlverfahren für vier Verwaltungsstellen ab",
-        "entradilla": "Wer die Prüfungsgebühr bezahlt hat, bekommt sein Geld zurück, sobald das Rathaus das entsprechende Verfahren eingerichtet hat.",
-        "cuerpo": [
-          "Die Junta de Gobierno Local von Villaviciosa beschloss am 14. Dezember 2026, das Auswahlverfahren zur Besetzung von vier Stellen als Verwaltungsassistent im Beamtenverhältnis auf Lebenszeit zurückzuziehen. Die Ausschreibung, die im Frühjahr 2025 begonnen hatte, wurde für nichtig erklärt.",
-          "Das Rathaus wird allen Bewerbern den Betrag erstatten, den sie als Prüfungsgebühr entrichtet haben. Eine Frist oder ein Formular sind noch nicht verfügbar: Das Rathaus kündigt an, dass es in Kürze ein eigenes Verfahren für die Rückerstattung öffnen wird.",
-          "Wer sich für dieses Auswahlverfahren beworben hat, sollte diese Ankündigung aufmerksam verfolgen, um die Rückerstattung zu beantragen, sobald der Weg dafür freigegeben ist."
-        ],
-        "apunte": "Vier Stellen, die nie die Prüfungsphase erreichten, und nun gilt es, das gezahlte Geld zurückzubekommen.",
-        "enVeinte": [
-          "Das Rathaus von Villaviciosa hat das Auswahlverfahren für vier im Jahr 2025 ausgeschriebene Stellen als Verwaltungsassistent abgebrochen.",
-          "Bewerber, die die Prüfungsgebühr bezahlt haben, haben Anspruch auf Rückerstattung.",
-          "Das Verfahren zur Beantragung dieser Rückerstattung ist noch nicht verfügbar; das Rathaus wird es in Kürze bekanntgeben."
-        ],
-        "cifra": {
-          "numero": "4",
-          "unidad": "abgebrochene Stellen",
-          "glosa": "Es handelte sich um vier Stellen als Verwaltungsassistent, die das Rathaus mit Beamten auf Lebenszeit besetzen musste. Sie waren in den öffentlichen Stellenangeboten von 2022 und 2024 enthalten, doch das Verfahren wird nun abgeschlossen, ohne dass jemand eine Prüfung abgelegt hätte."
-        },
-        "palabra": {
-          "termino": "OPE",
-          "como": "o-pe-e",
-          "definicion": "Oferta de Empleo Público: das jährliche Dokument, in dem ein Rathaus erklärt, welche Stellen vakant sind und besetzt werden sollen. Seine Veröffentlichung verpflichtet dazu, innerhalb einer bestimmten Frist ein Auswahlverfahren einzuleiten; wird das Verfahren aufgegeben, wie hier, muss der Rückzug offiziell festgehalten werden."
-        },
-        "porQue": "Wer sich für dieses Auswahlverfahren angemeldet und die Gebühr bezahlt hat, muss auf die Ankündigung des Rathauses warten, um sein Geld zurückzubekommen; ohne dieses Verfahren geschieht die Rückerstattung nicht von selbst.",
         "lugar": "",
         "precio": ""
       }
@@ -12181,25 +12183,25 @@
     "concejoSlug": "pilona",
     "seccion": "actualidad",
     "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para difundir allí las posibilidades de vivir y disfrutar el concejo.",
+    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para atraer residentes.",
     "cuerpo": [
-      "El municipio de Villaviciosa sale a buscar gente fuera de Asturias. El alcalde Alejandro Vega ha cerrado un acuerdo con el Centro Asturiano de Barcelona para trabajar juntos y dar a conocer lo que ofrece el concejo: su entorno natural y sus opciones residenciales.",
-      "El convenio abre la puerta a acciones conjuntas entre el Ayuntamiento y la comunidad asturiana en Cataluña, aunque el material disponible no detalla todavía qué actividades concretas se pondrán en marcha ni en qué plazos."
+      "El municipio de Villaviciosa sale a buscar gente fuera de Asturias. Alejandro Vega, su alcalde, ha cerrado un acuerdo con el Centro Asturiano de Barcelona para promocionar allí tanto el entorno natural del concejo como sus posibilidades para vivir.",
+      "La alianza con el Centro Asturiano abre una vía directa hacia la comunidad asturiana emigrada en Cataluña, que suele ser el perfil más receptivo a este tipo de propuestas de retorno o traslado."
     ],
-    "apunte": "Cuando la sidra no viaja sola, va el alcalde.",
+    "apunte": "Vender Asturias en Barcelona: más difícil ha sido convencer a alguien de que se quede.",
     "enVeinte": [
-      "El alcalde de Villaviciosa, Alejandro Vega, ha firmado un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo fuera de Asturias.",
-      "El objetivo es atraer personas interesadas en los recursos naturales y en las posibilidades de residir en Villaviciosa.",
-      "No se han dado a conocer todavía las actuaciones concretas que se derivarán del convenio."
+      "El alcalde de Villaviciosa ha firmado un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo como destino residencial.",
+      "La campaña apunta a los recursos naturales y a la calidad de vida que ofrece el municipio.",
+      "El acuerdo busca atraer, sobre todo, a asturianos emigrados que podrían plantearse volver o trasladarse."
     ],
     "cifra": null,
     "palabra": null,
-    "porQue": "Si el acuerdo cuaja en acciones reales, puede ayudar a que gente de fuera se fije en Villaviciosa para vivir, lo que frenaría en algo la pérdida de población que afecta a todo el oriente asturiano.",
+    "porQue": "Si el acuerdo cuaja, Villaviciosa podría ganar nuevos vecinos y frenar un poco la sangría demográfica que afecta a toda la comarca.",
     "etiquetas": [
       "Villaviciosa",
-      "promoción",
+      "despoblación",
       "Barcelona",
-      "despoblación"
+      "Centro Asturiano"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -12218,58 +12220,58 @@
     "trad": {
       "en": {
         "titular": "Villaviciosa looks for new residents in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to promote the possibilities of living in and enjoying the municipality.",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to attract residents.",
         "cuerpo": [
-          "The municipality of Villaviciosa is going beyond Asturias to attract new residents. Mayor Alejandro Vega has reached an agreement with the Centro Asturiano de Barcelona to work together and showcase what the municipality has to offer: its natural surroundings and its residential options.",
-          "The agreement opens the door to joint initiatives between the council and the Asturian community in Catalonia, although the available material does not yet specify what activities will be launched or when."
+          "The municipality of Villaviciosa is going outside Asturias to find people. Alejandro Vega, its mayor, has reached an agreement with the Centro Asturiano de Barcelona to promote both the natural surroundings of the municipality and its possibilities as a place to live.",
+          "The alliance with the Centro Asturiano opens a direct channel to the Asturian community living in Catalonia — usually the most receptive audience for this kind of return or relocation proposals."
         ],
-        "apunte": "When cider doesn't travel alone, the mayor goes instead.",
+        "apunte": "Selling Asturias in Barcelona: getting someone to stay has always been the harder part.",
         "enVeinte": [
-          "Villaviciosa's mayor, Alejandro Vega, has signed an agreement with the Centro Asturiano de Barcelona to promote the municipality outside Asturias.",
-          "The aim is to attract people interested in the area's natural resources and in the possibility of settling in Villaviciosa.",
-          "The specific actions that will follow from the agreement have not yet been announced."
+          "The mayor of Villaviciosa has signed an agreement with the Centro Asturiano de Barcelona to promote the municipality as a residential destination.",
+          "The campaign focuses on natural resources and the quality of life the municipality offers.",
+          "The agreement aims above all to attract Asturian emigrants who might consider coming back or relocating."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "If the agreement translates into real action, it could help draw outsiders to Villaviciosa as a place to live, which would go some way towards slowing the population loss affecting the whole of eastern Asturias.",
+        "porQue": "If the agreement bears fruit, Villaviciosa could gain new residents and slow down the demographic decline affecting the whole area.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
         "titular": "Villaviciosa part chercher de nouveaux habitants à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour y diffuser les possibilités de vivre et de profiter de la commune.",
+        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour attirer des résidents.",
         "cuerpo": [
-          "La commune de Villaviciosa va chercher des habitants en dehors des Asturies. Le maire Alejandro Vega a conclu un accord avec le Centro Asturiano de Barcelona pour travailler ensemble et faire connaître ce que la commune a à offrir : son environnement naturel et ses options résidentielles.",
-          "La convention ouvre la voie à des actions communes entre la mairie et la communauté asturienne en Catalogne, même si les documents disponibles ne précisent pas encore quelles activités seront lancées ni dans quels délais."
+          "La commune de Villaviciosa part prospecter en dehors des Asturies. Alejandro Vega, son maire, a conclu un accord avec le Centro Asturiano de Barcelona pour y promouvoir à la fois le cadre naturel de la commune et ses atouts en tant que lieu de vie.",
+          "L'alliance avec le Centro Asturiano ouvre une voie directe vers la communauté asturienne établie en Catalogne, qui est généralement le profil le plus réceptif à ce type de propositions de retour ou de déménagement."
         ],
-        "apunte": "Quand le cidre ne voyage pas seul, c'est le maire qui fait le déplacement.",
+        "apunte": "Vendre les Asturies à Barcelone : convaincre quelqu'un de rester a toujours été plus difficile.",
         "enVeinte": [
-          "Le maire de Villaviciosa, Alejandro Vega, a signé un accord avec le Centro Asturiano de Barcelona pour promouvoir la commune en dehors des Asturies.",
-          "L'objectif est d'attirer des personnes intéressées par les ressources naturelles et par la possibilité de s'installer à Villaviciosa.",
-          "Les actions concrètes qui découleront de la convention n'ont pas encore été annoncées."
+          "Le maire de Villaviciosa a signé un accord avec le Centro Asturiano de Barcelona pour promouvoir la commune comme destination résidentielle.",
+          "La campagne met en avant les ressources naturelles et la qualité de vie qu'offre la commune.",
+          "L'accord vise avant tout à attirer les Asturiens émigrés qui pourraient envisager de revenir ou de s'y installer."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Si l'accord se concrétise en actions réelles, il pourrait contribuer à attirer des gens de l'extérieur vers Villaviciosa, ce qui freinerait en partie la perte de population qui touche l'ensemble de l'est des Asturies.",
+        "porQue": "Si l'accord porte ses fruits, Villaviciosa pourrait gagner de nouveaux habitants et freiner un peu la saignée démographique qui touche toute la zone.",
         "lugar": "",
         "precio": ""
       },
       "de": {
         "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um dort die Möglichkeiten des Lebens und Genießens in der Gemeinde bekannt zu machen.",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um Zuzügler zu gewinnen.",
         "cuerpo": [
-          "Die Gemeinde Villaviciosa geht auf die Suche nach Einwohnern außerhalb Asturiens. Bürgermeister Alejandro Vega hat ein Abkommen mit dem Centro Asturiano de Barcelona geschlossen, um gemeinsam zu arbeiten und bekannt zu machen, was die Gemeinde zu bieten hat: ihre natürliche Umgebung und ihre Wohnmöglichkeiten.",
-          "Das Abkommen öffnet die Tür für gemeinsame Aktionen zwischen dem Rathaus und der asturischen Gemeinschaft in Katalonien, auch wenn die vorliegenden Unterlagen noch nicht festlegen, welche konkreten Maßnahmen umgesetzt werden und in welchem Zeitrahmen."
+          "Die Gemeinde Villaviciosa geht außerhalb Asturiens auf Suche. Alejandro Vega, ihr Bürgermeister, hat ein Abkommen mit dem Centro Asturiano de Barcelona geschlossen, um dort sowohl die natürliche Umgebung der Gemeinde als auch ihre Möglichkeiten als Wohnort bekannt zu machen.",
+          "Das Bündnis mit dem Centro Asturiano eröffnet einen direkten Zugang zur asturischen Gemeinschaft in Katalonien — in der Regel die Gruppe, die für Rückkehr- oder Umzugsangebote dieser Art am offensten ist."
         ],
-        "apunte": "Wenn der Cidre nicht alleine reist, fährt der Bürgermeister mit.",
+        "apunte": "Asturien in Barcelona verkaufen: Jemanden zum Bleiben zu überreden war schon immer die schwierigere Aufgabe.",
         "enVeinte": [
-          "Der Bürgermeister von Villaviciosa, Alejandro Vega, hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet, um die Gemeinde außerhalb Asturiens zu bewerben.",
-          "Ziel ist es, Menschen anzuziehen, die an den natürlichen Ressourcen und an der Möglichkeit interessiert sind, sich in Villaviciosa niederzulassen.",
-          "Die konkreten Maßnahmen, die aus dem Abkommen folgen werden, sind noch nicht bekannt gegeben worden."
+          "Der Bürgermeister von Villaviciosa hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet, um die Gemeinde als Wohnstandort zu bewerben.",
+          "Die Kampagne setzt auf die natürlichen Ressourcen und die Lebensqualität, die die Gemeinde bietet.",
+          "Das Abkommen zielt vor allem darauf ab, ausgewanderte Asturier anzusprechen, die eine Rückkehr oder einen Umzug in Betracht ziehen könnten."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Sollte das Abkommen in konkrete Maßnahmen münden, könnte es dazu beitragen, Außenstehende auf Villaviciosa als Wohnort aufmerksam zu machen, was den Bevölkerungsschwund, der den gesamten Osten Asturiens betrifft, ein Stück weit bremsen würde.",
+        "porQue": "Wenn das Abkommen Früchte trägt, könnte Villaviciosa neue Einwohner gewinnen und den demografischen Aderlass, der die gesamte Region betrifft, ein wenig bremsen.",
         "lugar": "",
         "precio": ""
       }
@@ -56159,135 +56161,5 @@
     },
     "reescrito": true,
     "trad": {}
-  },
-  {
-    "id": "el-puente-de-ribadesella-permanecera-totalmente-abierto-durante-el-fin",
-    "url": "/pilona/el-puente-de-ribadesella-permanecera-totalmente-abierto-durante-el-fin/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "deporte-y-cultura",
-    "titular": "El puente de Ribadesella abre del todo por la Folixa",
-    "entradilla": "Desde el mediodía del viernes y hasta el lunes no hay semáforo ni turno: dos carriles, tráfico normal.",
-    "cuerpo": [
-      "El puente sobre el Sella lleva en obras desde marzo de 2023 y habitualmente solo deja pasar un vehículo cada vez. Este fin de semana es la excepción: desde las 13:00 del viernes y hasta el lunes 5 de octubre, cuando vuelven los trabajos, circula con normalidad en ambos sentidos.",
-      "La Folixa la Sidre arranca precisamente este viernes con un pregón a cargo de las gentes del Rompiente FS. Según explicó Iván Martínez, de Entaína Ribeseya, la organización quiso reconocer así al equipo de fútbol sala tras años de travesía difícil. El acto se celebra bajo la carpa del Campu les Rolles, muy cerca del puente.",
-      "El lunes retoma el paso alternativo y la pregunta que mucha gente se hace en el concejo es si el Ministerio de Transportes terminará la rehabilitación antes del 13 de marzo de 2027, cuatro años después del inicio."
-    ],
-    "apunte": "Las obras sí paran cuando hay sidra de por medio.",
-    "enVeinte": [
-      "El puente de Ribadesella abre sin restricciones desde el mediodía del viernes hasta el lunes 5 de octubre, coincidiendo con la Folixa la Sidre.",
-      "El pregón de la fiesta lo pronuncia el Rompiente FS en la carpa del Campu les Rolles, a pocos metros del puente.",
-      "El lunes regresan las obras y el paso alternativo; la gran duda es si todo estará terminado para marzo de 2027."
-    ],
-    "cifra": {
-      "numero": "13 de marzo de 2023",
-      "unidad": "fecha de inicio",
-      "glosa": "Las obras de rehabilitación y ampliación del puente llevan ya más de dos años en marcha, con una parada larga en 2023 por problemas con las pilastras. Si el plazo se cumple, el trabajo habrá durado cuatro años justos."
-    },
-    "palabra": {
-      "termino": "Folixa",
-      "como": "fo-LI-xa, con x suave como en asturianu",
-      "definicion": "Palabra asturiana que designa una fiesta popular con música, baile y buen humor. En este caso da nombre a la Folixa la Sidre, la celebración anual de Ribadesella dedicada a la sidra y a la cultura del concejo."
-    },
-    "porQue": "Quien este fin de semana vaya a Ribadesella a la Folixa se ahorra las esperas del semáforo: el puente está libre de viernes mediodía a lunes por la mañana.",
-    "etiquetas": [
-      "Ribadesella",
-      "puente del Sella",
-      "Folixa la Sidre",
-      "obras"
-    ],
-    "fechaEvento": "2025-10-03",
-    "tipoEvento": "fiesta",
-    "lugar": "Campu les Rolles, Ribadesella",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://coperibadesella.com/wp-content/uploads/2026/10/PUENTE-RIBADESELLA-Abierto-02.10.26-8-scaled.jpg",
-    "fecha": "2026-10-02T15:25:54.000Z",
-    "fuente": {
-      "nombre": "COPE Ribadesella",
-      "url": "https://coperibadesella.com/02/10/2026/el-puente-de-ribadesella-permanecera-totalmente-abierto-durante-el-fin-de-semana-de-la-folixa/",
-      "titularOriginal": "El puente de Ribadesella permanecerá totalmente abierto durante el fin de semana de La Folixa"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Ribadesella bridge fully open for the Folixa",
-        "entradilla": "From Friday midday until Monday: no traffic lights, no alternating turns — two lanes, normal flow.",
-        "cuerpo": [
-          "The bridge over the Sella has been under works since March 2023 and usually allows only one vehicle at a time. This weekend is the exception: from 13:00 on Friday until Monday 5 October, when works resume, traffic flows normally in both directions.",
-          "La Folixa la Sidre kicks off this very Friday with an opening address by the people of Rompiente FS. As Iván Martínez of Entaína Ribeseya explained, the organisers wanted to honour the futsal team after years of hard going. The ceremony takes place under the marquee at Campu les Rolles, right next to the bridge.",
-          "On Monday the alternating one-way system returns, and the question many people in the municipality are asking is whether the Ministry of Transport will finish the restoration before 13 March 2027 — four years after work began."
-        ],
-        "apunte": "Works do stop when cider is involved.",
-        "enVeinte": [
-          "Ribadesella bridge opens without restrictions from Friday midday until Monday 5 October, coinciding with La Folixa la Sidre.",
-          "The opening address is delivered by Rompiente FS under the marquee at Campu les Rolles, just metres from the bridge.",
-          "On Monday works and the alternating system return; the big question is whether everything will be finished by March 2027."
-        ],
-        "cifra": {
-          "numero": "13 March 2023",
-          "unidad": "start date",
-          "glosa": "The restoration and widening works on the bridge have been under way for more than two years, with a lengthy stoppage in 2023 due to problems with the piers. If the deadline is met, the job will have taken exactly four years."
-        },
-        "palabra": null,
-        "porQue": "Anyone heading to Ribadesella for the Folixa this weekend skips the traffic-light waits: the bridge is free from Friday midday to Monday morning.",
-        "lugar": "Campu les Rolles, Ribadesella",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Le pont de Ribadesella entièrement ouvert pour la Folixa",
-        "entradilla": "Du vendredi midi au lundi : ni feux, ni alternance — deux voies, circulation normale.",
-        "cuerpo": [
-          "Le pont sur le Sella est en travaux depuis mars 2023 et ne laisse habituellement passer qu'un véhicule à la fois. Ce week-end fait exception : de 13 h 00 le vendredi jusqu'au lundi 5 octobre, date de reprise des travaux, la circulation se fait normalement dans les deux sens.",
-          "La Folixa la Sidre (fête populaire dédiée au cidre) commence précisément ce vendredi avec un discours d'ouverture prononcé par les membres du Rompiente FS. Comme l'a expliqué Iván Martínez, d'Entaína Ribeseya, les organisateurs ont voulu ainsi rendre hommage à l'équipe de futsal après des années difficiles. La cérémonie se tient sous le chapiteau du Campu les Rolles, tout près du pont.",
-          "Lundi, l'alternance reprend, et la question que beaucoup de gens se posent dans la commune est de savoir si le ministère des Transports achèvera la réhabilitation avant le 13 mars 2027, soit quatre ans après le début des travaux."
-        ],
-        "apunte": "Les travaux s'arrêtent bien quand il y a du cidre en jeu.",
-        "enVeinte": [
-          "Le pont de Ribadesella ouvre sans restriction du vendredi midi au lundi 5 octobre, en coïncidence avec La Folixa la Sidre.",
-          "Le discours d'ouverture est prononcé par le Rompiente FS sous le chapiteau du Campu les Rolles, à quelques mètres du pont.",
-          "Lundi, les travaux et l'alternance reprennent ; la grande question est de savoir si tout sera terminé d'ici mars 2027."
-        ],
-        "cifra": {
-          "numero": "13 mars 2023",
-          "unidad": "date de début",
-          "glosa": "Les travaux de réhabilitation et d'élargissement du pont sont en cours depuis plus de deux ans, avec un long arrêt en 2023 en raison de problèmes avec les piles. Si le délai est respecté, le chantier aura duré exactement quatre ans."
-        },
-        "palabra": null,
-        "porQue": "Quiconque se rend à Ribadesella pour la Folixa ce week-end évite les attentes aux feux : le pont est libre du vendredi midi au lundi matin.",
-        "lugar": "Campu les Rolles, Ribadesella",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Brücke von Ribadesella zur Folixa vollständig geöffnet",
-        "entradilla": "Von Freitagmittag bis Montag: keine Ampel, kein Wechselbetrieb — zwei Spuren, normaler Verkehr.",
-        "cuerpo": [
-          "Die Brücke über den Sella ist seit März 2023 in der Sanierung und lässt gewöhnlich nur ein Fahrzeug auf einmal passieren. Dieses Wochenende ist eine Ausnahme: Von 13:00 Uhr am Freitag bis Montag, dem 5. Oktober, wenn die Arbeiten wieder aufgenommen werden, fließt der Verkehr in beiden Richtungen normal.",
-          "La Folixa la Sidre (ein Volksfest rund um Apfelwein) beginnt genau an diesem Freitag mit einer Eröffnungsrede der Leute des Rompiente FS. Wie Iván Martínez von Entaína Ribeseya erklärte, wollten die Veranstalter damit die Futsalmannschaft nach Jahren schwieriger Zeiten ehren. Die Veranstaltung findet unter dem Zelt auf dem Campu les Rolles statt, direkt neben der Brücke.",
-          "Am Montag kehrt der Wechselbetrieb zurück, und die Frage, die sich viele Menschen in der Gemeinde stellen, ist, ob das Verkehrsministerium die Sanierung vor dem 13. März 2027 abschließen wird — vier Jahre nach Baubeginn."
-        ],
-        "apunte": "Die Bauarbeiten halten tatsächlich an, wenn Apfelwein im Spiel ist.",
-        "enVeinte": [
-          "Die Brücke von Ribadesella ist von Freitagmittag bis Montag, dem 5. Oktober, uneingeschränkt geöffnet — zusammenfallend mit La Folixa la Sidre.",
-          "Die Eröffnungsrede hält der Rompiente FS unter dem Zelt auf dem Campu les Rolles, nur wenige Meter von der Brücke entfernt.",
-          "Am Montag kehren Bauarbeiten und Wechselbetrieb zurück; die große Frage ist, ob bis März 2027 alles fertig sein wird."
-        ],
-        "cifra": {
-          "numero": "13. März 2023",
-          "unidad": "Baubeginn",
-          "glosa": "Die Sanierungs- und Erweiterungsarbeiten an der Brücke laufen seit mehr als zwei Jahren, mit einem längeren Stillstand im Jahr 2023 wegen Problemen mit den Pfeilern. Wenn der Zeitplan eingehalten wird, hat der Bau genau vier Jahre gedauert."
-        },
-        "palabra": null,
-        "porQue": "Wer dieses Wochenende zur Folixa nach Ribadesella fährt, spart sich die Wartezeiten an der Ampel: Die Brücke ist von Freitagmittag bis Montagmorgen frei.",
-        "lugar": "Campu les Rolles, Ribadesella",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "en el concejo es si el ministerio de",
-      "el concejo es si el ministerio de transportes",
-      "13 de marzo de 2027 cuatro anos despues"
-    ]
   }
 ]
