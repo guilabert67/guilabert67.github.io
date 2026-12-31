@@ -1336,6 +1336,11 @@
       "motivo": "duplicado de /villaviciosa/herido-grave-un-hombre-en-el-incendio-de-una-vivienda-prefabricada-en-/",
       "fecha": "2026-12-30T18:06:13.319Z",
       "titulo": "Herido grave un varón en el incendio de una caseta prefabricada en Villaviciosa"
+    },
+    "rtpa.es/noticias-asturias/2026-12-30/sebares-renovara-su-parque-infantil-y-sumara-una-zona-de-gimnasia-para-mayores_111798660060.html": {
+      "motivo": "duplicado de /pilona/sebares-tendra-un-parque-para-pequenos-y-mayores/",
+      "fecha": "2026-12-31T11:51:12.675Z",
+      "titulo": "Sebares renovará su parque infantil y sumará una zona de gimnasia para mayores"
     }
   },
   "juicios": {
@@ -1578,6 +1583,10 @@
     "elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-organiza-visitas-mayores-concejo-iluminacion-20261229181936-nt.html|hoy-tu-dia-tambien-tiene-buenas-noticias-by-asturias-mundial-domingo-2": {
       "r": "distinto",
       "fecha": "2026-12-30T10:36:10.111Z"
+    },
+    "elcomercio.es/asturias/oriente/tradicion-fiesta-festival-avellana-infiesto-20260930100742-nt.html|los-vecinos-de-santa-cruz-de-llanera-disfrutan-del-festival-de-la-avel": {
+      "r": "distinto",
+      "fecha": "2026-12-31T11:51:13.609Z"
     }
   }
 }
