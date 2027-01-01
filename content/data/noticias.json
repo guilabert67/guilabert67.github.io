@@ -1,5 +1,122 @@
 [
   {
+    "id": "el-principado-licita-la-instalacion-de-una-nueva-grua-para-el-puerto-p",
+    "url": "/villaviciosa/el-principado-licita-la-instalacion-de-una-nueva-grua-para-el-puerto-p/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "avisos",
+    "titular": "Nueva grúa de diez toneladas para Tazones",
+    "entradilla": "El Principado ha puesto en marcha el concurso para renovar el equipamiento del puerto pesquero.",
+    "cuerpo": [
+      "El Gobierno asturiano saca a concurso la instalación de una nueva grúa en el puerto de Tazones, con un presupuesto de 177.000 euros.",
+      "El aparato tendrá capacidad para levantar hasta diez toneladas, lo que supone una mejora sustancial para las operaciones del puerto pesquero."
+    ],
+    "apunte": "Diez toneladas de capacidad: no es para subir el cubo de la basura.",
+    "enVeinte": [
+      "El Principado licita la instalación de una nueva grúa en el puerto pesquero de Tazones.",
+      "La inversión ronda los 177.000 euros y la grúa podrá elevar hasta diez toneladas.",
+      "El concurso ya está en marcha, pendiente de adjudicación."
+    ],
+    "cifra": {
+      "numero": "177.000",
+      "unidad": "euros",
+      "glosa": "Es el coste previsto para la nueva grúa de Tazones. Lo paga el Principado de Asturias dentro de sus inversiones en infraestructuras portuarias."
+    },
+    "palabra": null,
+    "porQue": "Una grúa con más capacidad agiliza la descarga de capturas y el manejo de embarcaciones, lo que repercute directamente en el trabajo diario de los pescadores de Tazones.",
+    "etiquetas": [
+      "Tazones",
+      "puerto pesquero",
+      "Principado",
+      "Villaviciosa"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2027/01/01/tazones-Rc3IfuKFIGZj3Wq5Gi5w3yI-1200x840@El%20Comercio.jpg",
+    "fecha": "2027-01-01T12:20:46.000Z",
+    "fuente": {
+      "nombre": "El Comercio · Villaviciosa",
+      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/principado-licita-instalacion-nueva-grua-puerto-pesquero-20270101132046-nt.html",
+      "titularOriginal": "El Principado licita la instalación de una nueva grúa para el puerto pesquero de Tazones"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "A new ten-tonne crane for Tazones",
+        "entradilla": "The Principality has launched the tender to upgrade equipment at the fishing port.",
+        "cuerpo": [
+          "The Asturian Government has put out to tender the installation of a new crane at the port of Tazones, with a budget of 177,000 euros.",
+          "The crane will be able to lift up to ten tonnes, representing a substantial improvement for operations at the fishing port."
+        ],
+        "apunte": "Ten tonnes of capacity: not exactly for taking out the bins.",
+        "enVeinte": [
+          "The Principality has tendered the installation of a new crane at the fishing port of Tazones.",
+          "The investment is around 177,000 euros and the crane will be able to lift up to ten tonnes.",
+          "The tender is already under way, pending award."
+        ],
+        "cifra": {
+          "numero": "177,000",
+          "unidad": "euros",
+          "glosa": "This is the estimated cost of the new crane at Tazones. It is funded by the Principality of Asturias as part of its investment in port infrastructure."
+        },
+        "palabra": null,
+        "porQue": "A crane with greater capacity speeds up the unloading of catches and the handling of vessels, which has a direct impact on the daily work of Tazones fishermen.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Une nouvelle grue de dix tonnes pour Tazones",
+        "entradilla": "La Principauté a lancé l'appel d'offres pour renouveler les équipements du port de pêche.",
+        "cuerpo": [
+          "Le Gouvernement asturien a mis en concurrence l'installation d'une nouvelle grue dans le port de Tazones, avec un budget de 177 000 euros.",
+          "L'appareil pourra soulever jusqu'à dix tonnes, ce qui représente une amélioration substantielle pour les opérations du port de pêche."
+        ],
+        "apunte": "Dix tonnes de capacité : ce n'est pas pour sortir la poubelle.",
+        "enVeinte": [
+          "La Principauté a lancé un appel d'offres pour l'installation d'une nouvelle grue dans le port de pêche de Tazones.",
+          "L'investissement avoisine les 177 000 euros et la grue pourra soulever jusqu'à dix tonnes.",
+          "L'appel d'offres est déjà en cours, dans l'attente de l'attribution."
+        ],
+        "cifra": {
+          "numero": "177 000",
+          "unidad": "euros",
+          "glosa": "C'est le coût prévu pour la nouvelle grue de Tazones. Il est pris en charge par la Principauté des Asturies dans le cadre de ses investissements en infrastructures portuaires."
+        },
+        "palabra": null,
+        "porQue": "Une grue de plus grande capacité accélère le déchargement des captures et la manutention des embarcations, ce qui a un impact direct sur le travail quotidien des pêcheurs de Tazones.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Neuer Zehn-Tonnen-Kran für Tazones",
+        "entradilla": "Das Fürstentum hat die Ausschreibung zur Erneuerung der Ausrüstung des Fischhafens eingeleitet.",
+        "cuerpo": [
+          "Die asturische Regierung hat die Installation eines neuen Krans im Hafen von Tazones mit einem Budget von 177.000 Euro ausgeschrieben.",
+          "Der Kran wird in der Lage sein, bis zu zehn Tonnen zu heben, was eine erhebliche Verbesserung für den Betrieb des Fischhafens darstellt."
+        ],
+        "apunte": "Zehn Tonnen Tragkraft – das ist nicht für die Mülltonne gedacht.",
+        "enVeinte": [
+          "Das Fürstentum hat die Installation eines neuen Krans im Fischhafen von Tazones ausgeschrieben.",
+          "Die Investition beläuft sich auf rund 177.000 Euro, und der Kran wird bis zu zehn Tonnen heben können.",
+          "Die Ausschreibung läuft bereits, die Vergabe steht noch aus."
+        ],
+        "cifra": {
+          "numero": "177.000",
+          "unidad": "Euro",
+          "glosa": "Das sind die voraussichtlichen Kosten für den neuen Kran in Tazones. Sie werden vom Fürstentum Asturien im Rahmen seiner Investitionen in die Hafeninfrastruktur getragen."
+        },
+        "palabra": null,
+        "porQue": "Ein Kran mit größerer Tragkraft beschleunigt das Löschen der Fänge und den Umschlag von Fahrzeugen, was sich unmittelbar auf die tägliche Arbeit der Fischer von Tazones auswirkt.",
+        "lugar": "",
+        "precio": ""
+      }
+    }
+  },
+  {
     "id": "el-ultimo-salmon-hembra-de-2026-se-ha-desovado-en-la-piscifactoria-de-",
     "url": "/villaviciosa/el-ultimo-salmon-hembra-de-2026-se-ha-desovado-en-la-piscifactoria-de-/",
     "concejo": "Villaviciosa",
@@ -12182,26 +12299,26 @@
     "concejo": "Piloña",
     "concejoSlug": "pilona",
     "seccion": "actualidad",
-    "titular": "Villaviciosa se vende en Barcelona como refugio de calidad",
-    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para atraer residentes.",
+    "titular": "Villaviciosa se vende en Barcelona",
+    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para promover el concejo allí.",
     "cuerpo": [
-      "El municipio de Villaviciosa ha dado un paso para darse a conocer entre los asturianos de Barcelona. Su alcalde, Alejandro Vega, ha sellado un convenio con el Centro Asturiano de aquella ciudad para promover juntos los atractivos naturales y residenciales del concejo.",
-      "La alianza busca llegar a quienes pueden estar pensando en cambiar de aires: emigrantes asturianos o personas de fuera que valoren un entorno tranquilo sin renunciar a cierta calidad de vida."
+      "Villaviciosa busca nuevos vecinos y visitantes en Cataluña. El alcalde Alejandro Vega cerró un pacto con el Centro Asturiano de Barcelona para llevar a cabo acciones conjuntas de promoción del concejo.",
+      "El acuerdo pone el foco en los recursos naturales del municipio y en sus posibilidades residenciales, que el Ayuntamiento describe como de calidad."
     ],
-    "apunte": "Vender Villaviciosa en Barcelona: misión que han intentado antes muchos pueblos asturianos con suerte desigual.",
+    "apunte": "Vender Asturias en Barcelona no es nuevo; lo nuevo es que ahora hay papel firmado.",
     "enVeinte": [
-      "El alcalde de Villaviciosa ha firmado un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo.",
-      "El objetivo es atraer personas interesadas en sus recursos naturales y en instalarse a vivir allí.",
-      "La iniciativa se apoya en la red de asturianos emigrados en la ciudad condal."
+      "El alcalde de Villaviciosa ha firmado un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo allí.",
+      "El objetivo es atraer visitantes y posibles nuevos residentes destacando los recursos naturales y la calidad de vida.",
+      "No se han dado más detalles sobre las acciones concretas que se llevarán a cabo."
     ],
     "cifra": null,
     "palabra": null,
-    "porQue": "Si el convenio funciona, puede traducirse en más vecinos nuevos, más comercio y más vida en un concejo que, como muchos del oriente asturiano, lleva años perdiendo población.",
+    "porQue": "Si el acuerdo llega a cuajar, Villaviciosa podría atraer gente dispuesta a instalarse en el concejo, lo que se nota en el comercio, los servicios y la vida del pueblo.",
     "etiquetas": [
       "Villaviciosa",
       "promoción",
       "Barcelona",
-      "residencia"
+      "Alejandro Vega"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -12219,59 +12336,59 @@
     "reescrito": true,
     "trad": {
       "en": {
-        "titular": "Villaviciosa pitches itself to Barcelona as a quality refuge",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to attract new residents.",
+        "titular": "Villaviciosa pitches itself in Barcelona",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to promote the municipality there.",
         "cuerpo": [
-          "The municipality of Villaviciosa has taken a step to raise its profile among Asturians living in Barcelona. Its mayor, Alejandro Vega, has signed an agreement with the Centro Asturiano of that city to jointly promote the natural attractions and residential appeal of the municipality.",
-          "The alliance aims to reach people who may be thinking of making a change: Asturian emigrants or people from elsewhere who value a peaceful setting without giving up a certain quality of life."
+          "Villaviciosa is looking for new residents and visitors in Catalonia. Mayor Alejandro Vega reached a deal with the Centro Asturiano de Barcelona to carry out joint promotional activities for the municipality.",
+          "The agreement focuses on the area's natural resources and its residential possibilities, which the council describes as high quality."
         ],
-        "apunte": "Selling Villaviciosa in Barcelona: a mission that many Asturian villages have tried before, with mixed results.",
+        "apunte": "Selling Asturias in Barcelona is nothing new; what is new is that there is now a signed document.",
         "enVeinte": [
-          "The mayor of Villaviciosa has signed an agreement with the Centro Asturiano of Barcelona to promote the municipality.",
-          "The aim is to attract people interested in its natural resources and in settling there.",
-          "The initiative relies on the network of Asturian emigrants in the Catalan capital."
+          "The mayor of Villaviciosa has signed an agreement with the Centro Asturiano de Barcelona to promote the municipality there.",
+          "The aim is to attract visitors and potential new residents by highlighting the natural resources and quality of life.",
+          "No further details have been given about the specific actions that will be carried out."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "If the agreement works, it could mean more new residents, more trade and more life in a municipality that, like many in eastern Asturias, has been losing population for years.",
+        "porQue": "If the agreement bears fruit, Villaviciosa could attract people willing to settle in the municipality, which would have a real impact on local trade, services and village life.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
-        "titular": "Villaviciosa se vend à Barcelone comme refuge de qualité",
-        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour attirer de nouveaux résidents.",
+        "titular": "Villaviciosa se vend à Barcelone",
+        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour promouvoir la commune là-bas.",
         "cuerpo": [
-          "La commune de Villaviciosa a franchi un pas pour se faire connaître auprès des Asturiens vivant à Barcelone. Son maire, Alejandro Vega, a signé une convention avec le Centro Asturiano de cette ville pour promouvoir ensemble les attraits naturels et résidentiels de la commune.",
-          "L'alliance cherche à toucher ceux qui envisagent peut-être de changer d'horizon : des émigrés asturiens ou des personnes venues d'ailleurs qui apprécient un cadre tranquille sans renoncer à une certaine qualité de vie."
+          "Villaviciosa est à la recherche de nouveaux habitants et visiteurs en Catalogne. Le maire Alejandro Vega a conclu un accord avec le Centro Asturiano de Barcelona pour mener des actions de promotion conjointes de la commune.",
+          "L'accord met l'accent sur les ressources naturelles de la commune et sur ses possibilités résidentielles, que la mairie qualifie de qualité."
         ],
-        "apunte": "Vendre Villaviciosa à Barcelone : une mission que de nombreux villages asturiens ont déjà tentée, avec des fortunes diverses.",
+        "apunte": "Promouvoir les Asturies à Barcelone n'est pas nouveau ; ce qui est nouveau, c'est qu'il y a désormais un document signé.",
         "enVeinte": [
-          "Le maire de Villaviciosa a signé un accord avec le Centro Asturiano de Barcelone pour promouvoir la commune.",
-          "L'objectif est d'attirer des personnes intéressées par ses ressources naturelles et souhaitant s'y installer.",
-          "L'initiative s'appuie sur le réseau des Asturiens émigrés dans la capitale catalane."
+          "Le maire de Villaviciosa a signé un accord avec le Centro Asturiano de Barcelona pour y promouvoir la commune.",
+          "L'objectif est d'attirer des visiteurs et de potentiels nouveaux résidents en mettant en avant les ressources naturelles et la qualité de vie.",
+          "Aucun détail supplémentaire n'a été communiqué sur les actions concrètes qui seront menées."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Si la convention porte ses fruits, elle pourrait se traduire par davantage de nouveaux habitants, plus de commerce et plus de dynamisme dans une commune qui, comme beaucoup dans l'est des Asturies, perd de la population depuis des années.",
+        "porQue": "Si l'accord aboutit, Villaviciosa pourrait attirer des personnes prêtes à s'installer dans la commune, ce qui se ferait sentir dans le commerce, les services et la vie du village.",
         "lugar": "",
         "precio": ""
       },
       "de": {
-        "titular": "Villaviciosa wirbt in Barcelona um neue Bewohner",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um neue Einwohner anzuziehen.",
+        "titular": "Villaviciosa wirbt in Barcelona für sich",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano in der katalanischen Hauptstadt, um die Gemeinde dort zu bewerben.",
         "cuerpo": [
-          "Die Gemeinde Villaviciosa hat einen Schritt unternommen, um sich bei den in Barcelona lebenden Asturiern bekannt zu machen. Bürgermeister Alejandro Vega hat mit dem Centro Asturiano dieser Stadt ein Abkommen unterzeichnet, um gemeinsam die natürlichen Vorzüge und die Wohnqualität der Gemeinde zu bewerben.",
-          "Das Bündnis soll Menschen erreichen, die möglicherweise über einen Tapetenwechsel nachdenken: asturische Auswanderer oder Zuzügler von anderswo, die eine ruhige Umgebung schätzen, ohne auf eine gewisse Lebensqualität verzichten zu wollen."
+          "Villaviciosa sucht in Katalonien nach neuen Einwohnern und Besuchern. Bürgermeister Alejandro Vega schloss einen Pakt mit dem Centro Asturiano de Barcelona, um gemeinsame Aktionen zur Förderung der Gemeinde durchzuführen.",
+          "Das Abkommen legt den Schwerpunkt auf die natürlichen Ressourcen der Gemeinde und ihre Wohnmöglichkeiten, die das Rathaus als hochwertig bezeichnet."
         ],
-        "apunte": "Villaviciosa in Barcelona verkaufen: ein Vorhaben, das viele asturische Orte schon versucht haben – mit unterschiedlichem Erfolg.",
+        "apunte": "Asturien in Barcelona zu bewerben ist nichts Neues; neu ist, dass es nun ein unterzeichnetes Dokument gibt.",
         "enVeinte": [
-          "Der Bürgermeister von Villaviciosa hat mit dem Centro Asturiano in Barcelona ein Abkommen zur Förderung der Gemeinde unterzeichnet.",
-          "Ziel ist es, Menschen anzuziehen, die sich für die natürlichen Ressourcen des Ortes interessieren und dort leben möchten.",
-          "Die Initiative stützt sich auf das Netzwerk der in der katalanischen Hauptstadt lebenden Auswanderer aus Asturien."
+          "Der Bürgermeister von Villaviciosa hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet, um die Gemeinde dort zu bewerben.",
+          "Ziel ist es, Besucher und potenzielle neue Einwohner anzuziehen, indem die natürlichen Ressourcen und die Lebensqualität hervorgehoben werden.",
+          "Über die konkreten Maßnahmen, die ergriffen werden sollen, wurden keine weiteren Einzelheiten mitgeteilt."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Wenn das Abkommen Früchte trägt, könnte es mehr neue Einwohner, mehr Handel und mehr Leben in eine Gemeinde bringen, die – wie viele im Osten Asturiens – seit Jahren Bevölkerung verliert.",
+        "porQue": "Wenn das Abkommen Früchte trägt, könnte Villaviciosa Menschen anziehen, die bereit sind, sich in der Gemeinde niederzulassen, was sich im Handel, bei den Dienstleistungen und im Dorfleben bemerkbar machen würde.",
         "lugar": "",
         "precio": ""
       }
@@ -55927,237 +56044,6 @@
       "nombre": "El Comercio · Oriente",
       "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/lastrin-carlos-capellan-parroco-amandi-futuro-hijo-20260830190150-nt.html",
       "titularOriginal": "El lastrín Carlos Capellán, párroco de Amandi, futuro Hijo Predilecto del concejo de Villaviciosa"
-    },
-    "reescrito": true,
-    "trad": {}
-  },
-  {
-    "id": "los-premios-corripio-alonso-distinguen-a-cinco-trayectorias-ejemplares",
-    "url": "/pilona/los-premios-corripio-alonso-distinguen-a-cinco-trayectorias-ejemplares/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "deporte-y-cultura",
-    "titular": "Los premios Corripio Alonso eligen sus primeros cinco galardonados",
-    "entradilla": "Javier de Arroes, La Benéfica de Piloña, Luis Fernández-Vega Sanz, la Fundación Foro Jovellanos y Raitana abren el palmarés de este nuevo reconocimiento.",
-    "cuerpo": [
-      "Los premios Corripio Alonso han elegido a sus cinco primeros galardonados: Javier de Arroes, La Benéfica de Piloña, Luis Fernández-Vega Sanz, la Fundación Foro Jovellanos y Raitana. El galardón reconoce trayectorias que el jurado considera ejemplares.",
-      "Entre los premiados figura una entidad con raíces directas en Piloña, La Benéfica, lo que convierte este primer palmarés en una distinción con peso local."
-    ],
-    "apunte": "Premio nuevo, pero los nombres que lo estrenán no son ninguna sorpresa para quien vive por aquí.",
-    "enVeinte": [
-      "Los premios Corripio Alonso han elegido a sus cinco primeros galardonados en reconocimiento a trayectorias ejemplares.",
-      "Entre los premiados está La Benéfica de Piloña, junto a Javier de Arroes, Luis Fernández-Vega Sanz, la Fundación Foro Jovellanos y Raitana.",
-      "Es la primera edición del galardón, por lo que estos cinco son los inaugurales de su palmarés."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "La Benéfica",
-      "como": "La Benéfica de Piloña",
-      "definicion": "Sociedad de carácter popular con sede en Piloña, de las llamadas sociedades benéficas o de socorro mutuo que surgieron en Asturias para dar apoyo a sus socios y a la comunidad. Su reconocimiento en este palmarés refleja el peso que tiene en la vida cultural y social del concejo."
-    },
-    "porQue": "Que La Benéfica de Piloña figure entre los primeros galardonados pone el nombre del concejo en el arranque de un premio que acaba de nacer y que puede ganar relevancia con los años.",
-    "etiquetas": [
-      "premios Corripio Alonso",
-      "Piloña",
-      "La Benéfica",
-      "cultura"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/10/03/gala-R0Pud0UWYoprhh96v1DkpQI-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-10-03T10:51:31.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Villaviciosa",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/premios-corripio-alonso-distinguen-cinco-trayectorias-ejemplares-20261003125131-nt.html",
-      "titularOriginal": "Los premios Corripio Alonso distinguen a cinco trayectorias ejemplares"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "The Corripio Alonso awards choose their first five winners",
-        "entradilla": "Javier de Arroes, La Benéfica de Piloña, Luis Fernández-Vega Sanz, the Fundación Foro Jovellanos and Raitana open the roll of honour of this new award.",
-        "cuerpo": [
-          "The Corripio Alonso awards have chosen their first five winners: Javier de Arroes, La Benéfica de Piloña, Luis Fernández-Vega Sanz, the Fundación Foro Jovellanos and Raitana. The award recognises careers that the jury considers exemplary.",
-          "Among the winners is an organisation with direct roots in Piloña, La Benéfica, which gives this first roll of honour a significant local weight."
-        ],
-        "apunte": "A new award, but the names that inaugurate it will come as no surprise to anyone who lives around here.",
-        "enVeinte": [
-          "The Corripio Alonso awards have chosen their first five winners in recognition of exemplary careers.",
-          "Among the winners is La Benéfica de Piloña, alongside Javier de Arroes, Luis Fernández-Vega Sanz, the Fundación Foro Jovellanos and Raitana.",
-          "This is the first edition of the award, making these five the inaugural names on its roll of honour."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "La Benéfica",
-          "como": "La Benéfica de Piloña",
-          "definicion": "A community organisation based in Piloña, of the kind known as sociedades benéficas or mutual aid societies that emerged across Asturias to support their members and the wider community. Its recognition in this roll of honour reflects the standing it holds in the cultural and social life of the municipality. Pronounced: lah beh-NEH-fee-kah."
-        },
-        "porQue": "Having La Benéfica de Piloña among the first winners puts the municipality's name at the very start of an award that has just been born and may grow in importance over the years.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Les prix Corripio Alonso désignent leurs cinq premiers lauréats",
-        "entradilla": "Javier de Arroes, La Benéfica de Piloña, Luis Fernández-Vega Sanz, la Fundación Foro Jovellanos et Raitana ouvrent le palmarès de cette nouvelle distinction.",
-        "cuerpo": [
-          "Les prix Corripio Alonso ont désigné leurs cinq premiers lauréats : Javier de Arroes, La Benéfica de Piloña, Luis Fernández-Vega Sanz, la Fundación Foro Jovellanos et Raitana. La récompense salue des parcours que le jury juge exemplaires.",
-          "Parmi les lauréats figure une organisation profondément enracinée à Piloña, La Benéfica, ce qui confère à ce premier palmarès un poids local indéniable."
-        ],
-        "apunte": "Un prix nouveau, mais les noms qui l'inaugurent ne surprendront personne dans le coin.",
-        "enVeinte": [
-          "Les prix Corripio Alonso ont désigné leurs cinq premiers lauréats en hommage à des parcours exemplaires.",
-          "Parmi eux, La Benéfica de Piloña, aux côtés de Javier de Arroes, Luis Fernández-Vega Sanz, la Fundación Foro Jovellanos et Raitana.",
-          "Il s'agit de la première édition du prix : ces cinq noms sont donc les premiers inscrits à son palmarès."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "La Benéfica",
-          "como": "La Benéfica de Piloña",
-          "definicion": "Association populaire dont le siège est à Piloña, appartenant à la tradition des sociétés de bienfaisance ou de secours mutuel qui virent le jour en Asturies pour soutenir leurs membres et la communauté locale. Sa présence dans ce palmarès témoigne du rôle qu'elle joue dans la vie culturelle et sociale de la commune. Prononciation : lah beh-NEH-fee-kah."
-        },
-        "porQue": "La présence de La Benéfica de Piloña parmi les premiers lauréats place le nom de la commune au tout début d'un prix qui vient de naître et qui pourrait gagner en importance avec les années.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Die Corripio Alonso-Preise küren ihre ersten fünf Preisträger",
-        "entradilla": "Javier de Arroes, La Benéfica de Piloña, Luis Fernández-Vega Sanz, die Fundación Foro Jovellanos und Raitana eröffnen die Siegerliste dieser neuen Auszeichnung.",
-        "cuerpo": [
-          "Die Corripio Alonso-Preise haben ihre ersten fünf Preisträger gekürt: Javier de Arroes, La Benéfica de Piloña, Luis Fernández-Vega Sanz, die Fundación Foro Jovellanos und Raitana. Die Auszeichnung würdigt Lebenswerke, die die Jury als vorbildlich erachtet.",
-          "Unter den Preisträgern befindet sich eine Organisation mit unmittelbaren Wurzeln in Piloña, La Benéfica, was dieser ersten Siegerliste ein besonderes lokales Gewicht verleiht."
-        ],
-        "apunte": "Ein neuer Preis – doch die Namen, die ihn einweihen, überraschen niemanden, der hier lebt.",
-        "enVeinte": [
-          "Die Corripio Alonso-Preise haben ihre ersten fünf Preisträger für vorbildliche Lebenswerke gekürt.",
-          "Zu den Ausgezeichneten gehört La Benéfica de Piloña, gemeinsam mit Javier de Arroes, Luis Fernández-Vega Sanz, der Fundación Foro Jovellanos und Raitana.",
-          "Es ist die erste Ausgabe des Preises: Diese fünf Namen sind damit die ersten in seiner Siegerliste."
-        ],
-        "cifra": null,
-        "palabra": {
-          "termino": "La Benéfica",
-          "como": "La Benéfica de Piloña",
-          "definicion": "Eine Volksorganisation mit Sitz in Piloña, die zur Tradition der Wohlfahrts- und Selbsthilfegesellschaften gehört, die in Asturien entstanden, um ihre Mitglieder und die Gemeinschaft zu unterstützen. Ihre Aufnahme in diese Siegerliste spiegelt die Bedeutung wider, die sie im kulturellen und sozialen Leben der Gemeinde besitzt. Aussprache: lah beh-NEH-fee-kah."
-        },
-        "porQue": "Dass La Benéfica de Piloña zu den ersten Preisträgern gehört, setzt den Namen der Gemeinde ganz an den Anfang einer Auszeichnung, die gerade erst entstanden ist und mit den Jahren an Bedeutung gewinnen könnte.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "javier de arroes la benefica de pilona luis",
-      "de arroes la benefica de pilona luis fernandez",
-      "arroes la benefica de pilona luis fernandez vega",
-      "la benefica de pilona luis fernandez vega sanz",
-      "benefica de pilona luis fernandez vega sanz la",
-      "de pilona luis fernandez vega sanz la fundacion",
-      "pilona luis fernandez vega sanz la fundacion foro",
-      "luis fernandez vega sanz la fundacion foro jovellanos",
-      "fernandez vega sanz la fundacion foro jovellanos y",
-      "vega sanz la fundacion foro jovellanos y raitana"
-    ]
-  },
-  {
-    "id": "pajaron-recordo-a-paradona-monchu-lele-que-comenzaron-esta-maravillosa",
-    "url": "/pilona/pajaron-recordo-a-paradona-monchu-lele-que-comenzaron-esta-maravillosa/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "agenda",
-    "titular": "Pajarón pregona el 55.º Festival de la Avellana",
-    "entradilla": "El humorista, que se reivindica «piloñés de Valle», abrió ayer la celebración con un recuerdo a quienes la pusieron en marcha.",
-    "cuerpo": [
-      "El cómico Pajarón fue el pregonero encargado de arrancar el 55.º Festival de la Avellana de Infiesto, que se celebra este domingo.",
-      "En su discurso rindió homenaje a los impulsores de la fiesta —entre ellos Paradona, Monchu y Lele— a quienes atribuyó el mérito de haber echado a andar una tradición que ya lleva más de medio siglo."
-    ],
-    "apunte": "Cincuenta y cinco años dan para mucho avellana y para algún pregonero de postín.",
-    "enVeinte": [
-      "El humorista Pajarón pregonó el 55.º Festival de la Avellana de Infiesto.",
-      "En su intervención recordó a las personas que fundaron la tradición hace más de cinco décadas.",
-      "La fiesta se celebra este domingo en Infiesto."
-    ],
-    "cifra": {
-      "numero": "55",
-      "unidad": "ediciones",
-      "glosa": "El Festival de la Avellana de Infiesto llega este año a su 55.ª edición. Más de medio siglo de celebración lo convierten en una de las fiestas gastronómicas más veteranas del concejo de Piloña."
-    },
-    "palabra": {
-      "termino": "piloñés de Valle",
-      "como": "pi-lo-ñés de Va-lle",
-      "definicion": "Forma de identificarse como natural o muy vinculado al valle de Piloña, el concejo asturiano cuya capital es Infiesto. No es un gentilicio oficial, pero quien lo usa está diciendo que sus raíces están en esa comarca de la Asturias interior."
-    },
-    "porQue": "El Festival de la Avellana es la gran fiesta otoñal de Infiesto: saber que ya está en marcha la 55.ª edición es la señal de que este domingo merece acercarse al centro del concejo.",
-    "etiquetas": [
-      "Festival de la Avellana",
-      "Infiesto",
-      "Pajarón",
-      "Piloña"
-    ],
-    "fechaEvento": "2026-10-04",
-    "tipoEvento": "fiesta",
-    "lugar": "Infiesto",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://www.elfielato.es/media/elfielato/images/2026/10/03/2026100311080051193.jpg",
-    "fecha": "2026-10-03T09:23:42.000Z",
-    "fuente": {
-      "nombre": "Piloña · feed propio",
-      "url": "https://www.elfielato.es/articulo/pilona/pajaron-paradona-monchu-avellana-infiesto/20261003112342104174.html",
-      "titularOriginal": "Pajarón recordó a \"Paradona, Monchu, Lele... que comenzaron esta maravillosa tradición de La Avellana\""
-    },
-    "reescrito": true,
-    "trad": {}
-  },
-  {
-    "id": "cabrales-picu-urriellu-y-el-queso-mas-internacional",
-    "url": "/cabrales/cabrales-picu-urriellu-y-el-queso-mas-internacional/",
-    "concejo": "Cabrales",
-    "concejoSlug": "cabrales",
-    "seccion": "deporte-y-cultura",
-    "titular": "Cabrales: queso, Urriellu y Bulnes, tres marcas mundiales",
-    "entradilla": "El concejo acumula un peso singular que pocos territorios de su tamaño pueden igualar.",
-    "cuerpo": [
-      "Cabrales concentra en poco espacio tres referencias que se conocen fuera de Asturias y de España: el queso con más récords Guinness del mundo, la pared del Picu Urriellu con algunas de las vías de escalada más exigentes del planeta, y Bulnes, el pueblo al que solo se llega en funicular.",
-      "Son tres atractivos distintos que apuntan a públicos distintos: el gastronómico, el deportivo y el del viajero que busca algo que no encontrará en otro sitio."
-    ],
-    "apunte": "Seis récords Guinness y un funicular: Cabrales lleva años ganando sin hacer ruido.",
-    "enVeinte": [
-      "El queso de Cabrales acumula seis récords Guinness, más que ningún otro queso del mundo.",
-      "El Picu Urriellu alberga algunas de las vías de escalada más difíciles que existen.",
-      "Bulnes es el único pueblo de España al que solo se puede llegar en funicular."
-    ],
-    "cifra": {
-      "numero": "6",
-      "unidad": "récords Guinness",
-      "glosa": "El queso de Cabrales ha entrado seis veces en el libro de los récords mundiales. Ningún otro queso acumula tantos reconocimientos de ese tipo."
-    },
-    "palabra": {
-      "termino": "funicular",
-      "como": "funicular, igual que en castellano, aunque por aquí también se le llama simplemente 'el funicular de Bulnes'",
-      "definicion": "Vehículo sobre raíles tirado por cable que salva grandes desniveles. El de Bulnes, inaugurado en 2001, es el único acceso motorizado a esa aldea encajada en los Picos de Europa."
-    },
-    "porQue": "Vivir en Cabrales significa tener al lado tres reclamos de proyección mundial; entender qué los hace únicos ayuda a contárselo a quien viene de fuera, y también a valorarlos desde dentro.",
-    "etiquetas": [
-      "Cabrales",
-      "queso",
-      "Picu Urriellu",
-      "Bulnes"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s3.ppllstatics.com/elcomercio/www/multimedia/gastronomia/2026/10/03/224351320-kHSE--1200x840@El%20Comercio.jpg",
-    "fecha": "2026-10-03T08:04:36.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Oriente",
-      "url": "https://www.elcomercio.es/gastronomia/cabrales-picu-urriellu-queso-internacional-20261003100435-nt.html",
-      "titularOriginal": "Cabrales, Picu Urriellu y el queso más internacional"
     },
     "reescrito": true,
     "trad": {}
