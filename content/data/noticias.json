@@ -1,5 +1,127 @@
 [
   {
+    "id": "villaviciosa-supera-los-16-000-habitantes-y-alcanza-su-mayor-poblacion",
+    "url": "/villaviciosa/villaviciosa-supera-los-16-000-habitantes-y-alcanza-su-mayor-poblacion/",
+    "concejo": "Villaviciosa",
+    "concejoSlug": "villaviciosa",
+    "seccion": "actualidad",
+    "titular": "Villaviciosa supera los 16.000 vecinos por primera vez desde 1979",
+    "entradilla": "El concejo vuelve a una cifra de población que no veía desde hace casi medio siglo y se afirma como el más habitado del oriente asturiano.",
+    "cuerpo": [
+      "Villaviciosa ha cruzado la barrera de los 16.000 habitantes, según los datos correspondientes a 2026. Es la primera vez que el municipio alcanza ese umbral desde 1979, lo que supone casi cincuenta años de espera para recuperar ese nivel demográfico.",
+      "El concejo se mantiene además como el más poblado de la comarca oriental de Asturias, lo que refuerza su peso en la zona."
+    ],
+    "apunte": "Cuarenta y siete años esperando para ver ese número en el padrón.",
+    "enVeinte": [
+      "Villaviciosa supera los 16.000 habitantes por primera vez desde 1979.",
+      "El dato consolida una recuperación demográfica que lleva varios años en marcha.",
+      "El concejo sigue siendo el más poblado de la comarca oriental de Asturias."
+    ],
+    "cifra": {
+      "numero": "16.000",
+      "unidad": "habitantes",
+      "glosa": "Es el umbral de población que Villaviciosa no alcanzaba desde 1979, hace casi medio siglo. Volver a él indica que el concejo ha revertido décadas de pérdida de vecinos."
+    },
+    "palabra": null,
+    "porQue": "Más vecinos suele traducirse en más servicios, más comercio y más peso político a la hora de reclamar inversiones a otras administraciones.",
+    "etiquetas": [
+      "Villaviciosa",
+      "demografía",
+      "población",
+      "oriente asturiano"
+    ],
+    "fechaEvento": "",
+    "tipoEvento": "",
+    "lugar": "",
+    "hora": "",
+    "precio": "",
+    "imagen": "",
+    "imagenFuente": "https://www.elbuscolu.com/uploads/villaviciosa-supera-los-16-000-habitantes-y-alcanz-81b46455.jpg",
+    "fecha": "2027-01-01T17:00:00.000Z",
+    "fuente": {
+      "nombre": "El Búscolu",
+      "url": "https://www.elbuscolu.com/noticias-villaviciosa/villaviciosa-supera-los-16-000-habitantes-y-alcanza-su-mayor-poblacion-en-47-anos-11277914.html",
+      "titularOriginal": "Villaviciosa supera los 16.000 habitantes y alcanza su mayor población en 47 años"
+    },
+    "reescrito": true,
+    "trad": {
+      "en": {
+        "titular": "Villaviciosa exceeds 16,000 residents for the first time since 1979",
+        "entradilla": "The municipality returns to a population figure it had not seen for almost half a century and consolidates its position as the most populated in eastern Asturias.",
+        "cuerpo": [
+          "Villaviciosa has crossed the 16,000-inhabitant threshold, according to 2026 data. It is the first time the municipality has reached that mark since 1979, meaning almost fifty years of waiting to recover that demographic level.",
+          "The municipality also remains the most populated in the eastern county of Asturias, reinforcing its weight in the area."
+        ],
+        "apunte": "Forty-seven years waiting to see that number on the municipal register.",
+        "enVeinte": [
+          "Villaviciosa exceeds 16,000 inhabitants for the first time since 1979.",
+          "The figure consolidates a demographic recovery that has been under way for several years.",
+          "The municipality remains the most populated in the eastern county of Asturias."
+        ],
+        "cifra": {
+          "numero": "16,000",
+          "unidad": "inhabitants",
+          "glosa": "This is the population threshold Villaviciosa had not reached since 1979, almost half a century ago. Returning to it indicates that the municipality has reversed decades of population loss."
+        },
+        "palabra": null,
+        "porQue": "More residents usually means more services, more commerce, and more political weight when pressing other administrations for investment.",
+        "lugar": "",
+        "precio": ""
+      },
+      "fr": {
+        "titular": "Villaviciosa dépasse les 16 000 habitants pour la première fois depuis 1979",
+        "entradilla": "La commune retrouve un chiffre de population qu'elle n'avait pas connu depuis près d'un demi-siècle et s'affirme comme la plus peuplée de l'est des Asturies.",
+        "cuerpo": [
+          "Villaviciosa a franchi le seuil des 16 000 habitants, selon les données de 2026. C'est la première fois que la commune atteint ce niveau depuis 1979, soit près de cinquante ans d'attente pour retrouver cet équilibre démographique.",
+          "La commune demeure par ailleurs la plus peuplée du comté oriental des Asturies, ce qui renforce son importance dans la zone."
+        ],
+        "apunte": "Quarante-sept ans à attendre pour voir ce chiffre sur le registre municipal.",
+        "enVeinte": [
+          "Villaviciosa dépasse les 16 000 habitants pour la première fois depuis 1979.",
+          "Ce chiffre consolide une reprise démographique engagée depuis plusieurs années.",
+          "La commune reste la plus peuplée du comté oriental des Asturies."
+        ],
+        "cifra": {
+          "numero": "16 000",
+          "unidad": "habitants",
+          "glosa": "C'est le seuil de population que Villaviciosa n'avait pas atteint depuis 1979, il y a près d'un demi-siècle. Y revenir indique que la commune a inversé des décennies de perte de résidents."
+        },
+        "palabra": null,
+        "porQue": "Plus de résidents se traduit généralement par plus de services, plus de commerce et plus de poids politique au moment de réclamer des investissements aux autres administrations.",
+        "lugar": "",
+        "precio": ""
+      },
+      "de": {
+        "titular": "Villaviciosa überschreitet erstmals seit 1979 die Marke von 16.000 Einwohnern",
+        "entradilla": "Die Gemeinde erreicht wieder eine Einwohnerzahl, die sie seit fast einem halben Jahrhundert nicht mehr verzeichnet hatte, und festigt ihre Stellung als bevölkerungsreichste Gemeinde im östlichen Asturien.",
+        "cuerpo": [
+          "Villaviciosa hat die Schwelle von 16.000 Einwohnern überschritten, wie aus den Daten für 2026 hervorgeht. Es ist das erste Mal seit 1979, dass die Gemeinde diesen Wert erreicht – nach fast fünfzig Jahren des Wartens auf eine Rückkehr zu diesem demografischen Niveau.",
+          "Die Gemeinde bleibt zudem die bevölkerungsreichste im östlichen Gebiet Asturiens, was ihr Gewicht in der Region stärkt."
+        ],
+        "apunte": "Siebenundvierzig Jahre gewartet, um diese Zahl im Melderegister zu sehen.",
+        "enVeinte": [
+          "Villaviciosa überschreitet erstmals seit 1979 die Marke von 16.000 Einwohnern.",
+          "Die Zahl festigt eine demografische Erholung, die seit mehreren Jahren anhält.",
+          "Die Gemeinde bleibt die bevölkerungsreichste im östlichen Gebiet Asturiens."
+        ],
+        "cifra": {
+          "numero": "16.000",
+          "unidad": "Einwohner",
+          "glosa": "Dies ist die Einwohnerschwelle, die Villaviciosa seit 1979 – vor fast einem halben Jahrhundert – nicht mehr erreicht hatte. Die Rückkehr zu diesem Wert zeigt, dass die Gemeinde jahrzehntelangen Bevölkerungsrückgang umgekehrt hat."
+        },
+        "palabra": null,
+        "porQue": "Mehr Einwohner bedeuten in der Regel mehr Dienstleistungen, mehr Handel und mehr politisches Gewicht, wenn es darum geht, Investitionen von anderen Verwaltungen einzufordern.",
+        "lugar": "",
+        "precio": ""
+      }
+    },
+    "revisar": [
+      "como el mas poblado de la comarca oriental",
+      "el mas poblado de la comarca oriental de",
+      "mas poblado de la comarca oriental de asturias"
+    ]
+  },
+  {
     "id": "el-principado-licita-la-instalacion-de-una-nueva-grua-para-el-puerto-p",
     "url": "/villaviciosa/el-principado-licita-la-instalacion-de-una-nueva-grua-para-el-puerto-p/",
     "concejo": "Villaviciosa",
@@ -12299,26 +12421,26 @@
     "concejo": "Piloña",
     "concejoSlug": "pilona",
     "seccion": "actualidad",
-    "titular": "Villaviciosa se vende en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para promover el concejo allí.",
+    "titular": "Villaviciosa busca nuevos vecinos en Barcelona",
+    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para difundir allí los atractivos naturales y residenciales del concejo.",
     "cuerpo": [
-      "Villaviciosa busca nuevos vecinos y visitantes en Cataluña. El alcalde Alejandro Vega cerró un pacto con el Centro Asturiano de Barcelona para llevar a cabo acciones conjuntas de promoción del concejo.",
-      "El acuerdo pone el foco en los recursos naturales del municipio y en sus posibilidades residenciales, que el Ayuntamiento describe como de calidad."
+      "Villaviciosa ha dado un paso concreto para atraer población: su alcalde, Alejandro Vega, ha cerrado un acuerdo con el Centro Asturiano de Barcelona para promover conjuntamente el concejo entre los asturianos que viven en Cataluña.",
+      "La apuesta combina los recursos naturales del municipio con su oferta residencial, presentada como de calidad, con la vista puesta en quienes podrían plantearse un traslado o una segunda vivienda."
     ],
-    "apunte": "Vender Asturias en Barcelona no es nuevo; lo nuevo es que ahora hay papel firmado.",
+    "apunte": "Cuando la montaña no va a Mahoma, el alcalde coge el AVE.",
     "enVeinte": [
       "El alcalde de Villaviciosa ha firmado un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo allí.",
-      "El objetivo es atraer visitantes y posibles nuevos residentes destacando los recursos naturales y la calidad de vida.",
-      "No se han dado más detalles sobre las acciones concretas que se llevarán a cabo."
+      "La campaña apunta a los asturianos en Cataluña como posibles nuevos residentes o compradores de vivienda.",
+      "El acuerdo contempla acciones conjuntas para dar a conocer los recursos naturales y residenciales del municipio."
     ],
     "cifra": null,
     "palabra": null,
-    "porQue": "Si el acuerdo llega a cuajar, Villaviciosa podría atraer gente dispuesta a instalarse en el concejo, lo que se nota en el comercio, los servicios y la vida del pueblo.",
+    "porQue": "Si el acuerdo trae vecinos nuevos, frena un poco la sangría de población que sufren los concejos asturianos y puede mantener abiertos servicios que dependen del censo.",
     "etiquetas": [
       "Villaviciosa",
+      "despoblación",
       "promoción",
-      "Barcelona",
-      "Alejandro Vega"
+      "Barcelona"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -12336,59 +12458,59 @@
     "reescrito": true,
     "trad": {
       "en": {
-        "titular": "Villaviciosa pitches itself in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano in the Catalan capital to promote the municipality there.",
+        "titular": "Villaviciosa looks for new residents in Barcelona",
+        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to promote the municipality's natural and residential attractions there.",
         "cuerpo": [
-          "Villaviciosa is looking for new residents and visitors in Catalonia. Mayor Alejandro Vega reached a deal with the Centro Asturiano de Barcelona to carry out joint promotional activities for the municipality.",
-          "The agreement focuses on the area's natural resources and its residential possibilities, which the council describes as high quality."
+          "Villaviciosa has taken a concrete step to attract new residents: its mayor, Alejandro Vega, has reached an agreement with the Centro Asturiano de Barcelona to jointly promote the municipality among Asturians living in Catalonia.",
+          "The initiative combines the area's natural resources with its residential offer, presented as high-quality, with an eye on those who might consider relocating or buying a second home."
         ],
-        "apunte": "Selling Asturias in Barcelona is nothing new; what is new is that there is now a signed document.",
+        "apunte": "When the mountain won't come to Muhammad, the mayor takes the high-speed train.",
         "enVeinte": [
           "The mayor of Villaviciosa has signed an agreement with the Centro Asturiano de Barcelona to promote the municipality there.",
-          "The aim is to attract visitors and potential new residents by highlighting the natural resources and quality of life.",
-          "No further details have been given about the specific actions that will be carried out."
+          "The campaign targets Asturians in Catalonia as potential new residents or property buyers.",
+          "The agreement includes joint actions to raise awareness of the municipality's natural and residential assets."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "If the agreement bears fruit, Villaviciosa could attract people willing to settle in the municipality, which would have a real impact on local trade, services and village life.",
+        "porQue": "If the agreement brings new residents, it slows down the population drain that Asturian municipalities are suffering and may keep open services that depend on the census figures.",
         "lugar": "",
         "precio": ""
       },
       "fr": {
-        "titular": "Villaviciosa se vend à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour promouvoir la commune là-bas.",
+        "titular": "Villaviciosa cherche de nouveaux habitants à Barcelone",
+        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour y diffuser les atouts naturels et résidentiels de la commune.",
         "cuerpo": [
-          "Villaviciosa est à la recherche de nouveaux habitants et visiteurs en Catalogne. Le maire Alejandro Vega a conclu un accord avec le Centro Asturiano de Barcelona pour mener des actions de promotion conjointes de la commune.",
-          "L'accord met l'accent sur les ressources naturelles de la commune et sur ses possibilités résidentielles, que la mairie qualifie de qualité."
+          "Villaviciosa a franchi un pas concret pour attirer de nouveaux habitants : son maire, Alejandro Vega, a conclu un accord avec le Centro Asturiano de Barcelona pour promouvoir conjointement la commune auprès des Asturiens vivant en Catalogne.",
+          "Le pari combine les ressources naturelles de la commune avec son offre résidentielle, présentée comme de qualité, en visant ceux qui pourraient envisager un déménagement ou une résidence secondaire."
         ],
-        "apunte": "Promouvoir les Asturies à Barcelone n'est pas nouveau ; ce qui est nouveau, c'est qu'il y a désormais un document signé.",
+        "apunte": "Quand la montagne ne vient pas à Mahomet, le maire prend le TGV.",
         "enVeinte": [
           "Le maire de Villaviciosa a signé un accord avec le Centro Asturiano de Barcelona pour y promouvoir la commune.",
-          "L'objectif est d'attirer des visiteurs et de potentiels nouveaux résidents en mettant en avant les ressources naturelles et la qualité de vie.",
-          "Aucun détail supplémentaire n'a été communiqué sur les actions concrètes qui seront menées."
+          "La campagne cible les Asturiens de Catalogne comme futurs résidents potentiels ou acheteurs immobiliers.",
+          "L'accord prévoit des actions conjointes pour faire connaître les ressources naturelles et résidentielles de la commune."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Si l'accord aboutit, Villaviciosa pourrait attirer des personnes prêtes à s'installer dans la commune, ce qui se ferait sentir dans le commerce, les services et la vie du village.",
+        "porQue": "Si l'accord attire de nouveaux habitants, il freine un peu l'hémorragie démographique que subissent les communes asturiennes et peut maintenir ouverts des services qui dépendent du recensement.",
         "lugar": "",
         "precio": ""
       },
       "de": {
-        "titular": "Villaviciosa wirbt in Barcelona für sich",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano in der katalanischen Hauptstadt, um die Gemeinde dort zu bewerben.",
+        "titular": "Villaviciosa sucht neue Einwohner in Barcelona",
+        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um dort die natürlichen und wohnlichen Vorzüge der Gemeinde bekannt zu machen.",
         "cuerpo": [
-          "Villaviciosa sucht in Katalonien nach neuen Einwohnern und Besuchern. Bürgermeister Alejandro Vega schloss einen Pakt mit dem Centro Asturiano de Barcelona, um gemeinsame Aktionen zur Förderung der Gemeinde durchzuführen.",
-          "Das Abkommen legt den Schwerpunkt auf die natürlichen Ressourcen der Gemeinde und ihre Wohnmöglichkeiten, die das Rathaus als hochwertig bezeichnet."
+          "Villaviciosa hat einen konkreten Schritt unternommen, um neue Einwohner zu gewinnen: Bürgermeister Alejandro Vega hat ein Abkommen mit dem Centro Asturiano de Barcelona geschlossen, um die Gemeinde gemeinsam bei den in Katalonien lebenden Asturiern zu bewerben.",
+          "Die Initiative verbindet die natürlichen Ressourcen der Gemeinde mit einem als hochwertig präsentierten Wohnangebot – mit Blick auf alle, die einen Umzug oder ein Zweitdomizil in Betracht ziehen könnten."
         ],
-        "apunte": "Asturien in Barcelona zu bewerben ist nichts Neues; neu ist, dass es nun ein unterzeichnetes Dokument gibt.",
+        "apunte": "Wenn der Berg nicht zum Propheten kommt, steigt der Bürgermeister in den Hochgeschwindigkeitszug.",
         "enVeinte": [
           "Der Bürgermeister von Villaviciosa hat ein Abkommen mit dem Centro Asturiano de Barcelona unterzeichnet, um die Gemeinde dort zu bewerben.",
-          "Ziel ist es, Besucher und potenzielle neue Einwohner anzuziehen, indem die natürlichen Ressourcen und die Lebensqualität hervorgehoben werden.",
-          "Über die konkreten Maßnahmen, die ergriffen werden sollen, wurden keine weiteren Einzelheiten mitgeteilt."
+          "Die Kampagne richtet sich an Asturier in Katalonien als mögliche neue Einwohner oder Immobilienkäufer.",
+          "Das Abkommen sieht gemeinsame Maßnahmen vor, um die natürlichen und wohnlichen Vorzüge der Gemeinde bekannt zu machen."
         ],
         "cifra": null,
         "palabra": null,
-        "porQue": "Wenn das Abkommen Früchte trägt, könnte Villaviciosa Menschen anziehen, die bereit sind, sich in der Gemeinde niederzulassen, was sich im Handel, bei den Dienstleistungen und im Dorfleben bemerkbar machen würde.",
+        "porQue": "Wenn das Abkommen neue Einwohner bringt, bremst es den Bevölkerungsschwund, unter dem die asturischen Gemeinden leiden, ein wenig ab und kann Dienste offenhalten, die von der Einwohnerzahl abhängen.",
         "lugar": "",
         "precio": ""
       }
@@ -55744,308 +55866,5 @@
       "de veinte mil afiliadas en sus tres anos",
       "veinte mil afiliadas en sus tres anos de"
     ]
-  },
-  {
-    "id": "tradicion-y-fiesta-en-el-55-festival-de-la-avellana-en-infiesto",
-    "url": "/pilona/tradicion-y-fiesta-en-el-55-festival-de-la-avellana-en-infiesto/",
-    "concejo": "Piloña",
-    "concejoSlug": "pilona",
-    "seccion": "deporte-y-cultura",
-    "titular": "El Festival de la Avellana llega a su 55 edición",
-    "entradilla": "Infiesto celebra el domingo una cita que ya forma parte del calendario del concejo.",
-    "cuerpo": [
-      "El Festival de la Avellana de Infiesto cumple este año 55 ediciones. La celebración está prevista para el domingo 4 de octubre.",
-      "Productores locales pondrán a la venta miles de kilos de avellanas durante la jornada."
-    ],
-    "apunte": "55 ediciones dan para muchas avellanas, y para algún que otro güelu que lo recuerda todo.",
-    "enVeinte": [
-      "El Festival de la Avellana de Infiesto celebra su 55ª edición el domingo 4 de octubre.",
-      "Productores locales pondrán a la venta miles de kilos de avellanas durante la jornada.",
-      "El festival es una de las citas tradicionales del concejo de Piloña."
-    ],
-    "cifra": {
-      "numero": "55",
-      "unidad": "ediciones",
-      "glosa": "El festival lleva más de cinco décadas celebrándose en Infiesto. Eso lo convierte en una de las ferias más veteranas del concejo de Piloña."
-    },
-    "palabra": {
-      "termino": "avellana",
-      "como": "avellana, igual que en castellano, aunque el fruto tiene mucho peso en la cultura y la economía rural asturiana",
-      "definicion": "Fruto seco del avellano, árbol muy presente en los montes de Asturias. En Piloña su cultivo y recolección han dado pie a una feria que ya dura 55 años."
-    },
-    "porQue": "Un festival de esta solera mueve productores, comercio y visitantes en Infiesto cada otoño, y es una oportunidad directa para comprar avellana local de temporada.",
-    "etiquetas": [
-      "Infiesto",
-      "Festival de la Avellana",
-      "Piloña",
-      "tradición"
-    ],
-    "fechaEvento": "2026-10-04",
-    "tipoEvento": "feria",
-    "lugar": "Infiesto",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s2.ppllstatics.com/elcomercio/www/multimedia/local/2026/09/30/ayto-pilona-kfG-U301967049929RJG-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-10-03T20:25:54.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Oriente",
-      "url": "https://www.elcomercio.es/asturias/oriente/tradicion-fiesta-festival-avellana-infiesto-20260930100742-nt.html",
-      "titularOriginal": "Tradición y fiesta en el 55 Festival de la Avellana en Infiesto"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "El Festival de la Avellana reaches its 55th edition",
-        "entradilla": "Infiesto celebrates on Sunday an event that has become part of the municipality's calendar.",
-        "cuerpo": [
-          "El Festival de la Avellana de Infiesto reaches its 55th edition this year. The celebration is planned for Sunday, 4 October.",
-          "Local producers will put thousands of kilos of hazelnuts on sale throughout the day."
-        ],
-        "apunte": "55 editions is a lot of hazelnuts — and more than a few grandparents who remember every single one.",
-        "enVeinte": [
-          "El Festival de la Avellana de Infiesto celebrates its 55th edition on Sunday, 4 October.",
-          "Local producers will put thousands of kilos of hazelnuts on sale throughout the day.",
-          "The festival is one of the traditional events in the municipality of Piloña."
-        ],
-        "cifra": {
-          "numero": "55",
-          "unidad": "editions",
-          "glosa": "The festival has been held in Infiesto for more than five decades. That makes it one of the longest-running fairs in the municipality of Piloña."
-        },
-        "palabra": {
-          "termino": "avellana",
-          "como": "avellana, the same as in Spanish, though the nut carries great weight in Asturian rural culture and economy",
-          "definicion": "The nut of the hazel tree, which is very common in the hills of Asturias. In Piloña, its cultivation and harvest have given rise to a fair that has now been running for 55 years."
-        },
-        "porQue": "A festival of this standing draws producers, trade and visitors to Infiesto every autumn, and is a direct opportunity to buy locally grown, in-season hazelnuts.",
-        "lugar": "Infiesto",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "El Festival de la Avellana fête sa 55e édition",
-        "entradilla": "Infiesto célèbre dimanche un rendez-vous qui fait désormais partie du calendrier de la commune.",
-        "cuerpo": [
-          "El Festival de la Avellana de Infiesto atteint cette année sa 55e édition. La célébration est prévue le dimanche 4 octobre.",
-          "Des producteurs locaux mettront en vente des milliers de kilos de noisettes tout au long de la journée."
-        ],
-        "apunte": "55 éditions, c'est beaucoup de noisettes — et quelques aïeux qui se souviennent de tout.",
-        "enVeinte": [
-          "El Festival de la Avellana de Infiesto fête sa 55e édition le dimanche 4 octobre.",
-          "Des producteurs locaux mettront en vente des milliers de kilos de noisettes tout au long de la journée.",
-          "Le festival est l'un des rendez-vous traditionnels de la commune de Piloña."
-        ],
-        "cifra": {
-          "numero": "55",
-          "unidad": "éditions",
-          "glosa": "Le festival se tient à Infiesto depuis plus de cinq décennies. Cela en fait l'une des foires les plus anciennes de la commune de Piloña."
-        },
-        "palabra": {
-          "termino": "avellana",
-          "como": "avellana, identique à l'espagnol, bien que ce fruit occupe une place importante dans la culture et l'économie rurales asturiennes",
-          "definicion": "Le fruit du noisetier, arbre très présent dans les forêts des Asturies. À Piloña, sa culture et sa récolte ont donné naissance à une foire qui dure maintenant depuis 55 ans."
-        },
-        "porQue": "Un festival de cette envergure attire producteurs, commerces et visiteurs à Infiesto chaque automne, et représente une occasion directe d'acheter des noisettes locales de saison.",
-        "lugar": "Infiesto",
-        "precio": ""
-      },
-      "de": {
-        "titular": "El Festival de la Avellana feiert seine 55. Ausgabe",
-        "entradilla": "Infiesto begeht am Sonntag ein Ereignis, das längst zum Kalender der Gemeinde gehört.",
-        "cuerpo": [
-          "El Festival de la Avellana de Infiesto erlebt in diesem Jahr seine 55. Ausgabe. Die Feier ist für Sonntag, den 4. Oktober, geplant.",
-          "Lokale Erzeuger werden im Laufe des Tages Tausende von Kilogramm Haselnüsse zum Verkauf anbieten."
-        ],
-        "apunte": "55 Ausgaben — das sind viele Haselnüsse und so mancher Großvater, der sich an jede einzelne erinnert.",
-        "enVeinte": [
-          "El Festival de la Avellana de Infiesto feiert am Sonntag, dem 4. Oktober, seine 55. Ausgabe.",
-          "Lokale Erzeuger werden im Laufe des Tages Tausende von Kilogramm Haselnüsse zum Verkauf anbieten.",
-          "Das Festival ist eines der traditionellen Ereignisse in der Gemeinde Piloña."
-        ],
-        "cifra": {
-          "numero": "55",
-          "unidad": "Ausgaben",
-          "glosa": "Das Festival wird seit mehr als fünf Jahrzehnten in Infiesto ausgetragen. Damit ist es eines der traditionsreichsten Jahrmärkte der Gemeinde Piloña."
-        },
-        "palabra": {
-          "termino": "avellana",
-          "como": "avellana, wie im Spanischen, obwohl die Frucht in der ländlichen Kultur und Wirtschaft Asturiens einen hohen Stellenwert hat",
-          "definicion": "Die Frucht des Haselnussstrauchs, der in den Wäldern Asturiens weit verbreitet ist. In Piloña haben Anbau und Ernte dieser Frucht einem Jahrmarkt das Leben gegeben, der inzwischen seit 55 Jahren stattfindet."
-        },
-        "porQue": "Ein Festival von diesem Rang zieht jeden Herbst Erzeuger, Handel und Besucher nach Infiesto — und bietet eine direkte Gelegenheit, lokale Haselnüsse der Saison zu kaufen.",
-        "lugar": "Infiesto",
-        "precio": ""
-      }
-    },
-    "revisar": [
-      "productores locales pondran a la venta miles de",
-      "locales pondran a la venta miles de kilos",
-      "pondran a la venta miles de kilos de",
-      "a la venta miles de kilos de avellanas"
-    ]
-  },
-  {
-    "id": "tito-parra-ganador-de-la-swiss-peak-trail-es-la-carrera-en-la-que-mas-",
-    "url": "/cabrales/tito-parra-ganador-de-la-swiss-peak-trail-es-la-carrera-en-la-que-mas-/",
-    "concejo": "Cabrales",
-    "concejoSlug": "cabrales",
-    "seccion": "deporte-y-cultura",
-    "titular": "Tito Parra gana la ultratrail más dura de los Alpes",
-    "entradilla": "El vecino de Arenas de Cabrales se impone en una carrera de 643 kilómetros por montaña que pocos terminan.",
-    "cuerpo": [
-      "Tito Parra, madrileño que lleva años viviendo en Arenas de Cabrales, ha ganado la Swiss Peak Trail, una de las pruebas de ultraresistencia más exigentes de Europa.",
-      "La carrera recorre 643 kilómetros con casi 44.000 metros de desnivel positivo por los Alpes suizos. El propio Parra reconoció que fue la competición en la que más sufrió, pero también en la que más disfrutó."
-    ],
-    "apunte": "Arenas de Cabrales lleva años exportando queso al mundo; ahora también exporta ganadores de ultratrail.",
-    "enVeinte": [
-      "Tito Parra, vecino de Arenas de Cabrales, ha ganado la Swiss Peak Trail, una carrera de ultraresistencia de 643 kilómetros por los Alpes suizos.",
-      "La prueba acumula casi 44.000 metros de desnivel positivo y es una de las más duras de Europa.",
-      "Parra reconoció que fue la carrera en la que más sufrió y más disfrutó de su trayectoria deportiva."
-    ],
-    "cifra": {
-      "numero": "43.800",
-      "unidad": "metros de desnivel positivo",
-      "glosa": "Subir 43.800 metros equivale a escalar el Everest cinco veces desde el nivel del mar. En la Swiss Peak Trail hay que hacerlo corriendo, en 643 kilómetros, sin salir de la montaña."
-    },
-    "palabra": null,
-    "porQue": "Un vecino de Cabrales acaba de ganar una de las carreras de montaña más extremas del mundo; motivo de orgullo para el concejo y un escaparate más para el valle.",
-    "etiquetas": [
-      "Cabrales",
-      "trail",
-      "Tito Parra",
-      "Swiss Peak"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/sociedad/2026/09/05/223043165-U201605486924lAE--1200x840@El%20Comercio.jpg",
-    "fecha": "2026-10-03T19:36:47.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Oriente",
-      "url": "https://www.elcomercio.es/asturias/oriente/tito-parra-ganador-swiss-peak-trail-carrera-asturiano-arenas-cabrales-20260905084012-nt.html",
-      "titularOriginal": "Tito Parra, ganador de la Swiss Peak Trail: «Es la carrera en la que más sufrí y más disfruté»"
-    },
-    "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Tito Parra wins the toughest ultratrail in the Alps",
-        "entradilla": "The resident of Arenas de Cabrales prevails in a 643-kilometre mountain race that few finish.",
-        "cuerpo": [
-          "Tito Parra, a Madrileño who has been living in Arenas de Cabrales for years, has won the Swiss Peak Trail, one of the most demanding ultra-endurance events in Europe.",
-          "The race covers 643 kilometres with nearly 44,000 metres of positive elevation gain through the Swiss Alps. Parra himself admitted it was the race in which he suffered most, but also the one he enjoyed most."
-        ],
-        "apunte": "Arenas de Cabrales has been exporting cheese to the world for years; now it is exporting ultratrail winners too.",
-        "enVeinte": [
-          "Tito Parra, a resident of Arenas de Cabrales, has won the Swiss Peak Trail, a 643-kilometre ultra-endurance race through the Swiss Alps.",
-          "The event accumulates nearly 44,000 metres of positive elevation gain and is one of the toughest in Europe.",
-          "Parra admitted it was the race in which he suffered most and enjoyed most throughout his sporting career."
-        ],
-        "cifra": {
-          "numero": "43,800",
-          "unidad": "metres of positive elevation gain",
-          "glosa": "Climbing 43,800 metres is the equivalent of scaling Everest five times from sea level. In the Swiss Peak Trail you have to do it running, over 643 kilometres, without leaving the mountains."
-        },
-        "palabra": null,
-        "porQue": "A resident of Cabrales has just won one of the most extreme mountain races in the world — a source of pride for the municipality and yet another showcase for the valley.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Tito Parra remporte l'ultratrail le plus difficile des Alpes",
-        "entradilla": "Le résident d'Arenas de Cabrales s'impose dans une course de 643 kilomètres en montagne que peu terminent.",
-        "cuerpo": [
-          "Tito Parra, Madrilène installé depuis plusieurs années à Arenas de Cabrales, a remporté la Swiss Peak Trail, l'une des épreuves d'ultra-endurance les plus exigeantes d'Europe.",
-          "La course parcourt 643 kilomètres avec près de 44 000 mètres de dénivelé positif à travers les Alpes suisses. Parra lui-même a reconnu que c'était la compétition dans laquelle il avait le plus souffert, mais aussi celle dont il avait le plus profité."
-        ],
-        "apunte": "Arenas de Cabrales exporte son fromage dans le monde entier depuis des années ; désormais, elle exporte aussi des vainqueurs d'ultratrail.",
-        "enVeinte": [
-          "Tito Parra, résident d'Arenas de Cabrales, a remporté la Swiss Peak Trail, une course d'ultra-endurance de 643 kilomètres à travers les Alpes suisses.",
-          "L'épreuve cumule près de 44 000 mètres de dénivelé positif et est l'une des plus difficiles d'Europe.",
-          "Parra a reconnu que c'était la course dans laquelle il avait le plus souffert et le plus profité de toute sa carrière sportive."
-        ],
-        "cifra": {
-          "numero": "43 800",
-          "unidad": "mètres de dénivelé positif",
-          "glosa": "Gravir 43 800 mètres équivaut à escalader l'Everest cinq fois depuis le niveau de la mer. Dans la Swiss Peak Trail, il faut le faire en courant, sur 643 kilomètres, sans quitter la montagne."
-        },
-        "palabra": null,
-        "porQue": "Un résident de Cabrales vient de remporter l'une des courses de montagne les plus extrêmes du monde : une source de fierté pour la commune et une vitrine supplémentaire pour la vallée.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Tito Parra gewinnt den härtesten Ultratrail der Alpen",
-        "entradilla": "Der Einwohner von Arenas de Cabrales setzt sich bei einem 643 Kilometer langen Berglauf durch, den nur wenige beenden.",
-        "cuerpo": [
-          "Tito Parra, ein Madrileño, der seit Jahren in Arenas de Cabrales lebt, hat den Swiss Peak Trail gewonnen, einen der anspruchsvollsten Ultra-Ausdauerbewerbe Europas.",
-          "Das Rennen führt über 643 Kilometer mit knapp 44.000 Höhenmetern Aufstieg durch die Schweizer Alpen. Parra selbst gab zu, es sei der Wettkampf gewesen, bei dem er am meisten gelitten, aber auch am meisten genossen habe."
-        ],
-        "apunte": "Arenas de Cabrales exportiert seit Jahren Käse in die Welt; jetzt exportiert es auch Ultratrail-Sieger.",
-        "enVeinte": [
-          "Tito Parra, Einwohner von Arenas de Cabrales, hat den Swiss Peak Trail gewonnen, einen 643 Kilometer langen Ultra-Ausdauerlauf durch die Schweizer Alpen.",
-          "Der Bewerb summiert knapp 44.000 Höhenmeter im Aufstieg und gilt als einer der härtesten in Europa.",
-          "Parra erklärte, es sei das Rennen gewesen, bei dem er in seiner sportlichen Laufbahn am meisten gelitten und am meisten genossen habe."
-        ],
-        "cifra": {
-          "numero": "43.800",
-          "unidad": "Höhenmeter im Aufstieg",
-          "glosa": "43.800 Höhenmeter zu erklimmen entspricht dem fünfmaligen Besteigen des Everest vom Meeresspiegel aus. Beim Swiss Peak Trail muss man das laufend bewältigen — über 643 Kilometer, ohne die Berge zu verlassen."
-        },
-        "palabra": null,
-        "porQue": "Ein Einwohner von Cabrales hat gerade eines der extremsten Bergrennen der Welt gewonnen — ein Anlass zum Stolz für die Gemeinde und ein weiteres Aushängeschild für das Tal.",
-        "lugar": "",
-        "precio": ""
-      }
-    }
-  },
-  {
-    "id": "el-lastrin-carlos-capellan-parroco-de-amandi-futuro-hijo-predilecto-de",
-    "url": "/villaviciosa/el-lastrin-carlos-capellan-parroco-de-amandi-futuro-hijo-predilecto-de/",
-    "concejo": "Villaviciosa",
-    "concejoSlug": "villaviciosa",
-    "seccion": "actualidad",
-    "titular": "Capellán, párroco de Amandi, Hijo Predilecto",
-    "entradilla": "El alcalde de Villaviciosa llevará al Pleno la propuesta para nombrar al lastrín Carlos Capellán con el mayor reconocimiento que da el concejo.",
-    "cuerpo": [
-      "Carlos Capellán, párroco de Amandi y natural de Lastres, está a punto de recibir el título de Hijo Predilecto de Villaviciosa. El alcalde ha anunciado que trasladará la propuesta al Pleno municipal para que sea el conjunto de la corporación quien dé luz verde al nombramiento.",
-      "El paso siguiente, pues, es esperar a que la propuesta entre en el orden del día y los concejales la voten."
-    ],
-    "apunte": "De la parroquia de Amandi al salón de plenos: el camino más corto para un Hijo Predilecto.",
-    "enVeinte": [
-      "El párroco de Amandi Carlos Capellán recibirá el título de Hijo Predilecto de Villaviciosa si el Pleno lo aprueba.",
-      "El alcalde ha anunciado que llevará la propuesta de nombramiento a la corporación municipal.",
-      "Capellán es lastrín, es decir, natural de Lastres, en el concejo de Colunga."
-    ],
-    "cifra": null,
-    "palabra": {
-      "termino": "lastrín",
-      "como": "las-TRÍN",
-      "definicion": "Gentilicio informal de quien nació o es de Lastres, el pueblo marinero del concejo de Colunga. Como tantos gentilicios asturianos de este tipo, se usa con cariño y sin ningún matiz peyorativo."
-    },
-    "porQue": "El título de Hijo Predilecto es el reconocimiento más alto que puede dar el concejo; si el Pleno lo aprueba, Capellán pasará a engrosar la lista oficial de personas que Villaviciosa considera parte de su historia.",
-    "etiquetas": [
-      "Villaviciosa",
-      "Carlos Capellán",
-      "Amandi",
-      "distinción municipal"
-    ],
-    "fechaEvento": "",
-    "tipoEvento": "",
-    "lugar": "",
-    "hora": "",
-    "precio": "",
-    "imagen": "",
-    "imagenFuente": "https://s1.ppllstatics.com/elcomercio/www/multimedia/local/2026/08/30/capellan-villaviciosa-RL56KEyGkk8qp07ZD8a59SM-1200x840@El%20Comercio.jpg",
-    "fecha": "2026-10-03T19:25:54.000Z",
-    "fuente": {
-      "nombre": "El Comercio · Oriente",
-      "url": "https://www.elcomercio.es/area-metropolitana-asturias/villaviciosa/lastrin-carlos-capellan-parroco-amandi-futuro-hijo-20260830190150-nt.html",
-      "titularOriginal": "El lastrín Carlos Capellán, párroco de Amandi, futuro Hijo Predilecto del concejo de Villaviciosa"
-    },
-    "reescrito": true,
-    "trad": {}
   }
 ]

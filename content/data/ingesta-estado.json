@@ -1,11 +1,5 @@
 {
   "fallidas": {
-    "asturiasmundial.com/noticia/144615/desahucio-inminente-siete-anos-casa-familias-rio-pilona-sellan-acuerdo-sareb": {
-      "intentos": 3,
-      "titulo": "De un desahucio inminente a siete años en casa: las familias de Río Piloña sellan su acuerdo con Sareb (02/10/2026)",
-      "motivo": "respuesta sin titular (stop_reason: end_turn)",
-      "ultima": "2026-10-03T18:09:27.710Z"
-    },
     "asturiasmundial.com/noticia/144627/cinco-maneras-dejar-huella-asturias-villaviciosa-estrena-premios-corripio-alonso": {
       "intentos": 3,
       "titulo": "Cinco maneras de dejar huella en Asturias: Villaviciosa estrena los Premios Corripio Alonso (03/10/2026)",
@@ -1251,6 +1245,16 @@
       "motivo": "duplicado de /villaviciosa/herido-grave-un-hombre-en-el-incendio-de-una-vivienda-prefabricada-en-/",
       "fecha": "2026-12-31T19:19:50.084Z",
       "titulo": "Investigan el incendio de una caseta prefabricada en Villaviciosa que dejó un herido grave con un corte profundo en el cuello"
+    },
+    "elbuscolu.com/noticias-villaviciosa/medio-rural-licita-una-grua-fija-de-varada-de-diez-toneladas-en-el-puerto-de-tazones-por-177-379-euros-11277912.html": {
+      "motivo": "duplicado de /villaviciosa/el-principado-licita-la-instalacion-de-una-nueva-grua-para-el-puerto-p/",
+      "fecha": "2027-01-01T22:21:29.056Z",
+      "titulo": "Medio Rural licita una grúa fija de varada de diez toneladas en el puerto de Tazones por 177.379 euros"
+    },
+    "elcomercio.es/area-metropolitana-asturias/villaviciosa/villaviciosa-vuelve-crecer-poblacion-cierra-2026-16022-20270101220758-nt.html": {
+      "motivo": "el material no da para una noticia",
+      "fecha": "2027-01-01T22:21:59.428Z",
+      "titulo": "Villaviciosa vuelve a crecer en población que cierra 2026 con 16.022 habitantes"
     }
   },
   "juicios": {
