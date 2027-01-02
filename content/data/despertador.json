@@ -1,15 +1,15 @@
 {
-  "fecha": "2027-01-01T22:22:29.555Z",
+  "fecha": "2027-01-02T09:42:01.412Z",
   "puntos": [
     {
-      "concejo": "Villaviciosa",
-      "frase": "Villaviciosa recupera los 16.000 vecinos, una cifra que no veía desde 1979.",
-      "enlace": "/villaviciosa/villaviciosa-supera-los-16-000-habitantes-y-alcanza-su-mayor-poblacion/"
+      "concejo": "Piloña",
+      "frase": "Villaviciosa busca nuevos vecinos en Barcelona con un acuerdo oficial firmado esta semana.",
+      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
     },
     {
-      "concejo": "Piloña",
-      "frase": "Villaviciosa busca nuevos residentes firmando un acuerdo con el Centro Asturiano de Barcelona.",
-      "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
+      "concejo": "Nava",
+      "frase": "Nava ya tiene ganadores del III Concurso de Escaparates Navideños.",
+      "enlace": "/nava/concurso-de-escaparates-navidenos-de-nava-2026/"
     }
   ]
 }

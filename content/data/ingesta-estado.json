@@ -1,17 +1,5 @@
 {
   "fallidas": {
-    "asturiasmundial.com/noticia/144627/cinco-maneras-dejar-huella-asturias-villaviciosa-estrena-premios-corripio-alonso": {
-      "intentos": 3,
-      "titulo": "Cinco maneras de dejar huella en Asturias: Villaviciosa estrena los Premios Corripio Alonso (03/10/2026)",
-      "motivo": "respuesta sin titular (stop_reason: end_turn)",
-      "ultima": "2026-10-04T08:41:45.217Z"
-    },
-    "elfielato.es/articulo/villaviciosa/premios-corripio-alonso-villaviciosa/20261003141037104178.html": {
-      "intentos": 3,
-      "titulo": "Los Premios Corripio Alonso reconocen en Villaviciosa cinco trayectorias vinculadas al progreso de Asturias",
-      "motivo": "respuesta sin titular (stop_reason: end_turn)",
-      "ultima": "2026-10-04T08:41:43.139Z"
-    },
     "elfielato.es/articulo/pilona/verbena-infiesto-ferias-santa-teresa/20261008193552104413.html": {
       "intentos": 3,
       "titulo": "El viernes, primera verbena de las Ferias y Fiestas de Santa Teresa, en Infiesto",
@@ -1255,6 +1243,11 @@
       "motivo": "el material no da para una noticia",
       "fecha": "2027-01-01T22:21:59.428Z",
       "titulo": "Villaviciosa vuelve a crecer en población que cierra 2026 con 16.022 habitantes"
+    },
+    "asturiasmundial.com/noticia/145689/hoy-tu-dia-tambien-tiene-buenas-noticias-by-asturias-mundial-sabado-2-enero-2027": {
+      "motivo": "el material no da para una noticia",
+      "fecha": "2027-01-02T09:41:59.505Z",
+      "titulo": "HOY TU DÍA TAMBIÉN TIENE BUENAS NOTICIAS by Asturias Mundial, sábado, 2 de enero de 2027"
     }
   },
   "juicios": {
@@ -1505,6 +1498,10 @@
     "elfielato.es/articulo/llanera/vecinos-santa-cruz-llanera-disfrutan-festival-avellana-museo-reloj-infiesto/20261010093038104448.html|tradicion-y-fiesta-en-el-55-festival-de-la-avellana-en-infiesto": {
       "r": "distinto",
       "fecha": "2026-12-31T19:19:50.021Z"
+    },
+    "asturiasmundial.com/noticia/145689/hoy-tu-dia-tambien-tiene-buenas-noticias-by-asturias-mundial-sabado-2-enero-2027|hoy-tu-dia-tambien-tiene-buenas-noticias-by-asturias-mundial-domingo-2": {
+      "r": "distinto",
+      "fecha": "2027-01-02T09:40:58.200Z"
     }
   }
 }
