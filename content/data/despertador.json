@@ -1,15 +1,10 @@
 {
-  "fecha": "2027-01-02T09:42:01.412Z",
+  "fecha": "2027-01-02T16:41:33.530Z",
   "puntos": [
     {
       "concejo": "Piloña",
-      "frase": "Villaviciosa busca nuevos vecinos en Barcelona con un acuerdo oficial firmado esta semana.",
+      "frase": "Villaviciosa busca nuevos vecinos en Barcelona con apoyo del Centro Asturiano.",
       "enlace": "/pilona/villaviciosa-promociona-sus-recursos-naturales-y-residenciales-de-cali/"
-    },
-    {
-      "concejo": "Nava",
-      "frase": "Nava ya tiene ganadores del III Concurso de Escaparates Navideños.",
-      "enlace": "/nava/concurso-de-escaparates-navidenos-de-nava-2026/"
     }
   ]
 }

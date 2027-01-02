@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T09:42:02.013Z",
+  "actualizado": "2027-01-02T16:41:33.667Z",
   "fuente": "Open-Meteo",
   "concejos": {
     "pilona": {
@@ -22,13 +22,13 @@
     },
     "cabrales": {
       "max": 14,
-      "min": 7,
+      "min": 6,
       "estado": "Lluvia fuerte",
       "lluvia": 100
     },
     "villaviciosa": {
       "max": 18,
-      "min": 8,
+      "min": 9,
       "estado": "Lluvia fuerte",
       "lluvia": 100
     }

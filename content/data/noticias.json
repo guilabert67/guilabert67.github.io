@@ -12437,26 +12437,30 @@
     "concejo": "Piloña",
     "concejoSlug": "pilona",
     "seccion": "actualidad",
-    "titular": "Villaviciosa vende su naturaleza y vivienda en Barcelona",
-    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para promover el concejo ante posibles nuevos vecinos.",
+    "titular": "Villaviciosa se vende en Barcelona como destino residencial",
+    "entradilla": "El alcalde Alejandro Vega firma un acuerdo con el Centro Asturiano de la ciudad condal para promover el concejo entre los que viven allí.",
     "cuerpo": [
-      "Villaviciosa ha dado un paso para atraer población desde Cataluña. El alcalde Alejandro Vega viajó a Barcelona y cerró un convenio con el Centro Asturiano de allí para lanzar acciones conjuntas de promoción del concejo.",
-      "La apuesta combina los recursos naturales del municipio con su oferta residencial, que el propio Vega califica de calidad. La idea es que asturianos emigrados —y quizá barceloneses sin raíces aquí— se planteen el salto."
+      "Villaviciosa ha llegado a un acuerdo con el Centro Asturiano de Barcelona para difundir conjuntamente lo que el concejo tiene que ofrecer: naturaleza y vivienda de calidad.",
+      "El impulso lo ha dado el propio alcalde, Alejandro Vega, que viajó hasta allí para cerrar el trato. La idea es llegar a los asturianos de la diáspora y a quienes desde Cataluña busquen un sitio donde vivir o descansar."
     ],
-    "apunte": "Si el Centro Asturiano de Barcelona hace bien su trabajo, puede que el siguiente que se mude a Villaviciosa venga con acento catalán.",
+    "apunte": "Si el güelu emigró a Barcelona, igual vuelve por fin.",
     "enVeinte": [
-      "El alcalde de Villaviciosa, Alejandro Vega, firmó en Barcelona un acuerdo con el Centro Asturiano de esa ciudad.",
-      "El objetivo es promocionar conjuntamente los recursos naturales y la oferta residencial del concejo.",
-      "La iniciativa apunta a captar nuevos habitantes, posiblemente asturianos emigrados o personas que busquen trasladarse al norte."
+      "El alcalde de Villaviciosa, Alejandro Vega, ha sellado un acuerdo con el Centro Asturiano de Barcelona para promocionar el concejo.",
+      "El objetivo es atraer personas interesadas en vivir o visitar Villaviciosa, destacando sus recursos naturales y residenciales.",
+      "Las acciones concretas que se desarrollarán al amparo del acuerdo aún no se han detallado públicamente."
     ],
     "cifra": null,
-    "palabra": null,
-    "porQue": "Si la campaña cuaja, Villaviciosa podría ganar vecinos con poder adquisitivo dispuestos a instalarse, lo que empuja al comercio local, los servicios y el precio de la vivienda.",
+    "palabra": {
+      "termino": "güelu",
+      "como": "gü-e-lu (con g suave, como en 'güisqui')",
+      "definicion": "Palabra asturiana para decir 'abuelo'. La usan igual los nietos de Villaviciosa que los que crecieron en Barcelona con familia emigrante de aquí."
+    },
+    "porQue": "Si el acuerdo cuaja, Villaviciosa puede atraer nuevos vecinos y visitantes con poder adquisitivo, lo que repercute en el comercio local y en los servicios del concejo.",
     "etiquetas": [
       "Villaviciosa",
       "promoción",
-      "despoblación",
-      "Centro Asturiano"
+      "Barcelona",
+      "residencial"
     ],
     "fechaEvento": "",
     "tipoEvento": "",
@@ -12472,65 +12476,7 @@
       "titularOriginal": "Villaviciosa promociona sus recursos naturales y residenciales «de calidad» en Barcelona"
     },
     "reescrito": true,
-    "trad": {
-      "en": {
-        "titular": "Villaviciosa pitches its nature and housing in Barcelona",
-        "entradilla": "Mayor Alejandro Vega signs an agreement with the Centro Asturiano of the Catalan capital to promote the municipality to potential new residents.",
-        "cuerpo": [
-          "Villaviciosa has taken a step to attract people from Catalonia. Mayor Alejandro Vega travelled to Barcelona and signed an agreement with the Centro Asturiano there to launch joint promotional activities for the municipality.",
-          "The strategy combines the municipality's natural resources with its residential offer, which Vega himself describes as high quality. The idea is that Asturians who have emigrated — and perhaps Barcelonans with no roots here — might consider making the move."
-        ],
-        "apunte": "If the Centro Asturiano de Barcelona does its job well, the next person to move to Villaviciosa might arrive with a Catalan accent.",
-        "enVeinte": [
-          "Villaviciosa's mayor, Alejandro Vega, signed an agreement in Barcelona with the Centro Asturiano of that city.",
-          "The aim is to jointly promote the municipality's natural resources and residential offer.",
-          "The initiative targets new residents, possibly Asturians who have emigrated or people looking to relocate to the north."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "If the campaign takes hold, Villaviciosa could gain residents with purchasing power who are willing to settle there, which would boost local commerce, services, and house prices.",
-        "lugar": "",
-        "precio": ""
-      },
-      "fr": {
-        "titular": "Villaviciosa vend sa nature et son immobilier à Barcelone",
-        "entradilla": "Le maire Alejandro Vega signe un accord avec le Centro Asturiano de la capitale catalane pour promouvoir la commune auprès de futurs habitants potentiels.",
-        "cuerpo": [
-          "Villaviciosa a fait un pas pour attirer de nouveaux habitants depuis la Catalogne. Le maire Alejandro Vega s'est rendu à Barcelone et a conclu un accord avec le Centro Asturiano de cette ville pour lancer des actions de promotion conjointes de la commune.",
-          "La démarche associe les ressources naturelles de la commune à son offre résidentielle, que Vega lui-même qualifie de qualité. L'idée est que des Asturiens émigrés — et peut-être des Barcelonais sans attaches ici — envisagent le saut."
-        ],
-        "apunte": "Si le Centro Asturiano de Barcelona fait bien son travail, le prochain à s'installer à Villaviciosa arrivera peut-être avec l'accent catalan.",
-        "enVeinte": [
-          "Le maire de Villaviciosa, Alejandro Vega, a signé à Barcelone un accord avec le Centro Asturiano de cette ville.",
-          "L'objectif est de promouvoir conjointement les ressources naturelles et l'offre résidentielle de la commune.",
-          "L'initiative vise à attirer de nouveaux habitants, probablement des Asturiens émigrés ou des personnes souhaitant s'installer dans le nord."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Si la campagne porte ses fruits, Villaviciosa pourrait gagner des habitants disposant d'un bon pouvoir d'achat et prêts à s'y installer, ce qui stimulerait le commerce local, les services et le prix de l'immobilier.",
-        "lugar": "",
-        "precio": ""
-      },
-      "de": {
-        "titular": "Villaviciosa wirbt in Barcelona für seine Natur und seinen Wohnungsmarkt",
-        "entradilla": "Bürgermeister Alejandro Vega unterzeichnet ein Abkommen mit dem Centro Asturiano der katalanischen Hauptstadt, um die Gemeinde bei potenziellen neuen Einwohnern bekannt zu machen.",
-        "cuerpo": [
-          "Villaviciosa hat einen Schritt unternommen, um Bevölkerung aus Katalonien anzuziehen. Bürgermeister Alejandro Vega reiste nach Barcelona und schloss dort mit dem Centro Asturiano eine Vereinbarung über gemeinsame Werbemaßnahmen für die Gemeinde.",
-          "Die Strategie verbindet die natürlichen Ressourcen der Gemeinde mit ihrem Wohnangebot, das Vega selbst als hochwertig bezeichnet. Die Idee ist, dass ausgewanderte Asturier — und vielleicht auch Barceloneser ohne Wurzeln hier — den Schritt in Betracht ziehen."
-        ],
-        "apunte": "Wenn das Centro Asturiano de Barcelona seine Arbeit gut macht, könnte der nächste Neuzugezogene in Villaviciosa mit katalanischem Akzent ankommen.",
-        "enVeinte": [
-          "Der Bürgermeister von Villaviciosa, Alejandro Vega, unterzeichnete in Barcelona ein Abkommen mit dem Centro Asturiano dieser Stadt.",
-          "Ziel ist es, die natürlichen Ressourcen und das Wohnangebot der Gemeinde gemeinsam zu bewerben.",
-          "Die Initiative richtet sich an neue Einwohner, möglicherweise ausgewanderte Asturier oder Personen, die in den Norden ziehen möchten."
-        ],
-        "cifra": null,
-        "palabra": null,
-        "porQue": "Wenn die Kampagne Früchte trägt, könnte Villaviciosa kaufkräftige Einwohner gewinnen, die bereit sind, sich dort niederzulassen — was dem lokalen Handel, den Dienstleistungen und den Immobilienpreisen zugutekäme.",
-        "lugar": "",
-        "precio": ""
-      }
-    },
+    "trad": {},
     "revisar": [
       "un acuerdo con el centro asturiano de la",
       "acuerdo con el centro asturiano de la ciudad",
